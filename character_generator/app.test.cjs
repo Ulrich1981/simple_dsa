@@ -163,27 +163,29 @@ test('legacy learned entries are selected and removal releases their progression
   assert.equal(r.run("isItemSelected(sections[1], sections[1].groups[0].items[0], 'Skills-new')"), false);
 });
 
-test('DSA compact descriptions retain profiles and modifier costs for all 27 spells', () => {
+test('DSA compact descriptions retain profiles and modifier costs for all 38 spells', () => {
   const source = fs.readFileSync(`${__dirname}/simple_dsa_definitions.js`, 'utf8');
   const config = vm.runInNewContext(`${source}\ndefText`);
   const spellConfig = config.slice(config.indexOf('  - id: Zauber\n'), config.indexOf('  - id: gottheit\n'));
   const details = JSON.parse(spellConfig.split('    item_details: ')[1].split('\n    selectable_items:')[0]);
   const rules = fs.readFileSync(`${__dirname}/../simple_dsa.md`, 'utf8');
   const items = [...spellConfig.matchAll(/- \{id: (\w+), label: "([^"]+)", value: 0\}/g)];
-  assert.equal(items.length, 27);
-  assert.equal(Object.keys(details).length, 27);
+  assert.equal(items.length, 38);
   for (const [, id, label] of items) {
+    assert(details[id], `Missing spell details: ${label}`);
     const block = rules.split(`### ${label}\n`)[1].split(/^#{1,3} /m)[0];
     const profile = block.split('\n').filter(line => line.startsWith('|'))[2].split('|').slice(1, -1).map(value => value.trim());
     const fields = ['basis', 'erschwernis', 'kosten', 'zauberdauer', 'reichweite', 'wirkungsdauer'];
     assert.deepEqual(fields.map(field => details[id][field]), profile, label);
-    const modifiers = block.split('\n').filter(line => line.startsWith('- **')).map(line => line.slice(2).replace(/\*\*/g, ''));
+    const modifierSection = block.split('**Modifikatoren:**')[1]?.split(/^#### /m)[0] || '';
+    const modifiers = modifierSection.split('\n').filter(line => line.startsWith('- **')).map(line => line.slice(2).replace(/\*\*/g, ''));
     const modifierKey = text => text.slice(0, text.indexOf('):') + 1);
     const compactModifiers = details[id].modifikatoren || [];
     assert.deepEqual(compactModifiers.map(modifierKey), modifiers.map(modifierKey), label);
     assert(compactModifiers.every(text => text.includes('): ') && text.split('): ')[1].trim()), label);
-    assert(details[id].wirkung);
-    assert(details[id].qualitaet);
+    const ruleEffect = block.split('**Wirkung:**')[1]?.split(/^\*\*Modifikatoren:\*\*|^#### /m)[0].replace(/\s+/g, ' ').trim();
+    assert.equal(details[id].wirkung, ruleEffect, label);
+    assert.equal(Object.hasOwn(details[id], 'qualitaet'), false, label);
     assert(Object.values(details[id]).every(value => typeof value === 'string' || Array.isArray(value)));
   }
 });
@@ -425,16 +427,16 @@ test('eight DSA spell categories share one basis each in rules and generator, re
   const rules = fs.readFileSync(`${__dirname}/../simple_dsa.md`, 'utf8');
   const spellConfig = config.slice(config.indexOf('  - id: Zauber\n'), config.indexOf('  - id: gottheit\n'));
   const expected = [
-    ['metamagie', 'Metamagie', ['KL', 'IN', 'CH'], 5],
+    ['metamagie', 'Metamagie', ['KL', 'IN', 'CH'], 6],
     ['geistmagie', 'Geistmagie', ['MU', 'IN', 'CH'], 5],
-    ['erkenntnismagie', 'Erkenntnismagie', ['KL', 'IN', 'IN'], 2],
-    ['illusionsmagie', 'Illusionsmagie', ['IN', 'CH', 'GE'], 3],
-    ['lebensmagie', 'Lebensmagie', ['IN', 'CH', 'KO'], 4],
-    ['bewegungsmagie', 'Bewegungsmagie', ['IN', 'GE', 'GE'], 3],
-    ['stoffmagie', 'Stoffmagie', ['KL', 'KK', 'KO'], 2],
-    ['beschwoerung', 'Beschwörung', ['MU', 'CH', 'CH'], 3]
+    ['erkenntnismagie', 'Erkenntnismagie', ['KL', 'IN', 'IN'], 3],
+    ['illusionsmagie', 'Illusionsmagie', ['IN', 'CH', 'GE'], 4],
+    ['lebensmagie', 'Lebensmagie', ['IN', 'CH', 'KO'], 6],
+    ['bewegungsmagie', 'Bewegungsmagie', ['IN', 'GE', 'GE'], 6],
+    ['stoffmagie', 'Stoffmagie', ['KL', 'KK', 'KO'], 4],
+    ['beschwoerung', 'Beschwörung', ['MU', 'CH', 'CH'], 4]
   ];
-  const groups = [...spellConfig.matchAll(/      - id: (\w+)\n        label: "([^"]+)"\n        basis: \[([^\]]+)\]\n        items:\n([\s\S]*?)(?=\n      - id:|$)/g)].map(m => ({
+  const groups = [...spellConfig.matchAll(/      - id: (\w+)\n        label: "([^"]+)"\n        basis: \[([^\]]+)\]\n(?:        common_modifiers:\n(?:          - "[^"]*"\n)*)?        items:\n([\s\S]*?)(?=\n      - id:|$)/g)].map(m => ({
     id: m[1], label: m[2], basis: m[3].split(', '),
     items: [...m[4].matchAll(/- \{id: (\w+), label: "([^"]+)", value: 0\}/g)].map(item => ({
       id: item[1], label: item[2], value: 0
@@ -442,7 +444,7 @@ test('eight DSA spell categories share one basis each in rules and generator, re
   }));
   assert.deepEqual(groups.map(g => [g.id, g.label, g.basis, g.items.length]), expected);
   assert.equal((spellConfig.match(/basis:/g) || []).length, 8);
-  assert.equal(new Set(groups.flatMap(g => g.items.map(i => i.id))).size, 27);
+  assert.equal(new Set(groups.flatMap(g => g.items.map(i => i.id))).size, 38);
   for (const group of groups) {
     const chapter = rules.split(`## ${group.label}\n`)[1].split(/^##? /m)[0];
     for (const item of group.items) {
@@ -473,11 +475,13 @@ test('eight DSA spell categories share one basis each in rules and generator, re
       id, items: ids.map(id => ({ id, value: 3 }))
     }))
   }] });
+  const legacyIds = new Set(Object.values(legacy).flat());
   for (let pass = 0; pass < 2; pass++) {
-    assert.equal(r.run('deprecatedEntries.length'), 0);
+    assert.equal(r.run('deprecatedEntries.length'), 2);
+    assert.deepEqual(r.json("deprecatedEntries.map(entry => entry.item.id).sort()"), ['vitalitaet', 'zauberumformung']);
     for (const group of groups) {
       for (const item of group.items) {
-        assert.equal(r.run(`state.values['Zauber-${group.id}-${item.id}']`), 3);
+        assert.equal(r.run(`Number(state.values['Zauber-${group.id}-${item.id}'] || 0)`), legacyIds.has(item.id) ? 3 : 0);
       }
     }
     const saved = r.json('buildSave()');
@@ -485,5 +489,35 @@ test('eight DSA spell categories share one basis each in rules and generator, re
     assert.equal(spells.groups.flatMap(g => g.items).reduce((sum, i) => sum + i.value * (i.value + 1) / 2 * 5, 0), 810);
     r.reset();
     r.load(saved);
+  }
+});
+
+test('group modifiers are included with each spell modifier list', () => {
+  const config = {
+    sections: [{
+      id: 'Magic', common_modifiers: ['Bereich (+2 Kategorien)'],
+      item_details: { spell: { wirkung: 'Effect', modifikatoren: ['Spell modifier'] } },
+      groups: [{ id: 'mind', label: 'Mind', common_modifiers: ['Subtil (+2 Kategorien)'], items: [{ id: 'spell', label: 'Spell', value: 0 }] }]
+    }]
+  };
+  const r = runtime(config);
+  assert.deepEqual(r.json('sections[0].common_modifiers'), ['Bereich (+2 Kategorien)']);
+  assert.deepEqual(r.json('sections[0].groups[0].common_modifiers'), ['Subtil (+2 Kategorien)']);
+  assert.equal(r.run("Object.hasOwn(sections[0].item_details.spell, 'beispiele')"), false);
+  const details = r.json('itemDetailsWithCommonModifiers(sections[0], sections[0].groups[0].items[0], sections[0].groups[0])');
+  assert.deepEqual(details.modifikatoren, ['Spell modifier', 'Subtil (+2 Kategorien)']);
+  assert.deepEqual(r.json('sections[0].item_details.spell.modifikatoren'), ['Spell modifier']);
+});
+
+test('DSA spell details do not define spell examples', () => {
+  const source = fs.readFileSync(`${__dirname}/simple_dsa_definitions.js`, 'utf8');
+  const spellConfig = source.slice(source.indexOf('  - id: Zauber\n'), source.indexOf('  - id: gottheit\n'));
+  const details = JSON.parse(spellConfig.split('    item_details: ')[1].split('\n    selectable_items:')[0]);
+  assert(spellConfig.includes('common_modifiers:\n      - "Kleine Manifestation'));
+  assert(spellConfig.includes('label: "Geistmagie"\n        basis: [MU, IN, CH]\n        common_modifiers:'));
+  assert(spellConfig.includes('label: "Beschwörung"\n        basis: [MU, CH, CH]\n        common_modifiers:'));
+  for (const [id, detail] of Object.entries(details)) {
+    assert.equal(Object.hasOwn(detail, 'beispiele'), false, id);
+    assert.equal(Object.hasOwn(detail, 'examples'), false, id);
   }
 });

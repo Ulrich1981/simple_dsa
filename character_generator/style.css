@@ -121,6 +121,22 @@ input[type="file"] { padding: 2px; }
   font-size: 0.95rem;
   margin-bottom: 4px;
 }
+.common-modifiers {
+  border-left: 2px solid var(--accent);
+  color: var(--muted);
+  font-size: 0.9em;
+  margin: 4px 0 6px;
+  padding-left: 6px;
+}
+.common-modifiers ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px 10px;
+  margin: 2px 0 0;
+  padding-left: 14px;
+}
+.common-modifiers li { break-inside: avoid; overflow-wrap: anywhere; }
+.group-card .common-modifiers ul { grid-template-columns: 1fr; }
 
 .deprecated-entry {
   display: grid;

@@ -244,6 +244,22 @@ function sectionFormulaHint(sec){
   return '';
 }
 
+function renderCommonModifiers(container, modifiers){
+  if (!Array.isArray(modifiers) || modifiers.length === 0) return;
+  const block = createDiv(undefined, 'common-modifiers');
+  const heading = document.createElement('strong');
+  heading.textContent = 'Gemeinsame Modifikatoren';
+  block.appendChild(heading);
+  const list = document.createElement('ul');
+  modifiers.forEach(modifier => {
+    const item = document.createElement('li');
+    item.textContent = String(modifier);
+    list.appendChild(item);
+  });
+  block.appendChild(list);
+  container.appendChild(block);
+}
+
 function cpi(sectionCpi, groupOv, itemOv){
   const pick = ov => ov && typeof ov.cost_per_increment !== 'undefined' ? Number(ov.cost_per_increment) : undefined;
   const x = pick(itemOv) ?? pick(groupOv) ?? Number(sectionCpi ?? 0);
@@ -862,6 +878,7 @@ function normalize(defs){
     include_in_ap_when: sec.include_in_ap_when || null,
     selectable_items: sec.selectable_items || null,
     item_details: sec.item_details || {},
+    common_modifiers: sec.common_modifiers || [],
     repeatable_rows: sec.repeatable_rows || null,
     repeatable_template: (() => {
       const cfg = sec.repeatable_rows || null;
@@ -883,6 +900,7 @@ function normalize(defs){
     groups: (sec.groups || []).map(gr => ({
       id: gr.id, label: gr.label || '',
       basis: gr.basis || [],
+      common_modifiers: gr.common_modifiers || [],
       show_if: gr.show_if || null,
       overrides: typeof gr.cost_per_increment !== 'undefined' ? { cost_per_increment: gr.cost_per_increment } : {},
       items: (gr.items || []).map(it => ({
@@ -1687,7 +1705,11 @@ function renderSelectableItems(sec, ref, container){
     row.dataset.itemId = entry.item.id;
     renderItemAreas(ref, {
       ...entry, section: sec, ref,
-      data: { ...entry.item, group: entry.group, details: sec.item_details[entry.item.id] || {} },
+      data: {
+        ...entry.item,
+        group: entry.group,
+        details: itemDetailsWithCommonModifiers(sec, entry.item, entry.group)
+      },
       rowActions: {
         removeLabel: config.remove_label,
         remove: item => {
@@ -1702,6 +1724,15 @@ function renderSelectableItems(sec, ref, container){
   container.appendChild(list);
 }
 
+function itemDetailsWithCommonModifiers(sec, item, group){
+  const details = sec.item_details[item.id] || {};
+  if (!group?.common_modifiers?.length) return details;
+  return {
+    ...details,
+    modifikatoren: [...(details.modifikatoren || []), ...group.common_modifiers]
+  };
+}
+
 function renderSection(sec, ref){
   // Header und Card-Wrapper wie gehabt ...
   const card = document.createElement('div');
@@ -1714,6 +1745,7 @@ function renderSection(sec, ref){
     if (sec.basis?.length){ const hint=createDiv(`Basis aus (${sec.basis.join(' + ')}) / 2, gerundet`,'hint'); card.appendChild(hint); }
     const formulaHint = sectionFormulaHint(sec);
     if (formulaHint) card.appendChild(createDiv(formulaHint, 'hint'));
+    renderCommonModifiers(card, sec.common_modifiers);
   }
 
   if (sec.selectable_items) {
@@ -1801,6 +1833,7 @@ function renderSection(sec, ref){
     const gh = document.createElement('h3');
     gh.textContent = gr.label;
     gbox.appendChild(gh);
+    renderCommonModifiers(gbox, gr.common_modifiers);
     if (gr.basis?.length && !(gr.items || []).some(it => it.basis?.length)){ const hint=createDiv(`Basis aus (${gr.basis.join(' + ')}) / 2, gerundet`,'hint'); gbox.appendChild(hint); }
 
     const valueKeyPrefix = `${sec.id}-${gr.id}`;

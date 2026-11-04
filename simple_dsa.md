@@ -138,9 +138,9 @@ Die folgenden Richtwerte helfen dabei, das gewünschte Machtniveau einer Gruppe 
 
 | Start-AP | Machtniveau | Einordnung |
 | ---: | --- | --- |
-| 3.000 | Aufstrebend | Unerfahrene Abenteurer mit ersten Schwerpunkten |
-| 4.000 | Kompetent | Standard: vielseitige Helden mit klaren Stärken |
-| 6.000 | Erfahren | Routiniert und in mehreren Bereichen stark |
+| 4.000 | Aufstrebend | Unerfahrene Abenteurer mit ersten Schwerpunkten |
+| 6.000 | Kompetent | Standard: vielseitige Helden mit klaren Stärken |
+| 8.000 | Erfahren | Routiniert und in mehreren Bereichen stark |
 | 10.000 | Heroisch | Außergewöhnliche Figuren für große Herausforderungen |
 | 15.000 | Überlebensgroß | Helden, deren Taten die Region prägen |
 | 20.000 | Legendär | Figuren für Kampagnen von weltbewegendem Maßstab |
@@ -858,7 +858,7 @@ Xeraan der Magier wirkt einen Heilzauber mit Qualität 9 auf Alrik. Dieser erhä
 
 ## Das Grundzauber-System
 
-In Simple DSA funktioniert Magie über 27 Grundzauber mit Modifikatoren. Jeder Grundzauber besitzt eine feste Eigenschaftsbasis, einen Talentwert und ein Grundprofil. Seine Beschreibung legt fest, was er grundsätzlich bewirken kann; Modifikatoren erweitern oder verändern diese Wirkung. Lehrfächer strukturieren das Angebot der Akademien.
+In Simple DSA funktioniert Magie über 38 Grundzauber mit Modifikatoren. Jeder Grundzauber besitzt eine feste Eigenschaftsbasis, einen Talentwert und ein Grundprofil. Seine Beschreibung legt fest, was er grundsätzlich bewirken kann; Modifikatoren erweitern oder verändern diese Wirkung. Lehrfächer strukturieren das Angebot der Akademien.
 
 ### Grundzauber
 
@@ -874,7 +874,9 @@ Jeder Grundzauber hat ein einziges Grundprofil mit fünf Parametern:
 
 • Wirkungsdauer: Wie lange eine anhaltende magische Wirkung besteht
 
-Beispiel: Elementare Manipulation hat immer das Grundprofil Erschwernis 0, Kosten 5 AsP, Zauberdauer 1 KR, Reichweite Nah und Wirkungsdauer 1 Min. Ein Feuerstrahl ist eine einmalige Schadenswirkung dieses Zaubers, keine eigene Fähigkeit mit abweichenden Grundwerten.
+Für alle Grundprofile gelten Erschwernis 0 und Zauberdauer 1 KR. Bei der Umstellung werden die bisherigen Kosten um die bisherige Erschwernis in AsP sowie um 5 AsP je Zauberdauerstufe oberhalb 1 KR erhöht. Die übrigen Profilwerte bleiben unverändert. Modifikatoren können diese Parameter weiterhin verändern.
+
+Beispiel: Elementare Manipulation hat immer das Grundprofil Erschwernis 0, Kosten 5 AsP, Zauberdauer 1 KR, Reichweite Nah und Wirkungsdauer 1 KR. Feuerstrahl, Flammenwand und das Entzünden eines Lagerfeuers sind Anwendungen derselben Grundwirkung. Eine länger bestehende Flammenwand benötigt den Modifikator Wirkungsdauer erhöhen, keinen eigenen Grundzauber.
 
 ### Kategorie-Tabelle
 
@@ -900,18 +902,24 @@ Modifikatoren verändern das gemeinsame Grundprofil oder erweitern seine Wirkung
 
 Folgende Modifikationen sind möglich:
 
+- **Kleine Manifestation (-1 Kategorie):** Erlaubt bei jedem Grundzauber eine kleine, deutlich abgeschwächte Anwendung seiner Wirkung. Der begrenzte Effekt wird vor der Probe festgelegt; hohe QP verbessern seine Genauigkeit, machen ihn aber nicht zu einer vollwertigen Grundwirkung. Elementare Manipulation kann etwa eine kleine Flamme erzeugen, Dämonenbeschwörung einen Hauch stinkender Luft aus der gewählten Domäne, ohne ein Wesen herbeizurufen. Solche Manifestationen verleihen keine vollwertigen Schadens-, Gift-, Kontroll- oder Beschwörungswirkungen.
 - **Bereich (+2 Kategorien):** Betrifft einen Bereich von etwa 5 Schritt Radius
 - **Selektiver Bereich (+3 Kategorien):** Betrifft einen Bereich von etwa 5 Schritt Radius; der Zauberer wählt, wer betroffen ist. Bereich wird nicht zusätzlich benötigt.
 - **Mehrere Ziele (+1 Kategorie pro weiterem Ziel)**
-- **Erhöhte Reichweite (+1 Kategorie pro Reichweitenkategorie)**
-- **Erhöhte Wirkungsdauer (+1 Kategorie pro Wirkungsdauerkategorie)**
-- **Erschwernis/Kosten/Zauberdauer verringern (+1 Kategorie pro verringerte Kategorie)**
+- **Mehrfachausprägung (+1 Kategorie je zusätzlicher Ausprägung):** Wendet dieselbe Grundwirkung auf weitere passende Ausprägungen an, etwa zusätzliche Sinne, Umweltbelastungen, Leiden, Eigenschaften oder Übertragungsmedien. Der jeweilige Zauber bestimmt, welche Ausprägungen passend sind.
+- **Reichweite/Wirkungsdauer erhöhen (+1 Kategorie pro erhöhter Stufe)**
+- **Erschwernis/Kosten/Zauberdauer verringern (+1 Kategorie je verringerter Stufe):**
+- **Reichweite/Wirkungsdauer verringern (-1 Kategorie pro verringerter Stufe)**
+- **Erschwernis/Kosten/Zauberdauer erhöhen (-1 Kategorie je erhöhter Stufe):**
+
 
 **Die Summe aller positiven Modifikationsaufschläge darf höchstens Talentwert/3 (abgerundet) Kategorien betragen.** Dazu zählen auch besondere Wirkungsmodifikatoren, Elementwahl, Reichweite und Wirkungsdauer, unabhängig davon, ob sie durch Zeit, AsP oder Erschwernis bezahlt werden. Ein Beispiel mit insgesamt +3 Kategorien benötigt daher mindestens Talentwert 9.
 
-**Jeder Modifikator ist direkt mit dem Grundzauber verwendbar und setzt keinen anderen Modifikator voraus.** Sein Aufschlag enthält alle für seine beschriebene Wirkung nötigen Erweiterungen. Traumkontrolle versetzt das Ziel beispielsweise bereits in Schlaf; Vergangenheitssicht ermöglicht bereits die Wahrnehmung am Zielort. Schlaf beziehungsweise Fernwahrnehmung werden dafür weder zusätzlich erlernt noch bezahlt. Einfache und erweiterte Fassungen derselben Wirkung sind Alternativen und werden nicht aufeinander aufgeschlagen.
+**Jeder Modifikator ist direkt mit dem Grundzauber verwendbar und setzt keinen anderen Modifikator voraus.** Sein Aufschlag enthält alle für seine beschriebene Wirkung nötigen Erweiterungen. Vergangenheitssicht ermöglicht beispielsweise bereits die Wahrnehmung am Zielort; Fernwahrnehmung wird dafür nicht zusätzlich benötigt. Einfache und erweiterte Fassungen derselben Wirkung sind Alternativen und werden nicht aufeinander aufgeschlagen.
 
-Unabhängige Erweiterungen können kombiniert werden; ihre Aufschläge werden addiert. So lässt sich Vergangenheitssicht durch Mehrfachsinne auf zusätzliche Sinne erweitern. Jede Erweiterung muss inhaltlich zur gewählten Wirkung passen. Sie erschließt keine Wirkungen außerhalb des Grundzaubers, sofern ihre Beschreibung dies nicht ausdrücklich vorsieht. Aufschläge vollständig enthaltener Wirkungen werden nicht zusätzlich berechnet; die vollständigen Aufschläge verschiedener eigenständiger Erweiterungen bleiben bei Kombination erhalten.
+Eine einzelne, alltägliche Anwendung innerhalb der beschriebenen Grundwirkung ist immer ohne Modifikator möglich. Die Qualität bestimmt ihre Stärke und Genauigkeit. Ein Modifikator ist erst nötig, wenn die Wirkung den klar beschriebenen Umfang überschreitet, etwa durch zusätzliche Ziele, größere Reichweite oder eine besondere Fähigkeit. Einfache Varianten derselben Anwendung werden nicht künstlich auf mehrere Modifikatoren verteilt.
+
+Unabhängige Erweiterungen können kombiniert werden; ihre Aufschläge werden addiert. Jede Erweiterung muss inhaltlich zur gewählten Wirkung passen. Sie erschließt keine Wirkungen außerhalb des Grundzaubers, sofern ihre Beschreibung dies nicht ausdrücklich vorsieht. Aufschläge vollständig enthaltener Wirkungen werden nicht zusätzlich berechnet; die vollständigen Aufschläge verschiedener eigenständiger Erweiterungen bleiben bei Kombination erhalten.
 
 Ein besonderer Modifikator darf ausdrücklich eine einmalige, dauerhafte oder sonstige Sonderwirkung verleihen. Ansonsten gelten Reichweite, Zauberdauer und Wirkungsdauer des gemeinsamen Profils. Größere Reichweiten, längere Dauer, zusätzliche Ziele und die Elementwahl werden gesondert berechnet, soweit der Modifikator sie nicht ausdrücklich einschließt.
 
@@ -929,49 +937,51 @@ Die Qualität bestimmt die Stärke der Zauberwirkung.
 
 Beispiel 1: Ignisphaero
 
-Elementare Manipulation als einmaliger Feuerangriff (Grundprofil 0/5/1 KR/Nah/1 Min), mit Bereich (+2 Kategorien). Ein Talentwert von mindestens 6 erlaubt die zwei Modifikationskategorien. Die Explosion verursacht einmal Schaden; die Wirkungsdauer gewährt keine weiteren Angriffe.
+Elementare Manipulation als einmaliger Feuerangriff (Grundprofil 0/5/1 KR/Nah/1 KR), mit Bereich (+2 Kategorien). Ein Talentwert von mindestens 6 erlaubt die zwei Modifikationskategorien. Die Explosion verursacht einmal Schaden; die Wirkungsdauer gewährt keine weiteren Angriffe.
 
 Mögliche Verteilungen:
 
-• +2 Erschwerniskategorien: 10/5/1 KR/Nah/1 Min
+• +2 Erschwerniskategorien: 10/5/1 KR/Nah/1 KR
 
-• +2 Kostenkategorien: 0/15/1 KR/Nah/1 Min
+• +2 Kostenkategorien: 0/15/1 KR/Nah/1 KR
 
-• +1 Erschwerniskategorie, +1 Kostenkategorie: 5/10/1 KR/Nah/1 Min
+• +1 Erschwerniskategorie, +1 Kostenkategorie: 5/10/1 KR/Nah/1 KR
+
+Eine ortsfeste Flammenwand verwendet dasselbe Grundprofil. Für eine Minute Bestehen wird die Wirkungsdauer um zwei Kategorien von 1 KR über 3 KR auf 1 Min erhöht. Das benötigt Talentwert 6; bei Bezahlung über Erschwernis ergibt sich 10/5/1 KR/Nah/1 Min. Soll die Wand zusätzlich einen Bereich von 5 Schritt Radius betreffen, kommen +2 Kategorien für Bereich hinzu. Wer die Flammen berührt oder durchquert, erleidet den Elementarschaden; die längere Dauer erlaubt keine weiteren gezielten Feuerangriffe.
 
 Beispiel 2: Fernheilzauber
 
-Heilung zum Schließen von Wunden (0/10/1 Min/Berührung/Sofort), mit erhöhter Reichweite um zwei Kategorien von Berührung über Nah auf Sicht. Das benötigt Talentwert 6 und zwei Modifikationskategorien. Zum Neutralisieren eines Gifts würde dasselbe Profil gelten.
+Heilung zum Schließen von Wunden (0/10/5 Min/Berührung/Sofort), mit um zwei Kategorien erhöhter Reichweite von Berührung über Nah auf Sicht. Das benötigt Talentwert 6 und zwei Modifikationskategorien. Zum Neutralisieren eines Gifts würde dasselbe Profil gelten.
 
-Verteilung auf zwei Erschwerniskategorien: 10/10/1 Min/Sicht/Sofort.
+Verteilung auf zwei Erschwerniskategorien: 10/10/5 Min/Sicht/Sofort.
 
 Beispiel 3: Länger anhaltender Schutz
 
-Magischer Schutz (0/10/3 KR/Berührung/1 Min), mit erhöhter Wirkungsdauer um zwei Kategorien über 5 Min auf 1 Std. Das benötigt Talentwert 6.
+Magischer Schutz auf den Zaubernden (0/10/1 KR/Selbst/1 Min), mit um zwei Kategorien erhöhter Wirkungsdauer auf 1 Std. Das benötigt Talentwert 6.
 
 Mögliche Verteilungen:
 
-• +2 Erschwerniskategorien: 10/10/3 KR/Berührung/1 Std (schwer, aber günstig)
+• +2 Erschwerniskategorien: 10/10/1 KR/Selbst/1 Std (schwer, aber günstig)
 
-• +2 Kostenkategorien: 0/20/3 KR/Berührung/1 Std (leichter, aber teuer)
+• +2 Kostenkategorien: 0/20/1 KR/Selbst/1 Std (leichter, aber teuer)
 
-• +1 Erschwerniskategorie, +1 Kostenkategorie: 5/15/3 KR/Berührung/1 Std (ausgewogen)
+• +1 Erschwerniskategorie, +1 Kostenkategorie: 5/15/1 KR/Selbst/1 Std (ausgewogen)
 
 Beispiel 4: Teleportation
 
-Fortbewegung besitzt das Grundprofil 5/10/3 KR/Selbst/5 Min. Teleportation kostet +3 Kategorien; ein Zielort in der Nähe benötigt zusätzlich +2 Reichweitenkategorien von Selbst über Berührung auf Nah. Insgesamt sind das +5 Kategorien und damit mindestens Talentwert 15.
+Teleportation besitzt das Grundprofil 0/10/1 KR/Selbst/Sofort. Ein Zielort in der Nähe benötigt +2 Reichweitenkategorien von Selbst über Berührung auf Nah. Insgesamt sind das +2 Kategorien und damit mindestens Talentwert 6.
 
-Die Verteilung auf +2 Erschwerniskategorien, +2 Kostenkategorien und +1 Zauberdauerkategorie ergibt 15/20/1 Min/Nah/5 Min. Die Versetzung geschieht einmal sofort nach Abschluss des Zaubers. Die fünf Minuten erlauben weder weitere Sprünge noch erzwingen sie eine Rückkehr. Für einen sichtbaren fernen Zielort käme eine weitere Reichweitenkategorie hinzu.
+Die Verteilung auf +1 Erschwerniskategorie und +1 Kostenkategorie ergibt 5/15/1 KR/Nah/Sofort. Die Versetzung geschieht einmal nach Abschluss des Zaubers; die Ankunft bleibt bestehen. Für einen sichtbaren Zielort kommen insgesamt +3 Reichweitenkategorien von Selbst hinzu.
 
 Beispiel 5: Vergangenheitssicht
 
-Wahrnehmung mit Vergangenheitssicht kostet +4 Kategorien, nicht zusätzlich +1 für Fernwahrnehmung. Am eigenen Standort genügt die Grundreichweite Selbst; ein sichtbarer entfernter Wahrnehmungsort benötigt zusätzlich +3 Reichweitenkategorien. Ein weiterer Sinn kostet mit Mehrfachsinne +1 Kategorie. Damit benötigt Vergangenheitssicht am eigenen Standort mit zwei Sinnen insgesamt +5 Kategorien und mindestens Talentwert 15.
+Analyse (0/10/1 KR/Berührung/1 Min) mit Vergangenheitssicht kostet +4 Kategorien und benötigt mindestens Talentwert 12. Ein berührter Untersuchungsort liegt in der Grundreichweite. Ein sichtbarer entfernter Untersuchungsort benötigt zusätzlich +2 Reichweitenkategorien von Berührung über Nah auf Sicht; insgesamt sind es +6 Kategorien und mindestens Talentwert 18. Fernwahrnehmung oder Mehrfachausprägung werden nicht zusätzlich benötigt.
 
 Beispiel 6: Permanenter dämonischer Diener
 
-Dämonenbeschwörung mit Permanenz kostet +4 Kategorien und benötigt mindestens Talentwert 12. Der beschworene Dämon ist dauerhaft an den Beschwörer gebunden, bis er gebannt wird; die ursprüngliche Wirkungsdauer von 1 Std begrenzt den Dienst nicht mehr. Bindung und Erhöhte Wirkungsdauer werden dafür nicht zusätzlich bezahlt. Es werden 2 AsP permanent gebunden. Derselbe Modifikator gilt ohne Änderung des Aufschlags auch für die dauerhafte Belebung und Bindung von Untoten.
+Dämonenbeschwörung (0/40/1 KR/Berührung/1 Std) mit Permanenz kostet +4 Kategorien und benötigt mindestens Talentwert 12. Der beschworene Dämon ist dauerhaft an den Beschwörer gebunden, bis die Bindung durch Bannung aufgehoben wird; die Wirkungsdauer von 1 Std begrenzt den Dienst nicht mehr. Bindung und eine Erhöhung der Wirkungsdauer auf Permanent werden dafür nicht zusätzlich bezahlt. Es werden 2 AsP permanent gebunden. Derselbe Modifikator gilt ohne Änderung des Aufschlags auch für die dauerhafte Belebung und Bindung von Untoten.
 
-## Die 27 Grundzauber
+## Die 38 Grundzauber
 
 Ein Grundzauber ist eine zusammenhängende magische Fähigkeit mit einer Eigenschaftsbasis, einem Talentwert und einem Grundprofil. Seine möglichen Anwendungen ergeben sich aus der Wirkung und den Modifikatoren.
 
@@ -979,28 +989,39 @@ Ein Grundzauber ist eine zusammenhängende magische Fähigkeit mit einer Eigensc
 | --- | --- |
 | Magischer Schutz | Metamagie |
 | Magieresistenz | Metamagie |
-| Bann | Metamagie |
+| Zauberbann | Metamagie |
+| Wesenbann | Metamagie |
 | Artefaktbindung | Metamagie |
-| Zauberumformung | Metamagie |
+| Kraftübertragung | Metamagie |
 | Einfluss | Geistmagie |
 | Bewusstseinstrübung | Geistmagie |
 | Zwang | Geistmagie |
 | Gedankenlesen | Geistmagie |
-| Geistiger Kontakt | Geistmagie |
+| Erinnerungsformung | Geistmagie |
 | Wahrnehmung | Erkenntnismagie |
 | Analyse | Erkenntnismagie |
+| Geistiger Kontakt | Erkenntnismagie |
 | Illusion | Illusionsmagie |
-| Maskierung | Illusionsmagie |
+| Verkleidung | Illusionsmagie |
+| Spurenverwischung | Illusionsmagie |
 | Zeichensetzung | Illusionsmagie |
 | Heilung | Lebensmagie |
-| Vitalität | Lebensmagie |
+| Lebensformung | Lebensmagie |
+| Widerstand | Lebensmagie |
 | Potenzierung | Lebensmagie |
-| Metamorphose | Lebensmagie |
+| Gestaltwandel | Lebensmagie |
+| Körperliche Einschränkung | Lebensmagie |
 | Fortbewegung | Bewegungsmagie |
+| Teleportation | Bewegungsmagie |
 | Telekinese | Bewegungsmagie |
+| Fixierung | Bewegungsmagie |
 | Limbusöffnung | Bewegungsmagie |
+| Sphärenreise | Bewegungsmagie |
 | Elementare Manipulation | Stoffmagie |
+| Formgebung | Stoffmagie |
+| Reinigung | Stoffmagie |
 | Transmutation | Stoffmagie |
+| Tierherbeirufung | Beschwörung |
 | Elementarbeschwörung | Beschwörung |
 | Dämonenbeschwörung | Beschwörung |
 | Geisterbeschwörung | Beschwörung |
@@ -1024,11 +1045,11 @@ Jedes Lehrfach verwendet genau eine Eigenschaftsbasis für alle zugehörigen Gru
 
 Gesteigert wird nur der Grundzauber: Ein Wert von 0 auf X kostet wie bei Talenten X × (X+1) ÷ 2 × 5 AP. Seine feste Basis ist die aufgerundete halbe Summe der drei unter Basis aus genannten Eigenschaften. Der Talentwert darf diese Basis ohne ausdrückliche Ausnahme durch Heldenpunkte oder Artefakte nicht übersteigen. Einzelne Anwendungen und Modifikatoren haben keine eigenen Eigenschaftsbasen, Talentwerte oder Grundprofile.
 
-Innerhalb der beschriebenen Grundwirkung wird die konkrete Anwendung frei gewählt, etwa ein Feuerstrahl statt eines Windstoßes oder die Heilung eines Gifts statt einer Wunde. Besondere Erweiterungen wie Geisteskontrolle bei Einfluss werden als Modifikatoren mit ihrem Kategorienaufschlag verwendet. Zusätzliche Reichweite, längere Dauer oder andere Veränderungen werden immer vom gemeinsamen Grundprofil aus berechnet.
+Innerhalb der beschriebenen Grundwirkung wird die konkrete Anwendung frei gewählt, etwa ein Feuerstrahl statt eines Windstoßes oder die Heilung eines Gifts statt einer Wunde. Besondere Erweiterungen wie Traumlesung bei Gedankenlesen werden als Modifikatoren mit ihrem Kategorienaufschlag verwendet. Zusätzliche Reichweite, längere Dauer oder andere Veränderungen werden immer vom gemeinsamen Grundprofil aus berechnet.
 
-Eine Probe erzeugt eine ausgewählte Wirkung. Die Qualität beschreibt ihre Stärke, nicht weitere kostenlose Effekte. Verschiedene Anwendungsmöglichkeiten wirken nicht automatisch gleichzeitig. Modifikatoren dürfen kombiniert werden, wenn ihre Beschreibungen zusammenpassen; etwa Maskierung zum Beseitigen von Spuren mit Unsichtbarkeit oder Telekinese mit Funktionsmanipulation zum Fixieren. Alle Aufschläge werden addiert, und jeder erzeugte Effekt muss durch die Beschreibung des Grundzaubers oder einen Modifikator gedeckt sein. Verschiedene unabhängige Behandlungen oder weitere Schadensangriffe benötigen neue Proben und neue Zauberkosten.
+Eine Probe erzeugt eine ausgewählte Wirkung. Die Qualität beschreibt ihre Stärke, nicht weitere kostenlose Effekte. Verschiedene Anwendungsmöglichkeiten wirken nicht automatisch gleichzeitig. Modifikatoren dürfen kombiniert werden, wenn ihre Beschreibungen zusammenpassen; etwa Verkleidung mit Unsichtbarkeit und Mehrfachausprägung zum Unterdrücken weiterer Sinneseindrücke. Alle Aufschläge werden addiert, und jeder erzeugte Effekt muss durch die Beschreibung des Grundzaubers oder einen Modifikator gedeckt sein. Verschiedene unabhängige Behandlungen oder weitere Schadensangriffe benötigen neue Proben und neue Zauberkosten.
 
-**Wirkungsdauer:** Sie bestimmt, wie lange eine anhaltende magische Wirkung besteht, und wird stets aus dem Grundprofil abgeleitet. Ein einmaliger Effekt wie Schaden, Heilung, Ortswechsel oder abgeschlossene Materialbearbeitung wird nur einmal abgewickelt. Seine Folgen werden am Ende der Wirkungsdauer nicht rückgängig gemacht; eine Zeitangabe gewährt keine kostenlosen Wiederholungen. Bei Elementarerschaffung bestehen magisch aufrechterhaltene Konstruktionen nur für die Wirkungsdauer. Besondere Modifikatoren wie Pakt oder Permanenz dürfen die Dauer ausdrücklich ersetzen.
+**Wirkungsdauer:** Sie bestimmt, wie lange eine anhaltende magische Wirkung besteht, und wird stets aus dem Grundprofil abgeleitet. Ein einmaliger Effekt wie Schaden, Heilung, Ortswechsel oder abgeschlossene Materialbearbeitung wird nur einmal abgewickelt. Seine Folgen werden am Ende der Wirkungsdauer nicht rückgängig gemacht; eine Zeitangabe gewährt keine kostenlosen Wiederholungen. Magisch aufrechterhaltene Elementformen und Konstruktionen bestehen nur für die Wirkungsdauer; bei schädlichen Formen gelten die Kontaktregeln der Elementaren Manipulation. Besondere Modifikatoren wie Pakt oder Permanenz dürfen die Dauer ausdrücklich ersetzen.
 
 ### Elementwahl
 
@@ -1057,160 +1078,205 @@ Lehrfächer haben keinen eigenen Steigerungswert. Sie ordnen verwandte magische 
 
 | Basis aus | Erschwernis | Kosten (AsP) | Zauberdauer | Reichweite | Wirkungsdauer |
 | --- | ---: | --- | --- | --- | --- |
-| KL, IN, CH | 0 | 10 | 3 KR | Berührung | 1 Min |
+| KL, IN, CH | 0 | 10 | 1 KR | Selbst | 1 Min |
 
-**Wirkung:** Verleiht dem Ziel magische Rüstung. Sie reduziert direkten magischen Schaden und physischen Schaden von verzauberten Waffen.
-
-**Qualität:** RS gegen Magie = QP/2 (aufgerundet).
+**Wirkung:** Verleiht dem Ziel für die Wirkungsdauer magischen Rüstungsschutz in Höhe von QP/2 (aufgerundet). Er reduziert physischen Schaden gewöhnlicher und verzauberter Waffen sowie direkten magischen Schaden, höchstens bis 0 Schaden. Er schützt nicht vor Beherrschung, Täuschungen oder anderen schadenslosen Zaubereffekten. Mehrere Anwendungen dieses Zaubers stapeln sich nicht, nur der höchste Schutz gilt.
 
 **Modifikatoren:**
 - **Unsichtbar (+1 Kategorie):** Der magische Schutz ist nicht sichtbar
+
+#### Beispiele
+
+- **Armatrutz:** Wirkungsdauer erhöhen (+1 Kategorie: 1 Minute auf 5 Minuten)
+- **Garadium Paradei:** Bereich (+2 Kategorien), Reichweite erhöhen (+2 Kategorien: Selbst auf Nah), Wirkungsdauer erhöhen (+1 Kategorie: 1 Minute auf 5 Minuten)
 
 ### Magieresistenz
 
 | Basis aus | Erschwernis | Kosten (AsP) | Zauberdauer | Reichweite | Wirkungsdauer |
 | --- | ---: | --- | --- | --- | --- |
-| KL, IN, CH | 0 | 10 | 3 KR | Berührung | 1 Min |
+| KL, IN, CH | 0 | 10 | 1 KR | Selbst | 1 Min |
 
-**Wirkung:** Erhöht die Magieresistenz des Ziels. Alle gegen das Ziel gerichteten Zauber werden zusätzlich um diesen Wert erschwert.
-
-**Qualität:** Zusätzliche MR = QP/2 (aufgerundet).
+**Wirkung:** Erhöht die Magieresistenz des Ziels für die Wirkungsdauer um QP/2 (aufgerundet). Der erhöhte MR-Wert gilt sowohl für die Abwehr von Zaubern als auch für Proben, bei denen MR ausdrücklich als Bonus verwendet wird, etwa beim Durchschauen von Illusionen. Er gewährt keinen Rüstungsschutz. Mehrere Anwendungen dieses Zaubers stapeln sich nicht, nur die höchste zusätzliche MR gilt.
 
 **Modifikatoren:**
-- **Reflektierend (+2 Kategorien):** Zauber können zum Wirker zurückprallen
-- **Absorption (+3 Kategorien):** Absorbiert Zauberenergie und wandelt sie in AsP um
+- **Reflektierend (+2 Kategorien):** Wirft einen einzelnen direkt gegen das geschützte Ziel gerichteten Zauber zurück, wenn dessen Probe ohne die zusätzliche MR gelungen wäre, durch sie aber scheitert. Für den ursprünglichen Wirker wird derselbe Wurf gegen dieselbe Zauberschwelle verwendet, nun mit seiner eigenen MR statt der MR des geschützten Ziels. Flächenwirkungen und verzauberte Waffen werden nicht reflektiert. Ein bereits reflektierter Zauber kann nicht erneut reflektiert werden.
 
-### Bann
+#### Beispiele
+
+- **Wider Hellsicht und Befehle:** Wirkungsdauer erhöhen (+1 Kategorie: 1 Minute auf 5 Minuten)
+- **Arcano Psychostabilis:** Reichweite erhöhen (+2 Kategorien: Selbst auf Nah), Zauberdauer erhöhen (-2 Kategorien: 1 KR auf 1 Minute), Wirkungsdauer erhöhen (+2 Kategorien: 1 Minute auf 1 Stunde)
+- **Invercarno Spiegeltrick:** Reflektierend (+2 Kategorien)
+
+### Zauberbann
 
 | Basis aus | Erschwernis | Kosten (AsP) | Zauberdauer | Reichweite | Wirkungsdauer |
 | --- | ---: | --- | --- | --- | --- |
-| KL, IN, CH | 5 | 15 | 3 KR | Nah | 1 Std |
+| KL, IN, CH | 0 | 20 | 1 KR | Nah | Sofort |
 
-**Wirkung:** Löst einen aktiven Zauber oder vertreibt ein unkörperliches Wesen und hält es fern. Ein Zauber wird aufgehoben, wenn die QP mindestens dessen ursprüngliche Qualität erreichen; er kehrt nach Ende der Wirkungsdauer nicht zurück. Dies gilt auch für permanente Beschwörungsbindungen: Ein so gebundener Dämon wird gebannt, die Belebung von Untoten endet. Das Fernhalten eines Geistes gilt dagegen nur für die Wirkungsdauer und kann verlängert werden.
+**Wirkung:** Beendet eine vor der Probe bestimmte aktive magische Wirkung, wenn QP mindestens deren ursprüngliche Qualität erreicht. Auch permanente Verzauberungen und magische Beschwörungsbindungen können aufgehoben werden. Dafür müssen aber zu den Zauberkosten ebenso viele permanente AsP verwendet werden, wie in den permanenten Zauber geflossen sind. Der materielle Träger einer Verzauberung bleibt erhalten. Bereits abgeschlossene Sofortwirkungen werden nicht rückgängig gemacht.
 
-**Qualität:** Maximale Qualität des aufgehobenen Zaubers beziehungsweise Macht des bannbaren Wesens = QP.
+#### Beispiele
+
+- **Beherrschungen brechen:** Reichweite verringern (-1 Kategorie: Nah auf Berührung), Zauberdauer erhöhen (-2 Kategorien: 1 KR auf 1 Minute)
+- **Bewegung stören:** Reichweite erhöhen (+1 Kategorie: Nah auf Sicht)
+- **Destructibo Arcanitis:** Reichweite verringern (-1 Kategorie: Nah auf Berührung), Zauberdauer erhöhen (-2 Kategorien: 1 KR auf 1 Minute)
+- **Hellsicht trüben:** Reichweite erhöhen (+1 Kategorie: Nah auf Sicht), Wirkungsdauer erhöhen (+3 Kategorien: Sofort auf 5 Minuten)
+- **Illusion zerstören:** Bereich (+2 Kategorien)
+- **Kampfzauberer stören:** Reichweite erhöhen (+1 Kategorie: Nah auf Sicht)
+- **Verständigung stören:** Mehrere Ziele (+1 Kategorie je weiterem Ziel), Wirkungsdauer erhöhen (+2 Kategorien: Sofort auf 1 Minute)
+- **Verwandlung beenden:** Reichweite verringern (-1 Kategorie: Nah auf Berührung), Zauberdauer erhöhen (-2 Kategorien: 1 KR auf 1 Minute)
+
+### Wesenbann
+
+| Basis aus | Erschwernis | Kosten (AsP) | Zauberdauer | Reichweite | Wirkungsdauer |
+| --- | ---: | --- | --- | --- | --- |
+| KL, IN, CH | 0 | 25 | 1 KR | Nah | Sofort |
+
+**Wirkung:** Verbannt ein ausgewähltes beschworenes oder unkörperliches Wesen, wenn QP mindestens dessen Macht erreicht. Dämonen und Elementare werden an ihren Herkunftsort zurückgesandt; ein Geist wird aus seiner gegenwärtigen Anwesenheit vertrieben. Bei einem Untoten endet die magische Belebung; der körperliche Überrest bleibt zurück. Eine permanente Beschwörungsbindung verhindert die Verbannung nicht. Weitere Wesen benötigen Mehrere Ziele. Der Zauber wirkt einmalig und errichtet keine anhaltende Sperre: Eine neue Beschwörung oder spätere Rückkehr wird nicht verhindert. Unabhängige Verzauberungen am Ort werden nicht aufgehoben; dafür gilt Zauberbann.
 
 **Modifikatoren:**
-- **Vernichtung (+4 Kategorien):** Zerstört die gebannte magische Struktur oder das gebannte unkörperliche Wesen vollständig. Bei einem verzauberten Gegenstand wird die Verzauberung zerstört, nicht der materielle Träger.
+- **Vernichtung (+4 Kategorien):** Zerstört das gebannte unkörperliche Wesen vollständig, statt es nur zu vertreiben oder zurückzusenden. Materielle Körper und Überreste werden nicht zerstört.
+
+#### Beispiele
+
+- **Pentagramma Drudenfuss:** Zauberdauer erhöhen (-2 Kategorien: 1 KR auf 1 Minute)
+- **Geister austreiben:** Zauberdauer erhöhen (-4 Kategorien: 1 KR auf 1 Stunde)
 
 ### Artefaktbindung
 
 | Basis aus | Erschwernis | Kosten (AsP) | Zauberdauer | Reichweite | Wirkungsdauer |
 | --- | ---: | --- | --- | --- | --- |
-| KL, IN, CH | 10 | 20 + gespeicherter Zauber | 1 Std | Berührung | 1 Monat |
+| KL, IN, CH | 0 | 30 + gespeicherter Zauber | 1 KR | Berührung | 1 Monat |
 
-**Wirkung:** Bindet einen bekannten Zaubereffekt an einen Gegenstand, einschließlich Zaubertränken. Das Grundprofil speichert eine einmal auslösbare Wirkung. Die Kosten des gespeicherten Zaubers einschließlich seiner Modifikationen kommen zu den Kosten der Bindung hinzu; sein Grundprofil wird dadurch nicht verändert. Die Bindung besteht einen Monat und kann allgemein verlängert werden; beim Auslösen gilt die beim Speichern festgelegte Wirkung einschließlich ihrer eigenen Wirkungsdauer. Ladungen, Auslöser und dauerhafte Bindung benötigen die folgenden Modifikatoren.
-
-**Qualität:** Maximale Stärke des gespeicherten Zaubers = QP.
+**Wirkung:** Speichert einen bekannten Zaubereffekt in einem Gegenstand, einschließlich eines Zaubertranks. Der gespeicherte Zauber wird mit seinen gewählten Modifikationen gewirkt; seine erzielte Qualität wird gedeckelt durch die QP der Artefaktbindung. Die AsP des gespeicherten Zaubers kommen zu den Bindungskosten hinzu und werden nicht durch Modifikationen der Artefaktbindung verändert. Das Grundprofil speichert eine einmal auslösbare Wirkung. Ohne besonderen Auslöser aktiviert der Benutzer sie durch eine bewusste Berührung des Gegenstands, bei einem Trank durch dessen Einnahme. Beim Speichern werden Wirkung und Zielauswahl festgelegt; Reichweite und Wirkungsdauer des gespeicherten Zaubers gelten beim Auslösen vom Gegenstand aus. Es wird keine neue Zauberprobe abgelegt und keine weitere AsP-Zahlung fällig. Nach dem Auslösen ist die Ladung verbraucht. Die ungenutzte Bindung besteht bis zum Ende der Wirkungsdauer. Weitere verschiedene Zaubereffekte benötigen Mehrfachausprägung und jeweils eigene Zauberproben und AsP.
+Die Wirkungsdauer kann auf Permanent erhöht werden. Dies kostet zusätzlich zu den normalen Kosten 1 AsP permanent pr angfangene 10 AsP des gebundenen Zaubers. Dies geht nur für Zauber, die eine permanente Wirkung haben. Permanente Flammenlanzen oder Wesensbann funktionieren nicht. 
 
 **Modifikatoren:**
-- **Ladungen (+1 Kategorie/Ladung):** Mehr gespeicherte Wirkungen
-- **Trigger (+1 Kategorie):** Externe Auslösebedingung (Berührung, Kommandowort, Situation)
-- **Permanenz (+1 Kategorie, 1 AsP permanent / 10 AsP):** Bindet die gespeicherte Wirkung permanent an den Gegenstand; eine zusätzliche Verlängerung der Bindungsdauer ist nicht nötig. Je angefangene 10 AsP der gespeicherten Wirkung wird 1 AsP permanent gebunden. Eine dauerhaft aktive Wirkung benötigt außerdem selbst Wirkungsdauer Permanent und darf nicht Sofort sein. Sofortwirkungen wie Heilung bleiben als auslösbare Ladungen speicherbar, werden dadurch aber nicht zu dauernd wiederholten Wirkungen
-- **Intelligentes Artefakt (+5 Kategorien):** Artefakt kann selbstständig entscheiden, wann es aktiviert wird
+- **Ladungen (+1 Kategorie je zusätzlicher Ladung):** Speichert weitere einzeln auslösbare Anwendungen derselben Wirkung. Der gebundene Zauber wird bei der Erstellung nur einmal gesprochen. Seine QP gelten dann für jede der Ladungen.
+- **Bedingung (+1 Kategorie):** Legt einen äußerlich feststellbaren Auslöser fest, etwa Berührung durch eine bekannte Person, ein Kommandowort oder das Öffnen eines Behälters. Beim Eintreten wird eine passende Ladung ausgelöst, höchstens einmal pro Ereignis. Die Bedingung liest keine Gedanken und erkennt keine unbekannten Identitäten.
+- **Intelligentes Artefakt (+5 Kategorien):** Wählt anhand seiner wahrnehmbaren Umgebung selbstständig zwischen gespeicherten Wirkungen und entscheidet über deren Auslösung. Seine Aufgaben und Entscheidungsmöglichkeiten werden beim Speichern festgelegt. Bedingung ist enthalten und wird nicht zusätzlich bezahlt. Das Artefakt gewinnt kein fremdes Wissen, liest keine Gedanken, wirkt keine unbekannten Zauber und erzeugt keine neuen Ladungen.
 
-### Zauberumformung
+#### Beispiele
+
+- **Applicatus Argelist:** Bedingung (+1 Kategorie), Zauberdauer erhöhen (-2 Kategorien: 1 KR auf 1 Minute)
+- **Arcanovi Zauberding:** Grundzauber
+- **Sigillus Custodis, Variante a (bis zur Wintersonnenwende):** Bedingung (+1 Kategorie für bis zu sieben berechtigte Personen)
+- **Sigillus Custodis, Variante b (Permanent):** Bedingung (+1 Kategorie für bis zu sieben berechtigte Personen), Wirkungsdauer erhöhen (+1 Kategorie von 1 Monat auf Permanent), 1 AsP permanent
+
+### Kraftübertragung
 
 | Basis aus | Erschwernis | Kosten (AsP) | Zauberdauer | Reichweite | Wirkungsdauer |
 | --- | ---: | --- | --- | --- | --- |
-| KL, IN, CH | 0 | 10 | 3 KR | Nah | 1 Min |
+| KL, IN, CH | 0 | 10 | 1 KR | Berührung | Sofort |
 
-**Wirkung:** Kehrt Richtung oder Parameter eines bestehenden Zaubers um, etwa Schutz in Verwundbarkeit oder Wärme in Kälte; auch das gezielte Aufheben bleibt möglich. Eine vergleichende Probe gegen die ursprüngliche Qualität ist erforderlich. Eine Umformung hält höchstens für die eigene Wirkungsdauer und die verbleibende Dauer des Zielzaubers an; ein aufgehobener Effekt bleibt beendet.
+**Wirkung:** Überträgt bis zu QP AsP von einem berührten, freiwilligen Geber auf einen berührten Empfänger. Der Zaubernde kann Geber oder Empfänger sein. Der Geber verliert genau die übertragene Menge; die Zauberkosten kommen hinzu. Es wird keine neue Astralenergie erschaffen. Der Empfänger benötigt einen eigenen AE-Vorrat, und dessen Höchstwert wird nicht überschritten. Die übertragene Energie bleibt erhalten, bis sie verbraucht wird. Mehrere Geber oder Empfänger benötigen Mehrere Ziele.
 
-**Qualität:** Maximale Stärke des umgekehrten Zaubers = QP.
+**Modifikatoren:**
+- **Entzug (+2 Kategorien):** Entzieht einem unfreiwilligen Geber Astralenergie. Seine MR erschwert die Probe. Die übertragbare Menge bleibt auf QP und die vorhandenen AsP begrenzt.
+- **Lebenskraft (+3 Kategorien):** Wandelt freiwillig abgegebene LE in AsP um, höchstens QP LE zu ebenso vielen AsP.
+
+#### Beispiele
+
+- **Magischer Raub:** Entzug (+2 Kategorien), Zauberdauer erhöhen (-2 Kategorien: 1 KR auf 1 Minute), Wirkungsdauer erhöhen (+4 Kategorien: Sofort auf 1 Stunde)
 
 ## Geistmagie
 
 **Gemeinsame Basis aus:** MU, IN, CH.
 
+**Gemeinsamer Modifikator – Subtil (+2 Kategorien):** Kann auf jeden Zauber der Geistmagie und auf Geistigen Kontakt angewendet werden. Das Ziel erkennt die magische Ursache der Wirkung nicht. Bei Zwang hält es die erzwungene Handlung oder Unterlassung für eine eigene Entscheidung; bei Geistigem Kontakt kann die Übermittlung als Traum oder natürliches Zeichen erscheinen. Bei Einfluss ist diese Unauffälligkeit bereits Teil der Grundwirkung und wird nicht zusätzlich berechnet.
+
+**Gemeinsamer Modifikator – Bedingte Wirkung (+1 Kategorie):** Die gewählte Geistwirkung greift nur bei einem beim Wirken festgelegten, wahrnehmbaren Auslöser, etwa dem Anblick einer Farbe, dem Betreten eines Orts oder einem gesprochenen Kennwort. Sie betrifft nur die beim Wirken bestimmten Ziele; spätere Besucher eines Orts werden nicht automatisch erfasst. Die Wirkungsdauer läuft ab Abschluss des Zaubers, auch wenn der Auslöser noch nicht eingetreten ist. Die Bedingung erkennt keine unausgesprochenen Gedanken. Das Wiederauftreten des Auslösers verlängert die Wirkung nicht.
+
 ### Einfluss
 
 | Basis aus | Erschwernis | Kosten (AsP) | Zauberdauer | Reichweite | Wirkungsdauer |
 | --- | ---: | --- | --- | --- | --- |
-| MU, IN, CH | 5 | 10 | 3 KR | Nah | 1 Min |
+| MU, IN, CH | 0 | 10 | 1 KR | Nah | 1 Min |
 
-**Wirkung:** Verändert Gefühle und dadurch das Verhalten eines Ziels, etwa durch Angst, Wut, Liebe, Hass oder Schmerz. Verbindliche Befehle erfordern einen der Modifikatoren zur Geisteskontrolle. Bei unfreiwilliger Beeinflussung kommt die MR des Opfers als Erschwernis hinzu; bei mehreren Zielen die höchste MR + 1 pro weiterer Person.
+**Wirkung:** Verändert ein gewähltes Gefühl, etwa Angst, Wut, Liebe, Hass oder Schmerz. Das Ziel erlebt das Gefühl als eigene Regung und erkennt keine magische Ursache. Die QP bestimmen die Intensität: QP 1–3 erzeugen einen spürbaren Impuls, QP 4–6 ein stark handlungsleitendes Gefühl, QP 7–9 eine überwältigende Regung und QP 10+ eine das momentane Erleben beherrschende Emotion. Unmittelbar beeinträchtigte Zielaktionen sind um QP/2 erschwert. Das Gefühl kann zu dazu passendem Verhalten bewegen, erzwingt aber weder eine bestimmte Handlung noch eine Unterlassung und überwindet nicht Selbsterhaltung oder grundlegende Überzeugungen. Solcher Zwang gehört zum gleichnamigen Grundzauber. Bei unfreiwilliger Beeinflussung kommt die MR des Opfers als Erschwernis hinzu; bei mehreren Zielen die höchste MR + 1 pro weiterer Person.
 
-**Qualität:** Die Intensität reicht von einem spürbaren Impuls (QP 1–2) über ein stark handlungsleitendes Gefühl (QP 3–5) bis zu überwältigender Angst, Wut oder Zuneigung (QP 6+). Erschwernis für unmittelbar beeinträchtigte Zielaktionen = QP/2. Das Gefühl lenkt die Entscheidung, erzwingt aber keine konkrete Handlung und hebt weder Selbsterhaltung noch Überzeugungen auf; dafür ist ein Modifikator zur Geisteskontrolle nötig.
+#### Beispiele
 
-**Modifikatoren:**
-- **Geisteskontrolle (+2 Kategorien):** Das Ziel folgt einfachen, klaren Befehlen, aber keinen komplexen Strategien oder selbstgefährdenden Anweisungen. Anzahl der Befehle = QP/2.
-- **Verstärkt (+4 Kategorien):** Vertieft die gewählte Beeinflussung so weit, dass sie auch komplexes oder selbstgefährdendes Verhalten auslösen kann. Bei Befehlen Anzahl = QP/2; entsprechende Geisteskontrolle ist enthalten.
-- **Subtil (+3 Kategorien):** Das Ziel hält die beeinflussten Gefühle, Verhaltensimpulse oder einfachen Befehle für eigene Regungen. Bei Befehlen Anzahl = QP/2; einfache Geisteskontrolle ist enthalten, komplexe oder selbstgefährdende Anweisungen nicht.
+- **Bannbaladin:** Wirkungsdauer erhöhen (+1 Kategorie auf 5 Minuten)
+- **Böser Blick:** Reichweite verringern (-1 Kategorie: Nah auf Berührung)
+- **Große Gier:** Reichweite verringern (-1 Kategorie: Nah auf Berührung)
+- **Horriphobus Schreckenspein:** Wirkungsdauer erhöhen (+2 Kategorien: 1 Minute auf 1 Stunde)
+- **Karnifolio Raserei:** Reichweite verringern (-1 Kategorie: Nah auf Berührung), Wirkungsdauer erhöhen (+1 Kategorie auf 5 Minuten)
+- **Saft, Kraft, Monstermacht:** Reichweite verringern (-1 Kategorie: Nah auf Berührung)
+- **Panik überkomme euch:** Reichweite erhöhen (+1 Kategorie: Nah auf Sicht), Mehrere Ziele (+1 Kategorie je weiterer Person)
+- **Sanftmut:** Wirkungsdauer erhöhen (+2 Kategorien: 1 Minute auf 1 Stunde)
+- **Seidenzunge, Elfenwort:** Wirkungsdauer erhöhen (+1 Kategorie auf 5 Minuten)
+- **Schwarzer Schrecken plage dich:** Reichweite verringern (-1 Kategorie: Nah auf Berührung), Bedingte Wirkung (+1 Kategorie), Wirkungsdauer erhöhen (+4 Kategorien: 1 Minute auf 24 Stunden)
+- **Widerwille, Ungemach:** Reichweite verringern (-1 Kategorie: Nah auf Berührung), Zauberdauer erhöhen (-4 Kategorien: 1 KR auf 1 Stunde), Bedingte Wirkung (+1 Kategorie), Mehrere Ziele (+1 Kategorie je weiterer betroffener Person), Wirkungsdauer erhöhen (+5 Kategorien: 1 Minute auf 1 Woche)
 
 ### Bewusstseinstrübung
 
 | Basis aus | Erschwernis | Kosten (AsP) | Zauberdauer | Reichweite | Wirkungsdauer |
 | --- | ---: | --- | --- | --- | --- |
-| MU, IN, CH | 5 | 10 | 3 KR | Nah | 1 Min |
+| MU, IN, CH | 0 | 10 | 1 KR | Nah | 1 Min |
 
-**Wirkung:** Stört Konzentration und Zielklarheit. Vollständiges Einschlafen erfordert einen der schlaferzeugenden Modifikatoren. Bei unfreiwilliger Beeinflussung gelten die MR-Regeln von Einfluss.
+**Wirkung:** Trübt Konzentration und Zielklarheit. Bei QP 1–3 entsteht leichte Unruhe, bei QP 4–6 deutliche Ablenkung, bei QP 7–9 starke Verwirrung; ab QP 10 schläft das Ziel ein. Solange es wach ist, sind alle Proben des Ziels um QP/2 erschwert. Tiefe des Schlafs und Schwierigkeit des Aufweckens entsprechen der QP; starke Einflüsse oder Schmerz können es wecken. Bei unfreiwilliger Beeinflussung gelten die MR-Regeln von Einfluss.
 
-**Qualität:** Erschwernis für alle Proben des Ziels = QP/2.
+#### Beispiele
 
-**Modifikatoren:**
-- **Gedächtnislücken (+2 Kategorien):** Das Ziel vergisst kurzzeitig wichtige Informationen oder erinnert sich nicht an Erlebnisse während der Bewusstseinstrübung, auch bei Schlaf oder beeinflussten Träumen.
-- **Schlaf (+1 Kategorie):** Versetzt das Ziel in tiefen Schlaf; harte Einflüsse oder Schmerz können es wecken. Tiefe des Schlafs und Schwierigkeit des Aufweckens = QP. Für eine Stunde Schlaf kommen +2 Kategorien Wirkungsdauer hinzu.
-- **Traumkontrolle (+3 Kategorien):** Versetzt das Ziel in tiefen Schlaf und bestimmt den Inhalt seiner Träume. Harte Einflüsse oder Schmerz können es wecken; Tiefe des Schlafs und Schwierigkeit des Aufweckens = QP.
-- **Unaufweckbar (+4 Kategorien):** Versetzt das Ziel in tiefen Schlaf, der nur durch Zauberbruch beendet werden kann. Tiefe des Schlafs = QP.
+- **Große Verwirrung:** Reichweite verringern (-1 Kategorie: Nah auf Berührung)
+- **Schelmenrausch:** Wirkungsdauer erhöhen (+1 Kategorie auf 5 Minuten)
+- **Somnigravis tausend Schlaf:** Wirkungsdauer erhöhen (+2 Kategorien: 1 Minute auf 1 Stunde)
 
 ### Zwang
 
 | Basis aus | Erschwernis | Kosten (AsP) | Zauberdauer | Reichweite | Wirkungsdauer |
 | --- | ---: | --- | --- | --- | --- |
-| MU, IN, CH | 5 | 10 | 3 KR | Nah | 1 Min |
+| MU, IN, CH | 0 | 10 | 1 KR | Nah | 1 Min |
 
-**Wirkung:** Erzwingt oder unterbindet eine bestimmte Handlung: Das Ziel muss auf konkrete Fragen wahrheitsgemäß antworten oder wird in seinen Handlungen bis zur Lähmung eingeschränkt. Bei QP 1–2 bleibt bei einer Lähmung noch Sprechen möglich, ab QP 6 ist sie vollständig. Beim Erzwingen von Antworten bestimmt QP/2 die Anzahl der Fragen und QP die Detailtiefe; eine Antwort beendet den Zauber nicht vorzeitig. Es gelten die MR-Regeln von Einfluss. Tatsächliche körperliche Funktionsveränderungen gehören zu Metamorphose.
-
-**Qualität:** Bei erzwungenen Antworten bestimmt QP die Detailtiefe: QP 1–2 liefert eine knappe Antwort auf die konkrete Frage, QP 3–5 auch relevante Zusammenhänge, QP 6+ zusätzlich wichtige Einschränkungen und Einzelheiten. Der Zauber erzwingt keine Informationen, die das Ziel nicht kennt. Anzahl der Fragen = QP/2. Bei Handlungszwang legt der Zaubernde eine einzelne, während der Wirkungsdauer geltende Handlung oder Unterlassung fest, etwa stehen bleiben, einen Gegenstand ablegen oder nicht sprechen. Eine vollständige Lähmung ist erst ab QP 6 möglich; für Teilbereiche gilt Selektiv.
+**Wirkung:** Erzwingt während der Wirkungsdauer eine einzelne, klar festgelegte Handlung oder Unterlassung oder wahrheitsgemäße Antworten auf konkrete Fragen. Bei Antworten bestimmt die QP Anzahl und Detailtiefe: höchstens QP/2 Fragen, mindestens eine; QP 1–3 liefert eine knappe Antwort, QP 4–6 zusätzlich den unmittelbaren Zusammenhang, QP 7–9 relevante Einschränkungen und QP 10+ wichtige Einzelheiten und Zusammenhänge. Der Zauber erzwingt keine unbekannten Informationen; eine Antwort beendet ihn nicht vorzeitig. Bei einer Lähmung kann das Ziel bei QP 1–9 noch sprechen, ab QP 10 ist sie vollständig. Unfreiwillige Ziele wehren sich mit ihrer MR.
 
 **Modifikatoren:**
 - **Selektiv (-1 Kategorie):** Beschränkt den Zwang auf eine einzelne Körperfunktion oder einen eng abgegrenzten Teil der gewählten Handlung, etwa nur Sprache, Hände oder Beine.
-- **Verstärkt (+1 Kategorie):** Erzwingt die gewählte Handlung oder Unterlassung vollständig; eine Lähmung umfasst auch das Sprechen.
-- **Schmerzlos (+1 Kategorie):** Der Zwang löst keine zusätzliche Angst oder Panik aus, unabhängig davon, welche Handlung er erzwingt oder verhindert.
-- **Vollständigkeit (+1 Kategorie):** Verhindert das Umgehen des Zwangs durch Auslassungen, Ersatzhandlungen oder bloß formale Erfüllung. Erzwungene Antworten dürfen insbesondere nicht durch Auslassungen täuschen.
-- **Subtil (+2 Kategorien):** Das Ziel bemerkt die magische Ursache des Zwangs nicht und hält erzwungene Handlungen oder Unterlassungen für eigene Entscheidungen.
+
+#### Beispiele
+
+- **Band und Fessel:** Zauberdauer erhöhen (-2 Kategorien: 1 KR auf 1 Minute), Bereich (+2 Kategorien), Wirkungsdauer erhöhen (+2 Kategorien: 1 Minute auf 1 Stunde)
+- **Herr über das Tierreich:** Wirkungsdauer erhöhen (+1 Kategorie auf 5 Minuten)
+- **Imperavi Animus, Variante a:** Reichweite verringern (-1 Kategorie: Nah auf Berührung), Wirkungsdauer erhöhen (+2 Kategorien: 1 Minute auf 1 Stunde)
+- **Imperavi Animus, Variante b:** Reichweite verringern (-1 Kategorie: Nah auf Berührung), Zauberdauer erhöhen (-3 Kategorien: 1 KR auf 5 Minuten), Wirkungsdauer erhöhen (+5 Kategorien: 1 Minute auf 1 Woche)
+- **Lachkrampf:** Grundzauber
+- **Respondami Veritar:** Wirkungsdauer verringern (-2 Kategorien: 1 Minute auf Sofort)
+- **Schabernack:** Wirkungsdauer verringern (-2 Kategorien: 1 Minute auf Sofort)
+- **Zauberzwang:** Reichweite verringern (-1 Kategorie: Nah auf Berührung), Zauberdauer erhöhen (-4 Kategorien: 1 KR auf 1 Stunde), Wirkungsdauer erhöhen (+5 Kategorien: 1 Minute auf 1 Woche)
+- **Zwingtanz:** Wirkungsdauer erhöhen (+1 Kategorie auf 5 Minuten)
+- **Hexenknoten:** Bereich (+2 Kategorien)
 
 ### Gedankenlesen
 
 | Basis aus | Erschwernis | Kosten (AsP) | Zauberdauer | Reichweite | Wirkungsdauer |
 | --- | ---: | --- | --- | --- | --- |
-| MU, IN, CH | 5 | 10 | 1 Min | Berührung | 1 Min |
+| MU, IN, CH | 0 | 20 | 1 KR | Nah | 1 Min |
 
-**Wirkung:** Liest aktuelle Gedanken und dringt in Erinnerungen ein. Unfreiwilliges Lesen muss die MR des Ziels überwinden; freiwilliger Austausch gehört zu Geistiger Kontakt.
+**Wirkung:** Liest aktuelle Gedanken und erschließt mit steigender QP zunehmend tiefere Erinnerungen: QP 1–3 erfasst bewusste Gedanken und unmittelbare Absichten, QP 4–6 zusätzlich unmittelbar zusammenhängende Eindrücke und jüngere Erinnerungen, QP 7–9 zusammenhängende Erlebnisse aus der jüngeren Vergangenheit, QP 10+ auch ältere oder weniger präsente Erinnerungen, zunächst als Szenen oder Fragmente. Höhere QP erhöhen die Detailtiefe. Gefühle und aktuelle Gedanken gehören bereits zur Grundwirkung. Der Zauber liefert keine objektive Wahrheit; Irrtümer und falsche Überzeugungen bleiben erhalten. Unfreiwilliges Lesen muss die MR des Ziels überwinden; freiwilliger Austausch gehört zu Geistiger Kontakt.
 
-**Qualität:** QP 1–2 erfasst aktuelle bewusste Gedanken und unmittelbare Absichten. QP 3–5 erschließt zusätzlich zusammenhängende Erinnerungen aus der jüngeren Vergangenheit. QP 6+ erreicht ältere oder weniger präsente Erinnerungen, zunächst als einzelne Szenen oder Fragmente. Verstärkt erhöht die Detailgenauigkeit und erschließt tiefere beziehungsweise ältere Erinnerungen; Traumlesung erschließt Träume und Unterbewusstsein. Der Zauber liefert keine objektive Wahrheit: Erinnerungsfehler, Verwechslungen und falsche Überzeugungen des Ziels bleiben erhalten.
 
-**Modifikatoren:**
-- **Verstärkt (+1 Kategorie):** Tiefere/ältere Erinnerungen, detaillierter
-- **Gefühle (-1 Kategorie):** Liest nur Gefühle; Lügen erkennen
-- **Oberflächengedanken (-2 Kategorien):** Nur aktuelle, bewusste Gedanken
-- **Traumlesung (+2 Kategorien):** Liest Träume und Unterbewusstsein
+#### Beispiele
 
-### Geistiger Kontakt
+- **In deinen Trachten, Fühlen, Denken:** Grundzauber
+- **Sensibar:** Grundzauber
+- **Das Sinnen fremder Wesen:** Grundzauber
+
+### Erinnerungsformung
 
 | Basis aus | Erschwernis | Kosten (AsP) | Zauberdauer | Reichweite | Wirkungsdauer |
 | --- | ---: | --- | --- | --- | --- |
-| MU, IN, CH | 0 | 10 | 3 KR | Nah | 1 Min |
+| MU, IN, CH | 0 | 10 | 1 KR | Berührung | 1 Std |
 
-**Wirkung:** Übermittelt freiwillig gesendete Sinneseindrücke, Emotionen oder kurze Botschaften und erschließt Erinnerungen von Gegenständen durch einfache Fragen mit kurzen Antworten. Ein nicht empfangsbereites lebendes Ziel kann eine Sendung mit seiner MR abwehren; unfreiwilliges Auslesen bleibt Gedankenlesen. Botschaften können mit Erhöhter Reichweite auch nahe und ferne bekannte Orte erreichen. Ein anhaltender wechselseitiger Bund erfordert einen der verbindungsschaffenden Modifikatoren. Diese verbinden den Zaubernden mit einem Ziel; für weitere Beteiligte gilt Mehrere Ziele.
+**Wirkung:** Verändert oder löscht die Erinnerung an ein bestimmtes Ereignis oder prägt einen gerade wahrgenommenen Eindruck besonders genau ein. Bei 1–3 QP wird ein einzelnes Detail verändert, gelöscht oder bewahrt, bei 4–6 QP eine kurze Szene, bei 7–9 QP ein zusammenhängendes Erlebnis und ab 10 QP dessen feine Einzelheiten. Die konkrete Erinnerung und die gewählte Behandlung werden vor der Probe festgelegt. Unfreiwillige Ziele erschweren die Probe um ihre MR. Eine veränderte Erinnerung ist für das Ziel subjektiv glaubhaft, kann aber durch widersprechende Beweise angezweifelt werden. Nach Ende einer befristeten Wirkung kehrt die ursprüngliche Erinnerung zurück, Besonders eingeprägte Eindrücke werden danach wieder gewöhnlich erinnert und können vergessen werden.
 
-**Qualität:** Bei lebenden Zielen bestimmen QP Klarheit und Genauigkeit der freiwillig gesendeten Inhalte: QP 1–2 vermittelt einen groben Eindruck oder eine kurze, einfache Botschaft; QP 3–5 überträgt eine eindeutige Botschaft samt ihrem wesentlichen Zusammenhang; QP 6+ erhält auch feine Unterschiede, Nebenumstände und emotionale Nuancen. Der Zauber ergänzt oder korrigiert keine gesendeten Informationen. Bei Gegenständen: Komplexität der Fragen = QP, Alter erfragbarer Ereignisse = QP Monate, Anzahl der Fragen = QP/2; Antworten bleiben kurze Eindrücke, sofern Detaillierte Antworten nicht verwendet wird.
+Wirkungsdauer erhöhen kann die Wirkung von 1 Stunde auf Permanent verlängern (+5 Kategorien). Dafür werden keine permanenten AsP benötigt. Die Veränderung, Löschung oder genaue Einprägung bleibt dann ohne Zeitlimit bestehen, kann aber mit Zauberbann aufgehoben werden. Das Lernen neuer Informationen und das Bilden neuer Erinnerungen bleiben möglich.
 
-**Modifikatoren:**
-- **Emotionaler Link (-1 Kategorie):** Beschränkt geteilte Eindrücke oder gesendete Botschaften auf Gefühle; keine Worte oder anderen Sinneseindrücke.
-- **Vollständiges Teilen (+2 Kategorien):** Übermittelt alle verfügbaren Sinneseindrücke gleichzeitig, ob als Botschaft, über eine Verbindung oder beim Erschließen von Erinnerungen.
-- **Einseitig (+0 Kategorien):** Beschränkt den Informationsfluss auf eine gewählte Richtung; der Zaubernde kann etwa ausschließlich senden oder ausschließlich Antworten empfangen.
-- **Verstärkend (+2 Kategorien):** Verstärkt die übermittelten Eindrücke und Emotionen, auch innerhalb einer Botschaft, Verbindung oder erschlossenen Erinnerung.
-- **Traumbotschaft (+1 Kategorie):** Lässt den geistigen Kontakt und seine Informationen als Traum oder natürliches Zeichen erscheinen, statt als erkennbare magische Übermittlung.
-- **Antwortfunktion (+1 Kategorie):** Ermöglicht dem angesprochenen Empfänger eine unmittelbare Antwort über denselben Kontakt, auch bei gesendeten Eindrücken oder erschlossenen Erinnerungen.
-- **Geistbund (+1 Kategorie):** Schafft einen anhaltenden wechselseitigen mentalen Link und ermöglicht gemeinsames Zaubern. Stärke der Verbindung = QP. Weitere Beteiligte benötigen Mehrere Ziele; Astralenergie wird nicht geteilt.
-- **Kraftteilung (+2 Kategorien):** Schafft einen anhaltenden wechselseitigen mentalen Link, ermöglicht gemeinsames Zaubern und das Teilen von Astralenergie. Stärke der Verbindung = QP.
-- **Gedankenaustausch (+2 Kategorien):** Schafft einen anhaltenden wechselseitigen mentalen Link mit vollständiger telepathischer Kommunikation und ermöglicht gemeinsames Zaubern. Stärke der Verbindung = QP.
-- **Kampfkoordination (+3 Kategorien):** Schafft einen anhaltenden wechselseitigen mentalen Link, ermöglicht gemeinsames Zaubern und perfekte Koordination in Kampfsituationen. Stärke der Verbindung = QP.
-- **Detaillierte Antworten (+2 Kategorien):** Erlaubt ausführliche, zusammenhängende Informationen statt bloßer kurzer Eindrücke oder Antworten, auch aus Erinnerungen von Gegenständen.
-- **Emotionale Eindrücke (+1 Kategorie):** Erschließt und übermittelt die mit einer Information verbundenen Gefühle; ein Gegenstand kann so auch Gefühle mitteilen, die er bei Ereignissen aufgenommen hat.
-- **Lebewesenbefragung (+1 Kategorie):** Erschließt den geistigen Kontakt auch zu Pflanzen und einfachen Tieren, entsprechend ihren begrenzten Wahrnehmungs- und Ausdrucksmöglichkeiten.
+#### Beispiele
+
+- **Memoraia Falsifir:** Wirkungsdauer erhöhen (+5 Kategorien auf Permanent)
+- **Eternia Memorabilis:** Reichweite verringern (-1 Kategorie: Berührung auf Selbst), Zauberdauer erhöhen (-3 Kategorien: 1 KR auf 5 Minuten), Wirkungsdauer erhöhen (+5 Kategorien auf Permanent)
+- **Erinnerung verlasse dich:** Wirkungsdauer erhöhen (+2 Kategorien: 1 Stunde auf 24 Stunden)
 
 ## Erkenntnismagie
 
@@ -1220,107 +1286,168 @@ Lehrfächer haben keinen eigenen Steigerungswert. Sie ordnen verwandte magische 
 
 | Basis aus | Erschwernis | Kosten (AsP) | Zauberdauer | Reichweite | Wirkungsdauer |
 | --- | ---: | --- | --- | --- | --- |
-| KL, IN, IN | 0 | 10 | 3 KR | Selbst | 1 Min |
+| KL, IN, IN | 0 | 10 | 1 KR | Selbst | 1 Min |
 
-**Wirkung:** Verstärkt einen eigenen Sinn, etwa Sehvermögen, Gehör oder Nachtsicht. Das Verlagern eines Sinns an einen anderen Ort erfordert einen dafür geeigneten Wahrnehmungsmodifikator; Ziel und Wahrnehmungsort müssen innerhalb der gegebenenfalls erhöhten Reichweite liegen.
-
-**Qualität:** Sinnesbonus = QP.
+**Wirkung:** Schärft einen beim Wirken gewählten Sinn. Für Proben, die auf diesem Sinn beruhen, erhält der Zaubernde während der Wirkungsdauer einen Bonus von QP. Das gilt für gewöhnliche Beobachtung ebenso wie für fachkundige Untersuchungen, etwa Spurensuche, das Erkennen einer Rüstungslücke oder die Untersuchung eines Stoffs. Der Zauber verbessert die Wahrnehmung, liefert aber keine automatischen Antworten und ersetzt weder Fachwissen noch nötige Hilfsmittel. Weitere Sinne benötigen Mehrfachausprägung. Magische Auren und Zauberstrukturen werden mit Analyse untersucht.
 
 **Modifikatoren:**
-- **Mehrfachsinne (+1 Kategorie pro zusätzlichem Sinn):** Erweitert die gewählte Wahrnehmungswirkung auf weitere Sinne, sowohl am eigenen Standort als auch bei verlagerten Sinnen oder Vergangenheitssicht.
-- **Übersinnlich (+3 Kategorien):** Erweitert die gewählte Wahrnehmung um übernatürliche Sinneseindrücke, etwa Auren; dies gilt auch an entfernten Orten oder bei Vergangenheitssicht.
-- **Selektiv (+1 Kategorie):** Blendet störende Eindrücke aus der gewählten Wahrnehmung aus, am eigenen Standort ebenso wie bei Fernwahrnehmung oder Vergangenheitssicht.
-- **Fernwahrnehmung (+1 Kategorie):** Verlagert einen Sinn an einen entfernten Wahrnehmungsort oder zu einem Boten; auch nicht sichtbare Orte sind möglich. Klarheit = QP. Die Reichweite wird separat von Selbst aus erhöht, etwa mit +3 Kategorien auf Sicht.
-- **Objektsuche (+2 Kategorien):** Verlagert einen Sinn zum Aufspüren eines bekannten Objekts. Erlaubt auch die Reichweiten nahe und ferne bekannte Orte; die Suchreichweite wird von Selbst aus separat erhöht. Klarheit = QP.
-- **Unbekannte Orte (+3 Kategorien):** Verlagert einen Sinn an einen völlig unbekannten Wahrnehmungsort innerhalb der gegebenenfalls erhöhten Reichweite und erkundet ihn. Klarheit = QP.
-- **Vergangenheitssicht (+4 Kategorien):** Sieht vergangene Ereignisse am eigenen oder einem entfernten Wahrnehmungsort innerhalb der gegebenenfalls erhöhten Reichweite. Fernwahrnehmung ist enthalten; Klarheit = QP.
+- **Fernwahrnehmung (+1 oder +3 Kategorien):** Verlagert den gewählten Sinn an einen sichtbaren oder persönlich bekannten Ort oder zu einem freiwilligen Boten (+1). Ein völlig unbekannter und nicht sichtbarer Ort kostet insgesamt +3; +1 wird dafür nicht zusätzlich bezahlt. Der QP-Bonus gilt auch dort für passende Wahrnehmungsproben. Die Entfernung wird separat mit Reichweite erhöhen von Selbst aus bezahlt. Die Wahrnehmung liefert nur Eindrücke, die der gewählte Sinn am Zielort erfassen könnte.
+- **Objektsuche (+2 Kategorien):** Spürt ein persönlich bekanntes Objekt auf und vermittelt dessen Richtung und Lage durch den gewählten Sinn. Fernwahrnehmung ist enthalten und wird nicht zusätzlich bezahlt. Die Suchreichweite wird von Selbst aus separat erhöht; auch Nahe und Ferne bekannte Orte sind zulässig. Für das Erkennen von Einzelheiten gilt der QP-Bonus. Andere unbekannte Gegenstände und magische Eigenschaften des gesuchten Objekts werden nicht automatisch erkannt.
+- **Entziffern (+2 Kategorien):** Erschließt den vollständigen Inhalt einer vorliegenden Schrift in einer dem Zaubernden unbekannten Sprache oder einem unbekannten Schriftsystem. Fehlende, beschädigte, verschlüsselte oder magisch verborgene Textteile werden nicht ergänzt. Der Zauber vermittelt kein dauerhaftes Sprachwissen.
+
+#### Beispiele
+
+- **Adleraug und Luchsenohr:** Mehrfachausprägung (+1 Kategorie für Sehen und Hören)
+- **Blick durch fremde Augen:** Zauberdauer erhöhen (-4 Kategorien: 1 KR auf 1 Stunde), Fernwahrnehmung (+1 Kategorie), Reichweite erhöhen (+1 Kategorie je Reichweitenstufe über Selbst)
+- **Penetrizzel Holz und Stein:** Fernwahrnehmung zu einem unbekannten Ort (+3 Kategorien), Reichweite erhöhen (+2 Kategorien: Selbst auf Nah), Wirkungsdauer verringern (-1 Kategorie: 1 Minute auf 3 KR)
+- **Was verschwunden, wird gefunden:** Zauberdauer erhöhen (-4 Kategorien: 1 KR auf 1 Stunde), Wirkungsdauer erhöhen (+2 Kategorien: 1 Minute auf 1 Stunde), Objektsuche (+2 Kategorien), Reichweite erhöhen (+4 Kategorien: Selbst auf nahe bekannte Orte)
+- **Eigenschaften seid gelesen:** Reichweite erhöhen (+2 Kategorien: Selbst auf Nah), Zauberdauer erhöhen (-2 Kategorien: 1 KR auf 1 Minute)
+- **Sensattacco Meisterstrich:** Reichweite erhöhen (+1 Kategorie: Selbst auf Berührung), Wirkungsdauer erhöhen (+1 Kategorie: 1 Minute auf 5 Minuten)
+- **Xenographus Clarvoyant:** Reichweite erhöhen (+2 Kategorien: Selbst auf Nah), Zauberdauer erhöhen (-2 Kategorien: 1 KR auf 1 Minute), Entziffern (+2 Kategorien)
 
 ### Analyse
 
 | Basis aus | Erschwernis | Kosten (AsP) | Zauberdauer | Reichweite | Wirkungsdauer |
 | --- | ---: | --- | --- | --- | --- |
-| KL, IN, IN | 0 | 10 | 3 KR | Nah | 1 Min |
+| KL, IN, IN | 0 | 10 | 1 KR | Berührung | 1 Min |
 
-**Wirkung:** Erkennt magische Auren, aktive Zauber, Artefakte und magische Wesen sowie Natur, Werte und relevante Merkmale eines Wesens oder Gegenstands. Auch elementare Quellen, Bindungen, Materialreinheiten und Verbindungen lassen sich untersuchen; dafür gelten die Elementwahl-Regeln. Ohne passenden Modifikator erkennt Analyse zunächst Anwesenheit und grobe Art des Befunds, aber keine verborgenen Formeln, Schwachstellen oder exakten Kampfwerte. Für magische Strukturen, Schwachstellen und Kampfwerte sind die entsprechenden Modifikatoren erforderlich.
+**Wirkung:** Untersucht die magische Natur eines gewählten Wesens, Gegenstands oder Orts innerhalb der Reichweite. Bei einer gelungenen Probe erfährt der Zaubernde, ob dort Magie oder eine übernatürliche Aura vorhanden ist. Zusätzlich liefern die QP höchstens ebenso viele konkrete magische Befunde zur vorab gestellten Frage, etwa Art und Stärke einer Verzauberung, Aufbau und Funktionsweise ihrer Matrix, Quelle, verbleibende Dauer, Bindungen, vorhandene magische Schwächen oder ungenutzte magische Funktionen. Jeder Befund zählt einmal; wenn das Ziel weniger passende Merkmale besitzt, werden keine zusätzlichen erfunden. Lebens- und Geisterauren können auf diesem Weg ebenfalls erkannt werden. Normale körperliche Werte, Materialeigenschaften und mundane Begabungen gehören nicht zur Analyse. Elementwahl-Aufschläge gelten bei elementaren Untersuchungen.
 
-**Qualität:** Bei Wesensmerkmalen werden höchstens QP einzelne Eigenschaften erkannt. Bei Magie und Gegenständen liefert jeder Qualitätspunkt ein zusätzliches konkretes Detail aus dem gewählten Untersuchungsfeld, etwa Art, Stärke, Quelle, verbleibende Dauer, Bindung oder Materialzusammensetzung. Ein Detail zählt nur, wenn es mit der gewählten Untersuchung feststellbar ist; fehlende Modifikatoren werden dadurch nicht ersetzt.
+Magische Verschleierung wird wie eine vergleichende Probe abgewickelt: Ihre QP werden von den QP der Analyse abgezogen, mindestens bis 0. Für die verschleierten Informationen zählt nur dieser Qualitätsgewinn; er bestimmt die Anzahl der erkennbaren Befunde. Bei 0 werden weder die verborgene Magie noch ihre verschleierten Merkmale erkannt. Die Verschleierung selbst wird dadurch nicht aufgehoben.
+
+Auch die magische Tradition eines Wesens kann als Befund erkannt werden, soweit seine Aura entsprechende Merkmale trägt. Eine bloße Zugehörigkeit zu einer Gemeinschaft ohne magische Merkmale wird nicht enthüllt.
 
 **Modifikatoren:**
-- **Verstärkt (+1 Kategorie):** Bestimmt Art und Stärke der untersuchten Merkmale genauer, etwa einer Aura, eines Wesensmerkmals oder einer elementaren Bindung.
-- **Astralsicht (+3 Kategorien):** Macht astrale Strukturen, Matrixfäden und Bindungen des untersuchten Wesens, Gegenstands oder Elements sichtbar.
-- **Magieanalyse (+2 Kategorien):** Erkennt Zauberformeln und magische Schwachstellen am untersuchten Ziel, einschließlich magischer Wesensmerkmale und elementarer Bindungen.
-- **Durchdringend (+2 Kategorien):** Durchschaut magische Verschleierungen und Illusionen bei jeder Untersuchung mit Analyse.
-- **Kampfwerte (+1 Kategorie):** Erkennt die kampfrelevanten Werte und Fertigkeiten des untersuchten Ziels, etwa eines Wesens, einer magischen Wirkung oder einer elementaren Struktur.
-- **Schwachstellen (+2 Kategorien):** Zeigt Verwundbarkeiten und optimale Angriffspunkte, einschließlich elementarer Schwächen
-- **Potenzial (+3 Kategorien):** Erkennt verborgene Fähigkeiten und ungenutztes Potenzial des untersuchten Ziels, auch bei Artefakten oder elementaren Quellen.
-- **Analytisch (+1 Kategorie):** Bestimmt die genaue Zusammensetzung und Eigenschaften des untersuchten Ziels, ob materiell, magisch oder elementar.
+- **Vergangenheitssicht (+4 Kategorien):** Erschließt vergangene Ereignisse am gewählten Untersuchungsort durch magische Eindrücke. QP 1–3 liefern Fragmente, QP 4–6 erkennbare Einzelheiten, QP 7–9 zusammenhängende Szenen und QP 10+ feine Unterschiede. Fernwahrnehmung wird nicht zusätzlich benötigt; der Ort muss innerhalb der gegebenenfalls erhöhten Reichweite liegen. Die Erkenntnis ist auf Informationen begrenzt, die am Ort wahrnehmbar waren, nicht auf unausgesprochene Gedanken.
+
+#### Beispiele
+
+- **Odem Arcanum:** Grundzauber
+- **Analüs Arcanstruktur:** Zauberdauer erhöhen (-4 Kategorien: 1 KR auf 1 Stunde bei maximaler Komplexität)
+- **Blick in die Vergangenheit:** Vergangenheitssicht (+4 Kategorien), Zauberdauer erhöhen (-4 Kategorien: 1 KR auf 1 Stunde)
+- **Mishkharas Macht erspüren:** Zauberdauer erhöhen (-4 Kategorien: 1 KR auf 1 Stunde), Wirkungsdauer erhöhen (+2 Kategorien: 1 Minute auf 1 Stunde)
+- **Exposami Creatur:** Reichweite erhöhen (+2 Kategorien: Berührung auf Sicht)
+- **Oculus Astralis:** Reichweite erhöhen (+1 Kategorie: Berührung auf Nah)
+- **Eins mit der Natur:** Reichweite verringern (-1 Kategorie: Berührung auf Selbst), Zauberdauer erhöhen (-4 Kategorien: 1 KR auf 1 Stunde)
+- **Hexenblick:** Wirkungsdauer verringern (-1 Kategorie: 1 Minute auf 3 KR)
+
+### Geistiger Kontakt
+
+| Basis aus | Erschwernis | Kosten (AsP) | Zauberdauer | Reichweite | Wirkungsdauer |
+| --- | ---: | --- | --- | --- | --- |
+| KL, IN, IN | 0 | 10 | 1 KR | Nah | 1 Min |
+
+**Wirkung:** Übermittelt zwischen dem Zaubernden und einem lebenden Ziel freiwillig gewählte Sinneseindrücke, Gefühle oder kurze Botschaften. Der Kontakt ist in beide Richtungen offen; die Beteiligten können während der Wirkungsdauer abwechselnd senden und empfangen. Die QP bestimmen die Übermittlung: QP 1–3 vermittelt einen groben Eindruck oder eine kurze, einfache Botschaft, QP 4–6 eine klare Botschaft samt wesentlichem Zusammenhang, QP 7–9 zusätzliche Details und emotionale Färbungen, QP 10+ feine Unterschiede, Nebenumstände und Nuancen. Der Zauber ergänzt oder korrigiert keine Informationen. Ein nicht empfangsbereites lebendes Ziel kann die Übermittlung mit seiner MR abwehren; unfreiwilliges Auslesen bleibt Gedankenlesen.
+
+Gegenstände lassen sich durch einfache Fragen zu ihren aufgenommenen Erinnerungen befragen. Anzahl der Fragen = mindestens eine, sonst abgerundete QP/2; mögliche Ereignisalter = QP Monate und Komplexität der Fragen höchstens QP. QP 1–3 liefern kurze Eindrücke, QP 4–6 Antworten mit unmittelbarem Zusammenhang, QP 7–9 mehrere zusammenhängende Einzelheiten und QP 10+ ausführliche Antworten samt wahrgenommener emotionaler Färbung. Botschaften können mit Erhöhter Reichweite auch nahe und ferne bekannte Orte erreichen. Ein anhaltender wechselseitiger Bund benötigt einen Geistbund; für weitere Beteiligte gilt Mehrere Ziele.
+
+**Modifikatoren:**
+- **Vollständiges Teilen (+2 Kategorien):** Übermittelt alle verfügbaren Sinneseindrücke gleichzeitig, ob als Botschaft, über eine Verbindung oder beim Erschließen von Erinnerungen.
+- **Geistbund (+1 bis +4 Kategorien):** Schafft einen anhaltenden wechselseitigen mentalen Link und ermöglicht gemeinsames Zaubern; Stärke der Verbindung = QP. Der Grundaufschlag beträgt +1. AsP teilen oder vollständige telepathische Kommunikation erhöhen ihn jeweils um +1; perfekte Kampfkoordination erhöht ihn um +2. Die Aufschläge werden kombiniert, der Link aber nur einmal berechnet.
+- **Lebewesenbefragung (+1 Kategorie):** Erschließt den geistigen Kontakt auch zu Pflanzen und einfachen Tieren, entsprechend ihren begrenzten Wahrnehmungs- und Ausdrucksmöglichkeiten.
+
+#### Beispiele
+
+- **Elfen, Freunde, hört den Ruf:** Mehrere Ziele (+1 Kategorie je weiterem Empfänger), Reichweite erhöhen (+1 Kategorie je zusätzlicher Reichweitenstufe über Nah)
+- **Elfenstimme, Flötenton:** Reichweite erhöhen (+3 Kategorien: Nah auf ferne bekannte Orte), Zauberdauer erhöhen (-2 Kategorien: 1 KR auf 1 Minute)
+- **Objectum stumm, Objectum still:** Reichweite verringern (-1 Kategorie: Nah auf Berührung), Zauberdauer erhöhen (-2 Kategorien: 1 KR auf 1 Minute), Wirkungsdauer erhöhen (+1 Kategorie: 1 Minute auf 5 Minuten)
+- **Unitatio Geisterbund:** Reichweite verringern (-1 Kategorie: Nah auf Berührung), Zauberdauer erhöhen (-2 Kategorien: 1 KR auf 1 Minute), Geistbund mit AsP-Teilung (+2 Kategorien), Mehrere Ziele (+1 Kategorie je weiterer Person nach dem ersten verbundenen Ziel)
 
 ## Illusionsmagie
 
 **Gemeinsame Basis aus:** IN, CH, GE.
 
+
+**Täuschungen und verwischte Spuren entdecken:** Diese Regel gilt bei allen vier Grundzaubern, wenn ihre konkrete Wirkung Sinneseindrücke fälscht oder verbirgt oder Spuren verwischt. Wer die Wirkung gezielt prüft oder auf einen deutlichen Widerspruch stößt, legt eine passende Sinnesschärfe- oder Spurensuche-Probe ab. Der aktuelle Magieresistenzwert wird als Bonus auf die Probenschwelle addiert; ein negativer Wert wirkt als Malus. Übersteigt die Qualität der gelungenen Probe die QP der Wirkung, erkennt die Person die Täuschung oder die magische Verwischung. Der Zauber wird dadurch nicht aufgehoben, und andere erfahren nicht automatisch davon.
+
 ### Illusion
 
 | Basis aus | Erschwernis | Kosten (AsP) | Zauberdauer | Reichweite | Wirkungsdauer |
 | --- | ---: | --- | --- | --- | --- |
-| IN, CH, GE | 0 | 5 | 3 KR | Nah | 1 Min |
+| IN, CH, GE | 0 | 10 | 1 KR | Nah | 1 Min |
 
-**Wirkung:** Erzeugt oder verändert Eindrücke eines gewählten Sinns: Sicht, Klang, Geruch, Geschmack oder Tastempfinden. Lichtzeichen, Dunkelheitszonen, Spiegelungen, scheinbare Wände und räumliche Irrwege sind mögliche Gestaltungen. Weitere Sinne und größere Flächen benötigen die entsprechenden Modifikatoren. Je unwahrscheinlicher eine Illusion ist, desto leichter ist sie zu durchschauen.
-
-**Qualität:** Realismus und Komplexität = QP; QP bestimmen den Widerstand gegen Durchschauen mit Sinnesschärfe.
+**Wirkung:** Erzeugt oder verändert einen zusammenhängenden Eindruck eines gewählten Sinns: Sicht, Klang, Geruch, Geschmack oder Tastempfinden. Eine scheinbare Wand, ein Lichtzeichen oder ein kurzer Ruf sind mögliche Gestaltungen. Alle Personen, die den Sinneseindruck wahrnehmen können und sich innerhalb der Reichweite befinden, nehmen ihn wahr. Die Illusion erzeugt weder Materie noch echte Kräfte, Licht, Wärme oder Geräusche und kann daher nichts physisch blockieren oder bewegen.
 
 **Modifikatoren:**
-- **Mehrsinnig (+1 Kategorie je zusätzlichem Sinn):** Betrifft mehrere Sinne gleichzeitig
-- **Detailgrad (+1 Kategorie):** Realistischere, konsistente Details
-- **Sinnzerstörung (+1 Kategorie):** Nimmt den Sinn komplett weg
-- **Bewegte Illusion (+2 Kategorien):** Illusion kann sich bewegen und verändern
-- **Interaktive Illusion (+3 Kategorien):** Illusion reagiert auf Berührung und Interaktion
-- **Komplexität (+1-2 Kategorien):** Erzeugt kompliziertere, räumlich verschachtelte Muster. Für größere Zonen gelten Bereich oder Selektiver Bereich.
+- **Sinnzerstörung (+1 Kategorie):** Unterdrückt beim Ziel alle Eindrücke des gewählten Sinns, statt einen bestimmten Eindruck zu erzeugen. Das Ziel nimmt für diesen Sinn nichts wahr; andere Sinne bleiben unbeeinflusst. Weitere Ziele oder eine Zone erfordern die passenden Ziel- oder Bereichsmodifikatoren.
+- **Bewegte Illusion (+1 Kategorie):** Lässt den Eindruck sich während der Wirkungsdauer nach einem beim Wirken festgelegten Ablauf bewegen oder verändern oder die Bewegungen eines gewählten Ziels nachahmen.
+- **Interaktive Illusion (+3 Kategorien):** Lässt den Eindruck auf einfache, vorher festgelegte Berührungen oder Handlungen reagieren, etwa ein Geräusch beim Öffnen einer scheinbaren Tür. Die Reaktion bleibt eine Sinnestäuschung: Sie übt keine Kraft aus, verhindert keine Bewegung und trifft keine eigenen Entscheidungen.
 
-### Maskierung
+#### Beispiele
+
+- **Eigne Ängste quälen dich:** Reichweite verringern (-1 Kategorie: Nah auf Berührung), Sinnzerstörung (+1 Kategorie), Mehrfachausprägung (+4 Kategorien für fünf Sinne), Wirkungsdauer erhöhen (+4 Kategorien: 1 Minute auf 24 Stunden)
+- **Halluzination:** Selektiver Bereich (+3 Kategorien für die Täuschung eines ausgewählten Beobachters), Wirkungsdauer erhöhen (+1 Kategorie auf 5 Minuten)
+- **Auris, Nasus, Oculus:** Reichweite erhöhen (+1 Kategorie: Nah auf Sicht), Zauberdauer erhöhen (-2 Kategorien: 1 KR auf 1 Minute)
+- **Blendwerk:** Reichweite erhöhen (+1 Kategorie: Nah auf Sicht), Bewegte Illusion (+1 Kategorie)
+- **Luciferi Lichtertanz:** Reichweite verringern (-1 Kategorie: Nah auf Berührung), Bewegte Illusion (+1 Kategorie)
+- **Duplicatus Doppelpein:** Reichweite verringern (-2 Kategorien: Nah auf Selbst), Bewegte Illusion (+1 Kategorie)
+- **Blitz dich find:** Wirkungsdauer verringern (-1 Kategorie: 1 Minute auf 3 KR), Sinnzerstörung (+1 Kategorie)
+- **Dunkelheit:** Sinnzerstörung (+1 Kategorie), Bereich (+2 Kategorien), Wirkungsdauer erhöhen (+1 Kategorie auf 5 Minuten)
+- **Silentium Silentille:** Sinnzerstörung (+1 Kategorie), Bereich (+2 Kategorien)
+
+### Verkleidung
 
 | Basis aus | Erschwernis | Kosten (AsP) | Zauberdauer | Reichweite | Wirkungsdauer |
 | --- | ---: | --- | --- | --- | --- |
-| IN, CH, GE | 0 | 10 | 3 KR | Berührung | 1 Min |
+| IN, CH, GE | 0 | 10 | 1 KR | Berührung | 1 Min |
 
-**Wirkung:** Verändert die wahrnehmbaren Merkmale eines Ziels, einschließlich Erscheinung und Kleidung, oder beseitigt seine körperlichen Spuren auf Böden, Schnee und Sand. Eine Verkleidung hat keine Substanz; Berührung oder Interaktion kann Unterschiede offenbaren. Bei der Spurenbeseitigung werden während der Wirkungsdauer auch neu entstehende Spuren verwischt; bereits entfernte Spuren kehren danach nicht zurück. Vollständige Unsichtbarkeit und trügerische Kopien benötigen Modifikatoren.
-
-**Qualität:** Überzeugungskraft und Widerstand gegen Entdeckung = QP; bei der Spurenbeseitigung Erschwernis für Spurensuche = QP.
+**Wirkung:** Verändert für einen Sinn die Erscheinung des Ziels, etwa Aussehen, Stimme, Geruch. Die Verkleidung hat keine Substanz.
 
 **Modifikatoren:**
-- **Detailgrad (+1 Kategorie):** Passt feine Merkmale konsistent an, etwa Mimik, Bewegung, Geräusche oder verbleibende Spuren, und erschwert so das Erkennen der Maskierung.
-- **Mehrsinnig (+1 Kategorie je zusätzlichem Sinn):** Verändert oder unterdrückt zusätzliche Sinneseindrücke des Ziels, etwa Geräusche oder Geruch. Kann allein oder zusammen mit optischer Verkleidung beziehungsweise Unsichtbarkeit verwendet werden.
-- **Größenänderung (+1 Kategorie):** Verändert die scheinbare Größe des Ziels, seiner Kopien oder seiner zurückgelassenen Spuren.
-- **Unsichtbarkeit (+1 Kategorie):** Unterdrückt die Sichtbarkeit des Ziels vollständig. Geräusche, Gerüche und Spuren bleiben bestehen, sofern sie nicht separat gedämpft werden. Vollständigkeit und Widerstand gegen magische Entdeckung = QP.
-- **Bewegungsanpassung (+2 Kategorien):** Macht das Ziel unsichtbar, auch bei schnellen Bewegungen. Vollständigkeit und Widerstand gegen magische Entdeckung = QP.
-- **Objektunsichtbarkeit (+2 Kategorien):** Macht das Ziel samt getragenen oder berührten Gegenständen unsichtbar. Vollständigkeit und Widerstand gegen magische Entdeckung = QP.
-- **Selektive Sichtbarkeit (+3 Kategorien):** Macht das Ziel nur für bestimmte Personen unsichtbar. Vollständigkeit und Widerstand gegen magische Entdeckung = QP.
-- **Doppelgänger (+1 Kategorie):** Erzeugt eine trügerische Kopie des Ziels, die seine Bewegungen nachahmt und Zielauswahl sowie Angriffe gegen das echte Ziel erschwert. Realismus = QP gegen Sinnesschärfe.
-- **Mehrere Doppelgänger (+1 Kategorie für die erste Kopie, +1 pro weiterer Kopie):** Erzeugt mehrere bewegungsnachahmende Kopien mit Realismus QP gegen Sinnesschärfe.
-- **Unabhängige Bewegung (+3 Kategorien):** Erzeugt eine trügerische Kopie, die sich unabhängig vom Ziel bewegt. Realismus = QP gegen Sinnesschärfe.
-- **Substanzielle Kopien (+4 Kategorien):** Erzeugt eine trügerische, bewegungsnachahmende Kopie, die begrenzt physisch interagieren kann. Realismus = QP gegen Sinnesschärfe.
-- **Medium (+1 Kategorie):** Bezieht ein weiteres Trägermedium der wahrnehmbaren Merkmale ein, etwa Duftspuren oder Abdrücke in einem anderen Untergrund. Für weitere unmittelbar angesprochene Sinne gilt stattdessen Mehrsinnig; dieselbe Erweiterung wird nicht doppelt bezahlt.
-- **Astrale Verwischung (+2 Kategorien):** Verbirgt oder verwischt die astralen Merkmale und magischen Signaturen des Ziels, seiner Kopien und seiner Spuren.
+- **Verbergen (+1 Kategorie):** Unterdrückt die eigene Signatur für einen Sinn vollständig. Also z.B. Unsichtbarkeit oder Unhörbarkeit. 
+- **Unauffälligkeit (-1 Kategorie):** Macht die Erscheinung des Ziels für beiläufige Beobachter uninteressant, ohne sie unsichtbar zu machen. Gezielte Aufmerksamkeit, auffällige Handlungen oder ein direkter Angriff brechen den Zauber.
+- **Auraverschleierung (+2 Kategorien):** Verbirgt die magische Aura und Signatur des Ziels. Bei Analyse werden die QP der Verschleierung von den Analyse-QP abgezogen.
 
-Für die Maskierung mehrerer Personen gilt Mehrere Ziele; Unsichtbarkeit ist dabei nur einmal als Wirkungsmodifikator zu bezahlen.
+#### Beispiele
+
+- **Aureolus Güldenglanz:** Wirkungsdauer erhöhen (+3 Kategorien: 1 Minute auf 6 Stunden)
+- **Chamaelioni Mimikry:** Reichweite verringern (-1 Kategorie: Berührung auf Selbst), Wirkungsdauer erhöhen (+1 Kategorie auf 5 Minuten)
+- **Delicioso Gaumenschmaus:** Wirkungsdauer erhöhen (+2 Kategorien: 1 Minute auf 1 Stunde)
+- **Harmlose Gestalt:** Reichweite verringern (-1 Kategorie: Berührung auf Selbst), Wirkungsdauer erhöhen (+1 Kategorie auf 5 Minuten)
+- **Impostoris Imagotin auf den Zaubernden:** Reichweite verringern (-1 Kategorie: Berührung auf Selbst), Zauberdauer erhöhen (-3 Kategorien: 1 KR auf 5 Minuten), Wirkungsdauer erhöhen (+2 Kategorien: 1 Minute auf 1 Stunde)
+- **Reflectimago Spiegelschein:** Reichweite verringern (-1 Kategorie: Berührung auf Selbst), Wirkungsdauer erhöhen (+1 Kategorie auf 5 Minuten)
+- **Schelmenmaske:** Reichweite verringern (-1 Kategorie: Berührung auf Selbst)
+- **Seidenweich, Schuppengleich:** Wirkungsdauer erhöhen (+2 Kategorien: 1 Minute auf 1 Stunde)
+- **Vogelzwitschern, Glockenspiel:** Reichweite verringern (-1 Kategorie: Berührung auf Selbst), Wirkungsdauer erhöhen (+2 Kategorien: 1 Minute auf 1 Stunde)
+- **Weihrauch, Rose, Wohlgeruch:** Reichweite verringern (-1 Kategorie: Berührung auf Selbst), Wirkungsdauer erhöhen (+2 Kategorien: 1 Minute auf 1 Stunde)
+- **Visibili Vanitar auf den Zaubernden:** Reichweite verringern (-1 Kategorie: Berührung auf Selbst), Wirkungsdauer erhöhen (+1 Kategorie: 1 Minute auf 5 Minuten), Verbergen (+1 Kategorie)
+- **Objectum Disaperatec:** Verbergen (+1 Kategorie)
+- **Verschwindibus:** Reichweite erhöhen (+1 Kategorie: Berührung auf Nah), Wirkungsdauer erhöhen (+1 Kategorie: 1 Minute auf 5 Minuten), Verbergen (+1 Kategorie)
+- **Ignorantia Ungesehn:** Reichweite verringern (-1 Kategorie: Berührung auf Selbst), Unauffälligkeit (-1 Kategorie)
+- **Schleier der Unwissenheit / Aurarcania:** Reichweite verringern (-1 Kategorie: Berührung auf Selbst), Zauberdauer erhöhen (-3 Kategorien: 1 KR auf 5 Minuten), Wirkungsdauer erhöhen (+2 Kategorien: 1 Minute auf 1 Stunde), Auraverschleierung (+2 Kategorien)
+
+### Spurenverwischung
+
+| Basis aus | Erschwernis | Kosten (AsP) | Zauberdauer | Reichweite | Wirkungsdauer |
+| --- | ---: | --- | --- | --- | --- |
+| IN, CH, GE | 0 | 10 | 1 KR | Berührung | 1 Min |
+
+**Wirkung:** Verwischen die körperlichen Spuren eines berührten Ziels in einem gewählten Trägermedium. Vorhandene Spuren werden magisch verwischt; während der Wirkungsdauer entstehende Spuren des Ziels ebenfalls. Die bearbeiteten Spuren kehren danach nicht zurück. Eine erfolgreiche Spurensuche über der QP stellt höchstens fest, dass Spuren magisch verwischt wurden; sie rekonstruiert weder deren Verlauf noch den Verursacher.
+
+**Modifikatoren:**
+- **Astrale Verwischung (+2 Kategorien):** Verbirgt oder verwischt die astralen Merkmale und magischen Signaturen der verwischten Spuren.
+
+#### Beispiele
+
+- **Spurlos, Trittlos, Fährtenlos auf den Zaubernden:** Reichweite verringern (-1 Kategorie: Berührung auf Selbst)
 
 ### Zeichensetzung
 
 | Basis aus | Erschwernis | Kosten (AsP) | Zauberdauer | Reichweite | Wirkungsdauer |
 | --- | ---: | --- | --- | --- | --- |
-| IN, CH, GE | 0 | 10 | 3 KR | Nah | 1 Min |
+| IN, CH, GE | 0 | 10 | 1 KR | Nah | 1 Min |
 
-**Wirkung:** Erzeugt einen magischen Informationsträger als verschlüsselte Schrift, Ruf oder Klang. Schrift umfasst etwa ein Blatt Text, ist nur mit Kenntnis des Schlüssels lesbar und kann mit einem Löschmechanismus versehen werden. Rufe sind deutlich gegen Umgebungsgeräusche verstärkt; für größere Distanzen wird die Reichweite erhöht. Der Informationsträger bleibt für die Wirkungsdauer lesbar beziehungsweise wahrnehmbar. Bereits verstandene Informationen werden danach nicht vergessen.
-
-**Qualität:** Verschlüsselungsstärke beziehungsweise Lautstärke und Klarheit = QP.
+**Wirkung:** Als Grundwirkung wird ein Träger gewählt: Schrift, Ruf oder Klang. Mehrfachausprägung kann weitere Träger für dieselbe Botschaft hinzufügen. Die Schrift erscheint auf einer berührten Oberfläche und umfasst höchstens 5xQP Wörter. Sie übersetzt nicht und vermittelt nur den gespeicherten Wortlaut. Ein Ruf oder Klang ist eine kurze Botschaft oder ein Geräusch mit einer Dauer von höchstens 5xQP Sekunden. Jede Person innerhalb der Reichweite kann ihn während der Wirkungsdauer einmal vollständig hören; für später Eintreffende wird er erneut abgespielt. Schrift bleibt während der Wirkungsdauer lesbar. Rufe und Klänge sind gegen Umgebungsgeräusche verstärkt. Unter schwierigen Hörbedingungen gelten die üblichen Modifikatoren auf Sinnesschärfe. Der Träger ist magisch und hinterlässt weder dauerhaftes Schriftmaterial noch eine echte Schallquelle. Bereits verstandene Informationen werden nach Ende der Wirkung nicht vergessen.
 
 **Modifikatoren:**
-- **Selbstzerstörung (+1 Kategorie):** Der Informationsträger erlischt nach dem Lesen, Hören oder bei unbefugtem Zugriff.
-- **Bedingte Wahrnehmbarkeit (+1 Kategorie):** Schrift, Ruf oder Klang wird nur unter festgelegten Bedingungen wahrnehmbar.
-- **Lebende Zeichen (+3 Kategorien):** Schrift, Ruf oder Klang kann sich selbst aktualisieren oder auf Fragen mit den im Zauber hinterlegten Informationen antworten.
-- **Gerichtet (+1 Kategorie):** Nur bestimmte Personen können die Schrift, den Ruf oder den Klang wahrnehmen.
-- **Kodierte Botschaft (+1 Kategorie):** Verbirgt zusätzliche Informationen in Schrift, Ruf oder Klang.
-- **Nachahmung (+1 Kategorie):** Gibt die Zeichen in einer bestimmten Handschrift, Stimme oder einem charakteristischen Klang wieder, einschließlich Tierstimmen.
+- **Bedingung (+1 Kategorie):** Legt beim Wirken einen äußerlich feststellbaren Auslöser fest, der bestimmt, wann oder für wen Schrift, Ruf oder Klang wahrnehmbar wird. Möglich sind etwa ein bestimmtes Licht, ein gesprochenes Kennwort oder das Eintreffen einer beim Wirken benannten Person. Die Bedingung erkennt keine Gedanken und identifiziert keine unbekannten Personen.
+- **Selbstzerstörung (+1 Kategorie, Voraussetzung: Bedingung):** Legt zusätzlich fest, bei welchem Ereignis der Träger erlischt, etwa nach dem vollständigen Lesen oder Hören durch eine berechtigte Person oder wenn eine nicht berechtigte Person den Zugriff versucht.
+
+#### Beispiele
+
+- **Menetekel Flammenzeichen:** Reichweite erhöhen (+1 Kategorie: Nah auf Sicht)
+- **Vocolimbo Hohler Klang:** Grundzauber
+- **Cryptographo Zauberschrift:** Reichweite verringern (-1 Kategorie: Nah auf Berührung), Zauberdauer erhöhen (-3 Kategorien: 1 KR auf 5 Minuten), Wirkungsdauer erhöhen (+6 Kategorien: 1 Minute auf 1 Monat), Bedingung (+1 Kategorie für ein Kennwort)
 
 ## Lebensmagie
 
@@ -1330,67 +1457,140 @@ Für die Maskierung mehrerer Personen gilt Mehrere Ziele; Unsichtbarkeit ist dab
 
 | Basis aus | Erschwernis | Kosten (AsP) | Zauberdauer | Reichweite | Wirkungsdauer |
 | --- | ---: | --- | --- | --- | --- |
-| IN, CH, KO | 0 | 10 | 1 Min | Berührung | Sofort |
+| IN, CH, KO | 0 | 10 | 5 Min | Berührung | Sofort |
 
-**Wirkung:** Behandelt ein ausgewähltes Leiden: Stellt LE wieder her und schließt Wunden, neutralisiert ein Gift oder senkt dessen Stufe, heilt oder verkürzt einen Krankheitsverlauf oder löst mentale Belastungen wie Furcht, Stress und leichte Traumata. Schwere Verletzungen sind ab QP 6 heilbar. Bei Giften muss in der Regel die Art bekannt sein; Kontakt- oder Atemgifte können zusätzliche Zeit oder Material erfordern. Mehrere unterschiedliche Behandlungen benötigen mehrere Zauber. Natürliche Heilung bleibt auf das ursprüngliche LE-Maximum begrenzt, magische Heilung kann es überschreiten. Vorbeugender Giftschutz und Widerstand gegen weitere mentale Angriffe benötigen als anhaltende Zusatzwirkungen Erhöhte Wirkungsdauer ab Kategorie 0; die eigentliche Heilung bleibt sofortig.
-
-**Qualität:** Geheilte LE oder mentale Schäden = QP; maximal behandelbare Gift- oder Krankheitsstufe = QP. Nach mentaler Heilung Resistenz gegen weitere mentale Angriffe = QP für eine durch Erhöhte Wirkungsdauer hinzugefügte Schutzdauer.
+**Wirkung:** Behandelt genau ein ausgewähltes Leiden. Bei körperlichen Verletzungen werden QP LE geheilt. Ein bekanntes Gift oder eine Krankheit wird vollständig behandelt, wenn QP deren Stärke erreicht; bei geringerer QP wird deren Stufe um QP gesenkt. Akute mentale Belastungen wie Furcht und Stress werden behandelt, indem ihre Probenerschwernis um QP sinkt, höchstens bis 0.
 
 **Modifikatoren:**
-- **Vollständige Wiederherstellung (+4 Kategorien):** Stellt durch das behandelte Leiden verlorene körperliche oder geistige Strukturen wieder her, einschließlich verlorener Gliedmaßen kurz nach der Verletzung.
-- **Umfassende Behandlung (+2 Kategorien):** Behandelt alle Ursachen derselben Leidensart gleichzeitig, etwa mehrere Gifte, Krankheitserreger oder zusammenwirkende mentale Belastungen. QP begrenzen weiterhin die behandelbare Stärke.
-- **Präventiv (+1 Kategorie):** Schützt vor erneutem Auftreten des behandelten Leidens, etwa vor Vergiftung, Infektion oder mentaler Belastung; die Schutzdauer wird zusätzlich durch Erhöhte Wirkungsdauer festgelegt.
-- **Übernatürliche Heilung (+3 Kategorien):** Behandelt auch magische oder übernatürliche Ursachen des gewählten Leidens, insbesondere übernatürliche Krankheiten. Hebt keine fremden Zauber auf; dafür gilt Bann.
+- **Regeneration (-1 Kategorie):** Statt sofort tritt die Heilwirkung bei der nächsten Nachtruhe ein. Bei Verletzungen werden dann QP LE geheilt; bei anderen Leiden wird die gewählte Behandlung erst dann wirksam.
 - **Symptomlinderung (-1 Kategorie):** Lindert nur die Beschwerden des gewählten Leidens, heilt aber nicht die Ursache und stellt keine verlorenen LE oder Strukturen wieder her.
-- **Tiefenheilung (+3 Kategorien):** Erreicht tiefsitzende oder chronische Folgen des behandelten Leidens, einschließlich schwerer Traumata und Phobien. Verlorene Gliedmaßen erfordern weiterhin Vollständige Wiederherstellung.
-- **Gedächtnisheilung (+2 Kategorien):** Stellt durch das behandelte Leiden verlorene oder unterdrückte Erinnerungen wieder her, unabhängig davon, ob die Ursache körperlich, toxisch, krankheitsbedingt oder mental ist.
-- **Persönlichkeitsheilung (+4 Kategorien):** Heilt durch das behandelte Leiden gespaltene oder beschädigte Persönlichkeitsstrukturen, unabhängig von der Ursache.
 
-### Vitalität
+#### Beispiele
+
+- **Ängste lindern:** Grundzauber
+- **Balsam Salabunde auf den Zaubernden:** Grundzauber
+- **Hexenspeichel:** Grundzauber
+- **Klarum, Plarum Kräutersud auf den Zaubernden:** Reichweite verringern (-1 Kategorie: Berührung auf Selbst), Zauberdauer verringern (+2 Kategorien: 5 Minuten auf 3 KR)
+- **Lach dich gesund:** Regeneration (-1 Kategorie)
+- **Levthans Feuer:** Zauberdauer verringern (+2 Kategorien: 5 Minuten auf 3 KR), Regeneration (-1 Kategorie)
+- **Ruhe Körper, Ruhe Geist:** Regeneration (-1 Kategorie)
+- **Tiere besprechen:** Grundzauber
+- **Kalt wie Stein das Kämpferherz:** Reichweite verringern (-1 Kategorie: Berührung auf Selbst), Zauberdauer verringern (+3 Kategorien: 5 Minuten auf 1 KR), Symptomlinderung (-1 Kategorie), Mehrfachausprägung (+1 Kategorie für Angst und Schmerz)
+
+### Lebensformung
 
 | Basis aus | Erschwernis | Kosten (AsP) | Zauberdauer | Reichweite | Wirkungsdauer |
 | --- | ---: | --- | --- | --- | --- |
-| IN, CH, KO | 0 | 10 | 3 KR | Berührung | 1 Std |
+| IN, CH, KO | 0 | 10 | 1 KR | Berührung | 1 Std |
 
-**Wirkung:** Fördert natürliche Erholung oder Widerstandsfähigkeit gegen gewöhnliche Umweltbelastungen wie Hitze, Kälte und Witterung beziehungsweise gegen ein gewähltes Element. Bei der Erholung erhöht QP die zurückgewonnene LE beim nächsten natürlichen Regenerationsvorgang während der Wirkungsdauer; danach ist die Wirkung verbraucht. Mehrere Anwendungen stapeln sich nicht, nur die höchste Qualität gilt, und das ursprüngliche LE-Maximum bleibt die Grenze. Für tägliche Regeneration muss die Dauer den Vorgang einschließen, etwa mit +2 Kategorien von 1 Std auf 24 Std. Umweltschutz ersetzt weder Atemluft noch Nahrung oder Wasser. Gegen Elementareffekte gelten die Elementwahl-Regeln. Eine Zone benötigt Bereich oder Selektiver Bereich; materielle Barrieren entstehen durch Elementare Manipulation.
+**Wirkung:** Gestaltet die körperliche Struktur eines Lebewesens neu. Die Grundwirkung verändert ein vor der Probe festgelegtes äußerliches Merkmal, etwa Gesichtszüge, Haare, Haut oder den Wuchs einer Pflanze. Bei 1–3 QP sind kleine Änderungen möglich, bei 4–6 QP deutliche Änderungen eines Merkmals, bei 7–9 QP eine präzise neue Gestaltung und ab 10 QP besonders feine Einzelheiten. Weitere Merkmale benötigen Mehrfachausprägung. Die Veränderung ist tatsächlich körperlich, nicht bloß eine Verkleidung. Neue Eigenschaften, Heilung und Krankheiten sind nicht Teil dieser Gestaltung. Unfreiwillige Ziele erschweren die Probe um ihre MR. Die folgenden Modifikatoren erweitern dieselbe Strukturänderung auf die Größe, die Körpersubstanz oder die Verbindung mehrerer Körper.
 
-**Qualität:** Zusätzliche natürlich regenerierte LE, Erleichterung auf Widerstandsproben gegen Umweltbelastungen oder Schutzpunkte gegen Elementarschaden und Resistenz gegen Elementareffekte = QP, je nach gewählter Wirkung.
+Nach Ende der Wirkungsdauer kehrt die ursprüngliche Gestalt zurück. Wirkungsdauer erhöhen kann Lebensformung von 1 Stunde auf Permanent verlängern (+5 Kategorien); zusätzlich zu den normalen Kosten wird dann 1 AsP permanent gebunden. Zauberbann kann die Verwandlung aufheben; Permanent verleiht keine Unzerstörbarkeit.
 
 **Modifikatoren:**
-- **Vollimmunität (+3 Kategorien):** Verhindert vollständig die gewählte Umwelt- oder Elementarbelastung beziehungsweise deren Störung der geschützten Regeneration. Ersetzt weder Atemluft noch Nahrung oder Wasser.
-- **Mehrfachschutz (+2 Kategorien pro zusätzlicher Belastungsart):** Erweitert den Schutz oder die Unterstützung der Erholung auf weitere Umweltbelastungen und Elemente. Elementwahl-Aufschläge gelten weiterhin.
-- **Reflektierend (+2 Kategorien):** Wirft eine abwehrbare, von außen gerichtete schädliche Einwirkung zum Verursacher zurück, etwa einen Elementarangriff oder einen magisch erzeugten Hitzestoß. Erzeugt bei passiver Witterung oder natürlicher Erholung keinen Angreifer und keinen zusätzlichen Schaden.
+- **Größenänderung (+2 Kategorien):** Vergrößert oder verkleinert das Ziel auf höchstens das Doppelte beziehungsweise mindestens die Hälfte seiner ursprünglichen Körperhöhe oder Pflanzenhöhe. Weitere Eigenschaften steigen dadurch nicht automatisch.
+- **Elementargestalt (+3 Kategorien):** Ersetzt die Körpersubstanz durch ein beim Wirken gewähltes Element: Feuer, Luft, Eis, Wasser, Erz oder Humus. Die konkrete Form wird festgelegt, etwa Flammen, Luft oder Nebel, Eis, Wasser, Stein oder pflanzliches Gewebe. Bei 1–3 QP wird ein kleines Körperteil verändert, bei 4–6 QP eine Gliedmaße, bei 7–9 QP mehrere Gliedmaßen und ab 10 QP der ganze Körper. Elementwahl-Aufschläge gelten zusätzlich. Feste Stein- und Eisformen sind unbeweglich; Wasser kann fließen, Luft und Nebel können durch offene Spalten gelangen und werden von Wind beeinflusst. Flüssige und gasförmige Körperteile können keine festen Gegenstände greifen; luftdichte Hindernisse bleiben undurchdringlich. Die Gestalt verleiht keine selbstständigen Elementarangriffe oder beschworenen Diener. Vollständig verwandelte Körper benötigen keine gewöhnliche Atmung; geistige Eigenschaften bleiben erhalten. Getragene Ausrüstung verwandelt sich nicht mit. Die Form ist nicht unzerstörbar; Schäden bleiben bei der Rückverwandlung erhalten.
+- **Chimäre (+4 Kategorien):** Verbindet Merkmale zweier bereitgestellter, lebender Körper zu einer gemeinsamen Gestalt. Tiermerkmale müssen aus den mit Gestaltwandel besonders studierten Arten stammen. Bei QP unter 10 entstehen nur äußerliche Merkmale; ab QP 10 kann eine natürliche Fähigkeit des zweiten Körpers übernommen werden. Weitere Fähigkeiten benötigen Mehrfachausprägung. Der Zauber erzeugt weder Loyalität noch zusätzliche Intelligenz; die beteiligten Körper werden nach Ende der Wirkung wieder getrennt.
+
+#### Beispiele
+
+- **Mutabili Hybridil:** Chimäre (+4 Kategorien), Zauberdauer erhöhen (-6 Kategorien: 1 KR auf 24 Stunden), Wirkungsdauer erhöhen (+5 Kategorien auf Permanent), 1 AsP permanent
+- **Granit Marmor:** Elementargestalt Erz (+3 Kategorien), Zauberdauer erhöhen (-1 Kategorie: 1 KR auf 3 KR), Wirkungsdauer erhöhen (+5 Kategorien auf Permanent), 1 AsP permanent
+- **Haselbusch und Ginsterkraut:** Grundzauber
+- **Imago Transmutabile, Variante a:** Mehrfachausprägung (+1 Kategorie je weiterem Merkmal), Zauberdauer erhöhen (-6 Kategorien: 1 KR auf 24 Stunden), Wirkungsdauer erhöhen (+4 Kategorien: 1 Stunde auf 1 Monat)
+- **Imago Transmutabile, Variante b:** Mehrfachausprägung (+1 Kategorie je weiterem Merkmal), Zauberdauer erhöhen (-6 Kategorien: 1 KR auf 24 Stunden), Wirkungsdauer erhöhen (+5 Kategorien auf Permanent), 1 AsP permanent
+- **Langer Lulatsch, Kleiner Dotz:** Größenänderung (+2 Kategorien)
+- **Nebelleib:** Reichweite verringern (-1 Kategorie: Berührung auf Selbst), Elementargestalt Luft als Nebel (+3 Kategorien), Zauberdauer erhöhen (-2 Kategorien: 1 KR auf 1 Minute)
+- **Ohne Kamm und ohne Schere:** Reichweite verringern (-1 Kategorie: Berührung auf Selbst), Zauberdauer erhöhen (-1 Kategorie: 1 KR auf 3 KR)
+
+### Widerstand
+
+| Basis aus | Erschwernis | Kosten (AsP) | Zauberdauer | Reichweite | Wirkungsdauer |
+| --- | ---: | --- | --- | --- | --- |
+| IN, CH, KO | 0 | 15 | 1 KR | Berührung | 1 Std |
+
+**Wirkung:** Schützt vor einer gewählten gewöhnlichen Umweltbelastung wie Hitze, Kälte oder Witterung oder vor einem gewählten Element. Alle entsprechenden Widerstandsproben einen Bonus von QP. Elementarschaden wird um QP Schutzpunkte reduziert. Der Schutz gewährt weder Atemluft, Nahrung oder Wasser noch materielle Barrieren. Elementwahl-Aufschläge gelten.
+
+
+#### Beispiele
+
+- **Feuerbann:** Reichweite verringern (-1 Kategorie: Berührung auf Selbst), Zauberdauer erhöhen (-2 Kategorien: 1 KR auf 1 Minute)
+- **Von Frost und Hunger unberührt:** Reichweite verringern (-1 Kategorie: Berührung auf Selbst), Widerstand gegen Kälte und Hunger (Mehrfachausprägung +1 Kategorie), Wirkungsdauer erhöhen (+4 Kategorien: 1 Stunde auf 1 Monat)
+- **Unberührt von Satinav:** Widerstand gegen Verfall, Zauberdauer erhöhen (-3 Kategorien: 1 KR auf 5 Minuten), Wirkungsdauer erhöhen (+4 Kategorien: 1 Stunde auf 1 Monat)
 
 ### Potenzierung
 
 | Basis aus | Erschwernis | Kosten (AsP) | Zauberdauer | Reichweite | Wirkungsdauer |
 | --- | ---: | --- | --- | --- | --- |
-| IN, CH, KO | 5 | 10 | 3 KR | Berührung | 1 Min |
+| IN, CH, KO | 0 | 10 | 1 KR | Selbst | 1 Min |
 
-**Wirkung:** Steigert eine gewählte körperliche oder geistige Eigenschaft oder eine Leistungsart, ohne eine neue Gestalt zu erzeugen. So lassen sich Bewegungsweite erhöhen, Ermüdung reduzieren oder etwa Geschick, Empathie, Wagemut, Klugheit und Charisma stärken. Zusätzliche Attribute benötigen Mehrfachattribute.
+**Wirkung:** Erhöht für die Wirkungsdauer eine gewählte körperliche oder geistige Eigenschaft oder einen bereits definierten numerischen Leistungswert um QP Punkte, ohne eine neue Gestalt zu erzeugen. Bei Eigenschaften gilt der Bonus für Proben, in die die Eigenschaft eingeht; dauerhaft eingetragene Werte, abgeleitete Ressourcen und andere Eigenschaften ändern sich nicht. Der Zaubernde legt vor dem Wirken genau einen Wert fest; nicht numerisch definierte Leistungswerte sind nicht betroffen.
 
-**Qualität:** Erhöht für die Wirkungsdauer den gewählten Eigenschaftswert um QP Punkte. Der Bonus gilt nur für Proben und Berechnungen, in die diese Eigenschaft eingeht; er verändert weder den dauerhaft eingetragenen Eigenschaftswert noch davon abgeleitete Ressourcen oder andere Eigenschaften. Eine konkrete Leistungsart wie Bewegungsweite oder Ermüdung wird stattdessen nach ihrem eigenen Spielwert angepasst; der Zaubernde muss diese vor dem Wirken festlegen.
+#### Beispiele
 
-**Modifikatoren:**
-- **Reflexsteigerung (+1 Kategorie):** Verbessert die Nutzung der gesteigerten Leistungsfähigkeit oder Eigenschaft im Kampf; zusätzlicher Bonus auf die Kampfprobe = QP.
-- **Mehrfachattribute (+1 Kategorie pro zusätzlichem Attribut):** Steigert mehrere Attribute gleichzeitig
+- **Axxeleratus Blitzgeschwind auf den Zaubernden:** Grundzauber
+- **Movimento Dauerlauf:** Zauberdauer erhöhen (-2 Kategorien: 1 KR auf 1 Minute), Wirkungsdauer erhöhen (+2 Kategorien: 1 Minute auf 1 Stunde)
+- **Sumus Elixiere:** Zauberdauer erhöhen (-3 Kategorien: 1 KR auf 5 Minuten)
+- **Charisma, Persönlichkeit:** Zauberdauer erhöhen (-2 Kategorien: 1 KR auf 1 Minute), Wirkungsdauer erhöhen (+2 Kategorien: 1 Minute auf 1 Stunde)
+- **Empathie und sechster Sinn:** Zauberdauer erhöhen (-2 Kategorien: 1 KR auf 1 Minute), Wirkungsdauer erhöhen (+2 Kategorien: 1 Minute auf 1 Stunde)
+- **Fingerspiel und schnelle Hand:** Zauberdauer erhöhen (-2 Kategorien: 1 KR auf 1 Minute), Wirkungsdauer erhöhen (+2 Kategorien: 1 Minute auf 1 Stunde)
+- **Gewandtheit und Geschicklichkeit:** Zauberdauer erhöhen (-2 Kategorien: 1 KR auf 1 Minute), Wirkungsdauer erhöhen (+2 Kategorien: 1 Minute auf 1 Stunde)
+- **Klugheit, Wissen, Intellekt:** Zauberdauer erhöhen (-2 Kategorien: 1 KR auf 1 Minute), Wirkungsdauer erhöhen (+2 Kategorien: 1 Minute auf 1 Stunde)
+- **Muskelstärke, Körperkraft:** Zauberdauer erhöhen (-2 Kategorien: 1 KR auf 1 Minute), Wirkungsdauer erhöhen (+2 Kategorien: 1 Minute auf 1 Stunde)
+- **Wagemut, Entschlossenheit:** Zauberdauer erhöhen (-2 Kategorien: 1 KR auf 1 Minute), Wirkungsdauer erhöhen (+2 Kategorien: 1 Minute auf 1 Stunde)
+- **Scharfes Auge, Sichre Hand:** Grundzauber
+- **Treue Klinge, Sichrer Stand:** Wirkungsdauer erhöhen (+1 Kategorie: 1 Minute auf 5 Minuten)
+- **Karnifolio Raserei:** Wirkungsdauer erhöhen (+1 Kategorie auf 5 Minuten), Mehrfachattribute (+1 Kategorie für KK)
+- **Saft, Kraft, Monstermacht:** Mehrfachattribute (+1 Kategorie für KK)
 
-### Metamorphose
+### Gestaltwandel
 
 | Basis aus | Erschwernis | Kosten (AsP) | Zauberdauer | Reichweite | Wirkungsdauer |
 | --- | ---: | --- | --- | --- | --- |
-| IN, CH, KO | 5 | 10 | 3 KR | Berührung | 1 Min |
+| IN, CH, KO | 0 | 20 | 1 KR | Berührung | 1 Min |
 
-**Wirkung:** Verändert die tatsächliche Gestalt oder Körperfunktionen. Ermöglicht die Verwandlung in bekannte Tierformen mit ihren Sinnen, Bewegungsarten und natürlichen Waffen oder eine gezielte körperliche Behinderung, etwa Atemnot. QP bestimmen die verfügbaren Formen und den Adaptionsgrad. Geistig erzwungene Handlungsunfähigkeit bleibt Zwang. Die Dauer folgt dem Grundprofil und seinen Modifikatoren.
+**Wirkung:** Verleiht dem Ziel einen einzelnen körperlichen Aspekt einer besonders studierten Tier- oder Pflanzenart, etwa Katzenaugen, Wolfskrallen, Fischkiemen oder Borkenhaut. Nur das dafür nötige Körpermerkmal und seine natürliche Funktion verändern sich; die übrige Gestalt und die geistigen Eigenschaften bleiben erhalten. Weitere Aspekte können mit Mehrfachausprägung hinzugefügt werden. Eine vollständige Tier- oder Pflanzengestalt erfordert Vollständige Verwandlung.
 
-**Qualität:** In Tierform bleiben geistige Attribute höchstens in Höhe von QP erhalten; Stärke einer körperlichen Behinderung = QP.
+**Studierte Arten:** Für je begonnene 5 Punkte im dauerhaft erlernten Talentwert Gestaltwandel kann eine Tier- oder Pflanzenart gewählt werden: eine bei Talentwert 1–5, zwei bei 6–10, drei bei 11–15 und so weiter. Vorübergehende Talentveränderungen ändern diese erlernten Arten nicht. Jede gewählte Art muss durch eingehende Beobachtung und Studium besonders vertraut sein; bloßes Sehen oder allgemeines Wissen genügt nicht. Zulässig sind ausschließlich nichtmagische Tiere in ihrer natürlichen Größe zwischen einer Maus und einem Elefanten, einschließlich dieser Grenzen, sowie nichtmagische Pflanzen in einer zuvor studierten natürlichen Größe. Nur diese Arten stehen für Aspekte und vollständige Verwandlungen zur Verfügung.
 
 **Modifikatoren:**
-- **Verstärkt (+1-3 Kategorien):** Ermöglicht komplexere Gestalten, bessere körperliche Werte oder tiefgreifendere Änderungen von Körperfunktionen.
-- **Teiländerung (-1 Kategorie):** Beschränkt die Veränderung auf einen einzelnen Sinn, ein Körperteil oder eine einzelne Funktion, etwa Katzenaugen, Klauen oder eine beeinträchtigte Hand.
-- **Hybridform (+1 Kategorie):** Kombiniert menschliche und tierische Merkmale oder unterschiedlich veränderte Körperfunktionen in einer Gestalt.
-- **Größenänderung (+2 Kategorien):** Verändert die tatsächliche Größe des Körpers oder betroffener Körperteile, auch zur Stärkung oder Behinderung.
-- **Lähmung (+1 Kategorie):** Unterbindet gezielt die Bewegung betroffener Körperteile, unabhängig von ihrer ursprünglichen oder verwandelten Gestalt.
+- **Vollständige Verwandlung (+2 Kategorien):** Verwandelt das Ziel vollständig in eine gewählte, besonders studierte Tier- oder Pflanzenart, einschließlich ihrer studierten natürlichen Größe und körperlichen Fähigkeiten. Zusätzliche Aspekte und Größenänderung werden dafür nicht separat berechnet. Die geistigen Eigenschaften des Ziels bleiben jeweils höchstens bis QP/2 erhalten. Pflanzenformen sind ortsgebunden und können ohne andere Wirkungen weder gehen noch sprechen. QP erzeugt keine zusätzlichen oder übernatürlichen Fähigkeiten. Die ursprüngliche Gestalt kehrt am Ende der Wirkungsdauer zurück.
+
+#### Beispiele
+
+- **Adler, Wolf und Hammerhai:** Vollständige Verwandlung (+2 Kategorien), Reichweite verringern (-1 Kategorie: Berührung auf Selbst), Zauberdauer erhöhen (-2 Kategorien: 1 KR auf 1 Minute)
+- **Katzenaugen:** Reichweite verringern (-1 Kategorie: Berührung auf Selbst)
+- **Salander Mutanderer, Variante a:** Vollständige Verwandlung (+2 Kategorien), Wirkungsdauer erhöhen (+2 Kategorien: 1 Minute auf 1 Stunde)
+- **Salander Mutanderer, Variante b:** Vollständige Verwandlung (+2 Kategorien), Wirkungsdauer erhöhen (+5 Kategorien: 1 Minute auf 1 Woche)
+- **Salander Mutanderer, Variante c:** Vollständige Verwandlung (+2 Kategorien), Wirkungsdauer erhöhen (+7 Kategorien: 1 Minute auf Permanent), 1 AsP permanent
+- **Spinnenlauf und Krötensprung:** Reichweite verringern (-1 Kategorie: Berührung auf Selbst), Grundzauber für einen gewählten Tieraspekt
+- **Weisheit der Bäume:** Vollständige Verwandlung (+2 Kategorien), Reichweite verringern (-1 Kategorie: Berührung auf Selbst), Zauberdauer erhöhen (-2 Kategorien: 1 KR auf 1 Minute), Wirkungsdauer erhöhen (+4 Kategorien: 1 Minute auf 24 Stunden)
+
+### Körperliche Einschränkung
+
+| Basis aus | Erschwernis | Kosten (AsP) | Zauberdauer | Reichweite | Wirkungsdauer |
+| --- | ---: | --- | --- | --- | --- |
+| IN, CH, KO | 0 | 10 | 1 KR | Berührung | 1 Min |
+
+**Wirkung:** Beeinträchtigt eine beim Wirken gewählte körperliche oder geistige Funktion, etwa Atmung, Sehvermögen, Gehör, die Bewegung eines Körperteils, Urteilsvermögen oder Persönlichkeit. Bei unfreiwilligen Zielen kommt deren MR als Erschwernis hinzu. Bei 1–3 QP entsteht eine leichte Störung, etwa Kurzatmigkeit, verschwommenes Sehen, Muskelsteifheit oder ein merklicher Verlust an Selbstsicherheit; bei 4–6 QP ist die Funktion deutlich eingeschränkt; bei 7–9 QP bleibt sie nur noch stark vermindert nutzbar. Solange die Funktion nutzbar bleibt, sind davon abhängige Proben um QP erschwert. Ab 10 QP fällt die gewählte Funktion vollständig aus, etwa als Blindheit, Taubheit, Lähmung des gewählten Körperteils oder Verlust der Fähigkeit, eigenständig zu urteilen. Handlungen, die diese Funktion zwingend benötigen, sind dann nicht möglich. Andere Funktionen bleiben unbeeinflusst. Weitere Funktionen können mit Mehrfachausprägung einbezogen werden.
+
+Die Einschränkung ist eine tatsächliche körperliche Funktionsstörung, keine Sinnestäuschung und kein geistiger Zwang. Die Wirkung verursacht weder bleibende Verletzungen noch zusätzlichen automatischen Schaden. Auch eine Atemblockade verursacht durch den Zauber allein keinen Erstickungsschaden. Nach Ende der Wirkungsdauer kehrt die betroffene Funktion zurück.
+
+**Modifikatoren:**
+- **Krankheit (+2 Kategorien):** Ersetzt die einzelne Funktionsstörung durch die Symptome einer dem Zaubernden bekannten gewöhnlichen Krankheit oder einen fortschreitenden körperlichen oder geistigen Verfall bis Stufe QP. Der Verlauf beginnt nach Abschluss des Zaubers und entwickelt sich während der Wirkungsdauer. Heilung kann ein gewöhnliches Leiden vorzeitig behandeln.
+
+#### Beispiele
+
+- **Atemnot:** Wirkungsdauer erhöhen (+4 Kategorien: 1 Minute auf 24 Stunden)
+- **Corpofrigo Kälteschock:** Reichweite erhöhen (+1 Kategorie: Berührung auf Nah), Wirkungsdauer verringern (-2 Kategorien: 1 Minute auf 1 KR)
+- **Gliederschmerz, Nadelstich:** Reichweite erhöhen (+1 Kategorie: Berührung auf Nah)
+- **Herzschlag Ruhe, Atem stocke:** Zauberdauer erhöhen (-2 Kategorien: 1 KR auf 1 Minute)
+- **Höllenpein zerreiße dich:** Mehrfachausprägung (+1 Kategorie je weiterer betroffener Körperfunktion)
+- **Plumbumbarum und Narretei:** Reichweite erhöhen (+1 Kategorie: Berührung auf Nah), Mehrere Ziele (+1 Kategorie je weiterer Person)
+- **Paralü-Paralein:** Reichweite erhöhen (+1 Kategorie: Berührung auf Nah)
+- **Zunge lähmen:** Reichweite erhöhen (+1 Kategorie: Berührung auf Nah), Wirkungsdauer erhöhen (+1 Kategorie auf 5 Minuten)
+- **Fluch der Pestilenz:** Krankheit (+2 Kategorien), Wirkungsdauer erhöhen (+4 Kategorien: 1 Minute auf 24 Stunden)
+- **Schwarz und Rot:** Krankheit (+2 Kategorien), Wirkungsdauer erhöhen (+2 Kategorien: 1 Minute auf 1 Stunde)
 
 ## Bewegungsmagie
 
@@ -1400,49 +1600,115 @@ Für die Maskierung mehrerer Personen gilt Mehrere Ziele; Unsichtbarkeit ist dab
 
 | Basis aus | Erschwernis | Kosten (AsP) | Zauberdauer | Reichweite | Wirkungsdauer |
 | --- | ---: | --- | --- | --- | --- |
-| IN, GE, GE | 5 | 10 | 3 KR | Selbst | 5 Min |
+| IN, GE, GE | 0 | 10 | 1 KR | Selbst | 5 Min |
 
-**Wirkung:** Ermöglicht Fortbewegung durch ein gewähltes Medium (Luft, Wasser, Eis, Humus, Feuer oder Erz): Schweben, Flug, Gleiten, Schwimmen, Laufen auf Oberflächen und das Durchdringen fester Materie. Teleportation erfordert einen Modifikator. Bei komplexen Bewegungen können Orientierungsproben nötig sein; intensive Bewegung kann zusätzliche Erschöpfung verursachen.
+**Wirkung:** Ermöglicht dem Ziel die Fortbewegung durch ein gewähltes Medium (Luft, Wasser, Eis, Humus, Feuer oder Erz), etwa Flug, Schwimmen, Gleiten auf einer Oberfläche oder Durchdringen fester Materie. Dazu gehören die für den Aufenthalt im gewählten Medium nötigen Begleiteffekte: Das Ziel kann dort atmen und erhält gegen dessen unmittelbare Belastungen einen Bonus von QP auf Widerstandsproben sowie QP Schutzpunkte gegen Schaden. So ermöglicht dieselbe Grundwirkung Bewegung im Wasser samt Wasseratmung oder das Durchqueren von Glut samt Hitzeschutz. Diese Begleiteffekte benötigen keinen zusätzlichen Zauber und keine körperliche Verwandlung. Sie gelten nur für das gewählte Medium und schützen nicht vor unabhängigen Angriffen oder anderen Gefahren.
 
-**Qualität:** Geschwindigkeit, Manövrierfähigkeit und Traglast = QP.
+Das Ziel bewegt sich mit höchstens QP Metern pro Kampfrunde und kann anhalten und die Richtung wechseln. Sein eigenes Gewicht sowie getragene Ausrüstung bis QP × 10 kg werden mitbewegt. Schwierige Manöver wie Kunstflug erfordern eine passende Körperbeherrschungsprobe mit einem Bonus von QP; gewöhnliche Lenkung benötigt keinen Modifikator. Weitere Medien benötigen Mehrfachausprägung; Elementwahl-Aufschläge gelten weiterhin. Der Zauber ersetzt weder Nahrung noch Wasser. Allgemeiner Schutz ohne Fortbewegung gehört zu Widerstand; tatsächliche Tiermerkmale wie Kiemen gehören zu Gestaltwandel.
+
+#### Beispiele
+
+- **Aufgeblasen, Abgehoben:** Reichweite erhöhen (+2 Kategorien: Selbst auf Nah)
+- **Durch Fels und Erz:** Zauberdauer erhöhen (-2 Kategorien: 1 KR auf 1 Minute)
+- **Durch Marmorstein und Eisenwand:** Wirkungsdauer verringern (-3 Kategorien: 5 Minuten auf Sofort)
+- **In Glut und Lohe ohne Weh:** Zauberdauer erhöhen (-2 Kategorien: 1 KR auf 1 Minute)
+- **In See und Fluss, auf Meeresgrund:** Zauberdauer erhöhen (-2 Kategorien: 1 KR auf 1 Minute)
+- **Mit dem Wind, in Sternenhöh:** Zauberdauer erhöhen (-2 Kategorien: 1 KR auf 1 Minute)
+- **Über Eis und über Schnee:** Grundzauber
+- **Über Strom und über See:** Zauberdauer erhöhen (-2 Kategorien: 1 KR auf 1 Minute)
+- **Über Wipfel, über Klee:** Zauberdauer erhöhen (-2 Kategorien: 1 KR auf 1 Minute)
+
+### Teleportation
+
+| Basis aus | Erschwernis | Kosten (AsP) | Zauberdauer | Reichweite | Wirkungsdauer |
+| --- | ---: | --- | --- | --- | --- |
+| IN, GE, GE | 0 | 10 | 1 KR | Selbst | Sofort |
+
+**Wirkung:** Versetzt das Ziel einmal an einen sichtbaren, persönlich bekannten oder zuvor markierten Ort. Die Reichweite bestimmt die Entfernung des Zielorts und wird von Selbst aus erhöht: +2 Kategorien für Nah, +3 für Sicht, +4 für nahe bekannte Orte und +5 für ferne bekannte Orte. Das Ziel nimmt getragene Ausrüstung bis QP × 10 kg mit. Bei 1–3 QP kann die Ankunft bis zu 10 Schritt, bei 4–6 QP bis zu 3 Schritt und bei 7–9 QP bis zu 1 Schritt vom festgelegten Punkt abweichen; ab 10 QP wird dieser genau erreicht. Die Spielleitung legt die Abweichung fest. Die Ankunft muss innerhalb der Reichweite an einem freien, tragfähigen Platz liegen; fehlt dort ein geeigneter Platz, scheitert die Versetzung. Der Zauber ermöglicht weder weitere Sprünge noch eine automatische Rückkehr und überschreitet keine Sphärengrenzen. Für zusätzlich versetzte Personen oder einzelne Gegenstände gilt Mehrere Ziele.
 
 **Modifikatoren:**
-- **Manövrierfähigkeit (+1 Kategorie):** Erlaubt präzise Positionierung und Ausrichtung, etwa Richtungswechsel, Schwebestopps und Kunstflug oder eine gezielt gewählte Ankunftshaltung bei einer Versetzung.
-- **Teleportation (+3 Kategorien):** Versetzt das Ziel einmal sofort an einen sichtbaren, bekannten oder markierten Ort. Die Zielreichweite wird von Selbst aus zusätzlich erhöht, etwa +3 Kategorien für Sicht, +4 für nahe bekannte Orte oder +5 für ferne bekannte Orte. QP bestimmen die Präzision; höhere Qualität verringert die Abweichung. Es entstehen keine weiteren Sprünge, und die Versetzung wird am Ende der Wirkungsdauer nicht rückgängig gemacht.
-- **Lastenteleportation (+4 Kategorien):** Versetzt das Ziel samt zusätzlicher schwerer Last einmal sofort an einen sichtbaren, bekannten oder markierten Ort. QP bestimmen die Präzision der Ankunft. Die Zielreichweite wird wie bei Teleportation separat erhöht.
-- **Verfolgungsteleportation (+5 Kategorien):** Versetzt das Ziel einmal sofort zu einem sich bewegenden Ziel innerhalb der gegebenenfalls erhöhten Zielreichweite und folgt dessen aktueller Position. QP bestimmen die Präzision der Ankunft.
+- **Bewegtes Ziel (+2 Kategorien):** Erlaubt die Ankunft bei einem sich bewegenden, beim Wirken eindeutig bestimmten Ziel innerhalb der erhöhten Zielreichweite. Es gilt dessen Position beim Abschluss des Zaubers; die QP-Abweichung und die Anforderungen an einen geeigneten Ankunftsplatz bleiben bestehen.
+
+#### Beispiele
+
+- **Transversalis Teleport:** Reichweite erhöhen (+4 Kategorien: Selbst auf nahe bekannte Orte)
 
 ### Telekinese
 
 | Basis aus | Erschwernis | Kosten (AsP) | Zauberdauer | Reichweite | Wirkungsdauer |
 | --- | ---: | --- | --- | --- | --- |
-| IN, GE, GE | 0 | 5 | 1 KR | Nah | 1 Min |
+| IN, GE, GE | 0 | 5 | 1 KR | Nah | 1 KR |
 
-**Wirkung:** Bewegt, zieht oder stößt Ziele mit magischer Kraft, etwa zum Zauberer oder einem markierten Punkt hin oder davon weg. Gegenstände lassen sich betätigen; auch das Öffnen von Verschlüssen, feine Eingriffe und Entkleiden sind möglich. Fixieren, Kleben, Versiegeln und Veränderungen von Kohäsion oder Mechanik erfordern Funktionsmanipulation. Eine Umwandlung des Stoffs selbst ist Transmutation. Wiederholte Schadensangriffe benötigen jeweils eine neue Probe und die vollen Zauberkosten.
-
-**Qualität:** Kraft der Bewegung = QP × 10 kg; Geschwindigkeit = QP Meter/Runde. Bei Funktionsmanipulation Stärke und Anzahl betroffener Mechanismen = QP.
+**Wirkung:** Bewegt ein Ziel mit magischer Kraft, etwa durch Heben, Ziehen oder Stoßen. Das bewegte Gewicht beträgt höchstens QP × 10 kg, die Geschwindigkeit höchstens QP Meter pro Kampfrunde. Während der Wirkungsdauer kann die gewählte Bewegung gelenkt werden. Die Kraft kann auch das Gewicht des Ziels aufheben, ohne es selbst zu bewegen. Einzelne Gegenstände lassen sich präzise bedienen, etwa ein Hebel oder ein Schloss; der Zauber ersetzt weder erforderliches Fachwissen noch das Überwinden einer Verriegelung. Für einen schwierigen mechanischen Eingriff ist eine passende Talentprobe mit Bonus QP erforderlich. Unfreiwillig bewegte Lebewesen erschweren die Zauberprobe um ihre MR und müssen innerhalb der Gewichtsgrenze liegen. Zusätzliche Ziele benötigen Mehrere Ziele. Magisches Versiegeln gehört zu Fixierung, Stoffumwandlung zu Transmutation.
 
 **Modifikatoren:**
-- **Gewicht/Feinmotorik (+1 Kategorie):** Bewegt schwerere Objekte oder ermöglicht präzisere Eingriffe und sehr genaue Positionierung.
-- **Kraftvoll (+1 Kategorie):** Kann als Waffe eingesetzt werden (Schaden = 1W6 + QP/2) oder Hindernisse durchbrechen
-- **Sanft (+0 Kategorien):** Bewegung verursacht keinen Schaden
-- **Funktionsmanipulation (+1 Kategorie):** Fixiert, verklebt, versiegelt oder beeinflusst Kohäsion und Mechanik eines Objekts für die Wirkungsdauer, etwa durch ein Siegel oder die Beeinflussung eines Schlosses.
-- **Komplexe Mechanismen (+3 Kategorien):** Betätigt, fixiert, verklebt, versiegelt oder verändert Kohäsion und Mechanik auch bei magischen oder sehr komplizierten Vorrichtungen. Stärke und Anzahl betroffener Mechanismen = QP.
+- **Kraftvoll (+1 Kategorie):** Erlaubt einen Schadensangriff oder das gewaltsame Durchbrechen eines Hindernisses. Schaden = 1W6 + QP/2 (aufgerundet), abzüglich passender Rüstung. Weitere Schadensangriffe erfordern jeweils eine neue Probe und die vollen Zauberkosten; die Wirkungsdauer gewährt keine Wiederholungen. Ohne diesen Modifikator verursacht die magische Bewegung selbst keinen Schaden.
+- **Autonome Bewegung (+2 Kategorien):** Lässt einen Gegenstand einen beim Wirken festgelegten schadenslosen Ablauf während der Wirkungsdauer ohne weitere Lenkung wiederholen, etwa Kehren, Rühren oder das Tragen einer Last zu einem bekannten Punkt. Wird diese Modifkation mit Kraftvoll kombiniert, so kann das Objekt normal kämpfen.
+Die Werte sind: Angriff Basis QP + Talentwert QP, Schaden 1W6 + QP/2, LE 5xQP.
+
+#### Beispiele
+
+- **Nihilatio Gravitas:** Zauberdauer erhöhen (-2 Kategorien: 1 KR auf 1 Minute), Bereich (+2 Kategorien), Wirkungsdauer erhöhen (+3 Kategorien: 1 KR auf 5 Minuten)
+- **Foramen Formaminor:** Reichweite verringern (-1 Kategorie: Nah auf Berührung), Zauberdauer erhöhen (-1 Kategorie: 1 KR auf 3 KR)
+- **Hexenholz:** Reichweite verringern (-1 Kategorie: Nah auf Berührung), Zauberdauer erhöhen (-3 Kategorien: 1 KR auf 5 Minuten), Wirkungsdauer erhöhen (+3 Kategorien: 1 KR auf 5 Minuten)
+- **Lockruf und Feenfüße:** Wirkungsdauer verringern (-1 Kategorie: 5 Minuten auf 1 Minute)
+- **Motoricus Motilitich:** Zauberdauer erhöhen (-1 Kategorie: 1 KR auf 3 KR), Wirkungsdauer erhöhen (+3 Kategorien: 1 KR auf 5 Minuten)
+- **Nackedei:** Mehrere Ziele (+1 Kategorie je weiterem Kleidungs- oder Ausrüstungsstück)
+- **Materialia Animat:** Reichweite verringern (-1 Kategorie: Nah auf Berührung), Zauberdauer erhöhen (-3 Kategorien: 1 KR auf 5 Minuten), Autonome Bewegung (+2 Kategorien), Wirkungsdauer erhöhen (+4 Kategorien: 1 KR auf 1 Stunde)
+- **Radau:** Reichweite erhöhen (+1 Kategorie: Nah auf Sicht), Zauberdauer erhöhen (-1 Kategorie: 1 KR auf 3 KR), Autonome Bewegung (+2 Kategorien), Kraftvoll (+1 Kategorie), Wirkungsdauer erhöhen (+2 Kategorien: 1 KR auf 1 Minute)
+
+### Fixierung
+
+| Basis aus | Erschwernis | Kosten (AsP) | Zauberdauer | Reichweite | Wirkungsdauer |
+| --- | ---: | --- | --- | --- | --- |
+| IN, GE, GE | 0 | 10 | 1 KR | Nah | 1 Min |
+
+**Wirkung:** Hält einen Gegenstand in seiner aktuellen Lage fest oder versiegelt eine vorhandene Verbindung, etwa ein Schloss, eine Tür oder aneinanderliegende Oberflächen. Wer die Fixierung durch Kraft oder einen mechanischen Eingriff lösen will, benötigt eine gelungene passende Probe mit einer Qualität über QP.
+
+#### Beispiele
+
+- **Claudibus Clavistibor:** Reichweite verringern (-1 Kategorie: Nah auf Berührung), Wirkungsdauer erhöhen (+1 Kategorie: 1 Minute auf 5 Minuten)
+- **Objectum fix, Objectum fest:** Reichweite verringern (-1 Kategorie: Nah auf Berührung), Zauberdauer erhöhen (-1 Kategorie: 1 KR auf 3 KR), Wirkungsdauer erhöhen (+2 Kategorien: 1 Minute auf 1 Stunde)
+- **Schelmenkleister:** Zauberdauer erhöhen (-1 Kategorie: 1 KR auf 3 KR), Bereich (+2 Kategorien)
 
 ### Limbusöffnung
 
 | Basis aus | Erschwernis | Kosten (AsP) | Zauberdauer | Reichweite | Wirkungsdauer |
 | --- | ---: | --- | --- | --- | --- |
-| IN, GE, GE | 25 | 25 | 1 Min | Berührung | 1 Min |
+| IN, GE, GE | 0 | 20 | 1 KR | Berührung | 1 Min |
 
-**Wirkung:** Öffnet am berührten Ort einen begehbaren Übergang zwischen der stofflichen Welt und dem Limbus (Planastrale Anderwelt). Im Limbus kann der Zauber einen Ausgang in die stoffliche Welt öffnen. Die Öffnung führt ausschließlich in den Limbus beziehungsweise aus ihm zurück, niemals direkt in eine dämonische Ebene oder andere Sphäre. Sie beschwört keine Wesen und benötigt keinen Beschwörungskreis; dämonische Korruption droht durch die Öffnung allein nicht. Der Grundzauber gewährt weder Schutz im Limbus noch eine sichere Orientierung oder die Wahl eines beliebigen fernen Zielorts. Teleportation innerhalb der stofflichen Welt gehört zu Fortbewegung.
-
-**Qualität:** Durchmesser der Öffnung = QP Meter; Kontrolle über die Kräfte am Übergang = QP/3.
+**Wirkung:** Öffnet einen Übergang zwischen der stofflichen Welt und dem Limbus mit einem Durchmesser von QP Spann. Im Limbus kann der Zauber einen Ausgang in die stoffliche Welt öffnen. Die Öffnung führt ausschließlich in den Limbus beziehungsweise aus ihm zurück, niemals direkt in eine dämonische Ebene oder andere Sphäre. Dämonische Korruption droht durch die Öffnung allein nicht.
 
 **Modifikatoren:**
-- **Kontrolliert (+3 Kategorien):** Erlaubt eine gezieltere Steuerung der Kräfte am Übergang, auch eines vorhandenen Sogs. Erzeugt selbst keinen Sog und erschließt keine anderen Sphären.
-- **Sog (+2 Kategorien):** Die Öffnung zieht während der Wirkungsdauer Wesen und lose Gegenstände aus ihrer unmittelbaren Umgebung in den Limbus (Auge des Limbus). Der Durchgang ist damit auch unfreiwillig möglich, verursacht aber keinen zusätzlichen automatischen Schaden.
+- **Sog (+2 Kategorien):** Bei +2 zieht die Öffnung während der Wirkungsdauer Wesen und lose Gegenstände innerhalb von 5 Schritt um den Übergang mit QP Schritt pro Kampfrunde auf ihn zu. Ein Wesen kann pro Kampfrunde mit einer Probe auf KO + KK + GE widerstehen; eine gelungene Probe mit Qualität über QP verhindert seine Bewegung in dieser Runde.
 - **Einbahnstraße (+1 Kategorie):** Der Übergang lässt sich nur in einer beim Zaubern festgelegten Richtung passieren. Bei einer Öffnung mit Sog führt diese Richtung in den Limbus.
+
+#### Beispiele
+
+- **Planastrale Anderwelt:** Reichweite erhöhen (+1 Kategorie: Berührung auf Nah)
+- **Auge des Limbus:** Reichweite erhöhen (+1 Kategorie: Berührung auf Nah), Zauberdauer erhöhen (-1 Kategorie: 1 KR auf 3 KR), Sog (+2 Kategorien)
+
+### Sphärenreise
+
+| Basis aus | Erschwernis | Kosten (AsP) | Zauberdauer | Reichweite | Wirkungsdauer |
+| --- | ---: | --- | --- | --- | --- |
+| IN, GE, GE | 0 | 10 | 1 KR | Selbst | 1 Min |
+
+**Wirkung:** Löst das Bewusstsein des Zaubernden vorübergehend vom Körper und lässt es den nahen Limbus wahrnehmen und bereisen. Der Körper bleibt reglos zurück und muss geschützt werden. Der Geist bewegt sich mit höchstens QP Schritt pro Kampfrunde; QP ist zugleich der Bonus auf passende Orientierungsproben. Die Grundreichweite Selbst bezeichnet den eigenen Körper als Ausgangspunkt; für einen gezielt gewählten entfernten Wahrnehmungs- oder Kontaktort wird die Reichweite separat erhöht. Der Geist kann keine körperlichen Gegenstände bewegen, keine materiellen Angriffe ausführen und keinen fremden Körper übernehmen. Bei Ende der Wirkungsdauer kehrt er zum eigenen Körper zurück, sofern dieser noch lebt.
+
+**Modifikatoren:**
+- **Sphärenkontakt (+2 Kategorien):** Ermöglicht einen Wahrnehmungs- und Gesprächskontakt zum Limbus, Feenreich oder zu einem bestimmten bekannten Verstorbenen im Totenreich. Die Kontaktart wird beim Wirken gewählt; es wird kein Wesen herbeigerufen. QP 1–3 vermitteln einzelne Eindrücke, QP 4–6 einen klaren Austausch, QP 7–9 zusammenhängende Einzelheiten und QP 10+ feine Nuancen. Niemand muss antworten. Der Körper bleibt bei dieser Anwendung wach; andere Sphären und körperliche Übergänge werden nicht erschlossen.
+- **Sichtbare Projektion (+2 Kategorien):** Lässt am gewählten Ort ein bewegtes, sichtbares Abbild des Zaubernden erscheinen, das wahrnehmen und sprechen kann. Der Ort muss persönlich bekannt sein und innerhalb der gegebenenfalls erhöhten Reichweite liegen. Das Abbild ist körperlos, trägt keine Gegenstände und richtet keinen Schaden an.
+- **Seelentausch (+4 Kategorien):** Tauscht während der Wirkungsdauer das Bewusstsein des Zaubernden mit dem eines bekannten lebenden Ziels innerhalb der gegebenenfalls erhöhten Reichweite. Dessen MR erschwert die Probe, wenn es nicht zustimmt. Geistige Eigenschaften und erlernte Fertigkeiten bleiben beim jeweiligen Bewusstsein; körperliche Eigenschaften folgen dem besetzten Körper. Magische oder geweihte Fähigkeiten werden nicht hinzugewonnen. Nach Ende der Wirkung kehren beide zurück, sofern beide Körper leben. Der Tod eines Körpers macht den Tausch nicht permanent; die Folgen bestimmt die Spielleitung.
+
+#### Beispiele
+
+- **Reise zwischen den Sphären:** Zauberdauer erhöhen (-4 Kategorien: 1 KR auf 1 Stunde), Wirkungsdauer erhöhen (+2 Kategorien: 1 Minute auf 1 Stunde), Sphärenkontakt (+2 Kategorien)
+- **Koboldovision:** Zauberdauer erhöhen (-1 Kategorie: 1 KR auf 3 KR), Sphärenkontakt (+2 Kategorien)
+- **Nekropathia Modernd Leich:** Reichweite erhöhen (+1 Kategorie: Selbst auf Berührung), Zauberdauer erhöhen (-4 Kategorien: 1 KR auf 1 Stunde), Sphärenkontakt (+2 Kategorien)
+- **Immaterialis Phantomar:** Zauberdauer erhöhen (-1 Kategorie: 1 KR auf 3 KR), Sichtbare Projektion (+2 Kategorien), Reichweite erhöhen (+5 Kategorien: Selbst auf ferne bekannte Orte)
+- **Traumgestalt:** Sichtbare Projektion (+2 Kategorien), Reichweite erhöhen (+5 Kategorien: Selbst auf ferne bekannte Orte)
+- **Seelenwanderung:** Seelentausch (+4 Kategorien), Reichweite erhöhen (+5 Kategorien: Selbst auf ferne bekannte Orte)
 
 ## Stoffmagie
 
@@ -1452,44 +1718,110 @@ Für die Maskierung mehrerer Personen gilt Mehrere Ziele; Unsichtbarkeit ist dab
 
 | Basis aus | Erschwernis | Kosten (AsP) | Zauberdauer | Reichweite | Wirkungsdauer |
 | --- | ---: | --- | --- | --- | --- |
-| KL, KK, KO | 0 | 5 | 1 KR | Nah | 1 Min |
+| KL, KK, KO | 0 | 5 | 1 KR | Nah | 1 KR |
 
-**Wirkung:** Erschafft, bewegt und formt ein Element, etwa als Flamme, Strahl, Windstoß oder durch Umlenken bestehender Kräfte. Dazu gehören Lichtbündelung, lokale Schwerkraftänderung und das Umleiten von Flammen. Ein Angriff verursacht einmal 1W6 + QP/2 Schaden; weitere Angriffe benötigen neue Zauber. Längerer Schaden erfordert Anhaltend, stabile tragfähige Konstruktionen einen der Konstruktionsmodifikatoren. Während der Wirkungsdauer lässt sich eine bereits gewählte nichtschädigende Form lenken.
+**Wirkung:** Erschafft, formt und lenkt eine einzelne Wirkung eines gewählten Elements, etwa zum Entzünden eines Lagerfeuers, als Feuerstrahl, Flammenwand, Wasserstrahl, Windstoß oder Konstruktion. Die gewünschte Form wird beim Wirken festgelegt. Ein entzündetes Lagerfeuer kann danach mit vorhandenem Brennstoff gewöhnlich weiterbrennen. Es wird höchstens QP Kubikmeter Material erzeugt. Sie verschwinden nach Ende der Wirkungsdauer und werden nicht innerhalb von Lebewesen erschaffen. Elementwahl-Aufschläge gelten weiterhin.
 
-**Qualität:** Stärke der Kontrolle = QP; Grundschaden eines Angriffs = 1W6 + QP/2. Bei Elementarerschaffung Größe = QP × QP Kubikmeter und Stabilität = QP.
+Vorhandenes Material des gewählten Elements kann ebenso aus einem Volumen von höchstens QP Kubikmetern verdrängt werden. Sein Wiedereindringen kann für die Wirkungsdauer unterdrückt werden, etwa zum Freihalten eines kleinen Raums von Luft oder Wasser. Das Material wird weggelenkt, nicht vernichtet. Auch gewöhnliche Einwirkungen des gewählten Elements wie Wind oder Flammen können innerhalb dieses Volumens unterdrückt werden. Nach Ende der Wirkung gelten wieder die natürlichen Bedingungen.
+
+Ein gezielter Elementarangriff verursacht einmal 1W6 + QP/2 Schaden (aufgerundet), abzüglich passender Rüstung. Weitere gezielte Angriffe benötigen neue Proben und die vollen Zauberkosten. Eine ortsfeste schädliche Form wie eine Flammenwand verursacht diesen Schaden bei Berührung oder Durchqueren, höchstens einmal pro betroffenem Ziel und Kampfrunde. Ohne Kontakt entsteht kein Schaden. Die verlängerte Wirkungsdauer hält diese Gefahrenquelle aufrecht, erlaubt aber keine neuen unabhängigen Angriffe.
 
 **Modifikatoren:**
-- **Feinsteuerung (+1 Kategorie):** Erlaubt sehr präzise Lenkung, Formung und Platzierung der gewählten Elementwirkung, einschließlich Angriffen und Konstruktionen; gewährt keine zusätzlichen Angriffe.
-- **Elementarerschaffung (+2 Kategorien):** Erzeugt eine stabile, tragfähige Konstruktion aus dem Element, etwa Wand, Kuppel, Brücke oder Barriere. Größe = QP × QP Kubikmeter, Stabilität = QP; sie besteht für die Wirkungsdauer.
-- **Komplex (+4 Kategorien):** Ermöglicht komplizierte räumliche Formen und Bewegungsmuster der Elementwirkung, auch Treppen, Türen und bewegliche Teile. Stabile, tragfähige Konstruktionen sind enthalten: Größe = QP × QP Kubikmeter, Stabilität = QP; sie bestehen für die Wirkungsdauer.
-- **Verstärkt (+3 Kategorien):** Macht die Elementwirkung besonders beständig gegen äußere Störungen, Auflösung und Verformung. Stabile, tragfähige Konstruktionen sind enthalten: Größe = QP × QP Kubikmeter, Widerstandsfähigkeit wird durch QP bestimmt. Erhöht nicht automatisch den Angriffsschaden.
-- **Durchschlagend (+1 Kategorie):** Lässt die Elementwirkung äußere Schutzschichten überwinden; bei Schaden wird Rüstung ignoriert. Verleiht keine zusätzlichen Ziele oder Schadenswirkungen.
-- **Anhaltend (+2 Kategorien):** Hält die gewählte Elementwirkung über QP Runden selbsttätig aufrecht, höchstens bis zum Ende der Wirkungsdauer. Ein Angriff verursacht dadurch über QP Runden Schaden; eine nichtschädigende Wirkung bleibt ohne erneute Lenkung bestehen.
+- **Bewegliche Konstruktion (+2 Kategorien):** Ergänzt funktionsfähige bewegliche Teile, etwa eine Tür oder eine Zugbrücke. Ihre Bewegung wird beim Wirken festgelegt oder vom Zaubernden innerhalb der Reichweite gelenkt. Der Modifikator verleiht weder eigene Entscheidungen noch Schadensangriffe. Unbewegliche Treppen und andere gezielt geformte Bauteile gehören bereits zur Grundwirkung.
+
+#### Beispiele
+
+- **Flammenring:** Zauberdauer erhöhen (-1 Kategorie: 1 KR auf 3 KR), Bereich (+2 Kategorien), Wirkungsdauer erhöhen (+2 Kategorien: 1 KR auf 1 Minute)
+- **Manifesto, Kraft der Sechse:** Zauberdauer erhöhen (-2 Kategorien: 1 KR auf 1 Minute), Kleine Manifestation (-1 Kategorie), Wirkungsdauer erhöhen (+2 Kategorien: 1 KR auf 1 Minute)
+- **Solodorid Farbenspiel:** Zauberdauer erhöhen (-1 Kategorie: 1 KR auf 3 KR), Wirkungsdauer erhöhen (+2 Kategorien: 1 KR auf 1 Minute)
+- **Wand aus einem Element:** Zauberdauer erhöhen (-2 Kategorien: 1 KR auf 1 Minute), Wirkungsdauer erhöhen (+2 Kategorien: 1 KR auf 1 Minute)
+- **Fortifex Invisibil:** Zauberdauer erhöhen (-1 Kategorie: 1 KR auf 3 KR), Wirkungsdauer erhöhen (+2 Kategorien: 1 KR auf 1 Minute)
+- **Zorn der Elemente:** Reichweite erhöhen (+1 Kategorie: Nah auf Sicht), Zauberdauer erhöhen (-1 Kategorie: 1 KR auf 3 KR)
+- **Ignifaxius Flammenstrahl:** Reichweite erhöhen (+1 Kategorie: Nah auf Sicht), Zauberdauer erhöhen (-1 Kategorie: 1 KR auf 3 KR)
+- **Ignisphaero Feuerball:** Reichweite erhöhen (+1 Kategorie: Nah auf Sicht), Zauberdauer erhöhen (-1 Kategorie: 1 KR auf 3 KR), Bereich (+2 Kategorien)
+- **Kulminatio Kugelblitz:** Wirkungsdauer erhöhen (+2 Kategorien: 1 KR auf 1 Minute)
+- **Aeolitus Windgebraus:** Grundzauber
+- **Aerofugo Vakuum:** Zauberdauer erhöhen (-1 Kategorie: 1 KR auf 3 KR), Bereich (+2 Kategorien), Wirkungsdauer erhöhen (+2 Kategorien: 1 KR auf 1 Minute)
+- **Flim Flamm Funkel:** Kleine Manifestation (-1 Kategorie), Wirkungsdauer erhöhen (+3 Kategorien: 1 KR auf 5 Minuten)
+- **Mahlstrom:** Reichweite erhöhen (+1 Kategorie: Nah auf Sicht), Zauberdauer erhöhen (-2 Kategorien: 1 KR auf 1 Minute), Wirkungsdauer erhöhen (+2 Kategorien: 1 KR auf 1 Minute)
+- **Sturmgebrüll besänftige dich:** Zauberdauer erhöhen (-2 Kategorien: 1 KR auf 1 Minute), Bereich (+2 Kategorien), Wirkungsdauer erhöhen (+2 Kategorien: 1 KR auf 1 Minute)
+- **Wehe, walle, Nebula:** Zauberdauer erhöhen (-1 Kategorie: 1 KR auf 3 KR), Wirkungsdauer erhöhen (+4 Kategorien: 1 KR auf 1 Stunde)
+- **Wettermeisterschaft:** Zauberdauer erhöhen (-3 Kategorien: 1 KR auf 5 Minuten), Bereich (+2 Kategorien), Mehrfachausprägung (+1 Kategorie je weiterem Element), Wirkungsdauer erhöhen (+4 Kategorien: 1 KR auf 1 Stunde)
+- **Windhose:** Zauberdauer erhöhen (-2 Kategorien: 1 KR auf 1 Minute), Bereich (+2 Kategorien), Wirkungsdauer erhöhen (+2 Kategorien: 1 KR auf 1 Minute)
+
+### Formgebung
+
+| Basis aus | Erschwernis | Kosten (AsP) | Zauberdauer | Reichweite | Wirkungsdauer |
+| --- | ---: | --- | --- | --- | --- |
+| KL, KK, KO | 0 | 10 | 1 KR | Berührung | Sofort |
+
+**Wirkung:** Bearbeitet die Form eines vorhandenen unbelebten Gegenstands, etwa durch Nähen, Fügen, Verformen oder Reparieren. Höchstens QP Kubikmeter Material werden bearbeitet; Stoffart und Materialmenge bleiben erhalten. Bei 1–3 QP sind einfache Formen und grobe Reparaturen möglich, bei 4–6 QP passgenaue Bauteile und gewöhnliche Werkstücke, bei 7–9 QP feine Mechanismen und detailreiche Oberflächen, ab 10 QP besonders filigrane Formen und präzise abgestimmte Einzelteile. Der Zaubernde muss den gewünschten Aufbau kennen; QP ersetzt kein fehlendes Fachwissen. Zielgenaue Bearbeitung einzelner Teile und Wiederherstellung bekannter ursprünglicher Merkmale sind Teil der Grundwirkung. Fehlendes Material muss bereitgestellt werden. Die Bearbeitung ist sofort abgeschlossen und bleibt bestehen.
+
+**Modifikatoren:**
+- **Materialfusion (+1 Kategorie):** Verbindet unterschiedliche Materialien dauerhaft und nahtlos an einer gewählten Kontaktfläche. Verändert weder die Stoffarten noch ihre sonstigen Eigenschaften.
+
+#### Beispiele
+
+- **Metamorpho Gletscherkalt:** Zauberdauer erhöhen (-5 Kategorien: 1 KR auf 6 Stunden)
+- **Ohne Ahle, Faden, Nadel:** Grundzauber
+
+### Reinigung
+
+| Basis aus | Erschwernis | Kosten (AsP) | Zauberdauer | Reichweite | Wirkungsdauer |
+| --- | ---: | --- | --- | --- | --- |
+| KL, KK, KO | 0 | 5 | 1 KR | Berührung | Sofort |
+
+**Wirkung:** Entfernt eine gewählte Art gewöhnlicher Verunreinigung von einem unbelebten Gegenstand, etwa Schmutz, Öl oder Gift- und Seuchenreste. Die gereinigte Fläche beträgt höchstens QP × 10 Quadratmeter; Verunreinigungen mit einer festgelegten Stärke werden bis Stufe QP vollständig entfernt. Bei höherer Stärke sinkt diese um QP. Gewöhnlicher Schmutz ohne Stufenwert wird innerhalb der Flächengrenze vollständig entfernt. Eingedrungene Verunreinigungen können ebenfalls behandelt werden, sofern ihre Art bekannt ist; zielgenaues Reinigen ist Teil der Grundwirkung. Weitere Verunreinigungsarten benötigen Mehrfachausprägung, weitere Gegenstände Mehrere Ziele. Der Gegenstand selbst wird weder repariert noch umgewandelt. Entfernte Verunreinigungen kehren nach dem Wirken nicht zurück.
+
+**Modifikatoren:**
+- **Magische Kontamination (+2 Kategorien):** Entfernt auch magische Verunreinigungen bis Stärke QP.
+
+#### Beispiele
+
+- **Abvenenum Pest und Galle:** Mehrfachausprägung (+1 Kategorie je weiterer Verunreinigungsart), Mehrere Ziele (+1 Kategorie je weiterem Gegenstand)
+- **Ohne Seife, Bürste, Bad:** Grundzauber
 
 ### Transmutation
 
 | Basis aus | Erschwernis | Kosten (AsP) | Zauberdauer | Reichweite | Wirkungsdauer |
 | --- | ---: | --- | --- | --- | --- |
-| KL, KK, KO | 5 | 10 | 1 Min | Berührung | Sofort |
+| KL, KK, KO | 0 | 10 | 1 KR | Berührung | Sofort |
 
-**Wirkung:** Bearbeitet vorhandene unbelebte Materie: Fügt, näht, verformt, repariert oder reinigt sie. Entfernt Schmutz, Öle, gewöhnliche Kontaminationen und leichte Gift- oder Seuchenreste an Gegenständen. Grundlegende Stoff- und Zustandsänderungen erfordern einen der Transformationsmodifikatoren. Die Bearbeitung ist nach dem Wirken abgeschlossen. Erschaffen oder Lenken von Elementen gehört zu Elementare Manipulation; Überschneidungen bei vorhandenem Material sind möglich.
+**Wirkung:** Verändert den Zustand vorhandener unbelebter Materie, etwa durch Erwärmen, Abkühlen, Schmelzen, Erstarren oder Zerfall. Die bearbeitete Menge beträgt höchstens QP kg. Der Zaubernde bestimmt vor der Probe die bekannte Ausgangsmaterie und den gewünschten Zustand; einzelne Teile eines Gegenstands können gezielt bearbeitet werden. Eine andere Stoffart erfordert Stoffwechsel. Die Bearbeitung ist sofort abgeschlossen; danach unterliegt das Material den gewöhnlichen Bedingungen, sodass geschmolzenes Metall beispielsweise wieder erhärten kann. Der Zauber erschafft keine zusätzliche Materie, Lebewesen oder magischen Eigenschaften.
 
-**Qualität:** Komplexität und Präzision der Formgebung = QP, Größe des bearbeiteten Objekts = QP × 1 Kubikmeter. Bei Reinigung Gründlichkeit und Stärke entfernter Kontaminationen = QP, Fläche = QP × 10 Quadratmeter. Bei Materialtransformation Menge = QP × 1 kg und Präzision = QP.
+**Modifikationen nach Ausgangsmaterial:** Die folgende Tabelle nennt den vollständigen Aufschlag der gewählten Bearbeitung. Es wird genau ein Tabellenwert verwendet. Die Spalte Stoffwechsel enthält die Zustandsbearbeitung bereits; beide Spalten werden nicht addiert. Die Aufschläge sind Kategorien und werden wie üblich auf Erschwernis, AsP-Kosten und Zauberdauer verteilt, nicht unmittelbar als Zahlenwert auf die Probe addiert.
 
-**Modifikatoren:**
-- **Materialtransformation (+1 bis +5 Kategorien):** Verändert Stoffzustand, Temperatur oder Bindungsstruktur bis zu Zerfall zu Staub, Schmelzen, Erstarren, Gefrieren und punktuellem Brennen. Der vollständige Aufschlag richtet sich nach der Materialhärte: Stoff +1, Holz +2, Stein +3, Metall +4, gehärtete Legierungen +5.
-- **Vollständige Transformation (+3 bis +7 Kategorien):** Verwandelt Material in einen vollständig anderen Stoff. Vollständiger Aufschlag nach Härte des Ausgangsmaterials: Stoff +3, Holz +4, Stein +5, Metall +6, gehärtete Legierungen +7.
-- **Selektive Transformation (+2 bis +6 Kategorien):** Verändert Stoffzustand, Temperatur oder Bindungsstruktur nur bestimmter Teile eines Objekts. Vollständiger Aufschlag nach Materialhärte: Stoff +2, Holz +3, Stein +4, Metall +5, gehärtete Legierungen +6.
-- **Temperaturkontrolle (+2 bis +6 Kategorien):** Verändert Stoffzustand oder Bindungsstruktur mit präziser Kontrolle über Hitze und Kälte. Vollständiger Aufschlag nach Materialhärte: Stoff +2, Holz +3, Stein +4, Metall +5, gehärtete Legierungen +6.
-- **Materialfusion (+1 Kategorie):** Verbindet verschiedene Materialien nahtlos bei der gewählten Bearbeitung, etwa beim Formen, Reparieren oder Umwandeln.
-- **Tiefenwirkung (+1 Kategorie):** Erreicht tief liegende Schichten und Einschlüsse des bearbeiteten Materials, etwa eingedrungene Verunreinigungen oder Schäden im Inneren.
-- **Magische Kontamination (+2 Kategorien):** Bezieht magische Verunreinigungen in die Bearbeitung ein, sodass sie entfernt oder vom übrigen Material getrennt werden können. Ersetzt nicht das Bannen eigenständiger Zauber.
-- **Restaurierung (+1 Kategorie):** Stellt bei der Bearbeitung ursprüngliche Farben, Oberflächen und feine Merkmale wieder her, etwa bei Reinigung, Reparatur oder Formgebung.
-- **Selektive Bearbeitung (+1 Kategorie):** Beschränkt die gewählte Bearbeitung gezielt auf bestimmte Bestandteile, Schäden oder Verunreinigungen. Verändert allein keine Stoffart oder Stoffzustände; Selektive Transformation enthält diese Erweiterung bereits.
+| Ausgangsmaterial | Zustandsänderung | Stoffwechsel |
+| --- | ---: | ---: |
+| Flüssigkeiten, Stoff und ähnlich weiche Materialien | +0 | +2 |
+| Holz | +1 | +3 |
+| Stein | +2 | +4 |
+| Metall | +3 | +5 |
+| Gehärtete Legierungen | +4 | +6 |
+
+**Stoffwechsel:** Verwandelt die gewählte Materie in einen vollständig anderen, dem Zaubernden bekannten unbelebten Stoff. Ausgangsmenge und QP-Grenze bleiben unverändert. Die Zielstoffart wird beim Wirken festgelegt. Bei unterschiedlichen Ausgangsmaterialien derselben Bearbeitung zählt der höchste zutreffende Tabellenaufschlag.
+
+#### Beispiele
+
+- **Klickeradomms:** Zustandsänderung (+0 bis +4 Kategorien nach Ausgangsmaterial), Zauberdauer verringern (+2 Kategorien: 1 Minute auf 1 KR), Reichweite erhöhen (+1 Kategorie: Berührung auf Nah)
+- **Koboldgeschenk:** Stoffwechsel (+2 bis +6 Kategorien nach Ausgangsmaterial), Zauberdauer verringern (+2 Kategorien: 1 Minute auf 1 KR), Wirkungsdauer erhöhen (+4 Kategorien: Sofort auf 1 Stunde)
+- **Eisenrost und grüner Span:** Zustandsänderung (+3 Kategorien für Metall), Zauberdauer verringern (+2 Kategorien: 1 Minute auf 1 KR)
+- **Aergogelo Atemqual:** Zustandsänderung (+0 Kategorien bei Luft), Zauberdauer verringern (+1 Kategorie: 1 Minute auf 3 KR), Wirkungsdauer erhöhen (+3 Kategorien: Sofort auf 5 Minuten), Bereich (+2 Kategorien)
+- **Anvilarium Schwermetall:** Zustandsänderung (+3 Kategorien für Metall)
+- **Caldofrigo Drachenglut:** Zustandsänderung (+0 bis +4 Kategorien nach Ausgangsmaterial), Wirkungsdauer erhöhen (+3 Kategorien: Sofort auf 5 Minuten), Bereich (+2 Kategorien für eine Raumwirkung)
+- **Desintegratus Pulverstaub:** Zustandsänderung (+0 bis +4 Kategorien nach Ausgangsmaterial), Zauberdauer verringern (+2 Kategorien: 1 Minute auf 1 KR), Bereich (+2 Kategorien), Reichweite erhöhen (+1 Kategorie: Berührung auf Nah)
+- **Hartes schmelze, Starres fließe:** Zustandsänderung (+0 bis +4 Kategorien nach Ausgangsmaterial), Zauberdauer verringern (+2 Kategorien: 1 Minute auf 1 KR)
+- **Kraft des Erzes:** Zustandsänderung (+3 Kategorien für Metall), Reichweite erhöhen (+1 Kategorie: Berührung auf Nah), Wirkungsdauer erhöhen (+3 Kategorien: Sofort auf 5 Minuten)
+- **Weiches erstarre, Fließendes verharre:** Zustandsänderung (+0 Kategorien bei Luft oder Wasser), Zauberdauer verringern (+1 Kategorie: 1 Minute auf 3 KR), Wirkungsdauer erhöhen (+4 Kategorien: Sofort auf 1 Stunde)
+- **Zagibu-Ubigaz:** Zustandsänderung (+3 Kategorien für metallenen Schmuck), Zauberdauer verringern (+2 Kategorien: 1 Minute auf 1 KR)
 
 ## Beschwörung
 
 **Gemeinsame Basis aus:** MU, CH, CH.
+
+**Wesen und Dienste:** Vor der Probe werden die Art des Wesens und ein konkreter Dienst festgelegt. Die Fähigkeiten und körperlichen Werte folgen dem gewählten Wesen. Ohne Bindung ist ein gerufenes Wesen nicht vollständig kontrolliert. Bei Untoten muss für jedes Ziel geeignetes körperliches Material vorhanden sein.
+
+**Gemeinsame Modifikation – Bindung (+2 Kategorien):** Das gerufene oder belebte Wesen führt während der Wirkungsdauer konkrete Befehle des Beschwörers aus, soweit seine Fähigkeiten deren Ausführung erlauben. Die Bindung gewährt keine zusätzlichen Fähigkeiten und benötigt keine gesonderte Kontrollprobe. Sie gilt für Elementare, Dämonen, Untote und Geister. Nach Ende der Bindung besteht keine erzwungene Gefolgschaft mehr. Ein Modifikator, der Bindung ausdrücklich enthält, wird nicht zusätzlich mit Bindung bezahlt.
 
 **WARNUNG:** Dämonenbeschwörung ist extrem gefährlich. Fehlschläge können zu Korruption, Besessenheit oder dem Verlust der Seele führen. Ritualkreise und geeignete Schutzmaßnahmen sind erforderlich.
 
@@ -1499,55 +1831,89 @@ Für die Maskierung mehrerer Personen gilt Mehrere Ziele; Unsichtbarkeit ist dab
 
 **Materialkomponenten:** Dämonenbeschwörung kann spezielle Komponenten erfordern (Blut, seltene Metalle, dämonische Artefakte).
 
-**Ritualkreise:** Bei Dämonenbeschwörung sind Schutzkreise erforderlich und müssen entsprechend der Macht des beschworenen Wesens dimensioniert sein.
+**Ritualkreise:** Ein vorbereiteter, der Macht des Wesens angemessener Schutzkreis ist Voraussetzung für jede Dämonenbeschwörung. Er kostet keine Modifikationskategorie; ohne ihn kann der Zauber nicht gewirkt werden.
+
+### Tierherbeirufung
+
+| Basis aus | Erschwernis | Kosten (AsP) | Zauberdauer | Reichweite | Wirkungsdauer |
+| --- | ---: | --- | --- | --- | --- |
+| MU, CH, CH | 0 | 10 | 1 KR | Nah | 1 Std |
+
+**Wirkung:** Ruft ein erreichbares natürliches Tier einer beim Wirken gewählten bekannten Art zum Zaubernden. Die Reichweite bestimmt, wo sich das Tier beim Wirken befinden darf; es kommt auf gewöhnlichem Weg und erscheint nicht sofort. Bei 1–3 QP nähert es sich vorsichtig, bei 4–6 QP nimmt es freiwilligen Kontakt auf, bei 7–9 QP ist es zu einem einfachen ungefährlichen Dienst bereit und ab 10 QP zu einem anspruchsvollen, seiner Natur entsprechenden Dienst. Fähigkeiten und körperliche Werte folgen dem Tier. Der Zauber erschafft kein fehlendes Tier und ruft weder Dämonen noch Elementare. Weitere Tiere benötigen Mehrere Ziele. Gefährliche Befehle oder vollständige Kontrolle erfordern Zwang, nicht den gemeinsamen Bindungsmodifikator der Wesenbeschwörung. Bei Ende der Wirkung bleibt ein natürliches Tier vorhanden und entscheidet wieder selbst über sein Verhalten.
+
+**Modifikatoren:**
+- **Magisches Tier (+3 Kategorien):** Erschafft statt des Rufs ein vorübergehendes Tier einer bekannten nichtmagischen Art am Zielort, etwa ein Reitpferd. Seine Masse beträgt höchstens QP × 100 kg. Es ist zu gewöhnlichen Diensten bereit, besitzt aber nur die natürlichen Fähigkeiten seiner Art. Es verschwindet nach Ende der Wirkungsdauer, hinterlässt weder verwertbare Körperteile noch Nahrung und kann nicht permanent gemacht werden. Weitere Tiere benötigen Mehrere Ziele.
+
+#### Beispiele
+
+- **Krähenruf:** Zauberdauer erhöhen (-1 Kategorie: 1 KR auf 3 KR), Reichweite erhöhen (+1 Kategorie: Nah auf Sicht), Wirkungsdauer verringern (-2 Kategorien: 1 Stunde auf 1 Minute), Mehrere Ziele (+1 Kategorie je weiterer Krähe)
+- **Weiße Mähn und goldener Huf:** Reichweite verringern (-1 Kategorie: Nah auf Berührung), Zauberdauer erhöhen (-1 Kategorie: 1 KR auf 3 KR), Wirkungsdauer erhöhen (+2 Kategorien: 1 Stunde auf 24 Stunden), Magisches Tier (+3 Kategorien)
+- **Kröte, Natter, Schuppenleib, Variante a:** Mehrere Ziele (+1 Kategorie je weiterem Tier), Reichweite erhöhen (+1 Kategorie: Nah auf Sicht), Wirkungsdauer erhöhen (+1 Kategorie: 1 Stunde auf 6 Stunden)
+- **Kröte, Natter, Schuppenleib, Variante b:** Mehrere Ziele (+1 Kategorie je weiterem Tier), Reichweite erhöhen (+1 Kategorie: Nah auf Sicht), Wirkungsdauer erhöhen (+2 Kategorien: 1 Stunde auf 24 Stunden)
+- **Spinne, Egel, Kriechgetier, Variante a:** Mehrere Ziele (+1 Kategorie je weiterem Tier), Reichweite erhöhen (+1 Kategorie: Nah auf Sicht), Wirkungsdauer erhöhen (+1 Kategorie: 1 Stunde auf 6 Stunden)
+- **Spinne, Egel, Kriechgetier, Variante b:** Mehrere Ziele (+1 Kategorie je weiterem Tier), Reichweite erhöhen (+1 Kategorie: Nah auf Sicht), Wirkungsdauer erhöhen (+2 Kategorien: 1 Stunde auf 24 Stunden)
 
 ### Elementarbeschwörung
 
 | Basis aus | Erschwernis | Kosten (AsP) | Zauberdauer | Reichweite | Wirkungsdauer |
 | --- | ---: | --- | --- | --- | --- |
-| MU, CH, CH | 10 | 20 | 1 Min | Nah | 1 Std |
+| MU, CH, CH | 0 | 40 | 1 KR | Nah | 1 Std |
 
-**Wirkung:** Ruft ein elementares Wesen für einen beim Wirken benannten Dienst herbei. Ohne Bindung entscheidet das Wesen selbst, wie es den Auftrag ausführt, und darf ihn ablehnen, wenn er seinem Element oder seiner Natur widerspricht. Die Qualität bestimmt seine Bereitschaft, nicht seine Kontrolle oder dauerhafte Treue. Vollständige Kontrolle erfordert Bindung. Seine magische Bindung dauert gemäß Grundprofil; längere Dienste und mächtigere Wesen benötigen die entsprechenden Modifikatoren.
-
-**Qualität:** Bereitschaft zur Kooperation folgt den Stufen der Wirkung: QP 1–2 einfache, ungefährliche Bitte; QP 3–5 bereitwillige Ausführung eines klaren Auftrags; QP 6+ Bereitschaft zu anspruchsvollen oder riskanten Diensten. QP verleiht keine Kontrolle und keine dauerhafte Treue; dafür ist Bindung erforderlich.
+**Wirkung:** Ruft einen niederen elementaren Diener für einen beim Wirken benannten Dienst herbei. Bei 1–3 QP erfüllt er eine einfache, ungefährliche Bitte; bei 4–6 QP einen klaren Auftrag mit mehreren Arbeitsschritten; bei 7–9 QP einen anspruchsvollen Dienst; ab 10 QP nimmt er auch einen riskanten Dienst an. Ohne Bindung entscheidet er selbst über die Ausführung und lehnt Dienste ab, die seinem Element oder seiner Natur widersprechen. QP erzwingen weder Selbstzerstörung noch dauerhafte Treue. Die magische Anwesenheit dauert gemäß Grundprofil. Für die Bannung gilt QP als Macht des gerufenen Wesens. Das gewählte Element unterliegt den Elementwahl-Regeln; mehrere Elemente benötigen Mehrfachausprägung und geeignete zusätzliche Ziele.
 
 **Modifikatoren:**
-- **Verstärkt (+3 Kategorien/Stufe):** Mächtigeres Wesen (niedere Diener → Dschinne → Elementarherren)
-- **Bindung (+2 Kategorien):** Wesen ist vollständig kontrolliert
-- **Mehrfachbeschwörung (+2 Kategorien):** Ruft mehrere schwächere Wesen gleichzeitig
+- **Höhere Wesen (+3 oder +6 Kategorien):** +3 ruft einen Dschinn, +6 einen Elementarherrn. Es wird genau eine Stufe gewählt; +6 ist der vollständige Aufschlag und wird nicht zusätzlich mit +3 bezahlt. Die höhere Stufe erschließt die Fähigkeiten dieser Wesenart, nicht automatische Kontrolle.
+
+#### Beispiele
+
+- **Dschinn eines Elements:** Reichweite verringern (-1 Kategorie: Nah auf Berührung), Zauberdauer erhöhen (-4 Kategorien: 1 KR auf 1 Stunde), Höhere Wesen (+3 Kategorien)
+- **Meister der Elemente, Elementargeist:** Reichweite verringern (-1 Kategorie: Nah auf Berührung), Zauberdauer erhöhen (-3 Kategorien: 1 KR auf 5 Minuten)
+- **Meister der Elemente, Elementarherr:** Reichweite verringern (-1 Kategorie: Nah auf Berührung), Zauberdauer erhöhen (-4 Kategorien: 1 KR auf 1 Stunde), Höhere Wesen (+6 Kategorien)
 
 ### Dämonenbeschwörung
 
 | Basis aus | Erschwernis | Kosten (AsP) | Zauberdauer | Reichweite | Wirkungsdauer |
 | --- | ---: | --- | --- | --- | --- |
-| MU, CH, CH | 10 | 20 | 1 Min | Berührung | 1 Std |
+| MU, CH, CH | 0 | 40 | 1 KR | Berührung | 1 Std |
 
-**Wirkung:** Ruft einen niederen Dämon in einen vorbereiteten Ritualkreis am berührten Ort. Er ist zunächst nicht kontrolliert und muss durch Verhandlung, Zwang oder Pakt zur Kooperation bewegt werden. Nekromantie gehört zur Domäne Thargunitoths: Durch Berühren von Leichnamen oder Knochen lassen sich einfache Untote wie Skelette und Zombies erheben. Entsprechende Körperteile sind erforderlich. Eine andere Domänenausbildung erschließt Nekromantie nicht automatisch. Magische Bindung und Kontrolle dauern gemäß Grundprofil; längere Dienste benötigen Erhöhte Wirkungsdauer. Permanenz bindet Dämonen oder Untote dauerhaft bis zur Bannung; Pakt regelt stattdessen einen langfristigen Vertrag.
+**Wirkung:** Ruft einen niederen Dämon in einen vorbereiteten Ritualkreis am berührten Ort. Er ist zunächst nicht kontrolliert und muss durch Verhandlung, Bindung oder Pakt zur Kooperation bewegt werden. QP bestimmt seine Macht für die Bannung; bei passenden Verhandlungsproben mit dem gerufenen Wesen erhält der Beschwörer einen Bonus von QP/2 (aufgerundet). Die Art des Dämons und seine Fähigkeiten folgen der gewählten Domäne und Beschwörungsstufe, nicht allein den QP.
 
-**Qualität:** Macht des Dämons = QP, Kontrolle = QP/2. Bei Untoten Anzahl = QP/2 und Stärke = QP/3.
+Gewisse Dämonen benötigen ein Gefäß, in das sie einfahren können, beispielsweise Leichen für Dämonen der Domäne Thargunitoth oder Werkzeuge für gewisse Dämonen der Domäne Agrimoth. Diese müssen bei der Beschwörung bereitgestellt werden.
 
 **Modifikatoren:**
-- **Gehörnter Dämon (+3 Kategorien/Horn):** Ruft ein mächtigeres dämonisches Wesen
-- **Bindung (+2 Kategorien):** Das gerufene oder belebte Wesen ist sofort an den Beschwörer gebunden, ob Dämon oder Untoter.
-- **Pakt (+4 Kategorien):** Schließt einen langfristigen Vertrag über Dienste des gerufenen oder belebten Wesens (Monate bis Jahre), auch mit der dämonischen Macht hinter einem Untoten. Dies ist keine vollständige Kontrolle.
-- **Schutzkreis (-1 Kategorie):** Das gerufene oder belebte Wesen kann den Ritualkreis nicht verlassen, ob Dämon oder Untoter.
-- **Permanenz (+4 Kategorien):** Bindet den beschworenen Dämon oder die belebten Untoten permanent an den Beschwörer, bis die Bindung durch Bannung aufgehoben wird. Die Wirkung bindet 2 AsP permanent und ersetzt die allgemeine Verlängerung der Wirkungsdauer auf Permanent. Bindung ist enthalten und wird weder als weiterer Modifikator vorausgesetzt noch zusätzlich bezahlt. Untote bleiben dauerhaft belebt; auch ein Dämon verschwindet nicht durch Zeitablauf.
+- **Gehörnter Dämon (+3 Kategorien je Horn):** Ruft einen Dämon der gewählten Hornzahl. Die niedrigeren Hornstufen werden nicht zusätzlich bezahlt.
+- **Permanenz (+4 Kategorien):** Bindet den beschworenen Dämon oder die belebten Untoten permanent an den Beschwörer, bis die Bindung durch Bannung aufgehoben wird. Die Wirkung bindet 2 AsP permanent und ersetzt die allgemeine Verlängerung der Wirkungsdauer auf Permanent. Untote bleiben dauerhaft belebt; auch ein Dämon verschwindet nicht durch Zeitablauf.
+
+#### Beispiele
+
+- **Furor, Blut und Sulphurdampf:** Zauberdauer erhöhen (-1 Kategorie: 1 KR auf 3 KR)
+- **Heptagon und Krötenei:** Gehörnter Dämon (+3 Kategorien je Horn)
+- **Krabbelnder Schrecken (kleine Insektenerscheinung):** Kleine Manifestation (-1 Kategorie), Reichweite erhöhen (+1 Kategorie: Berührung auf Nah)
+- **Tlalucs Odem (abgeschwächter Gestank):** Wirkungsdauer verringern (-1 Kategorie: 1 Stunde auf 5 Minuten), Kleine Manifestation (-1 Kategorie), Bereich (+2 Kategorien), Reichweite erhöhen (+1 Kategorie: Berührung auf Nah)
+- **Brenne, toter Stoff (kleines Dämonenfeuer):** Wirkungsdauer verringern (-2 Kategorien: 1 Stunde auf 1 Minute), Kleine Manifestation (-1 Kategorie)
+- **Pandaemonium:** Reichweite erhöhen (+1 Kategorie: Berührung auf Nah), Wirkungsdauer verringern (-1 Kategorie: 1 Stunde auf 5 Minuten), Bindung (+2 Kategorien)
+- **Skelettarius Kryptaduft:** Bindung (+2 Kategorien)
+- **Stein wandle, totes handle, Variante a:** Zauberdauer erhöhen (-6 Kategorien: 1 KR auf 24 Stunden), Permanenz (+4 Kategorien)
+- **Stein wandle, totes handle, Variante b:** Zauberdauer erhöhen (-4 Kategorien: 1 KR auf 1 Stunde), Permanenz (+4 Kategorien)
+- **Ecliptifactus Dunkle Macht:** Zauberdauer erhöhen (-1 Kategorie: 1 KR auf 3 KR), Bindung (+2 Kategorien)
 
 ### Geisterbeschwörung
 
 | Basis aus | Erschwernis | Kosten (AsP) | Zauberdauer | Reichweite | Wirkungsdauer |
 | --- | ---: | --- | --- | --- | --- |
-| MU, CH, CH | 0 | 15 | 1 Min | Nah | 1 Std |
+| MU, CH, CH | 0 | 25 | 1 KR | Nah | 1 Std |
 
-**Wirkung:** Ruft einen Geist oder Kobold, nicht Dämonen oder Elementare. Kontakt und magische Bindung dauern gemäß Grundprofil; anschließend kann der Geist freiwillig bleiben. Dies ist meist weniger gefährlich, aber auch weniger mächtig als Dämonenbeschwörung; deren allgemeines Korruptionsrisiko gilt hier nicht. Das Vertreiben von Geistern gehört zu Bann.
-
-**Qualität:** Macht des Geistes + Bereitschaft zur Kooperation = QP.
+**Wirkung:** Ruft einen Geist oder Kobold, nicht Dämonen oder Elementare. Beim Wirken kann eine geeignete Wesenart oder ein bestimmter, dem Beschwörer bekannter Geist gewählt werden; ein unbekannter Geist wird dadurch nicht identifiziert. QP bestimmt die Macht des gerufenen Wesens für die Bannung. Bei passenden Verhandlungsproben erhält der Beschwörer einen Bonus von QP/2 (aufgerundet); der Geist muss einer Bitte nicht zustimmen. Das allgemeine Korruptionsrisiko der Dämonenbeschwörung gilt hier nicht.
 
 **Modifikatoren:**
 - **Spezifischer Geist (+1 Kategorie):** Ruft einen bestimmten, bekannten Geist
-- **Mehrfachbeschwörung (+2 Kategorien):** Ruft mehrere schwächere Geister gleichzeitig
-- **Bindung (+2 Kategorien):** Geist ist sofort an den Beschwörer gebunden
 - **Unsichtbar (+1 Kategorie):** Geist bleibt für andere unsichtbar
+
+#### Beispiele
+
+- **Geister beschwören:** Zauberdauer erhöhen (-4 Kategorien: 1 KR auf 1 Stunde), Reichweite erhöhen (+1 Kategorie: Nah auf Sicht)
+- **Komm Kobold komm:** Zauberdauer erhöhen (-1 Kategorie: 1 KR auf 3 KR)
+- **Meister Minderer Geister:** Zauberdauer erhöhen (-1 Kategorie: 1 KR auf 3 KR)
 
 # Geweihte und Liturgien
 

@@ -2,6 +2,7 @@ var layText = `
 Seiten:
   - id: haupt
     titel: "Charakterbogen"
+    class: first-page
     grid:
       columns_percent: [20, 20, 35, 25]
       row_height: "auto"
@@ -27,6 +28,9 @@ Seiten:
             - { key: "race", type: "input.select",     header: "Rasse" }
             - { key: "profession", type: "input.select", header: "Profession" }
             - { key: "culture", type: "input.text",        header: "Kultur" }
+            - { key: "age", type: "input.text", header: "Alter" }
+            - { key: "home", type: "input.text", header: "Heimat" }
+            - { key: "concept", type: "input.text", header: "Konzept / Herkunft" }
 
       - ref: Eigenschaften
         titel_anzeigen: true
@@ -58,38 +62,7 @@ Seiten:
             - { key: "value", type: "input.number_text", header: "Wert", col_width: "5ch", input_width: "5ch" }
             - { key: "total", type: "computed", header: "Gesamt", formula_id: "display_total", col_width: "max-content" }
             - { key: "gesamt_formel", type: "computed", header: " ", formula_id: "display_total_formula", col_width: "max-content" }
-
-      - ref: Talente
-        titel_anzeigen: true
-        grid_span:
-          col_start: 1
-          col_span: 3
-          row_span: 1
-        spalten: 3
-        kompakt: true
-        gruppen:
-          font_size: "6pt"
-          columns:
-            - { key: "label", type: "label", header: "Name", col_width: "minmax(0, 1fr)" }
-            - { key: "base", type: "computed", header: "Basis", formula_id: "display_basis", col_width: "5ch" }
-            - { key: "value", type: "input.number_text", header: "Wert", col_width: "4ch" }
-            - { key: "total", type: "computed", header: "Gesamt", formula_id: "display_total", col_width: "6ch" }
-
-      - ref: Sprachen
-        titel_anzeigen: true
-        grid_span:
-          col_start: 4
-          col_span: 1
-          row_span: 1
-        kompakt: true
-        spalten: 1
-        tabelle:
-          font_size: "6pt"
-          columns:
-            - { key: "label", type: "input.select", header: "Sprache", col_width: "minmax(0, 1fr)" }
-            - { key: "base", type: "computed", header: "Basis", formula_id: "display_basis", col_width: "5ch" }
-            - { key: "value", type: "input.number_text", header: "Wert", input_width: "3ch", col_width: "4ch" }
-            - { key: "total", type: "computed", header: "Gesamt", formula_id: "display_total", col_width: "6.5ch" }
+            - { key: "fields.current", type: "input.number_text", header: "Aktuell", col_width: "5ch", input_width: "5ch" }
 
       - ref: Waffen
         titel_anzeigen: true
@@ -124,6 +97,8 @@ Seiten:
           columns:
             - { key: "armor_type", type: "input.select", header: "Rüstung" }
             - { key: "armor", type: "computed", header: "RS", formula_id: "armor_rs" }
+            - { key: "kampf", type: "computed", header: "Kampfmalus", formula_id: "armor_combat_penalty" }
+            - { key: "armor_current", type: "input.number_text", header: "Aktuell" }
 
       - ref: Ausrüstung
         titel_anzeigen: true
@@ -137,9 +112,47 @@ Seiten:
           font_size: "6pt"
           columns:
             - { key: "label", type: "input.text", header: "Name" }
+            - { key: "fields.quantity", type: "input.number_text", header: "Anz.", col_width: "5ch", input_width: "5ch" }
+            - { key: "fields.note", type: "input.text", header: "Notiz" }
+
+  - id: talente
+    titel: "Talente & Sprachen"
+    grid:
+      columns_percent: [100]
+      row_height: "auto"
+      gap: "6px"
+    page_break_before: auto
+    page_break_after: auto
+    druck_header_footer: false
+    bereiche:
+      - ref: Talente
+        titel_anzeigen: true
+        grid_span: { col_start: 1, col_span: 1, row_span: 1 }
+        spalten: 2
+        kompakt: true
+        gruppen:
+          font_size: "6pt"
+          columns:
+            - { key: "label", type: "label", header: "Name", col_width: "minmax(0, 1fr)" }
+            - { key: "base", type: "computed", header: "Basis", formula_id: "display_basis", col_width: "5ch" }
+            - { key: "value", type: "input.number_text", header: "Wert", col_width: "4ch" }
+            - { key: "total", type: "computed", header: "Gesamt", formula_id: "display_total", col_width: "6ch" }
+      - ref: Sprachen
+        titel_anzeigen: true
+        grid_span: { col_start: 1, col_span: 1, row_span: 1 }
+        kompakt: true
+        spalten: 1
+        tabelle:
+          font_size: "6pt"
+          columns:
+            - { key: "label", type: "input.select", header: "Sprache", col_width: "minmax(0, 1fr)" }
+            - { key: "base", type: "computed", header: "Basis", formula_id: "display_basis", col_width: "5ch" }
+            - { key: "value", type: "input.number_text", header: "Wert", input_width: "3ch", col_width: "4ch" }
+            - { key: "total", type: "computed", header: "Gesamt", formula_id: "display_total", col_width: "6.5ch" }
 
   - id: zauber
     titel: "Zauber"
+    feature: magic
     grid:
       columns_percent: [25, 25, 25, 25]
       row_height: "auto"
@@ -170,8 +183,8 @@ Seiten:
               layout: fields
               font_size: "6pt"
               columns:
-                - { key: "label", type: "heading" }
-                - { key: "group.label", type: "readonly_text", class: "hint" }
+                - { key: "label", type: "heading", header: "Zauber" }
+                - { key: "group.label", type: "readonly_text", header: "Lehrfach / Basisformel", class: "hint" }
           - grid_span: { col_start: 2, col_span: 1 }
             entfernen: true
             tabelle:
@@ -198,12 +211,12 @@ Seiten:
               font_size: "6pt"
               columns:
                 - { key: "details.wirkung", type: "readonly_text", header: "Wirkung" }
-                - { key: "details.qualitaet", type: "readonly_text", header: "Qualität" }
                 - { key: "details.modifikatoren", type: "list", header: "Modifikatoren" }
                 - { key: "details.hinweis", type: "readonly_text" }
 
   - id: gottheit
     titel: "Gottheit und Liturgien"
+    feature: divine
     grid:
       columns_percent: [25, 25, 25, 25]
       row_height: "auto"
@@ -243,6 +256,7 @@ Seiten:
           columns:
             - { key: "label", type: "label",            header: "Talent" }
             - { key: "base",  type: "computed",         header: "Basis", formula_id: "display_basis" }
+            - { key: "basis_formel", type: "computed", header: "Basisformel", formula_id: "display_basis_formula" }
             - { key: "value", type: "input.number_text", header: "Wert" }
             - { key: "total", type: "computed",         header: "Gesamt", formula_id: "display_total" }
 

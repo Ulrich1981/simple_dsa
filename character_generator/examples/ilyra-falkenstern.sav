@@ -73,7 +73,7 @@ sections:
       - id: lebensmagie
         items:
           - { id: heilung, value: 8 }
-          - { id: vitalitaet, value: 10 }
+          - { id: widerstand, value: 10 }
       - id: bewegungsmagie
         items:
           - { id: fortbewegung, value: 15 }

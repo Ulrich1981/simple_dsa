@@ -80,6 +80,12 @@ UI uses percentage-based grid system:
 
 ## Coding Guidelines
 
+### Rulebook Editing
+- For rules-only revisions, edit the rulebook text in `simple_dsa.md` and do not synchronize generator definitions, application code, or tests until explicitly requested.
+- Do not run Git checks or automated tests for rules-only editorial work unless explicitly requested. Reconcile related files in a later implementation pass.
+- Write rulebook prose as standalone material that reads as if it were originally written for the ruleset. Do not refer to the prompt, the user, the requested change, or the editing process.
+- Prefer clear, direct descriptions of standard effects, limits, and examples. State explicitly when an effect is part of a spell's baseline and when a modifier is required.
+
 ### When Adding Features
 1. **Follow YAML-First Approach**: New game mechanics should be definable in `definitions.js` YAML
 2. **Maintain Formula Genericity**: Don't hardcode specific calculations - extend the formula engine
@@ -125,6 +131,7 @@ case "new_formula_type":
 4. **Don't Mix Languages**: Code comments can be English, but all game content stays German
 
 ### Testing Approach
+- For rules-only editorial revisions, follow the Rulebook Editing workflow above; automated tests and Git checks are deferred unless explicitly requested.
 - Test with typical DSA character builds (different professions/races)
 - Verify AP calculations remain balanced
 - Check that formulas work with edge cases (zero values, maximum values)
