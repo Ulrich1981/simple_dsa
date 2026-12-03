@@ -1,0 +1,114 @@
+save_format: character_state_v2
+ap_total: 6000
+sections:
+  - id: Kopfzeile
+    items:
+      - id: character
+        label: Wendelin Moorbach
+        fields:
+          - { id: race, type: select, value: Mensch }
+          - { id: profession, type: select, value: Abenteurer }
+          - { id: culture, type: text, value: Andergast }
+          - { id: age, type: text, value: "28" }
+          - { id: home, type: text, value: Joborn }
+          - { id: concept, type: text, value: Ehemaliger Holzfäller auf der Suche nach dem großen Glück }
+  - id: Eigenschaften
+    items:
+      - { id: MU, value: 6 }
+      - { id: KL, value: 4 }
+      - { id: IN, value: 6 }
+      - { id: CH, value: 6 }
+      - { id: GE, value: 6 }
+      - { id: KK, value: 7 }
+      - { id: KO, value: 7 }
+  - id: Ressourcen
+    items:
+      - { id: LE, value: 7 }
+      - { id: MR, value: 1 }
+      - { id: Heldenpunkte, value: 2 }
+  - id: Talente
+    groups:
+      - id: kampf
+        items:
+          - { id: bewaffneter_nahkampf, value: 10 }
+          - { id: wurfwaffen, value: 5 }
+      - id: koerper
+        items:
+          - { id: akrobatik, value: 6 }
+          - { id: reiten, value: 6 }
+          - { id: schwimmen, value: 9 }
+      - id: gesellschaft
+        items:
+          - { id: gassenwissen, value: 6 }
+          - { id: ueberzeugen, value: 6 }
+      - id: wissen
+        items:
+          - { id: heilkunde, value: 6 }
+      - id: natur
+        items:
+          - { id: jagen, value: 9 }
+          - { id: fesseln, value: 6 }
+          - { id: sinnesschaerfe, value: 10 }
+          - { id: wildnisleben, value: 10 }
+      - id: gauner
+        items:
+          - { id: heimlichkeit, value: 6 }
+          - { id: gluecksspiel, value: 2 }
+  - id: Sprachen
+    items:
+      - id: sprache_01
+        value: M
+        fields:
+          - { id: label, type: select, value: Garethi }
+      - id: sprache_02
+        value: 4
+        fields:
+          - { id: label, type: select, value: Thorwalsch }
+  - id: Waffen
+    items:
+      - id: weapon_1
+        label: Holzfälleraxt
+        fields:
+          - { id: kampftalent, type: select, value: bewaffneter_nahkampf }
+          - { id: f1, type: number, value: 5 }
+          - { id: f2, type: number, value: 1 }
+          - { id: f3, type: number, value: 0 }
+          - { id: geschwindigkeit, type: number, value: 0 }
+          - { id: reichweite, type: number, value: 0 }
+          - { id: verbergen, type: number, value: 0 }
+      - id: weapon_2
+        label: Wurfspeer
+        fields:
+          - { id: kampftalent, type: select, value: wurfwaffen }
+          - { id: f1, type: number, value: 3 }
+          - { id: f2, type: number, value: 0 }
+          - { id: f3, type: number, value: 0 }
+          - { id: geschwindigkeit, type: number, value: 2 }
+          - { id: reichweite, type: number, value: 0 }
+          - { id: verbergen, type: number, value: 1 }
+  - id: Rüstung
+    items:
+      - id: armor_1
+        label: Lederrüstung
+        fields:
+          - { id: armor_type, type: select, value: lederruestung }
+          - { id: armor, type: number, value: 1 }
+          - { id: malus, type: number, value: 1 }
+          - { id: kampf, type: number, value: 0 }
+  - id: Ausrüstung
+    items:
+      - id: gear_1
+        label: Seil
+        fields:
+          - { id: quantity, type: number, value: 1 }
+          - { id: note, type: text, value: 15 Schritt }
+      - id: gear_2
+        label: Glücksmünze
+        fields:
+          - { id: quantity, type: number, value: 1 }
+          - { id: note, type: text, value: Gelocht }
+      - id: gear_3
+        label: Proviant
+        fields:
+          - { id: quantity, type: number, value: 5 }
+          - { id: note, type: text, value: Tagesrationen }

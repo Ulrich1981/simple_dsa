@@ -62,10 +62,23 @@ Seiten:
             - { key: "value", type: "input.number_text", header: "Wert", col_width: "5ch", input_width: "5ch" }
             - { key: "total", type: "computed", header: "Gesamt", formula_id: "display_total", col_width: "max-content" }
             - { key: "gesamt_formel", type: "computed", header: " ", formula_id: "display_total_formula", col_width: "max-content" }
-            - { key: "fields.current", type: "input.number_text", header: "Aktuell", col_width: "5ch", input_width: "5ch" }
+            - { key: "current", type: "input.number_text", header: "Aktuell", col_width: "5ch", input_width: "5ch" }
 
+      - ref: Talente
+        titel_anzeigen: true
+        grid_span: { col_start: 1, col_span: 4, row_span: 1 }
+        spalten: 2
+        kompakt: true
+        gruppen:
+          font_size: "6pt"
+          columns:
+            - { key: "label", type: "label", header: "Name", col_width: "minmax(0, 1fr)" }
+            - { key: "base", type: "computed", header: "Basis", formula_id: "display_basis", col_width: "max-content" }
+            - { key: "value", type: "input.number_text", header: "Wert", col_width: "max-content" }
+            - { key: "total", type: "computed", header: "Gesamt", formula_id: "display_total", col_width: "max-content" }
       - ref: Waffen
         titel_anzeigen: true
+        hinweis: "Je Waffe 6 Waffenpunkte. Parade nur im Nahkampf, Geschwindigkeit und Reichweite nur im Fernkampf."
         grid_span:
           col_start: 1
           col_span: 3
@@ -79,7 +92,9 @@ Seiten:
             - { key: "kampftalent", type: "input.select", header: "Kampftalent", col_width: "minmax(0, 1.4fr)" }
             - { key: "f1", type: "input.number_text", header: "Schaden+", col_width: "minmax(0, 1.1fr)" }
             - { key: "f2", type: "input.number_text", header: "Präzision", col_width: "minmax(0, 1.05fr)" }
-            - { key: "f3", type: "input.number_text", header: "Parade/Nachladen", col_width: "minmax(0, 1.85fr)" }
+            - { key: "f3", type: "input.number_text", header: "Parade", col_width: "minmax(0, 1fr)" }
+            - { key: "geschwindigkeit", type: "input.number_text", header: "Geschw.", col_width: "minmax(0, 1fr)" }
+            - { key: "reichweite", type: "input.number_text", header: "Reichw.", col_width: "minmax(0, 1fr)" }
             - { key: "verbergen", type: "input.number_text", header: "Verbergen", col_width: "minmax(0, 1.1fr)" }
             - { key: "angriffswert", type: "computed", header: "Angriff", formula_id: "weapon_attack_value", col_width: "minmax(0, 0.8fr)" }
             - { key: "schaden_wurf", type: "computed", header: "Schaden", formula_id: "weapon_damage_roll", col_width: "minmax(0, 0.9fr)" }
@@ -95,60 +110,41 @@ Seiten:
         tabelle:
           font_size: "6pt"
           columns:
-            - { key: "armor_type", type: "input.select", header: "Rüstung" }
-            - { key: "armor", type: "computed", header: "RS", formula_id: "armor_rs" }
-            - { key: "kampf", type: "computed", header: "Kampfmalus", formula_id: "armor_combat_penalty" }
-            - { key: "armor_current", type: "input.number_text", header: "Aktuell" }
+            - { key: "armor_type", type: "input.select", header: "Rüstung", col_width: "minmax(0, 1fr)" }
+            - { key: "armor", type: "computed", header: "RS", formula_id: "armor_rs", col_width: "max-content" }
+            - { key: "malus", type: "computed", header: "Körper", formula_id: "armor_body_penalty", col_width: "max-content" }
+            - { key: "kampf", type: "computed", header: "Kampf", formula_id: "armor_combat_penalty", col_width: "max-content" }
+            - { key: "armor_current", type: "input.number_text", header: "Aktuell", col_width: "max-content" }
 
-      - ref: Ausrüstung
-        titel_anzeigen: true
-        grid_span:
-          col_start: 1
-          col_span: 4
-          row_span: 1
-        spalten: 4
-        kompakt: true
-        tabelle:
-          font_size: "6pt"
-          columns:
-            - { key: "label", type: "input.text", header: "Name" }
-            - { key: "fields.quantity", type: "input.number_text", header: "Anz.", col_width: "5ch", input_width: "5ch" }
-            - { key: "fields.note", type: "input.text", header: "Notiz" }
-
-  - id: talente
-    titel: "Talente & Sprachen"
-    grid:
-      columns_percent: [100]
-      row_height: "auto"
-      gap: "6px"
-    page_break_before: auto
-    page_break_after: auto
-    druck_header_footer: false
-    bereiche:
-      - ref: Talente
-        titel_anzeigen: true
-        grid_span: { col_start: 1, col_span: 1, row_span: 1 }
-        spalten: 2
-        kompakt: true
-        gruppen:
-          font_size: "6pt"
-          columns:
-            - { key: "label", type: "label", header: "Name", col_width: "minmax(0, 1fr)" }
-            - { key: "base", type: "computed", header: "Basis", formula_id: "display_basis", col_width: "5ch" }
-            - { key: "value", type: "input.number_text", header: "Wert", col_width: "4ch" }
-            - { key: "total", type: "computed", header: "Gesamt", formula_id: "display_total", col_width: "6ch" }
       - ref: Sprachen
         titel_anzeigen: true
-        grid_span: { col_start: 1, col_span: 1, row_span: 1 }
+        grid_span: { col_start: 1, col_span: 2, row_span: 1 }
+        hinweis: "Sprachstufe M = Muttersprache."
         kompakt: true
         spalten: 1
         tabelle:
           font_size: "6pt"
           columns:
             - { key: "label", type: "input.select", header: "Sprache", col_width: "minmax(0, 1fr)" }
-            - { key: "base", type: "computed", header: "Basis", formula_id: "display_basis", col_width: "5ch" }
-            - { key: "value", type: "input.number_text", header: "Wert", input_width: "3ch", col_width: "4ch" }
-            - { key: "total", type: "computed", header: "Gesamt", formula_id: "display_total", col_width: "6.5ch" }
+            - { key: "base", type: "computed", header: "Basis", formula_id: "display_basis", col_width: "max-content" }
+            - { key: "value", type: "input.number_text", header: "Wert", input_width: "3ch", col_width: "max-content" }
+            - { key: "total", type: "computed", header: "Gesamt", formula_id: "display_total", col_width: "max-content" }
+
+      - ref: Ausrüstung
+        titel_anzeigen: true
+        grid_span:
+          col_start: 3
+          col_span: 2
+          row_span: 1
+        spalten: 2
+        leerzeilen: 4
+        kompakt: true
+        tabelle:
+          font_size: "6pt"
+          columns:
+            - { key: "label", type: "input.text", header: "Name" }
+            - { key: "quantity", type: "input.number_text", header: "Anz.", col_width: "5ch", input_width: "5ch" }
+            - { key: "note", type: "input.text", header: "Notiz" }
 
   - id: zauber
     titel: "Zauber"
@@ -160,14 +156,18 @@ Seiten:
     page_break_before: always
     page_break_after: auto
     druck_header_footer: false
+    # Magiebegabt (wie AE in den Definitionen): Elf, Halbelf, Magier oder Magiedilettant, aber nicht Geweihter
     visibility:
-      logic: "or"
+      logic: "and"
       rules:
-        - { field: "Kopfzeile-character-race", operator: "equals", value: "Elf" }
-        - { field: "Kopfzeile-character-profession", operator: "in", values: ["Magier", "Magiedilettant"] }
+        - { field: "Kopfzeile-character-profession", operator: "not_equals", value: "Geweihter" }
+        - logic: "or"
+          rules:
+            - { field: "Kopfzeile-character-race", operator: "in", values: ["Elf", "Halbelf"] }
+            - { field: "Kopfzeile-character-profession", operator: "in", values: ["Magier", "Magiedilettant"] }
     bereiche:
       - ref: Zauber
-        titel_anzeigen: true
+        titel_anzeigen: false   # der Seitenkopf "Zauber" ersetzt den Bereichstitel
         spalten: 2
         grid_span:
           col_start: 1
@@ -281,6 +281,7 @@ Seiten:
 
       - ref: erlernte_liturgien
         titel_anzeigen: true
+        hinweis: "Liturgien der gewählten Gottheit eintragen."
         visibility:
           rules:
             - { field: "Kopfzeile-character-profession", operator: "equals", value: "Geweihter" }

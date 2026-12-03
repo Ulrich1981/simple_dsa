@@ -1,0 +1,125 @@
+save_format: character_state_v2
+ap_total: 15000
+sections:
+  - id: Kopfzeile
+    items:
+      - id: character
+        label: Hagen von Ehrenstein
+        fields:
+          - { id: race, type: select, value: Mensch }
+          - { id: profession, type: select, value: Söldner }
+          - { id: culture, type: text, value: Tobrien }
+          - { id: age, type: text, value: "46" }
+          - { id: home, type: text, value: Ysilia }
+          - { id: concept, type: text, value: Hauptmann einer berüchtigten Söldnerkompanie }
+  - id: Eigenschaften
+    items:
+      - { id: MU, value: 12 }
+      - { id: KL, value: 8 }
+      - { id: IN, value: 8 }
+      - { id: CH, value: 9 }
+      - { id: GE, value: 11 }
+      - { id: KK, value: 11 }
+      - { id: KO, value: 10 }
+  - id: Ressourcen
+    items:
+      - { id: LE, value: 11 }
+      - { id: MR, value: 5 }
+      - { id: Heldenpunkte, value: 3 }
+  - id: Talente
+    groups:
+      - id: kampf
+        items:
+          - { id: waffenloser_nahkampf, value: 12 }
+          - { id: bewaffneter_nahkampf, value: 17 }
+          - { id: schusswaffen, value: 12 }
+      - id: koerper
+        items:
+          - { id: akrobatik, value: 8 }
+          - { id: reiten, value: 16 }
+          - { id: schwimmen, value: 6 }
+      - id: gesellschaft
+        items:
+          - { id: etikette, value: 7 }
+          - { id: gassenwissen, value: 7 }
+          - { id: lehren, value: 7 }
+          - { id: menschenkenntnis, value: 12 }
+          - { id: schaetzen, value: 7 }
+          - { id: ueberzeugen, value: 13 }
+      - id: wissen
+        items:
+          - { id: kriegskunst, value: 12 }
+          - { id: heilkunde, value: 5 }
+      - id: natur
+        items:
+          - { id: sinnesschaerfe, value: 11 }
+          - { id: wildnisleben, value: 7 }
+      - id: gauner
+        items:
+          - { id: gluecksspiel, value: 7 }
+  - id: Sprachen
+    items:
+      - id: sprache_01
+        value: M
+        fields:
+          - { id: label, type: select, value: Garethi }
+      - id: sprache_02
+        value: 10
+        fields:
+          - { id: label, type: select, value: Tulamydia }
+      - id: sprache_03
+        value: 4
+        fields:
+          - { id: label, type: select, value: Thorwalsch }
+      - id: sprache_04
+        value: 4
+        fields:
+          - { id: label, type: select, value: Bosparano }
+  - id: Waffen
+    items:
+      - id: weapon_1
+        label: Anderthalbhänder
+        fields:
+          - { id: kampftalent, type: select, value: bewaffneter_nahkampf }
+          - { id: f1, type: number, value: 4 }
+          - { id: f2, type: number, value: 2 }
+          - { id: f3, type: number, value: 0 }
+          - { id: geschwindigkeit, type: number, value: 0 }
+          - { id: reichweite, type: number, value: 0 }
+          - { id: verbergen, type: number, value: 0 }
+      - id: weapon_2
+        label: Leichte Armbrust
+        fields:
+          - { id: kampftalent, type: select, value: schusswaffen }
+          - { id: f1, type: number, value: 4 }
+          - { id: f2, type: number, value: 1 }
+          - { id: f3, type: number, value: 0 }
+          - { id: geschwindigkeit, type: number, value: 1 }
+          - { id: reichweite, type: number, value: 0 }
+          - { id: verbergen, type: number, value: 1 }
+  - id: Rüstung
+    items:
+      - id: armor_1
+        label: Kettenhemd
+        fields:
+          - { id: armor_type, type: select, value: kettenhemd }
+          - { id: armor, type: number, value: 3 }
+          - { id: malus, type: number, value: 3 }
+          - { id: kampf, type: number, value: 1 }
+  - id: Ausrüstung
+    items:
+      - id: gear_1
+        label: Kompaniebanner
+        fields:
+          - { id: quantity, type: number, value: 1 }
+          - { id: note, type: text, value: Schwarzer Eber }
+      - id: gear_2
+        label: Soldkasse
+        fields:
+          - { id: quantity, type: number, value: 1 }
+          - { id: note, type: text, value: Gut versteckt }
+      - id: gear_3
+        label: Kriegspferd
+        fields:
+          - { id: quantity, type: number, value: 1 }
+          - { id: note, type: text, value:  }

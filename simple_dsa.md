@@ -96,7 +96,7 @@ Neben den 7 Eigenschaften besitzt jeder Charakter noch weitere Ressourcen, die s
 
 **• Beschreibung:** Magische Energie für Zaubersprüche
 
-**• Nur relevant für:** Magier und Magiedilettanten
+**• Nur relevant für:** Magier, Magiedilettanten, Elfen und Halbelfen
 
 ### Karmaenergie (KE)
 
@@ -155,7 +155,7 @@ Eine Steigerung um einen Punkt kostet neue Stufe x Faktor AP. Um einen Wert von 
 | Ressourcen | 20 | 3×4÷2×20 = 120 AP |
 | Heldenpunkte | 100 | 3×4÷2×100 = 600 AP |
 | Talente | 5 | 3×4÷2×5 = 30 AP |
-| Sprachen | 2 | 3×4÷2×1 = 12 AP |
+| Sprachen | 2 | 3×4÷2×2 = 12 AP |
 | Zauber | 5 | 3×4÷2×5 = 30 AP |
 | Liturgien | 100 (nicht kumulativ) | Stufe 3 = 300 AP |
 
@@ -166,6 +166,21 @@ Ausnahme Liturgien: Hier sind die Kosten nicht kumulativ. Jede Liturgie kostet S
 **• Talente:** Können den Basiswert nicht übersteigen (außer durch Heldenpunkte oder Artefakte)
 
 **• Basiswert:** (Summe der drei relevanten Eigenschaften) ÷ 2 (aufgerundet)
+
+## Talente
+
+Talente sind in sechs Gruppen geordnet. Alle Talente einer Gruppe teilen sich dieselbe Eigenschaftsbasis; ihr Basiswert ist die aufgerundete halbe Summe der drei genannten Eigenschaften. Die Talentwerte werden für jedes Talent getrennt gesteigert (Faktor 5).
+
+| Gruppe | Basis aus | Talente |
+| --- | --- | --- |
+| Kampftalente | MU, GE, KK | Waffenlos, Bewaffnet, Wurfwaffen, Schusswaffen |
+| Körperliche Talente | GE, KK, KO | Akrobatik, Reiten, Schwimmen |
+| Gesellschaftliche Talente | IN, CH, CH | Etikette, Gassenwissen, Lehren, Menschenkenntnis, Schätzen, Überzeugen, Vortrag |
+| Wissenstalente | KL, KL, IN | Alchemie, Götter und Kulte, Kriegskunst, Magiekunde, Gelehrsamkeit, Prophezeien, Heilkunde |
+| Naturtalente | IN, GE, KO | Jagen, Fesseln, Sinnesschärfe, Wildnisleben |
+| Gaunertalente | MU, IN, GE | Heimlichkeit, Imitieren, Glücksspiel, Diebstahl, Schlösser knacken |
+
+Waffenlos und Bewaffnet sind Nahkampftalente, Wurfwaffen und Schusswaffen Fernkampftalente. Akrobatik umfasst Klettern, Springen, Ausweichen und Körperbeherrschung; Heimlichkeit umfasst Schleichen und Verstecken. Spuren werden mit Sinnesschärfe gesucht, Spuren von Wild auch mit Jagen. Liturgiekenntnis wird wie ein Talent gesteigert, hat aber eine von der Gottheit abhängige Basis (siehe Geweihte und Liturgien).
 
 ## Charaktertypen
 
@@ -196,6 +211,8 @@ Kann alle Talente erlernen, aber keine Zauber oder Liturgien.
 • Segnungen: Erhält automatisch alle 12 Primärsegnungen
 
 • Karmaenergie verfügbar
+
+• Keine Astralenergie: Wer die Weihe empfängt, verzichtet auf eigene Zauberkraft. Das gilt auch für geweihte Elfen und Halbelfen.
 
 • Muss einer Gottheit dienen
 
@@ -251,15 +268,15 @@ Ressourcen (560 AP):
 
 Talente (680 AP):
 
-• bewaffneter Nahkampf 8 (180 AP)
+• Bewaffnet 8 (180 AP)
 
-• waffenloser Kampf 6 (105 AP)
+• Waffenlos 6 (105 AP)
 
-• Athletik 6 (105 AP)
+• Akrobatik 6 (105 AP)
 
 • Überzeugen 5 (75 AP)
 
-• Götter & Kulte 6 (105 AP)
+• Götter und Kulte 6 (105 AP)
 
 • Etikette 4 (50 AP)
 
@@ -317,11 +334,11 @@ Basiswert = (Eigenschaft 1 + Eigenschaft 2 + Eigenschaft 3) ÷ 2 (aufgerundet)
 
 Beispiele:
 
-• Athletik: (GE + KO + KK) ÷ 2
+• Akrobatik: (GE + KK + KO) ÷ 2
 
-• Überreden: (CH + KL + IN) ÷ 2
+• Überzeugen: (IN + CH + CH) ÷ 2
 
-• Magiekunde: (KL + IN + CH) ÷ 2
+• Magiekunde: (KL + KL + IN) ÷ 2
 
 ### Talentwert
 
@@ -361,7 +378,7 @@ Wichtig: Die freiwillige Erschwernis muss vor dem Wurf angesagt werden.
 
 ### Qualitätsbeispiel
 
-Rondriane hat Schwerter 6 und einen Basiswert von 7, also Schwelle 13.
+Rondriane hat Bewaffnet 6 und einen Basiswert von 7, also Schwelle 13.
 
 Sie würfelt eine 5. Ohne freiwillige Erschwernis gelingt die Probe (5 < 13). Die Grundqualität beträgt 6, da sie durch den Talentwert begrenzt ist.
 
@@ -415,7 +432,7 @@ Vorteile:
 
 • Kann Steigerungsgrenzen temporär überwinden
 
-Beispiel: Rondriane setzt vor ihrer Schwertprobe 2 Heldenpunkte ein. Ihr Talentwert steigt von 6 auf 16, ihre Schwelle von 13 auf 23. Die Probe gelingt automatisch, und sie kann bis zu Qualität 16 erreichen.
+Beispiel: Rondriane setzt vor ihrer Probe auf Bewaffnet 2 Heldenpunkte ein. Ihr Talentwert steigt von 6 auf 16, ihre Schwelle von 13 auf 23. Die Probe gelingt automatisch, und sie kann bis zu Qualität 16 erreichen.
 
 ### Einsatz nach dem Wurf
 
@@ -722,7 +739,7 @@ Rüstungen reduzieren eingehenden Schaden um ihren Rüstungsschutz-Wert.
 
 Rüstungen geben einen Malus auf körperliche Proben in Höhe ihres Rüstungsschutzes.
 
-Betroffen sind: Athletik, Klettern, Schwimmen, Körperbeherrschung, Ausweichen, Schleichen
+Betroffen sind: Akrobatik, Schwimmen und Heimlichkeit
 
 Für Kampfproben gilt stattdessen der gesonderte Malus aus der Spalte „Kampf“ der Rüstungstabelle. Er wird auf die Schwelle angewendet; der körperliche Rüstungsmalus wird dabei nicht zusätzlich abgezogen.
 
@@ -738,7 +755,7 @@ Für Kampfproben gilt stattdessen der gesonderte Malus aus der Spalte „Kampf�
 
 ## Kampfbeispiel
 
-Rondriane (Schwerter 6, Basiswert 7, Schwelle 13) kämpft gegen einen Ork (Nahkampf 4, Basiswert 6, Schwelle 10).
+Rondriane (Bewaffnet 6, Basiswert 7, Schwelle 13) kämpft gegen einen Ork (Bewaffnet 4, Basiswert 6, Schwelle 10).
 
 Beide führen vergleichende Proben durch:
 
@@ -874,7 +891,7 @@ Jeder Grundzauber hat ein einziges Grundprofil mit fünf Parametern:
 
 • Wirkungsdauer: Wie lange eine anhaltende magische Wirkung besteht
 
-Für alle Grundprofile gelten Erschwernis 0 und Zauberdauer 1 KR. Bei der Umstellung werden die bisherigen Kosten um die bisherige Erschwernis in AsP sowie um 5 AsP je Zauberdauerstufe oberhalb 1 KR erhöht. Die übrigen Profilwerte bleiben unverändert. Modifikatoren können diese Parameter weiterhin verändern.
+Alle Grundprofile haben Erschwernis 0. Die Zauberdauer beträgt 1 KR; einzige Ausnahme ist Heilung mit 5 Min. Modifikatoren können diese Parameter verändern.
 
 Beispiel: Elementare Manipulation hat immer das Grundprofil Erschwernis 0, Kosten 5 AsP, Zauberdauer 1 KR, Reichweite Nah und Wirkungsdauer 1 KR. Feuerstrahl, Flammenwand und das Entzünden eines Lagerfeuers sind Anwendungen derselben Grundwirkung. Eine länger bestehende Flammenwand benötigt den Modifikator Wirkungsdauer erhöhen, keinen eigenen Grundzauber.
 
@@ -908,9 +925,9 @@ Folgende Modifikationen sind möglich:
 - **Mehrere Ziele (+1 Kategorie pro weiterem Ziel)**
 - **Mehrfachausprägung (+1 Kategorie je zusätzlicher Ausprägung):** Wendet dieselbe Grundwirkung auf weitere passende Ausprägungen an, etwa zusätzliche Sinne, Umweltbelastungen, Leiden, Eigenschaften oder Übertragungsmedien. Der jeweilige Zauber bestimmt, welche Ausprägungen passend sind.
 - **Reichweite/Wirkungsdauer erhöhen (+1 Kategorie pro erhöhter Stufe)**
-- **Erschwernis/Kosten/Zauberdauer verringern (+1 Kategorie je verringerter Stufe):**
+- **Erschwernis/Kosten/Zauberdauer verringern (+1 Kategorie je verringerter Stufe)**
 - **Reichweite/Wirkungsdauer verringern (-1 Kategorie pro verringerter Stufe)**
-- **Erschwernis/Kosten/Zauberdauer erhöhen (-1 Kategorie je erhöhter Stufe):**
+- **Erschwernis/Kosten/Zauberdauer erhöhen (-1 Kategorie je erhöhter Stufe)**
 
 
 **Die Summe aller positiven Modifikationsaufschläge darf höchstens Talentwert/3 (abgerundet) Kategorien betragen.** Dazu zählen auch besondere Wirkungsmodifikatoren, Elementwahl, Reichweite und Wirkungsdauer, unabhängig davon, ob sie durch Zeit, AsP oder Erschwernis bezahlt werden. Ein Beispiel mit insgesamt +3 Kategorien benötigt daher mindestens Talentwert 9.
@@ -1045,11 +1062,11 @@ Jedes Lehrfach verwendet genau eine Eigenschaftsbasis für alle zugehörigen Gru
 
 Gesteigert wird nur der Grundzauber: Ein Wert von 0 auf X kostet wie bei Talenten X × (X+1) ÷ 2 × 5 AP. Seine feste Basis ist die aufgerundete halbe Summe der drei unter Basis aus genannten Eigenschaften. Der Talentwert darf diese Basis ohne ausdrückliche Ausnahme durch Heldenpunkte oder Artefakte nicht übersteigen. Einzelne Anwendungen und Modifikatoren haben keine eigenen Eigenschaftsbasen, Talentwerte oder Grundprofile.
 
-Innerhalb der beschriebenen Grundwirkung wird die konkrete Anwendung frei gewählt, etwa ein Feuerstrahl statt eines Windstoßes oder die Heilung eines Gifts statt einer Wunde. Besondere Erweiterungen wie Traumlesung bei Gedankenlesen werden als Modifikatoren mit ihrem Kategorienaufschlag verwendet. Zusätzliche Reichweite, längere Dauer oder andere Veränderungen werden immer vom gemeinsamen Grundprofil aus berechnet.
+Innerhalb der beschriebenen Grundwirkung wird die konkrete Anwendung frei gewählt, etwa ein Feuerstrahl statt eines Windstoßes oder die Heilung eines Gifts statt einer Wunde. Besondere Erweiterungen wie Objektsuche bei Wahrnehmung werden als Modifikatoren mit ihrem Kategorienaufschlag verwendet. Zusätzliche Reichweite, längere Dauer oder andere Veränderungen werden immer vom gemeinsamen Grundprofil aus berechnet.
 
-Eine Probe erzeugt eine ausgewählte Wirkung. Die Qualität beschreibt ihre Stärke, nicht weitere kostenlose Effekte. Verschiedene Anwendungsmöglichkeiten wirken nicht automatisch gleichzeitig. Modifikatoren dürfen kombiniert werden, wenn ihre Beschreibungen zusammenpassen; etwa Verkleidung mit Unsichtbarkeit und Mehrfachausprägung zum Unterdrücken weiterer Sinneseindrücke. Alle Aufschläge werden addiert, und jeder erzeugte Effekt muss durch die Beschreibung des Grundzaubers oder einen Modifikator gedeckt sein. Verschiedene unabhängige Behandlungen oder weitere Schadensangriffe benötigen neue Proben und neue Zauberkosten.
+Eine Probe erzeugt eine ausgewählte Wirkung. Die Qualität beschreibt ihre Stärke, nicht weitere kostenlose Effekte. Verschiedene Anwendungsmöglichkeiten wirken nicht automatisch gleichzeitig. Modifikatoren dürfen kombiniert werden, wenn ihre Beschreibungen zusammenpassen; etwa Verkleidung mit Verbergen und Mehrfachausprägung zum Unterdrücken weiterer Sinneseindrücke. Alle Aufschläge werden addiert, und jeder erzeugte Effekt muss durch die Beschreibung des Grundzaubers oder einen Modifikator gedeckt sein. Verschiedene unabhängige Behandlungen oder weitere Schadensangriffe benötigen neue Proben und neue Zauberkosten.
 
-**Wirkungsdauer:** Sie bestimmt, wie lange eine anhaltende magische Wirkung besteht, und wird stets aus dem Grundprofil abgeleitet. Ein einmaliger Effekt wie Schaden, Heilung, Ortswechsel oder abgeschlossene Materialbearbeitung wird nur einmal abgewickelt. Seine Folgen werden am Ende der Wirkungsdauer nicht rückgängig gemacht; eine Zeitangabe gewährt keine kostenlosen Wiederholungen. Magisch aufrechterhaltene Elementformen und Konstruktionen bestehen nur für die Wirkungsdauer; bei schädlichen Formen gelten die Kontaktregeln der Elementaren Manipulation. Besondere Modifikatoren wie Pakt oder Permanenz dürfen die Dauer ausdrücklich ersetzen.
+**Wirkungsdauer:** Sie bestimmt, wie lange eine anhaltende magische Wirkung besteht, und wird stets aus dem Grundprofil abgeleitet. Ein einmaliger Effekt wie Schaden, Heilung, Ortswechsel oder abgeschlossene Materialbearbeitung wird nur einmal abgewickelt. Seine Folgen werden am Ende der Wirkungsdauer nicht rückgängig gemacht; eine Zeitangabe gewährt keine kostenlosen Wiederholungen. Magisch aufrechterhaltene Elementformen und Konstruktionen bestehen nur für die Wirkungsdauer; bei schädlichen Formen gelten die Kontaktregeln der Elementaren Manipulation. Besondere Modifikatoren wie Permanenz bei Dämonenbeschwörung dürfen die Dauer ausdrücklich ersetzen.
 
 ### Elementwahl
 
@@ -1149,7 +1166,7 @@ Lehrfächer haben keinen eigenen Steigerungswert. Sie ordnen verwandte magische 
 | KL, IN, CH | 0 | 30 + gespeicherter Zauber | 1 KR | Berührung | 1 Monat |
 
 **Wirkung:** Speichert einen bekannten Zaubereffekt in einem Gegenstand, einschließlich eines Zaubertranks. Der gespeicherte Zauber wird mit seinen gewählten Modifikationen gewirkt; seine erzielte Qualität wird gedeckelt durch die QP der Artefaktbindung. Die AsP des gespeicherten Zaubers kommen zu den Bindungskosten hinzu und werden nicht durch Modifikationen der Artefaktbindung verändert. Das Grundprofil speichert eine einmal auslösbare Wirkung. Ohne besonderen Auslöser aktiviert der Benutzer sie durch eine bewusste Berührung des Gegenstands, bei einem Trank durch dessen Einnahme. Beim Speichern werden Wirkung und Zielauswahl festgelegt; Reichweite und Wirkungsdauer des gespeicherten Zaubers gelten beim Auslösen vom Gegenstand aus. Es wird keine neue Zauberprobe abgelegt und keine weitere AsP-Zahlung fällig. Nach dem Auslösen ist die Ladung verbraucht. Die ungenutzte Bindung besteht bis zum Ende der Wirkungsdauer. Weitere verschiedene Zaubereffekte benötigen Mehrfachausprägung und jeweils eigene Zauberproben und AsP.
-Die Wirkungsdauer kann auf Permanent erhöht werden. Dies kostet zusätzlich zu den normalen Kosten 1 AsP permanent pr angfangene 10 AsP des gebundenen Zaubers. Dies geht nur für Zauber, die eine permanente Wirkung haben. Permanente Flammenlanzen oder Wesensbann funktionieren nicht. 
+Die Wirkungsdauer kann auf Permanent erhöht werden. Dies kostet zusätzlich zu den normalen Kosten 1 AsP permanent je angefangene 10 AsP des gebundenen Zaubers. Dies geht nur für Zauber, die eine permanente Wirkung haben. Permanente Flammenlanzen oder ein permanenter Wesenbann funktionieren nicht. 
 
 **Modifikatoren:**
 - **Ladungen (+1 Kategorie je zusätzlicher Ladung):** Speichert weitere einzeln auslösbare Anwendungen derselben Wirkung. Der gebundene Zauber wird bei der Erstellung nur einmal gesprochen. Seine QP gelten dann für jede der Ladungen.
@@ -1268,7 +1285,7 @@ Die Wirkungsdauer kann auf Permanent erhöht werden. Dies kostet zusätzlich zu 
 | --- | ---: | --- | --- | --- | --- |
 | MU, IN, CH | 0 | 10 | 1 KR | Berührung | 1 Std |
 
-**Wirkung:** Verändert oder löscht die Erinnerung an ein bestimmtes Ereignis oder prägt einen gerade wahrgenommenen Eindruck besonders genau ein. Bei 1–3 QP wird ein einzelnes Detail verändert, gelöscht oder bewahrt, bei 4–6 QP eine kurze Szene, bei 7–9 QP ein zusammenhängendes Erlebnis und ab 10 QP dessen feine Einzelheiten. Die konkrete Erinnerung und die gewählte Behandlung werden vor der Probe festgelegt. Unfreiwillige Ziele erschweren die Probe um ihre MR. Eine veränderte Erinnerung ist für das Ziel subjektiv glaubhaft, kann aber durch widersprechende Beweise angezweifelt werden. Nach Ende einer befristeten Wirkung kehrt die ursprüngliche Erinnerung zurück, Besonders eingeprägte Eindrücke werden danach wieder gewöhnlich erinnert und können vergessen werden.
+**Wirkung:** Verändert oder löscht die Erinnerung an ein bestimmtes Ereignis oder prägt einen gerade wahrgenommenen Eindruck besonders genau ein. Bei 1–3 QP wird ein einzelnes Detail verändert, gelöscht oder bewahrt, bei 4–6 QP eine kurze Szene, bei 7–9 QP ein zusammenhängendes Erlebnis und ab 10 QP dessen feine Einzelheiten. Die konkrete Erinnerung und die gewählte Behandlung werden vor der Probe festgelegt. Unfreiwillige Ziele erschweren die Probe um ihre MR. Eine veränderte Erinnerung ist für das Ziel subjektiv glaubhaft, kann aber durch widersprechende Beweise angezweifelt werden. Nach Ende einer befristeten Wirkung kehrt die ursprüngliche Erinnerung zurück. Besonders eingeprägte Eindrücke werden danach wieder gewöhnlich erinnert und können vergessen werden.
 
 Wirkungsdauer erhöhen kann die Wirkung von 1 Stunde auf Permanent verlängern (+5 Kategorien). Dafür werden keine permanenten AsP benötigt. Die Veränderung, Löschung oder genaue Einprägung bleibt dann ohne Zeitlimit bestehen, kann aber mit Zauberbann aufgehoben werden. Das Lernen neuer Informationen und das Bilden neuer Erinnerungen bleiben möglich.
 
@@ -1292,8 +1309,8 @@ Wirkungsdauer erhöhen kann die Wirkung von 1 Stunde auf Permanent verlängern (
 
 **Modifikatoren:**
 - **Fernwahrnehmung (+1 oder +3 Kategorien):** Verlagert den gewählten Sinn an einen sichtbaren oder persönlich bekannten Ort oder zu einem freiwilligen Boten (+1). Ein völlig unbekannter und nicht sichtbarer Ort kostet insgesamt +3; +1 wird dafür nicht zusätzlich bezahlt. Der QP-Bonus gilt auch dort für passende Wahrnehmungsproben. Die Entfernung wird separat mit Reichweite erhöhen von Selbst aus bezahlt. Die Wahrnehmung liefert nur Eindrücke, die der gewählte Sinn am Zielort erfassen könnte.
-- **Objektsuche (+2 Kategorien):** Spürt ein persönlich bekanntes Objekt auf und vermittelt dessen Richtung und Lage durch den gewählten Sinn. Fernwahrnehmung ist enthalten und wird nicht zusätzlich bezahlt. Die Suchreichweite wird von Selbst aus separat erhöht; auch Nahe und Ferne bekannte Orte sind zulässig. Für das Erkennen von Einzelheiten gilt der QP-Bonus. Andere unbekannte Gegenstände und magische Eigenschaften des gesuchten Objekts werden nicht automatisch erkannt.
-- **Entziffern (+2 Kategorien):** Erschließt den vollständigen Inhalt einer vorliegenden Schrift in einer dem Zaubernden unbekannten Sprache oder einem unbekannten Schriftsystem. Fehlende, beschädigte, verschlüsselte oder magisch verborgene Textteile werden nicht ergänzt. Der Zauber vermittelt kein dauerhaftes Sprachwissen.
+- **Objektsuche (+2 Kategorien):** Spürt ein persönlich bekanntes Objekt an einem bekannten Ort auf und vermittelt dessen genaue Lage dort durch den gewählten Sinn. Fernwahrnehmung ist enthalten und wird nicht zusätzlich bezahlt. Der Ort muss innerhalb der Reichweite liegen, die von Selbst aus separat erhöht wird; auch Nahe und Ferne bekannte Orte sind zulässig. Für das Erkennen von Einzelheiten gilt der QP-Bonus. Andere unbekannte Gegenstände und magische Eigenschaften des gesuchten Objekts werden nicht automatisch erkannt.
+- **Entziffern (+2 Kategorien):** Erschließt verborgene oder verschlüsselte Informationen einer vorliegenden Schrift oder Botschaft, etwa eine unbekannte Sprache oder Schrift, eine Geheimschrift, eine Chiffre oder unsichtbar gemachte Zeichen. Fehlende oder zerstörte Textteile werden nicht ergänzt. Der Zauber vermittelt kein dauerhaftes Sprachwissen.
 
 #### Beispiele
 
@@ -1358,7 +1375,7 @@ Gegenstände lassen sich durch einfache Fragen zu ihren aufgenommenen Erinnerung
 **Gemeinsame Basis aus:** IN, CH, GE.
 
 
-**Täuschungen und verwischte Spuren entdecken:** Diese Regel gilt bei allen vier Grundzaubern, wenn ihre konkrete Wirkung Sinneseindrücke fälscht oder verbirgt oder Spuren verwischt. Wer die Wirkung gezielt prüft oder auf einen deutlichen Widerspruch stößt, legt eine passende Sinnesschärfe- oder Spurensuche-Probe ab. Der aktuelle Magieresistenzwert wird als Bonus auf die Probenschwelle addiert; ein negativer Wert wirkt als Malus. Übersteigt die Qualität der gelungenen Probe die QP der Wirkung, erkennt die Person die Täuschung oder die magische Verwischung. Der Zauber wird dadurch nicht aufgehoben, und andere erfahren nicht automatisch davon.
+**Täuschungen und verwischte Spuren entdecken:** Diese Regel gilt bei allen vier Grundzaubern, wenn ihre konkrete Wirkung Sinneseindrücke fälscht oder verbirgt oder Spuren verwischt. Wer die Wirkung gezielt prüft oder auf einen deutlichen Widerspruch stößt, legt eine passende Sinnesschärfe-Probe ab, bei Spuren auch eine Jagen-Probe. Der aktuelle Magieresistenzwert wird als Bonus auf die Probenschwelle addiert; ein negativer Wert wirkt als Malus. Übersteigt die Qualität der gelungenen Probe die QP der Wirkung, erkennt die Person die Täuschung oder die magische Verwischung. Der Zauber wird dadurch nicht aufgehoben, und andere erfahren nicht automatisch davon.
 
 ### Illusion
 
@@ -1422,7 +1439,7 @@ Gegenstände lassen sich durch einfache Fragen zu ihren aufgenommenen Erinnerung
 | --- | ---: | --- | --- | --- | --- |
 | IN, CH, GE | 0 | 10 | 1 KR | Berührung | 1 Min |
 
-**Wirkung:** Verwischen die körperlichen Spuren eines berührten Ziels in einem gewählten Trägermedium. Vorhandene Spuren werden magisch verwischt; während der Wirkungsdauer entstehende Spuren des Ziels ebenfalls. Die bearbeiteten Spuren kehren danach nicht zurück. Eine erfolgreiche Spurensuche über der QP stellt höchstens fest, dass Spuren magisch verwischt wurden; sie rekonstruiert weder deren Verlauf noch den Verursacher.
+**Wirkung:** Verwischt die körperlichen Spuren eines berührten Ziels in einem gewählten Trägermedium. Vorhandene Spuren werden magisch verwischt; während der Wirkungsdauer entstehende Spuren des Ziels ebenfalls. Die bearbeiteten Spuren kehren danach nicht zurück. Eine gelungene Spurensuche mit Sinnesschärfe oder Jagen und einer Qualität über der QP stellt höchstens fest, dass Spuren magisch verwischt wurden; sie rekonstruiert weder deren Verlauf noch den Verursacher.
 
 **Modifikatoren:**
 - **Astrale Verwischung (+2 Kategorien):** Verbirgt oder verwischt die astralen Merkmale und magischen Signaturen der verwischten Spuren.
@@ -1441,7 +1458,7 @@ Gegenstände lassen sich durch einfache Fragen zu ihren aufgenommenen Erinnerung
 
 **Modifikatoren:**
 - **Bedingung (+1 Kategorie):** Legt beim Wirken einen äußerlich feststellbaren Auslöser fest, der bestimmt, wann oder für wen Schrift, Ruf oder Klang wahrnehmbar wird. Möglich sind etwa ein bestimmtes Licht, ein gesprochenes Kennwort oder das Eintreffen einer beim Wirken benannten Person. Die Bedingung erkennt keine Gedanken und identifiziert keine unbekannten Personen.
-- **Selbstzerstörung (+1 Kategorie, Voraussetzung: Bedingung):** Legt zusätzlich fest, bei welchem Ereignis der Träger erlischt, etwa nach dem vollständigen Lesen oder Hören durch eine berechtigte Person oder wenn eine nicht berechtigte Person den Zugriff versucht.
+- **Selbstzerstörung (+1 Kategorie):** Legt fest, bei welchem Ereignis der Träger erlischt, etwa nach dem vollständigen Lesen oder Hören durch eine berechtigte Person oder wenn eine nicht berechtigte Person den Zugriff versucht.
 
 #### Beispiele
 
@@ -1509,7 +1526,7 @@ Nach Ende der Wirkungsdauer kehrt die ursprüngliche Gestalt zurück. Wirkungsda
 | --- | ---: | --- | --- | --- | --- |
 | IN, CH, KO | 0 | 15 | 1 KR | Berührung | 1 Std |
 
-**Wirkung:** Schützt vor einer gewählten gewöhnlichen Umweltbelastung wie Hitze, Kälte oder Witterung oder vor einem gewählten Element. Alle entsprechenden Widerstandsproben einen Bonus von QP. Elementarschaden wird um QP Schutzpunkte reduziert. Der Schutz gewährt weder Atemluft, Nahrung oder Wasser noch materielle Barrieren. Elementwahl-Aufschläge gelten.
+**Wirkung:** Schützt vor einer gewählten gewöhnlichen Umweltbelastung wie Hitze, Kälte oder Witterung oder vor einem gewählten Element. Alle entsprechenden Widerstandsproben erhalten einen Bonus von QP. Elementarschaden wird um QP Schutzpunkte reduziert. Der Schutz gewährt weder Atemluft, Nahrung oder Wasser noch materielle Barrieren. Elementwahl-Aufschläge gelten.
 
 
 #### Beispiele
@@ -1540,8 +1557,8 @@ Nach Ende der Wirkungsdauer kehrt die ursprüngliche Gestalt zurück. Wirkungsda
 - **Wagemut, Entschlossenheit:** Zauberdauer erhöhen (-2 Kategorien: 1 KR auf 1 Minute), Wirkungsdauer erhöhen (+2 Kategorien: 1 Minute auf 1 Stunde)
 - **Scharfes Auge, Sichre Hand:** Grundzauber
 - **Treue Klinge, Sichrer Stand:** Wirkungsdauer erhöhen (+1 Kategorie: 1 Minute auf 5 Minuten)
-- **Karnifolio Raserei:** Wirkungsdauer erhöhen (+1 Kategorie auf 5 Minuten), Mehrfachattribute (+1 Kategorie für KK)
-- **Saft, Kraft, Monstermacht:** Mehrfachattribute (+1 Kategorie für KK)
+- **Karnifolio Raserei:** Wirkungsdauer erhöhen (+1 Kategorie auf 5 Minuten), Mehrfachausprägung (+1 Kategorie für KK)
+- **Saft, Kraft, Monstermacht:** Mehrfachausprägung (+1 Kategorie für KK)
 
 ### Gestaltwandel
 
@@ -1604,7 +1621,7 @@ Die Einschränkung ist eine tatsächliche körperliche Funktionsstörung, keine 
 
 **Wirkung:** Ermöglicht dem Ziel die Fortbewegung durch ein gewähltes Medium (Luft, Wasser, Eis, Humus, Feuer oder Erz), etwa Flug, Schwimmen, Gleiten auf einer Oberfläche oder Durchdringen fester Materie. Dazu gehören die für den Aufenthalt im gewählten Medium nötigen Begleiteffekte: Das Ziel kann dort atmen und erhält gegen dessen unmittelbare Belastungen einen Bonus von QP auf Widerstandsproben sowie QP Schutzpunkte gegen Schaden. So ermöglicht dieselbe Grundwirkung Bewegung im Wasser samt Wasseratmung oder das Durchqueren von Glut samt Hitzeschutz. Diese Begleiteffekte benötigen keinen zusätzlichen Zauber und keine körperliche Verwandlung. Sie gelten nur für das gewählte Medium und schützen nicht vor unabhängigen Angriffen oder anderen Gefahren.
 
-Das Ziel bewegt sich mit höchstens QP Metern pro Kampfrunde und kann anhalten und die Richtung wechseln. Sein eigenes Gewicht sowie getragene Ausrüstung bis QP × 10 kg werden mitbewegt. Schwierige Manöver wie Kunstflug erfordern eine passende Körperbeherrschungsprobe mit einem Bonus von QP; gewöhnliche Lenkung benötigt keinen Modifikator. Weitere Medien benötigen Mehrfachausprägung; Elementwahl-Aufschläge gelten weiterhin. Der Zauber ersetzt weder Nahrung noch Wasser. Allgemeiner Schutz ohne Fortbewegung gehört zu Widerstand; tatsächliche Tiermerkmale wie Kiemen gehören zu Gestaltwandel.
+Das Ziel bewegt sich mit höchstens QP Metern pro Kampfrunde und kann anhalten und die Richtung wechseln. Sein eigenes Gewicht sowie getragene Ausrüstung bis QP × 10 kg werden mitbewegt. Schwierige Manöver wie Kunstflug erfordern eine passende Akrobatikprobe mit einem Bonus von QP; gewöhnliche Lenkung benötigt keinen Modifikator. Weitere Medien benötigen Mehrfachausprägung; Elementwahl-Aufschläge gelten weiterhin. Der Zauber ersetzt weder Nahrung noch Wasser. Allgemeiner Schutz ohne Fortbewegung gehört zu Widerstand; tatsächliche Tiermerkmale wie Kiemen gehören zu Gestaltwandel.
 
 #### Beispiele
 
@@ -1642,9 +1659,8 @@ Das Ziel bewegt sich mit höchstens QP Metern pro Kampfrunde und kann anhalten u
 **Wirkung:** Bewegt ein Ziel mit magischer Kraft, etwa durch Heben, Ziehen oder Stoßen. Das bewegte Gewicht beträgt höchstens QP × 10 kg, die Geschwindigkeit höchstens QP Meter pro Kampfrunde. Während der Wirkungsdauer kann die gewählte Bewegung gelenkt werden. Die Kraft kann auch das Gewicht des Ziels aufheben, ohne es selbst zu bewegen. Einzelne Gegenstände lassen sich präzise bedienen, etwa ein Hebel oder ein Schloss; der Zauber ersetzt weder erforderliches Fachwissen noch das Überwinden einer Verriegelung. Für einen schwierigen mechanischen Eingriff ist eine passende Talentprobe mit Bonus QP erforderlich. Unfreiwillig bewegte Lebewesen erschweren die Zauberprobe um ihre MR und müssen innerhalb der Gewichtsgrenze liegen. Zusätzliche Ziele benötigen Mehrere Ziele. Magisches Versiegeln gehört zu Fixierung, Stoffumwandlung zu Transmutation.
 
 **Modifikatoren:**
-- **Kraftvoll (+1 Kategorie):** Erlaubt einen Schadensangriff oder das gewaltsame Durchbrechen eines Hindernisses. Schaden = 1W6 + QP/2 (aufgerundet), abzüglich passender Rüstung. Weitere Schadensangriffe erfordern jeweils eine neue Probe und die vollen Zauberkosten; die Wirkungsdauer gewährt keine Wiederholungen. Ohne diesen Modifikator verursacht die magische Bewegung selbst keinen Schaden.
-- **Autonome Bewegung (+2 Kategorien):** Lässt einen Gegenstand einen beim Wirken festgelegten schadenslosen Ablauf während der Wirkungsdauer ohne weitere Lenkung wiederholen, etwa Kehren, Rühren oder das Tragen einer Last zu einem bekannten Punkt. Wird diese Modifkation mit Kraftvoll kombiniert, so kann das Objekt normal kämpfen.
-Die Werte sind: Angriff Basis QP + Talentwert QP, Schaden 1W6 + QP/2, LE 5xQP.
+- **Kraftvoll (+1 Kategorie):** Erlaubt einen Schadensangriff oder das gewaltsame Durchbrechen eines Hindernisses. Schaden = 1W6 + QP/2 (aufgerundet), abzüglich passender Rüstung. Weitere Schadensangriffe erfordern jeweils eine neue Probe und die vollen Zauberkosten; die Wirkungsdauer gewährt keine Wiederholungen. Ausnahme ist die Kombination mit Autonome Bewegung. Ohne diesen Modifikator verursacht die magische Bewegung selbst keinen Schaden.
+- **Autonome Bewegung (+2 Kategorien):** Lässt einen Gegenstand einen beim Wirken festgelegten Ablauf während der Wirkungsdauer ohne weitere Lenkung wiederholen, etwa Kehren, Rühren oder das Tragen einer Last zu einem bekannten Punkt. Allein verursacht der Gegenstand dabei keinen Schaden. Wird Autonome Bewegung mit Kraftvoll kombiniert (zusammen +3 Kategorien), kämpft der Gegenstand während der Wirkungsdauer selbstständig; abweichend von Kraftvoll ist dafür keine neue Probe je Angriff nötig. Er hat Basiswert QP und Talentwert QP (Schwelle 2 × QP), verursacht 1W6 + QP/2 (aufgerundet) Schaden und hat 5 × QP LE. Sinkt seine LE auf 0, endet die Wirkung.
 
 #### Beispiele
 
@@ -1680,7 +1696,7 @@ Die Werte sind: Angriff Basis QP + Talentwert QP, Schaden 1W6 + QP/2, LE 5xQP.
 **Wirkung:** Öffnet einen Übergang zwischen der stofflichen Welt und dem Limbus mit einem Durchmesser von QP Spann. Im Limbus kann der Zauber einen Ausgang in die stoffliche Welt öffnen. Die Öffnung führt ausschließlich in den Limbus beziehungsweise aus ihm zurück, niemals direkt in eine dämonische Ebene oder andere Sphäre. Dämonische Korruption droht durch die Öffnung allein nicht.
 
 **Modifikatoren:**
-- **Sog (+2 Kategorien):** Bei +2 zieht die Öffnung während der Wirkungsdauer Wesen und lose Gegenstände innerhalb von 5 Schritt um den Übergang mit QP Schritt pro Kampfrunde auf ihn zu. Ein Wesen kann pro Kampfrunde mit einer Probe auf KO + KK + GE widerstehen; eine gelungene Probe mit Qualität über QP verhindert seine Bewegung in dieser Runde.
+- **Sog (+2 Kategorien):** Die Öffnung zieht während der Wirkungsdauer Wesen und lose Gegenstände innerhalb von 5 Schritt um den Übergang mit QP Schritt pro Kampfrunde auf ihn zu. Ein Wesen kann pro Kampfrunde mit einer Probe auf KO + KK + GE widerstehen; eine gelungene Probe mit Qualität über QP verhindert seine Bewegung in dieser Runde.
 - **Einbahnstraße (+1 Kategorie):** Der Übergang lässt sich nur in einer beim Zaubern festgelegten Richtung passieren. Bei einer Öffnung mit Sog führt diese Richtung in den Limbus.
 
 #### Beispiele
@@ -1842,7 +1858,7 @@ Ein gezielter Elementarangriff verursacht einmal 1W6 + QP/2 Schaden (aufgerundet
 **Wirkung:** Ruft ein erreichbares natürliches Tier einer beim Wirken gewählten bekannten Art zum Zaubernden. Die Reichweite bestimmt, wo sich das Tier beim Wirken befinden darf; es kommt auf gewöhnlichem Weg und erscheint nicht sofort. Bei 1–3 QP nähert es sich vorsichtig, bei 4–6 QP nimmt es freiwilligen Kontakt auf, bei 7–9 QP ist es zu einem einfachen ungefährlichen Dienst bereit und ab 10 QP zu einem anspruchsvollen, seiner Natur entsprechenden Dienst. Fähigkeiten und körperliche Werte folgen dem Tier. Der Zauber erschafft kein fehlendes Tier und ruft weder Dämonen noch Elementare. Weitere Tiere benötigen Mehrere Ziele. Gefährliche Befehle oder vollständige Kontrolle erfordern Zwang, nicht den gemeinsamen Bindungsmodifikator der Wesenbeschwörung. Bei Ende der Wirkung bleibt ein natürliches Tier vorhanden und entscheidet wieder selbst über sein Verhalten.
 
 **Modifikatoren:**
-- **Magisches Tier (+3 Kategorien):** Erschafft statt des Rufs ein vorübergehendes Tier einer bekannten nichtmagischen Art am Zielort, etwa ein Reitpferd. Seine Masse beträgt höchstens QP × 100 kg. Es ist zu gewöhnlichen Diensten bereit, besitzt aber nur die natürlichen Fähigkeiten seiner Art. Es verschwindet nach Ende der Wirkungsdauer, hinterlässt weder verwertbare Körperteile noch Nahrung und kann nicht permanent gemacht werden. Weitere Tiere benötigen Mehrere Ziele.
+- **Magisches Tier (+3 Kategorien):** Ruft statt eines natürlichen Tiers ein erreichbares magisches Tier einer bekannten Art herbei, etwa ein Einhorn oder einen Hippogriff. Es kommt wie bei der Grundwirkung auf gewöhnlichem Weg; die QP bestimmen ebenso seine Bereitschaft. Fähigkeiten und Werte folgen dem Tier. Ein fehlendes Tier wird nicht erschaffen. Weitere Tiere benötigen Mehrere Ziele.
 
 #### Beispiele
 
@@ -1876,9 +1892,11 @@ Ein gezielter Elementarangriff verursacht einmal 1W6 + QP/2 Schaden (aufgerundet
 | --- | ---: | --- | --- | --- | --- |
 | MU, CH, CH | 0 | 40 | 1 KR | Berührung | 1 Std |
 
-**Wirkung:** Ruft einen niederen Dämon in einen vorbereiteten Ritualkreis am berührten Ort. Er ist zunächst nicht kontrolliert und muss durch Verhandlung, Bindung oder Pakt zur Kooperation bewegt werden. QP bestimmt seine Macht für die Bannung; bei passenden Verhandlungsproben mit dem gerufenen Wesen erhält der Beschwörer einen Bonus von QP/2 (aufgerundet). Die Art des Dämons und seine Fähigkeiten folgen der gewählten Domäne und Beschwörungsstufe, nicht allein den QP.
+**Wirkung:** Ruft einen niederen Dämon in einen vorbereiteten Ritualkreis am berührten Ort. Er ist zunächst nicht kontrolliert und muss durch Verhandlung oder Bindung zur Kooperation bewegt werden. QP bestimmt seine Macht für die Bannung; bei passenden Verhandlungsproben mit dem gerufenen Wesen erhält der Beschwörer einen Bonus von QP/2 (aufgerundet). Die Art des Dämons und seine Fähigkeiten folgen der gewählten Domäne und Beschwörungsstufe, nicht allein den QP.
 
 Gewisse Dämonen benötigen ein Gefäß, in das sie einfahren können, beispielsweise Leichen für Dämonen der Domäne Thargunitoth oder Werkzeuge für gewisse Dämonen der Domäne Agrimoth. Diese müssen bei der Beschwörung bereitgestellt werden.
+
+**Untote:** Untote entstehen ausschließlich durch diesen Zauber. Der Beschwörer ruft einen Dämon der Domäne Thargunitoth, der in eine bereitgestellte Leiche fährt und sie belebt. Der belebte Körper gilt als Untoter: Bindung und Permanenz wirken auf ihn wie auf einen Dämon, und Wesenbann beendet die Belebung. Je Untotem wird eine Leiche benötigt; weitere Untote benötigen Mehrere Ziele.
 
 **Modifikatoren:**
 - **Gehörnter Dämon (+3 Kategorien je Horn):** Ruft einen Dämon der gewählten Hornzahl. Die niedrigeren Hornstufen werden nicht zusätzlich bezahlt.
@@ -1903,7 +1921,7 @@ Gewisse Dämonen benötigen ein Gefäß, in das sie einfahren können, beispiels
 | --- | ---: | --- | --- | --- | --- |
 | MU, CH, CH | 0 | 25 | 1 KR | Nah | 1 Std |
 
-**Wirkung:** Ruft einen Geist oder Kobold, nicht Dämonen oder Elementare. Beim Wirken kann eine geeignete Wesenart oder ein bestimmter, dem Beschwörer bekannter Geist gewählt werden; ein unbekannter Geist wird dadurch nicht identifiziert. QP bestimmt die Macht des gerufenen Wesens für die Bannung. Bei passenden Verhandlungsproben erhält der Beschwörer einen Bonus von QP/2 (aufgerundet); der Geist muss einer Bitte nicht zustimmen. Das allgemeine Korruptionsrisiko der Dämonenbeschwörung gilt hier nicht.
+**Wirkung:** Ruft einen Geist oder Kobold, nicht Dämonen oder Elementare. Beim Wirken wird eine geeignete Wesenart gewählt; ein unbekannter Geist wird dadurch nicht identifiziert. QP bestimmt die Macht des gerufenen Wesens für die Bannung. Bei passenden Verhandlungsproben erhält der Beschwörer einen Bonus von QP/2 (aufgerundet); der Geist muss einer Bitte nicht zustimmen. Das allgemeine Korruptionsrisiko der Dämonenbeschwörung gilt hier nicht.
 
 **Modifikatoren:**
 - **Spezifischer Geist (+1 Kategorie):** Ruft einen bestimmten, bekannten Geist
@@ -1940,7 +1958,7 @@ Die Liturgiekenntnis funktioniert wie ein Talent und folgt dem Basiswert + Talen
 | Phex | (MU + IN + CH) ÷ 2 | Gott der Diebe und Händler |
 | Peraine | (KL + IN + CH) ÷ 2 | Göttin der Landwirtschaft und Fruchtbarkeit |
 | Ingerimm | (MU + KK + CH) ÷ 2 | Gott des Feuers und Handwerks |
-| Rahja | (IN + GE + CH) ÷ 2 | Göttin der Liebe und Rausch |
+| Rahja | (IN + GE + CH) ÷ 2 | Göttin der Liebe und des Rausches |
 
 
 ### Liturgiekenntnis-Probe
@@ -1961,14 +1979,14 @@ Liturgien haben **Stufe 0 bis VI**. Eine Liturgie kann nur gewirkt werden, wenn 
 Liturgien funktionieren ähnlich wie Zauber, verwenden aber Karmaenergie (KE) statt Astralenergie und basieren auf der Liturgiekenntnis statt auf einzelnen Zauberwerten.
 
 **Probe:** Liturgiekenntnis - Erschwernis mit W20 unterwürfeln
-**Kosten:** Bei Erfolg volle KE, bei Misserfolg halbe KE
+**Kosten:** Bei Erfolg volle KP, bei Misserfolg halbe KP
 **Qualität:** Differenz zwischen Schwelle und Wurf (max. Liturgiekenntnis-Talentwert)
 
-### Liturgiegrade
+### Liturgiestufen
 
-Liturgien sind in Grade eingeteilt, die Kosten und Schwierigkeit bestimmen:
+Die verwendete Stufe bestimmt Erschwernis und Kosten:
 
-| Grad | Erschwernis | KE-Kosten        |
+| Stufe | Erschwernis | KP-Kosten        |
 |------|-------------|------------------|
 | 0    | 0           | 2                |
 | I    | 0           | 5                |
@@ -1980,16 +1998,16 @@ Liturgien sind in Grade eingeteilt, die Kosten und Schwierigkeit bestimmen:
 
 ### Modifikatoren
 
-Wie bei Zaubern können Liturgien durch Modifikatoren angepasst werden. Die zusätzlichen "Kategorien" können frei auf Erschwernis, Kosten und Zauberdauer verteilt werden.
+Wie bei Zaubern können Liturgien durch Modifikatoren angepasst werden. Jeder Modifikator erhöht die verwendete Stufe; Erschwernis und KP-Kosten richten sich nach der so erreichten Stufe. Sie darf den Weihegrad nicht übersteigen.
 
-**Maximale Modifikationen:** Liturgiekenntnis-Talentwert ÷ 3 (abgerundet) Kategorien
+**Maximale Modifikationen:** Liturgiekenntnis-Talentwert ÷ 3 (abgerundet) Stufen
 
 #### Verfügbare Modifikatoren
 
-- **Bereich (+2 Grade):** Betrifft einen Bereich von etwa 5 Schritt Radius
-- **Mehrere Ziele (+1 Grade verzehnfacht die Anzahl Ziele)**
-- **Erhöhte Reichweite (+1 Grade pro Reichweitenkategorie)**
-- **Erhöhte Wirkungsdauer (+1 Grade pro Wirkungsdauerkategorie)**
+- **Bereich (+2 Stufen):** Betrifft einen Bereich von etwa 5 Schritt Radius
+- **Mehrere Ziele (+1 Stufe verzehnfacht die Anzahl Ziele)**
+- **Erhöhte Reichweite (+1 Stufe pro Reichweitenkategorie)**
+- **Erhöhte Wirkungsdauer (+1 Stufe pro Wirkungsdauerkategorie)**
 
 ## Liturgien nach Stufe
 
@@ -2012,7 +2030,7 @@ Alle zwölf Formen sind jedem Geweihten des Zwölferkreises automatisch bekannt.
 - **Feuersegen (Ingerimm):** Segnet ein Feuer oder eine Waffe und verleiht +Qualität÷2 Feuerschaden für Qualität Stunden.
 - **Harmoniesegen (Rahja):** Mildert Streit und gewährt +Qualität÷2 auf soziale Proben für Qualität Stunden.
 
-### Stufe 1 – Kleine, unmittelbare Wunder
+### Stufe I – Kleine, unmittelbare Wunder
 
 - **Göttliches Zeichen** — **Gottheiten:** alle Zwölfgötter. Erzeugt ein sichtbares oder hörbares Zeichen, das die Gegenwart oder Zustimmung der Gottheit ausdrückt. Es vermittelt keine Prophezeiung und beantwortet keine Frage.
 - **Prophezeiung** — **Gottheiten:** alle Zwölfgötter. Gibt eine knappe, bildhafte Ahnung zu einer eng umrissenen Frage oder einem nahen Ereignis. Die Aussage ist nicht sicher und lässt Deutungsspielraum.
@@ -2029,7 +2047,7 @@ Alle zwölf Formen sind jedem Geweihten des Zwölferkreises automatisch bekannt.
 - **Wundersame Blütenpracht** — **Gottheit:** Tsa. Lässt auf einer kleinen Fläche für kurze Zeit natürliche Frühlingsblumen erblühen. Sie wachsen nicht dauerhaft weiter, wenn Boden oder Klima ungeeignet sind.
 - **Heilige Schmiedeglut** — **Gottheit:** Ingerimm. Erhöht für kurze Zeit die Hitze eines vorhandenen Feuers bis zur Schmiedeglut. Es erschafft kein Feuer und lenkt es nicht.
 
-### Stufe 2 – Verlässliche Hilfe und gezielte Einzelwirkungen
+### Stufe II – Verlässliche Hilfe und gezielte Einzelwirkungen
 
 - **Sprachverständigung** — **Gottheiten:** alle Zwölfgötter. Ermöglicht zwei oder mehr Beteiligten, eine gesprochene Sprache für kurze Zeit zu verstehen und zu sprechen. QP bestimmen Reichweite und Zahl der Personen; es überträgt keine Gedanken.
 - **Tierempathie** — **Gottheiten:** Efferd, Tsa. Lässt den Geweihten für kurze Zeit die Gefühle eines Tieres wahrnehmen; gelegentlich zeigen sich flüchtige Gedankenbilder. Efferds Ausprägung richtet sich auf Meerestiere, Tsas auf Tiere allgemein. Sie ermöglicht keine Kontrolle und zunächst keine sprachähnliche Verständigung. Wird die Liturgie auf Stufe III erhöht, kann sie eine geistige Verständigung ermöglichen; wie viel ein Tier mitteilen kann, hängt von seiner natürlichen Intelligenz ab.
@@ -2069,7 +2087,7 @@ Alle zwölf Formen sind jedem Geweihten des Zwölferkreises automatisch bekannt.
 - **Rauschsegen** — **Gottheit:** Rahja. Verstärkt für kurze Zeit die angenehmen Sinneseindrücke eines freiwillig eingegangenen Rausches. Er zwingt niemanden zum Konsum und hebt keine Vergiftung auf.
 - **Heiliges Liebesspiel** — **Gottheit:** Rahja. Segnet eine freiwillige intime Begegnung und macht sie für die Beteiligten besonders erfüllend. Es wirkt nur, solange alle Beteiligten zustimmen.
 
-### Stufe 3 – Bereichswunder, starke Banne und Gruppenwirkungen
+### Stufe III – Bereichswunder, starke Banne und Gruppenwirkungen
 
 - **Zauber- und Fluchbruch** — **Gottheiten:** alle Zwölfgötter. Hebt eine anhaltende magische, karmale oder verfluchte Wirkung auf, wenn die erzielten QP mindestens ihrer Stärke entsprechen. Bei mächtigeren Wirkungen unterdrückt sie den Effekt nur vorübergehend.
 - **Exorzismus** — **Gottheiten:** alle Zwölfgötter. Vertreibt einen anwesenden unheiligen Geist oder löst eine Besessenheit, sofern die Probe dessen Widerstand überwindet. Er bannt keine gewöhnlichen Zauber und zerstört das Wesen nicht automatisch.
@@ -2108,7 +2126,7 @@ Alle zwölf Formen sind jedem Geweihten des Zwölferkreises automatisch bekannt.
 - **Phexens Elsterflug** — **Gottheit:** Phex. Entrückt ein berührtes Objekt von höchstens 10 kg an einen unerreichbaren Ort am Himmel. Dort bleibt es maximal ein Jahr und einen Tag; danach kann es als Sternschnuppe zurückkehren, als Belohnung dienen oder verloren bleiben.
 
 
-### Stufe 4 – Mächtige Eingriffe und besondere Schutzwirkungen
+### Stufe IV – Mächtige Eingriffe und besondere Schutzwirkungen
 
 - **Magiebann** — **Gottheit:** Praios. Errichtet für kurze Zeit eine Zone, in der aktive Magie aufgehoben und neue Zauberei verhindert wird. Die Wirkung erfasst auch magische Artefakte im Bereich, unterdrückt sie aber nur vorübergehend.
 - **Dunkelheit vertreiben** — **Gottheit:** Praios. Bannt eine übernatürliche Dunkelheit oder Schattenwirkung aus einem begrenzten Bereich. Es hebt keine beliebigen Zauber auf.
@@ -2128,7 +2146,7 @@ Alle zwölf Formen sind jedem Geweihten des Zwölferkreises automatisch bekannt.
 
 - **Nemekaths Zwiesprache** — **Gottheit:** Boron. Versetzt den Geweihten in Trance und löst seine Seele vom Körper, damit er in der Geisterwelt mit anwesenden Geistern sprechen kann. Diese müssen nicht antworten; die Rückkehr in den Körper bleibt Teil des Ritualrisikos.
 
-### Stufe 5 – Große und anhaltende Wunder
+### Stufe V – Große und anhaltende Wunder
 
 - **Anathema** — **Gottheiten:** alle Zwölfgötter. Erklärt ein bestimmtes Wesen oder einen Ort für unheilig und entzieht ihm göttliche Anerkennung. Es ist ein dauerhaftes kirchliches Urteil, kein allgemeiner Schadenzauber.
 - **Konsekration** — **Gottheiten:** alle Zwölfgötter. Bittet die Gottheit, einen eigens dafür vorbereiteten Tempel oder heiligen Ort anzunehmen und dauerhaft zu weihen. Die endgültige Weihe bleibt eine Entscheidung der Gottheit.
@@ -2153,7 +2171,7 @@ Alle zwölf Formen sind jedem Geweihten des Zwölferkreises automatisch bekannt.
 - **Phexens Meisterschlüssel** — **Gottheit:** Phex. Erschafft für einen einzelnen Versuch einen geweihten Schlüssel, der mechanische und manche magische Schlösser öffnen kann. Mächtige Schutzzauber können widerstehen.
 - **Phexens Schatten** — **Gottheit:** Phex. Verbirgt den Geweihten für kurze Zeit in einem Schattenbereich, sodass gewöhnliche Beobachter ihn kaum wahrnehmen. Helles Licht oder gezielte Suche kann die Täuschung durchbrechen.
 
-### Stufe 6 – Höchste Kirchenwunder
+### Stufe VI – Höchste Kirchenwunder
 
 Nur die folgenden Zwölfgott-Kirchen führen eigene Liturgien der höchsten Stufe. Diese Stufe ist der Höhepunkt des Katalogs.
 
@@ -2171,7 +2189,7 @@ Nur die folgenden Zwölfgott-Kirchen führen eigene Liturgien der höchsten Stuf
 ## Mirakel
 
 Mirakel sind spontane Steigerungen von Eigenschaften oder Talenten durch göttliche Eingebung.
-Um ein Mirakel zu wirken, ist ein Stoßgebet nötig (1 Aktion), sowie eine Liturgiekenntnisprobe und 5KP.
+Um ein Mirakel zu wirken, ist ein Stoßgebet nötig (1 Aktion), sowie eine Liturgiekenntnisprobe und 5 KP.
 Für die nächste Aktion ist die entsprechende Eigenschaft oder das entsprechende Talent um QP/2 des Geweihten erhöht.
 Es können nur Aktionen beeinflusst werden, die dem Wesen der Gottheit entsprechen.
 
@@ -2189,24 +2207,23 @@ Praios ist der Herr der Sonne und des Lichts, Hüter der Zeit und oberster Richt
 - Charisma (bei der Verkündung göttlicher Wahrheit)
 
 **Talente:**
-- Götter & Kulte (Wissen über göttliche Ordnung)
-- Überreden (Verkündung der Wahrheit)
+- Götter und Kulte (Wissen über göttliche Ordnung)
+- Überzeugen (Verkündung der Wahrheit und Autorität des Gesetzes)
 - Menschenkenntnis (Erkennen von Lügen und Betrug)
-- Einschüchtern (Autorität des Gesetzes)
 - Etikette (höfische Gerechtigkeit)
-- Nahkampf (im Kampf gegen das Böse)
+- Bewaffnet (im Kampf gegen das Böse)
 - Reiten (als Vertreter göttlicher Autorität)
-- Rechtskunde (Kenntnis von Gesetz und Ordnung)
+- Gelehrsamkeit (Kenntnis von Gesetz und Ordnung)
 
 ### Liturgien für Praios Geweihte
 
 - **0:** Zwölf Primärsegnungen
-- **1:** Göttliches Zeichen; Prophezeiung; Blendstrahl; Innere Ruhe; Objektsegen
-- **2:** Sprachverständigung; Initiation; Objektweihe; Heiliger Befehl; Lehnseid; Magiesicht; Goldene Rüstung
-- **3:** Zauber- und Fluchbruch; Exorzismus; Furcht lösen und bannen; Seelenprüfung; Vision; Argelions Mantel; Licht des Herrn; Praios’ Mahnung; Ordnender Blick; Unverstellter Blick
-- **4:** Magiebann; Dunkelheit vertreiben; Seelenheilung; Wille zur Wahrheit; Liturgieeinweisung; Ordination
-- **5:** Anathema; Konsekration; Zerschmetternder Bannstrahl; Argelions bannende Hand; Garafans Gleißende Schwingen
-- **6:** Arcanum Interdictum
+- **I:** Göttliches Zeichen; Prophezeiung; Blendstrahl; Innere Ruhe; Objektsegen
+- **II:** Sprachverständigung; Initiation; Objektweihe; Heiliger Befehl; Lehnseid; Magiesicht; Goldene Rüstung
+- **III:** Zauber- und Fluchbruch; Exorzismus; Furcht lösen und bannen; Seelenprüfung; Vision; Argelions Mantel; Licht des Herrn; Praios’ Mahnung; Ordnender Blick; Unverstellter Blick
+- **IV:** Magiebann; Dunkelheit vertreiben; Seelenheilung; Wille zur Wahrheit; Liturgieeinweisung; Ordination
+- **V:** Anathema; Konsekration; Zerschmetternder Bannstrahl; Argelions bannende Hand; Garafans Gleißende Schwingen
+- **VI:** Arcanum Interdictum
 
 ## Rondra - Göttin des Krieges und des Kampfes
 
@@ -2224,7 +2241,7 @@ Rondra steht für Mut, Ehre und den offenen Kampf. Ihre Geweihten stellen sich G
 **Talente:**
 - Götter und Kulte (Wissen über Rondras Gebote und Rituale)
 - Kriegskunst (Planung und Führung eines gerechten Kampfes)
-- Bewaffneter Nahkampf (im offenen Zweikampf)
+- Bewaffnet (im offenen Zweikampf)
 - Reiten (auf Reisen und im Kampf)
 - Überzeugen (um andere für Mut und Ehre zu gewinnen)
 - Etikette (bei Duellen und formellen Herausforderungen)
@@ -2233,12 +2250,12 @@ Rondra steht für Mut, Ehre und den offenen Kampf. Ihre Geweihten stellen sich G
 ### Liturgien für Rondra Geweihte
 
 - **0:** Zwölf Primärsegnungen
-- **1:** Göttliches Zeichen; Prophezeiung; Objektsegen
-- **2:** Sprachverständigung; Initiation; Objektweihe; Heiliger Befehl; Wetter und Gewässer
-- **3:** Zauber- und Fluchbruch; Exorzismus; Seelenprüfung; Vision; Tiergestalt
-- **4:** Liturgieeinweisung; Ordination
-- **5:** Anathema; Konsekration; Rondras wundersame Rüstung; Segnung der Schlacht
-- **6:** Kriegsruf der Kirche
+- **I:** Göttliches Zeichen; Prophezeiung; Objektsegen
+- **II:** Sprachverständigung; Initiation; Objektweihe; Heiliger Befehl; Wetter und Gewässer
+- **III:** Zauber- und Fluchbruch; Exorzismus; Seelenprüfung; Vision; Tiergestalt
+- **IV:** Liturgieeinweisung; Ordination
+- **V:** Anathema; Konsekration; Rondras wundersame Rüstung; Segnung der Schlacht
+- **VI:** Kriegsruf der Kirche
 
 ## Efferd - Gott der Meere und Winde
 
@@ -2265,11 +2282,11 @@ Efferd herrscht über Meer, Wind und wechselhaftes Wetter. Seine Geweihten begle
 ### Liturgien für Efferd Geweihte
 
 - **0:** Zwölf Primärsegnungen
-- **1:** Göttliches Zeichen; Prophezeiung; Objektsegen
-- **2:** Sprachverständigung; Tierempathie; Initiation; Objektweihe; Heiliger Befehl; Wetter und Gewässer; Gesegneter Fang; Ruf der Gefährten
-- **3:** Zauber- und Fluchbruch; Exorzismus; Seelenprüfung; Vision; Tiergestalt; Bootssegen; Mannschaftssegen
-- **4:** Liturgieeinweisung; Ordination
-- **5:** Anathema; Konsekration
+- **I:** Göttliches Zeichen; Prophezeiung; Objektsegen
+- **II:** Sprachverständigung; Tierempathie; Initiation; Objektweihe; Heiliger Befehl; Wetter und Gewässer; Gesegneter Fang; Ruf der Gefährten
+- **III:** Zauber- und Fluchbruch; Exorzismus; Seelenprüfung; Vision; Tiergestalt; Bootssegen; Mannschaftssegen
+- **IV:** Liturgieeinweisung; Ordination
+- **V:** Anathema; Konsekration
 
 ## Travia - Göttin des Herdes und der Gastfreundschaft
 
@@ -2296,12 +2313,12 @@ Travia schützt Herd, Familie, Ehe und Gastfreundschaft. Ihre Geweihten nehmen R
 ### Liturgien für Travia Geweihte
 
 - **0:** Zwölf Primärsegnungen
-- **1:** Göttliches Zeichen; Prophezeiung; Mahlzeit segnen; Objektsegen
-- **2:** Sprachverständigung; Initiation; Objektweihe; Heiliger Befehl; Nahrung erschaffen; Heimstein verorten; Treue des Tiergefährten; Feuerhaut
-- **3:** Zauber- und Fluchbruch; Exorzismus; Seelenprüfung; Vision; Tiergestalt; Freundliche Aufnahme; Segnung des Heimes; Schwellenbann; Speisen und Wasser reinigen; Segen der Heiligen Noiona
-- **4:** Liturgieeinweisung; Ordination
-- **5:** Anathema; Konsekration; Gebet der sicheren Zuflucht
-- **6:** Große Weihe des Heimsteins; Travias verborgene Halle
+- **I:** Göttliches Zeichen; Prophezeiung; Mahlzeit segnen; Objektsegen
+- **II:** Sprachverständigung; Initiation; Objektweihe; Heiliger Befehl; Nahrung erschaffen; Heimstein verorten; Treue des Tiergefährten; Feuerhaut
+- **III:** Zauber- und Fluchbruch; Exorzismus; Seelenprüfung; Vision; Tiergestalt; Freundliche Aufnahme; Segnung des Heimes; Schwellenbann; Speisen und Wasser reinigen; Segen der Heiligen Noiona
+- **IV:** Liturgieeinweisung; Ordination
+- **V:** Anathema; Konsekration; Gebet der sicheren Zuflucht
+- **VI:** Große Weihe des Heimsteins; Travias verborgene Halle
 
 ## Boron - Gott des Todes und der Ruhe
 
@@ -2328,11 +2345,11 @@ Boron wacht über Tod, Schlaf und die Ruhe der Seelen. Seine Geweihten begleiten
 ### Liturgien für Boron Geweihte
 
 - **0:** Zwölf Primärsegnungen
-- **1:** Göttliches Zeichen; Prophezeiung; Gesegneter Schlaf; Ruf zur Ruhe; Objektsegen
-- **2:** Sprachverständigung; Traumwirken; Initiation; Objektweihe; Heiliger Befehl; Kräuterwissen; Geisterblick; Tiefschlaf; Grabweihung
-- **3:** Zauber- und Fluchbruch; Exorzismus; Furcht lösen und bannen; Seelenprüfung; Vision; Tiergestalt; Hauch Borons; Siegel Borons; Segen der Heiligen Noiona
-- **4:** Liturgieeinweisung; Ordination; Nemekaths Zwiesprache
-- **5:** Anathema; Konsekration
+- **I:** Göttliches Zeichen; Prophezeiung; Gesegneter Schlaf; Ruf zur Ruhe; Objektsegen
+- **II:** Sprachverständigung; Traumwirken; Initiation; Objektweihe; Heiliger Befehl; Kräuterwissen; Geisterblick; Tiefschlaf; Grabweihung
+- **III:** Zauber- und Fluchbruch; Exorzismus; Furcht lösen und bannen; Seelenprüfung; Vision; Tiergestalt; Hauch Borons; Siegel Borons; Segen der Heiligen Noiona
+- **IV:** Liturgieeinweisung; Ordination; Nemekaths Zwiesprache
+- **V:** Anathema; Konsekration
 
 ## Hesinde - Göttin des Wissens und der Magie
 
@@ -2351,7 +2368,7 @@ Hesinde steht für Wissen, Weisheit, Magie und die Kunst des Denkens. Ihre Gewei
 - Gelehrsamkeit (bei Forschung und der Einordnung von Wissen)
 - Magiekunde (beim Verständnis magischer Phänomene)
 - Alchemie (bei der Untersuchung und Herstellung von Substanzen)
-- Prophezeihen (bei der Deutung von Zeichen und möglichen Entwicklungen)
+- Prophezeien (bei der Deutung von Zeichen und möglichen Entwicklungen)
 - Götter und Kulte (Kenntnis Hesindes und religiöser Überlieferungen)
 - Lehren (bei Unterricht und Wissensvermittlung)
 - Schätzen (bei der Prüfung von Büchern, Artefakten und Sammlungen)
@@ -2359,11 +2376,11 @@ Hesinde steht für Wissen, Weisheit, Magie und die Kunst des Denkens. Ihre Gewei
 ### Liturgien für Hesinde Geweihte
 
 - **0:** Zwölf Primärsegnungen
-- **1:** Göttliches Zeichen; Prophezeiung; Sprechende Symbole; Objektsegen
-- **2:** Sprachverständigung; Initiation; Objektweihe; Heiliger Befehl; Magiesicht; Gift erkennen
-- **3:** Zauber- und Fluchbruch; Exorzismus; Seelenprüfung; Vision; Tiergestalt; Argelions Mantel; Ordnender Blick; Hesindes Fingerzeig; Aura der Form; Unverstellter Blick; Graues Siegel
-- **4:** Zauberspiegel; Seelenheilung; Liturgieeinweisung; Ordination; Alchimistische Erkenntnis
-- **5:** Anathema; Konsekration; Argelions bannende Hand; Schöpferische Eingebung
+- **I:** Göttliches Zeichen; Prophezeiung; Sprechende Symbole; Objektsegen
+- **II:** Sprachverständigung; Initiation; Objektweihe; Heiliger Befehl; Magiesicht; Gift erkennen
+- **III:** Zauber- und Fluchbruch; Exorzismus; Seelenprüfung; Vision; Tiergestalt; Argelions Mantel; Ordnender Blick; Hesindes Fingerzeig; Aura der Form; Unverstellter Blick; Graues Siegel
+- **IV:** Zauberspiegel; Seelenheilung; Liturgieeinweisung; Ordination; Alchimistische Erkenntnis
+- **V:** Anathema; Konsekration; Argelions bannende Hand; Schöpferische Eingebung
 
 ## Firun - Gott der Jagd und Kälte
 
@@ -2390,11 +2407,11 @@ Firun verkörpert die unerbittliche Natur, die Jagd und die Kälte des Winters. 
 ### Liturgien für Firun Geweihte
 
 - **0:** Zwölf Primärsegnungen
-- **1:** Göttliches Zeichen; Prophezeiung; Objektsegen
-- **2:** Sprachverständigung; Initiation; Objektweihe; Heiliger Befehl; Wetter und Gewässer
-- **3:** Zauber- und Fluchbruch; Exorzismus; Furcht lösen und bannen; Seelenprüfung; Vision; Tiergestalt
-- **4:** Liturgieeinweisung; Ordination
-- **5:** Anathema; Konsekration
+- **I:** Göttliches Zeichen; Prophezeiung; Objektsegen
+- **II:** Sprachverständigung; Initiation; Objektweihe; Heiliger Befehl; Wetter und Gewässer
+- **III:** Zauber- und Fluchbruch; Exorzismus; Furcht lösen und bannen; Seelenprüfung; Vision; Tiergestalt
+- **IV:** Liturgieeinweisung; Ordination
+- **V:** Anathema; Konsekration
 
 ## Tsa - Göttin der Erneuerung und Heilung
 
@@ -2416,17 +2433,17 @@ Tsa steht für Leben, Wandel, Heilung und jeden Neuanfang. Ihre Geweihten helfen
 - Lehren (bei der Begleitung und Förderung anderer)
 - Götter und Kulte (Kenntnis von Tsas Lehren und Festen)
 - Gelehrsamkeit (bei der Suche nach neuen Erkenntnissen)
-- Tierempathie (im fürsorglichen Umgang mit Tieren)
+- Wildnisleben (im fürsorglichen Umgang mit Tieren)
 
 ### Liturgien für Tsa Geweihte
 
 - **0:** Zwölf Primärsegnungen
-- **1:** Göttliches Zeichen; Prophezeiung; Objektsegen; Gegenstände reparieren; Kälbchensegen; Wundersame Blütenpracht
-- **2:** Sprachverständigung; Tierempathie; Heilwunder; Initiation; Objektweihe; Heiliger Befehl; Segensreicher Neuanfang
-- **3:** Zauber- und Fluchbruch; Exorzismus; Seelenprüfung; Vision; Tiergestalt; Eidechsenhaut; Verbergen
-- **4:** Liturgieeinweisung; Ordination; Befreiung
-- **5:** Anathema; Konsekration; Tsas Wunderbare Erneuerung
-- **6:** Tsas ewige Jugend
+- **I:** Göttliches Zeichen; Prophezeiung; Objektsegen; Gegenstände reparieren; Kälbchensegen; Wundersame Blütenpracht
+- **II:** Sprachverständigung; Tierempathie; Heilwunder; Initiation; Objektweihe; Heiliger Befehl; Segensreicher Neuanfang
+- **III:** Zauber- und Fluchbruch; Exorzismus; Seelenprüfung; Vision; Tiergestalt; Eidechsenhaut; Verbergen
+- **IV:** Liturgieeinweisung; Ordination; Befreiung
+- **V:** Anathema; Konsekration; Tsas Wunderbare Erneuerung
+- **VI:** Tsas ewige Jugend
 
 ## Phex - Gott der Diebe und Händler
 
@@ -2453,12 +2470,12 @@ Phex steht für Glück, Handel, List und alles, was im Verborgenen geschieht. Se
 ### Liturgien für Phex Geweihte
 
 - **0:** Zwölf Primärsegnungen
-- **1:** Göttliches Zeichen; Prophezeiung; Objektsegen
-- **2:** Sprachverständigung; Initiation; Objektweihe; Heiliger Befehl; Magiesicht; Auge des Händlers; Auge des Mondes; Blick für das Handwerk
-- **3:** Zauber- und Fluchbruch; Exorzismus; Seelenprüfung; Vision; Tiergestalt; Verbergen; Unverstellter Blick; Graues Siegel; Phexens Augenzwinkern; Phexens Elsterflug
-- **4:** Liturgieeinweisung; Ordination; Nebelgestalt; Phexens Sternenwurf
-- **5:** Anathema; Konsekration; Phexens Meisterschlüssel; Phexens Schatten
-- **6:** Schattenlarve
+- **I:** Göttliches Zeichen; Prophezeiung; Objektsegen
+- **II:** Sprachverständigung; Initiation; Objektweihe; Heiliger Befehl; Magiesicht; Auge des Händlers; Auge des Mondes; Blick für das Handwerk
+- **III:** Zauber- und Fluchbruch; Exorzismus; Seelenprüfung; Vision; Tiergestalt; Verbergen; Unverstellter Blick; Graues Siegel; Phexens Augenzwinkern; Phexens Elsterflug
+- **IV:** Liturgieeinweisung; Ordination; Nebelgestalt; Phexens Sternenwurf
+- **V:** Anathema; Konsekration; Phexens Meisterschlüssel; Phexens Schatten
+- **VI:** Schattenlarve
 
 ## Peraine - Göttin der Landwirtschaft und Fruchtbarkeit
 
@@ -2485,11 +2502,11 @@ Peraine wacht über Ackerbau, Heilkunst und das Gedeihen allen Lebens. Ihre Gewe
 ### Liturgien für Peraine Geweihte
 
 - **0:** Zwölf Primärsegnungen
-- **1:** Göttliches Zeichen; Prophezeiung; Kälbchensegen; Mahlzeit segnen; Objektsegen
-- **2:** Sprachverständigung; Heilwunder; Initiation; Objektweihe; Heiliger Befehl; Pflanzengespür; Kleiner Giftbann
-- **3:** Zauber- und Fluchbruch; Exorzismus; Seelenprüfung; Vision; Tiergestalt; Saat schützen; Speisen und Wasser reinigen; Segen der Heiligen Noiona
-- **4:** Liturgieeinweisung; Ordination
-- **5:** Anathema; Konsekration; Frühlingslobpreisung
+- **I:** Göttliches Zeichen; Prophezeiung; Kälbchensegen; Mahlzeit segnen; Objektsegen
+- **II:** Sprachverständigung; Heilwunder; Initiation; Objektweihe; Heiliger Befehl; Pflanzengespür; Kleiner Giftbann
+- **III:** Zauber- und Fluchbruch; Exorzismus; Seelenprüfung; Vision; Tiergestalt; Saat schützen; Speisen und Wasser reinigen; Segen der Heiligen Noiona
+- **IV:** Liturgieeinweisung; Ordination
+- **V:** Anathema; Konsekration; Frühlingslobpreisung
 
 ## Ingerimm - Gott des Feuers und Handwerks
 
@@ -2515,12 +2532,12 @@ Ingerimm steht für Feuer, Erz, Handwerk und das Schaffen mit den eigenen Hände
 ### Liturgien für Ingerimm Geweihte
 
 - **0:** Zwölf Primärsegnungen
-- **1:** Göttliches Zeichen; Prophezeiung; Gegenstände reparieren; Heilige Schmiedeglut; Objektsegen
-- **2:** Sprachverständigung; Handwerk segnen; Initiation; Objektweihe; Heiliger Befehl; Blick für das Handwerk; Feuerhaut; Felsenschutz; Metall erhitzen; Segensreicher Neuanfang
-- **3:** Zauber- und Fluchbruch; Exorzismus; Seelenprüfung; Vision; Waliburias Wehr
-- **4:** Liturgieeinweisung; Ordination; Feuer lenken; Unterirdische Gefahr erspüren
-- **5:** Anathema; Konsekration; Lavaströme lenken; Schutz vor Ingerimms Zorn; Schöpferische Eingebung
-- **6:** Eherne Kraft – lodernder Zorn
+- **I:** Göttliches Zeichen; Prophezeiung; Gegenstände reparieren; Heilige Schmiedeglut; Objektsegen
+- **II:** Sprachverständigung; Handwerk segnen; Initiation; Objektweihe; Heiliger Befehl; Blick für das Handwerk; Feuerhaut; Felsenschutz; Metall erhitzen; Segensreicher Neuanfang
+- **III:** Zauber- und Fluchbruch; Exorzismus; Seelenprüfung; Vision; Waliburias Wehr
+- **IV:** Liturgieeinweisung; Ordination; Feuer lenken; Unterirdische Gefahr erspüren
+- **V:** Anathema; Konsekration; Lavaströme lenken; Schutz vor Ingerimms Zorn; Schöpferische Eingebung
+- **VI:** Eherne Kraft – lodernder Zorn
 
 ## Rahja - Göttin der Liebe und des Rausches
 
@@ -2547,9 +2564,9 @@ Rahja steht für Liebe, Schönheit, Sinnlichkeit, Kunst und Lebensfreude. Ihre G
 ### Liturgien für Rahja Geweihte
 
 - **0:** Zwölf Primärsegnungen
-- **1:** Göttliches Zeichen; Prophezeiung; Gesegneter Schlaf; Objektsegen; Rausch lösen
-- **2:** Sprachverständigung; Traumwirken; Initiation; Objektweihe; Heiliger Befehl; Rauschsegen; Heiliges Liebesspiel
-- **3:** Zauber- und Fluchbruch; Exorzismus; Seelenprüfung; Vision; Tiergestalt; Fest der Freude; Segen der Heiligen Noiona
-- **4:** Liturgieeinweisung; Ordination; Befreiung
-- **5:** Anathema; Konsekration; Khablas makelloser Leib
-- **6:** Rahjas Sinnlichkeit
+- **I:** Göttliches Zeichen; Prophezeiung; Gesegneter Schlaf; Objektsegen; Rausch lösen
+- **II:** Sprachverständigung; Traumwirken; Initiation; Objektweihe; Heiliger Befehl; Rauschsegen; Heiliges Liebesspiel
+- **III:** Zauber- und Fluchbruch; Exorzismus; Seelenprüfung; Vision; Tiergestalt; Fest der Freude; Segen der Heiligen Noiona
+- **IV:** Liturgieeinweisung; Ordination; Befreiung
+- **V:** Anathema; Konsekration; Khablas makelloser Leib
+- **VI:** Rahjas Sinnlichkeit

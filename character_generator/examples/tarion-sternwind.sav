@@ -1,0 +1,117 @@
+save_format: character_state_v2
+ap_total: 10000
+sections:
+  - id: Kopfzeile
+    items:
+      - id: character
+        label: Tarion Sternwind
+        fields:
+          - { id: race, type: select, value: Halbelf }
+          - { id: profession, type: select, value: Magier }
+          - { id: culture, type: text, value: Mittelreich }
+          - { id: age, type: text, value: "45" }
+          - { id: home, type: text, value: Donnerbach }
+          - { id: concept, type: text, value: Kampfmagier und Elementarist }
+  - id: Eigenschaften
+    items:
+      - { id: MU, value: 9 }
+      - { id: KL, value: 10 }
+      - { id: IN, value: 9 }
+      - { id: CH, value: 7 }
+      - { id: GE, value: 7 }
+      - { id: KK, value: 5 }
+      - { id: KO, value: 5 }
+  - id: Ressourcen
+    items:
+      - { id: LE, value: 4 }
+      - { id: AE, value: 9 }
+      - { id: MR, value: 4 }
+      - { id: Heldenpunkte, value: 2 }
+  - id: Talente
+    groups:
+      - id: kampf
+        items:
+          - { id: bewaffneter_nahkampf, value: 8 }
+      - id: koerper
+        items:
+          - { id: akrobatik, value: 3 }
+          - { id: reiten, value: 3 }
+      - id: gesellschaft
+        items:
+          - { id: etikette, value: 4 }
+          - { id: ueberzeugen, value: 3 }
+      - id: wissen
+        items:
+          - { id: alchemie, value: 5 }
+          - { id: kriegskunst, value: 8 }
+          - { id: magiekunde, value: 14 }
+          - { id: gelehrsamkeit, value: 10 }
+      - id: natur
+        items:
+          - { id: sinnesschaerfe, value: 6 }
+  - id: Zauber
+    groups:
+      - id: metamagie
+        items:
+          - { id: magischer_schutz, value: 13 }
+          - { id: bann, value: 10 }
+      - id: erkenntnismagie
+        items:
+          - { id: analyse, value: 10 }
+      - id: bewegungsmagie
+        items:
+          - { id: fortbewegung, value: 12 }
+          - { id: telekinese, value: 7 }
+      - id: stoffmagie
+        items:
+          - { id: elementare_manipulation, value: 10 }
+      - id: beschwoerung
+        items:
+          - { id: elementarbeschwoerung, value: 12 }
+  - id: Sprachen
+    items:
+      - id: sprache_01
+        value: M
+        fields:
+          - { id: label, type: select, value: Garethi }
+      - id: sprache_02
+        value: 7
+        fields:
+          - { id: label, type: select, value: Isdira }
+      - id: sprache_03
+        value: 6
+        fields:
+          - { id: label, type: select, value: Bosparano }
+      - id: sprache_04
+        value: 1
+        fields:
+          - { id: label, type: select, value: Zhayad }
+  - id: Waffen
+    items:
+      - id: weapon_1
+        label: Kampfstab
+        fields:
+          - { id: kampftalent, type: select, value: bewaffneter_nahkampf }
+          - { id: f1, type: number, value: 2 }
+          - { id: f2, type: number, value: 3 }
+          - { id: f3, type: number, value: 1 }
+          - { id: geschwindigkeit, type: number, value: 0 }
+          - { id: reichweite, type: number, value: 0 }
+          - { id: verbergen, type: number, value: 0 }
+  - id: Ausrüstung
+    items:
+      - id: gear_1
+        label: Zauberstab
+        fields:
+          - { id: quantity, type: number, value: 1 }
+          - { id: note, type: text, value: Mit Flammensplitter }
+      - id: gear_2
+        label: Elementarkreide
+        fields:
+          - { id: quantity, type: number, value: 3 }
+          - { id: note, type: text, value:  }
+      - id: gear_3
+        label: Grimoire
+        fields:
+          - { id: quantity, type: number, value: 1 }
+          - { id: note, type: text, value: Elementare Formeln }

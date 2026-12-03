@@ -4,6 +4,8 @@ let defs = null; // definitions.yaml
 let ui   = null; // layout.yaml
 let attributeSectionId = 'Eigenschaften';
 let deprecatedEntries = [];
+// Noch leere Auswahlkarten je Sektion ("+ Zauber" gedrückt, aber noch nichts gewählt). Reiner Bildschirmzustand, wird nicht gespeichert.
+let pendingSelections = {};
 
 const state = {
   ap_total: 0,
@@ -18,6 +20,9 @@ const els = {
   apRemaining: document.getElementById('apRemaining'),
   printBtn: document.getElementById('printBtn'),
   saveBtn: document.getElementById('saveBtn'),
+  loadBtn: document.getElementById('loadBtn'),
+  clearBtn: document.getElementById('clearBtn'),
+  saveStatus: document.getElementById('saveStatus'),
   fileInput: document.getElementById('fileInput'),
   sampleControls: document.getElementById('sampleCharacterControls'),
   sampleSelect: document.getElementById('sampleCharacterSelect'),
@@ -49,6 +54,16 @@ function createPrintSelectControl(select){
   return wrapper;
 }
 function setText(id,v){ const el=document.getElementById(id); if(el) el.textContent=String(v); }
+// Marks a value input whose value exceeds its basis (section option max_value_from_basis).
+function markBasisLimit(sec, inputId, value, basis){
+  const el = document.getElementById(inputId);
+  if (!el || !sec.max_value_from_basis) return false;
+  const over = parseNum(value) > parseNum(basis);
+  el.classList.toggle('over-limit', over);
+  if (over) el.title = `${sec.max_value_hint} (Basis ${basis})`;
+  else el.removeAttribute('title');
+  return over;
+}
 function setInput(id,v){ const el=document.getElementById(id); if(el && el.tagName==='INPUT'){ el.value=(v===0||v===undefined||v==='')?'':String(v); } }
 function makeNumInput(val,on,allowedTextValues=[]){ const i=document.createElement('input'); i.type='text'; i.placeholder='0'; i.value=(val===0||val===undefined||val==='')?'':String(val); i.className='num'; i.addEventListener('input',()=>{ const raw=String(i.value).trim(); const special=(allowedTextValues||[]).find(item=>String(item).toUpperCase()===raw.toUpperCase()); on(special ?? parseNum(raw)); }); return i; }
 function isNumericFieldType(type){ return type === 'number' || type === 'input.number_text'; }
@@ -874,6 +889,8 @@ function normalize(defs){
     calc_id: sec.calc_id || 'base_plus_value',
     cost_cpi: sec.cost_per_increment ?? 0,
     allowed_text_values: sec.allowed_text_values || [],
+    max_value_from_basis: !!sec.max_value_from_basis,
+    max_value_hint: sec.max_value_hint || 'Wert übersteigt den Basiswert',
     exclude_from_ap: !!sec.exclude_from_ap,
     include_in_ap_when: sec.include_in_ap_when || null,
     selectable_items: sec.selectable_items || null,
@@ -923,8 +940,23 @@ function normalize(defs){
 }
 
 // state init
+// Optionale Farb-/Schriftwerte aus Einstellungen.theme überschreiben die CSS-Standardwerte in style.css.
+const THEME_PROPERTIES = {
+  paper: '--paper', desk: '--desk', ink: '--ink', muted: '--muted', accent: '--accent',
+  line: '--line', wash: '--wash', body_font: '--body-font', heading_font: '--heading-font'
+};
+function applyTheme(theme){
+  const style = document.documentElement?.style;
+  if (!style) return;
+  Object.values(THEME_PROPERTIES).forEach(property => style.removeProperty?.(property));
+  Object.entries(theme || {}).forEach(([key, value]) => {
+    if (THEME_PROPERTIES[key] && value !== undefined && value !== null) style.setProperty(THEME_PROPERTIES[key], String(value));
+  });
+}
+
 function init(defText, layoutText){
   deprecatedEntries = [];
+  pendingSelections = {};
   defs = jsyaml.load(defText);
   ui   = jsyaml.load(layoutText);
 
@@ -936,6 +968,7 @@ function init(defText, layoutText){
     '--heading-font-size': get(ui, 'Einstellungen.typography.heading_font_size', '9.5pt'),
     '--title-font-size': get(ui, 'Einstellungen.typography.title_font_size', '11pt')
   }).forEach(([property, value]) => document.documentElement?.style.setProperty(property, String(value)));
+  applyTheme(get(ui, 'Einstellungen.theme', {}));
 
   state.ap_total = parseNum(get(defs,'globals.ap_total',0));
 
@@ -1028,13 +1061,26 @@ function updateVisibility() {
             const groupElement = document.querySelector(`[data-group-ref="${section.id}-${group.id}"]`);
             if (!groupElement) return;
 
-            const shouldShow = group.show_if.rules
-              ? evaluateVisibilityRules(group.show_if, currentState)
-              : evaluateVisibilityRule(group.show_if, currentState);
+            const shouldShow = matchesCondition(group.show_if, currentState);
             groupElement.style.display = shouldShow || groupElement.querySelector('.deprecated-entry') ? '' : 'none';
           });
         });
     });
+    updateItemVisibility(currentState);
+    numberPages([...document.querySelectorAll('[data-page-id]')]);
+}
+
+// Einzelne Einträge mit show_if (z. B. AE nur für Magiebegabte): alle Zellen der Zeile ein- oder ausblenden.
+function updateItemVisibility(currentState){
+  sections.forEach(sec => (sec.items || []).forEach(it => {
+    if (!it.show_if) return;
+    const display = matchesCondition(it.show_if, currentState) ? '' : 'none';
+    document.querySelectorAll(`[data-item-ref="${itemRef(sec, it)}"]`).forEach(cell => { cell.style.display = display; });
+  }));
+}
+
+function itemRef(sec, it, valueKeyPrefix = null){
+  return `${sec.id}::${generateKey(sec, it, 'value', valueKeyPrefix)}`;
 }
 
 function evaluateVisibilityRules(visibility, currentState) {
@@ -1052,7 +1098,17 @@ function evaluateVisibilityRules(visibility, currentState) {
     }
 }
 
+// Eine Bedingung ist eine Einzelregel ({ field, operator, value }) oder eine Gruppe ({ logic, rules }).
+// Gruppen dürfen verschachtelt werden, z. B. "magiebegabt UND NICHT geweiht".
+function matchesCondition(condition, currentState) {
+  if (!condition) return true;
+  return condition.rules
+    ? evaluateVisibilityRules(condition, currentState)
+    : evaluateVisibilityRule(condition, currentState);
+}
+
 function evaluateVisibilityRule(rule, currentState) {
+  if (rule.rules) return evaluateVisibilityRules(rule, currentState);
   if (!rule.field) return true;
 
   const fieldValue = currentState[rule.field];
@@ -1119,10 +1175,12 @@ function render(){
 
   (ui.Seiten || []).forEach(page => {
     const pageEl = document.createElement('div');
-    pageEl.className = 'page page-grid';
+    pageEl.className = ['page', 'page-grid', page.class].filter(Boolean).join(' ');
     pageEl.dataset.pageId = page.id || '';
 
     applyGrid(pageEl, page.grid, 2);
+    const pageHeader = renderPageHeader(page);
+    if (pageHeader) pageEl.appendChild(pageHeader);
 
 	if (page.page_break_before === 'always') {
 	  pageEl.classList.add('print-page-break-before');
@@ -1138,6 +1196,12 @@ function render(){
 
       const area = renderSection(sec, secRef); // liefert .card
       if (!area) return;
+      applyAreaExtras(area, secRef);
+      // Ohne Bereichstitel wandert der "+"-Button in den Seitenkopf, statt eine eigene Zeile zu belegen.
+      if (!secRef.titel_anzeigen && pageHeader) {
+        const controls = [...area.children].find(child => child.classList.contains('row-controls'));
+        if (controls) pageHeader.insertBefore(controls, pageHeader.querySelector('.page-number'));
+      }
 
       // Spaltenbreite/Span anwenden
       if (Array.isArray(page.grid?.columns_percent)) {
@@ -1158,6 +1222,41 @@ function render(){
     els.root.appendChild(pageEl);
   });
   renderDeprecatedEntries();
+}
+
+// Seitenkopf aus dem Layout: Titel links, Seitenzahl rechts (seitenkopf: false blendet ihn aus).
+function renderPageHeader(page){
+  if (!page.titel || page.seitenkopf === false) return null;
+  const header = document.createElement('div');
+  header.className = 'page-header';
+  const title = document.createElement('h1');
+  title.textContent = page.titel;
+  header.appendChild(title);
+  header.appendChild(createDiv('', 'page-number'));
+  return header;
+}
+
+// Seitenzahlen zählen nur sichtbare Seiten, damit Bildschirm und Druck übereinstimmen.
+function numberPages(pageElements){
+  const visible = pageElements.filter(pageEl => pageEl.style.display !== 'none');
+  visible.forEach((pageEl, index) => {
+    const number = pageEl.querySelector('.page-number');
+    if (number) number.textContent = `Seite ${index + 1} / ${visible.length}`;
+  });
+}
+
+// Optionale Bereichsangaben aus dem Layout: hinweis (Text unter dem Titel) und leerzeilen (Linien zum Ausfüllen im Druck).
+function applyAreaExtras(area, ref){
+  if (ref.hinweis) {
+    const hint = createDiv(ref.hinweis, 'hint area-hint');
+    area.insertBefore(hint, area.children[ref.titel_anzeigen ? 1 : 0] || null);
+  }
+  const lineCount = Math.max(0, Math.floor(parseNum(ref.leerzeilen)));
+  if (lineCount) {
+    const lines = createDiv(undefined, 'blank-lines');
+    for (let i = 0; i < lineCount; i++) lines.appendChild(createDiv(undefined, 'blank-line'));
+    area.appendChild(lines);
+  }
 }
 
 function renderDeprecatedEntries(){
@@ -1321,6 +1420,7 @@ function buildTable(items, sec, ref, opts = {}){
   if (rowActions) columnDefs.push('max-content');
   const columnTemplate = columnDefs.join(' ');
   table.style.setProperty('--cols', columnTemplate);
+  table.style.setProperty('--col-count', columnDefs.length); // für die Mindestbreite auf schmalen Bildschirmen
   if (fieldsLayout && columns.some(col => col.col_width)) table.style.setProperty('--field-cols', columnTemplate);
   let cellContainer = table;
   const push = node => cellContainer.appendChild(node);
@@ -1333,6 +1433,7 @@ function buildTable(items, sec, ref, opts = {}){
 
   // 4) Rows
   for (const it of items) {
+    const firstCellIndex = table.children.length;
     // Vorberechnung (optional baseOverride für Gruppen)
     const metrics = computeBasisAndTotal(sec, it, valueKeyPrefix);
     const basisVal = (baseOverride !== null && baseOverride !== undefined) ? baseOverride : metrics.basis;
@@ -1595,6 +1696,12 @@ function buildTable(items, sec, ref, opts = {}){
       });
       push(btn);
     }
+    if (it.show_if) {
+      const ref = itemRef(sec, it, valueKeyPrefix);
+      for (let i = firstCellIndex; i < table.children.length; i++) {
+        if (table.children[i].dataset) table.children[i].dataset.itemRef = ref;
+      }
+    }
   }
 
   return table;
@@ -1603,19 +1710,13 @@ function buildTable(items, sec, ref, opts = {}){
 function renderDropdown(sec, ref) {
   const container = document.createElement('div');
   container.className = 'dropdown-container';
-  container.style.padding = '10px';
-  
+
   // Label
   const label = document.createElement('label');
   label.textContent = sec.label;
-  label.style.display = 'block';
-  label.style.marginBottom = '5px';
-  label.style.fontWeight = 'bold';
-  
+
   // Dropdown
   const select = document.createElement('select');
-  select.style.width = '100%';
-  select.style.padding = '5px';
   
   // Leere Option
   const emptyOption = document.createElement('option');
@@ -1676,28 +1777,6 @@ function renderSelectableItems(sec, ref, container){
     ...(sec.items || []).map(item => ({ item, prefix: null, group: null })),
     ...(sec.groups || []).flatMap(group => group.items.map(item => ({ item, prefix: `${sec.id}-${group.id}`, group })))
   ];
-  const select = document.createElement('select');
-  select.className = 'item-picker print-hide';
-  select.setAttribute('aria-label', config.add_label);
-  const empty = document.createElement('option');
-  empty.value = '';
-  empty.textContent = config.add_label;
-  select.appendChild(empty);
-  entries.filter(entry => !isItemSelected(sec, entry.item, entry.prefix)).forEach(entry => {
-    const option = document.createElement('option');
-    option.value = entry.item.id;
-    option.textContent = entry.group ? `${entry.group.label}: ${entry.item.label}` : entry.item.label;
-    select.appendChild(option);
-  });
-  select.disabled = select.options.length === 1;
-  select.addEventListener('change', () => {
-    const entry = entries.find(entry => entry.item.id === select.value);
-    if (!entry) return;
-    setItemSelected(sec, entry.item, true, entry.prefix);
-    render();
-    recalc();
-  });
-  container.appendChild(select);
   const list = createDiv(undefined, 'selected-items');
   list.style.setProperty('--item-columns', Math.max(1, Math.floor(parseNum(ref.spalten || 1))));
   entries.filter(entry => isItemSelected(sec, entry.item, entry.prefix)).forEach(entry => {
@@ -1721,7 +1800,63 @@ function renderSelectableItems(sec, ref, container){
     }, row);
     list.appendChild(row);
   });
+  for (let i = 0; i < (pendingSelections[sec.id] || 0); i++) list.appendChild(renderPendingSelection(sec, entries));
   container.appendChild(list);
+}
+
+function addPendingSelection(sec){
+  pendingSelections[sec.id] = (pendingSelections[sec.id] || 0) + 1;
+  render();
+  recalc();
+  const pending = document.querySelectorAll(`[data-section-ref="${sec.id}"] .pending-item select`);
+  pending[pending.length - 1]?.focus();
+}
+
+function closePendingSelection(sec){
+  pendingSelections[sec.id] = Math.max(0, (pendingSelections[sec.id] || 0) - 1);
+}
+
+// Leere Karte mit Auswahlliste; erst die Auswahl trägt den Eintrag ein.
+function renderPendingSelection(sec, entries){
+  const config = sec.selectable_items;
+  const card = createDiv(undefined, 'selected-item pending-item');
+  const select = document.createElement('select');
+  select.setAttribute('aria-label', config.empty_label || config.add_label);
+  const empty = document.createElement('option');
+  empty.value = '';
+  empty.textContent = config.empty_label || '-- auswählen --';
+  select.appendChild(empty);
+  entries.filter(entry => !isItemSelected(sec, entry.item, entry.prefix)).forEach(entry => {
+    const option = document.createElement('option');
+    option.value = entry.item.id;
+    option.textContent = entry.group ? `${entry.group.label}: ${entry.item.label}` : entry.item.label;
+    select.appendChild(option);
+  });
+  select.addEventListener('change', () => {
+    const entry = entries.find(candidate => candidate.item.id === select.value);
+    if (!entry) return;
+    setItemSelected(sec, entry.item, true, entry.prefix);
+    closePendingSelection(sec);
+    render();
+    recalc();
+  });
+  const remove = document.createElement('button');
+  remove.type = 'button';
+  remove.className = 'row-remove';
+  remove.title = config.remove_label || 'Entfernen';
+  remove.setAttribute('aria-label', remove.title);
+  const icon = document.createElement('img');
+  icon.src = 'icons/trash-2.svg';
+  icon.alt = '';
+  remove.appendChild(icon);
+  remove.addEventListener('click', () => {
+    closePendingSelection(sec);
+    render();
+    recalc();
+  });
+  card.appendChild(select);
+  card.appendChild(remove);
+  return card;
 }
 
 function itemDetailsWithCommonModifiers(sec, item, group){
@@ -1739,30 +1874,40 @@ function renderSection(sec, ref){
   card.className = 'card';
   card.setAttribute('data-section-ref', sec.id);
   card.classList.add(ref.breite === 2 ? 'area-wide' : 'area-narrow');
+  // Titelzeile: Überschrift links, Aktionen wie "+ Eintrag" rechts daneben.
+  let titleRow = null;
   if (ref.titel_anzeigen){
-    const h = document.createElement('h2'); h.textContent = sec.label; card.appendChild(h);
-	
-    if (sec.basis?.length){ const hint=createDiv(`Basis aus (${sec.basis.join(' + ')}) / 2, gerundet`,'hint'); card.appendChild(hint); }
-    const formulaHint = sectionFormulaHint(sec);
-    if (formulaHint) card.appendChild(createDiv(formulaHint, 'hint'));
-    renderCommonModifiers(card, sec.common_modifiers);
+    titleRow = createDiv(undefined, 'card-title');
+    const h = document.createElement('h2'); h.textContent = sec.label; titleRow.appendChild(h);
+    card.appendChild(titleRow);
+  }
+  // Rechenhinweise und gemeinsame Modifikatoren erscheinen auch ohne Bereichstitel.
+  if (sec.basis?.length){ const hint=createDiv(`Basis aus (${sec.basis.join(' + ')}) / 2, gerundet`,'hint'); card.appendChild(hint); }
+  const formulaHint = sectionFormulaHint(sec);
+  if (formulaHint) card.appendChild(createDiv(formulaHint, 'hint'));
+  renderCommonModifiers(card, sec.common_modifiers);
+
+  // Einheitlich für alle Sektionen, in die man Einträge hinzufügt: ein "+"-Button in der Titelzeile.
+  const repeatableCfg = getRepeatableConfig(sec);
+  const addAction = sec.selectable_items
+    ? { label: sec.selectable_items.add_label, add: () => addPendingSelection(sec) }
+    : repeatableCfg && (sec.groups || []).length === 0
+      ? { label: repeatableCfg.add_label, add: () => addRepeatableRow(sec) }
+      : null;
+  if (addAction) {
+    const controls = document.createElement('div');
+    controls.className = 'row-controls';
+    const addBtn = document.createElement('button');
+    addBtn.type = 'button';
+    addBtn.textContent = addAction.label;
+    addBtn.addEventListener('click', addAction.add);
+    controls.appendChild(addBtn);
+    (titleRow || card).appendChild(controls);
   }
 
   if (sec.selectable_items) {
     renderSelectableItems(sec, ref, card);
     return card;
-  }
-
-  const repeatableCfg = getRepeatableConfig(sec);
-  if (repeatableCfg && (sec.groups || []).length === 0) {
-    const controls = document.createElement('div');
-    controls.className = 'row-controls';
-    const addBtn = document.createElement('button');
-    addBtn.type = 'button';
-    addBtn.textContent = repeatableCfg.add_label;
-    addBtn.addEventListener('click', () => addRepeatableRow(sec));
-    controls.appendChild(addBtn);
-    card.appendChild(controls);
   }
 
   
@@ -1785,9 +1930,7 @@ function renderSection(sec, ref){
 
     const container = document.createElement('div');
     container.className = 'split-grid';
-    container.style.display = 'grid';
     container.style.gridTemplateColumns = `repeat(${colsSplit}, minmax(0,1fr))`;
-    container.style.gap = '12px';
 
     let start = 0;
     for (let i = 0; i < colsSplit; i++){
@@ -1879,10 +2022,11 @@ sections.forEach(sec => {
     const tot = metrics.totalValue;
     const k = cpi(secCpi, null, it.overrides);
 
-    if (includeInAp) spent += progressionApCost(metrics.calcId, value, k);
+    if (includeInAp && matchesCondition(it.show_if, state.values)) spent += progressionApCost(metrics.calcId, value, k);
 
     setText(generateDisplayId('row-basis', sec, it, 'value'), basis);
     setInput(generateDisplayId('row-input', sec, it, 'value'), metrics.displayValue ?? value);
+    markBasisLimit(sec, generateDisplayId('row-input', sec, it, 'value'), value, basis);
     setText(generateDisplayId('row-total', sec, it, 'value'), tot);
     flatComputedCols.forEach(col => {
       setText(generateDisplayId('row-computed', sec, it, col.key), computeCellValue(sec, it, col));
@@ -1890,12 +2034,7 @@ sections.forEach(sec => {
   });
 
   (sec.groups || []).forEach(gr => {
-    if (gr.show_if) {
-      const visible = gr.show_if.rules
-        ? evaluateVisibilityRules(gr.show_if, state.values)
-        : evaluateVisibilityRule(gr.show_if, state.values);
-      if (!visible) return;
-    }
+    if (!matchesCondition(gr.show_if, state.values)) return;
 
     const valueKeyPrefix = `${sec.id}-${gr.id}`;
     (gr.items || []).forEach(it => {
@@ -1910,6 +2049,7 @@ sections.forEach(sec => {
 
       setText(generateDisplayId('row-basis', sec, it, 'value', valueKeyPrefix), basis);
       setInput(generateDisplayId('row-input', sec, it, 'value', valueKeyPrefix), value);
+      markBasisLimit(sec, generateDisplayId('row-input', sec, it, 'value', valueKeyPrefix), value, basis);
       setText(generateDisplayId('row-total', sec, it, 'value', valueKeyPrefix), tot);
       groupComputedCols.forEach(col => {
         setText(
@@ -1939,6 +2079,7 @@ sections.forEach(sec => {
   els.apRemaining.textContent = String(remaining);
   updateConfiguredStatsDisplay();
   updateVisibility();
+  scheduleAutosave();
 }
 
 // I/O
@@ -1950,6 +2091,16 @@ function wireButtons(){
   if (els.saveBtn && !els.saveBtn.__wired){
     els.saveBtn.addEventListener('click', saveSav);
     els.saveBtn.__wired=true;
+  }
+  if (els.loadBtn && els.fileInput && !els.loadBtn.__wired){
+    els.loadBtn.addEventListener('click', () => els.fileInput.click());
+    els.loadBtn.__wired=true;
+  }
+  if (els.clearBtn && !els.clearBtn.__wired){
+    els.clearBtn.addEventListener('click', () => {
+      if (confirm('Alle Eingaben dieses Charakters löschen? Nicht gespeicherte Daten gehen verloren.')) clearCharacter();
+    });
+    els.clearBtn.__wired=true;
   }
   if (els.fileInput && !els.fileInput.__wired){
     els.fileInput.setAttribute('accept','.yaml,.yml,.sav');
@@ -2007,7 +2158,7 @@ function wireButtons(){
   }
 
   if (!wireButtons.__visibilityWired){
-    const schedule = () => setTimeout(updateVisibility, 10);
+    const schedule = () => { setTimeout(updateVisibility, 10); scheduleAutosave(); };
     document.addEventListener('change', (e) => {
       if (e.target.matches('input, select')) schedule();
     });
@@ -2035,7 +2186,7 @@ async function saveSav(){
   const url  = URL.createObjectURL(blob);
   const a = document.createElement('a');
   a.href = url;
-  a.download = `${document.getElementById(`row-input-character-name`).value || 'Unbenannt'}.sav`;
+  a.download = `${document.getElementById('row-input-character-name')?.value || 'Unbenannt'}.sav`;
   document.body.appendChild(a);
   a.click();
   a.remove();
@@ -2353,10 +2504,72 @@ function preserveDeprecatedSection(savedSec){
 }
 
 // Boot
+// Autospeichern: der aktuelle Stand liegt als v2-Spielstand im localStorage,
+// je System unter globalThis.CHARACTER_STORAGE_KEY (gesetzt von index.html).
+const AUTOSAVE_DELAY_MS = 300;
+let autosaveReady = false;
+let autosaveTimer = null;
+
+function autosaveStorage(){
+  const key = globalThis.CHARACTER_STORAGE_KEY;
+  if (!key) return null;
+  try { return globalThis.localStorage ? { key, store: globalThis.localStorage } : null; }
+  catch { return null; } // Zugriff kann bei gesperrtem Speicher eine Exception werfen
+}
+
+function setSaveStatus(text){
+  if (els.saveStatus) els.saveStatus.textContent = text;
+}
+
+function writeAutosave(){
+  const storage = autosaveStorage();
+  if (!storage) return;
+  try {
+    storage.store.setItem(storage.key, JSON.stringify(buildSave()));
+    setSaveStatus('Automatisch gespeichert');
+  } catch (error) {
+    console.warn('Autospeichern fehlgeschlagen.', error);
+    setSaveStatus('Lokales Speichern nicht verfügbar');
+  }
+}
+
+function scheduleAutosave(){
+  if (!autosaveReady) return;
+  clearTimeout(autosaveTimer);
+  autosaveTimer = setTimeout(writeAutosave, AUTOSAVE_DELAY_MS);
+}
+
+function restoreAutosave(){
+  const storage = autosaveStorage();
+  if (!storage) return false;
+  try {
+    const raw = storage.store.getItem(storage.key);
+    if (!raw) return false;
+    loadCharacterDocument(JSON.parse(raw));
+    setSaveStatus('Letzter Stand wiederhergestellt');
+    return true;
+  } catch (error) {
+    console.warn('Gespeicherter Stand konnte nicht wiederhergestellt werden und wird ignoriert.', error);
+    return false;
+  }
+}
+
+function clearCharacter(){
+  clearTimeout(autosaveTimer);
+  const storage = autosaveStorage();
+  try { storage?.store.removeItem(storage.key); } catch { /* Speicher nicht verfügbar */ }
+  init(defText, layText);
+  render();
+  recalc();
+  setSaveStatus('Bogen geleert');
+}
+
 function boot(){
   init(defText, layText);
   render();                     // baut DOM
   recalc();                     // berechnet AP/Basis/Gesamt
+  restoreAutosave();            // überschreibt den leeren Bogen mit dem letzten Stand
+  autosaveReady = true;         // erst danach speichern, sonst würde der leere Bogen den Stand überschreiben
   wireButtons();                // Buttons/IO
 }
 

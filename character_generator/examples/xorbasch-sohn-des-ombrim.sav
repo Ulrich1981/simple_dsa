@@ -1,0 +1,112 @@
+save_format: character_state_v2
+ap_total: 8000
+sections:
+  - id: Kopfzeile
+    items:
+      - id: character
+        label: "Xorbasch, Sohn des Ombrim"
+        fields:
+          - { id: race, type: select, value: Zwerg }
+          - { id: profession, type: select, value: Krieger }
+          - { id: culture, type: text, value: Ambosszwerge }
+          - { id: age, type: text, value: "94" }
+          - { id: home, type: text, value: Amboss-Gebirge }
+          - { id: concept, type: text, value: Drachenjäger mit Groll gegen Orks }
+  - id: Eigenschaften
+    items:
+      - { id: MU, value: 10 }
+      - { id: KL, value: 5 }
+      - { id: IN, value: 6 }
+      - { id: CH, value: 5 }
+      - { id: GE, value: 6 }
+      - { id: KK, value: 11 }
+      - { id: KO, value: 11 }
+  - id: Ressourcen
+    items:
+      - { id: LE, value: 8 }
+      - { id: MR, value: 3 }
+      - { id: Heldenpunkte, value: 2 }
+  - id: Talente
+    groups:
+      - id: kampf
+        items:
+          - { id: waffenloser_nahkampf, value: 10 }
+          - { id: bewaffneter_nahkampf, value: 14 }
+          - { id: schusswaffen, value: 7 }
+      - id: koerper
+        items:
+          - { id: reiten, value: 2 }
+      - id: gesellschaft
+        items:
+          - { id: schaetzen, value: 7 }
+          - { id: ueberzeugen, value: 5 }
+      - id: wissen
+        items:
+          - { id: goetter_und_kulte, value: 5 }
+          - { id: kriegskunst, value: 8 }
+      - id: natur
+        items:
+          - { id: sinnesschaerfe, value: 7 }
+          - { id: wildnisleben, value: 5 }
+  - id: Sprachen
+    items:
+      - id: sprache_01
+        value: M
+        fields:
+          - { id: label, type: select, value: Rogolan }
+      - id: sprache_02
+        value: 4
+        fields:
+          - { id: label, type: select, value: Garethi }
+      - id: sprache_03
+        value: 4
+        fields:
+          - { id: label, type: select, value: Orkisch }
+  - id: Waffen
+    items:
+      - id: weapon_1
+        label: Felsspalter
+        fields:
+          - { id: kampftalent, type: select, value: bewaffneter_nahkampf }
+          - { id: f1, type: number, value: 5 }
+          - { id: f2, type: number, value: 1 }
+          - { id: f3, type: number, value: 0 }
+          - { id: geschwindigkeit, type: number, value: 0 }
+          - { id: reichweite, type: number, value: 0 }
+          - { id: verbergen, type: number, value: 0 }
+      - id: weapon_2
+        label: Leichte Armbrust
+        fields:
+          - { id: kampftalent, type: select, value: schusswaffen }
+          - { id: f1, type: number, value: 4 }
+          - { id: f2, type: number, value: 1 }
+          - { id: f3, type: number, value: 0 }
+          - { id: geschwindigkeit, type: number, value: 1 }
+          - { id: reichweite, type: number, value: 0 }
+          - { id: verbergen, type: number, value: 1 }
+  - id: Rüstung
+    items:
+      - id: armor_1
+        label: Schuppenpanzer
+        fields:
+          - { id: armor_type, type: select, value: schuppenpanzer }
+          - { id: armor, type: number, value: 4 }
+          - { id: malus, type: number, value: 4 }
+          - { id: kampf, type: number, value: 2 }
+  - id: Ausrüstung
+    items:
+      - id: gear_1
+        label: Drachenzahn
+        fields:
+          - { id: quantity, type: number, value: 1 }
+          - { id: note, type: text, value: Trophäe }
+      - id: gear_2
+        label: Bier
+        fields:
+          - { id: quantity, type: number, value: 1 }
+          - { id: note, type: text, value: "Eigenes Fass, klein" }
+      - id: gear_3
+        label: Zunderkästchen
+        fields:
+          - { id: quantity, type: number, value: 1 }
+          - { id: note, type: text, value:  }

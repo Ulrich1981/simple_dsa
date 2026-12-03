@@ -440,10 +440,11 @@ Seiten:
 
 Einstellungen:
   typography:
-    base_font_size: "8pt"
+    base_font_size: "6.5pt"
     line_height: 1.2
-    table_header_font_size: "9pt"
-    title_font_size: "11pt"
+    table_header_font_size: "6.5pt"
+    heading_font_size: "7.5pt"
+    title_font_size: "9.5pt"
   spacing:
     gap_between_cards: "6px"
     card_padding: "6px"
@@ -458,8 +459,13 @@ Einstellungen:
   grid:
     gruppen:
       columns: [1fr, 1fr]
+  theme:
+    accent: "#7a2a1d"
+    wash: "#f4ece6"
+    line: "#d6c7bd"
   print:
     page_size: "A4 portrait"
+    content_width: "194mm"
     margins: "8mm"
     hide_toolbar: true
     header_footer: false

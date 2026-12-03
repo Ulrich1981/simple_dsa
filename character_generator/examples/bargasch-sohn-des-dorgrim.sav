@@ -1,0 +1,126 @@
+save_format: character_state_v2
+ap_total: 4000
+sections:
+  - id: Kopfzeile
+    items:
+      - id: character
+        label: "Bargasch, Sohn des Dorgrim"
+        fields:
+          - { id: race, type: select, value: Zwerg }
+          - { id: profession, type: select, value: Geweihter }
+          - { id: culture, type: text, value: Ambosszwerge }
+          - { id: age, type: text, value: "61" }
+          - { id: home, type: text, value: Xorlosch }
+          - { id: concept, type: text, value: Junger Priester des Feuers und der Schmiede }
+  - id: Eigenschaften
+    items:
+      - { id: MU, value: 6 }
+      - { id: KL, value: 3 }
+      - { id: IN, value: 3 }
+      - { id: CH, value: 5 }
+      - { id: GE, value: 3 }
+      - { id: KK, value: 6 }
+      - { id: KO, value: 6 }
+  - id: Ressourcen
+    items:
+      - { id: LE, value: 3 }
+      - { id: KE, value: 6 }
+      - { id: MR, value: 1 }
+      - { id: Heldenpunkte, value: 1 }
+  - id: Talente
+    groups:
+      - id: kampf
+        items:
+          - { id: waffenloser_nahkampf, value: 2 }
+          - { id: bewaffneter_nahkampf, value: 8 }
+      - id: gesellschaft
+        items:
+          - { id: etikette, value: 2 }
+          - { id: lehren, value: 2 }
+          - { id: schaetzen, value: 7 }
+          - { id: ueberzeugen, value: 6 }
+      - id: wissen
+        items:
+          - { id: alchemie, value: 2 }
+          - { id: goetter_und_kulte, value: 5 }
+          - { id: kriegskunst, value: 2 }
+          - { id: heilkunde, value: 2 }
+      - id: natur
+        items:
+          - { id: sinnesschaerfe, value: 5 }
+          - { id: wildnisleben, value: 2 }
+  - id: gottheit
+    selected_value: ingerimm
+  - id: liturgiekenntnis
+    items:
+      - { id: liturgiekenntnis, value: 8 }
+  - id: erlernte_liturgien
+    items:
+      - id: liturgie_01
+        value: 1
+        fields:
+          - { id: name, type: select, value: heilige_schmiedeglut }
+      - id: liturgie_02
+        value: 1
+        fields:
+          - { id: name, type: select, value: gegenstaende_reparieren }
+      - id: liturgie_03
+        value: 1
+        fields:
+          - { id: name, type: select, value: objektsegen }
+      - id: liturgie_04
+        value: 2
+        fields:
+          - { id: name, type: select, value: felsenschutz }
+  - id: Sprachen
+    items:
+      - id: sprache_01
+        value: M
+        fields:
+          - { id: label, type: select, value: Rogolan }
+      - id: sprache_02
+        value: 5
+        fields:
+          - { id: label, type: select, value: Garethi }
+      - id: sprache_03
+        value: 5
+        fields:
+          - { id: label, type: select, value: Atak }
+  - id: Waffen
+    items:
+      - id: weapon_1
+        label: Schmiedehammer
+        fields:
+          - { id: kampftalent, type: select, value: bewaffneter_nahkampf }
+          - { id: f1, type: number, value: 4 }
+          - { id: f2, type: number, value: 1 }
+          - { id: f3, type: number, value: 0 }
+          - { id: geschwindigkeit, type: number, value: 0 }
+          - { id: reichweite, type: number, value: 0 }
+          - { id: verbergen, type: number, value: 1 }
+  - id: Rüstung
+    items:
+      - id: armor_1
+        label: Kettenhemd
+        fields:
+          - { id: armor_type, type: select, value: kettenhemd }
+          - { id: armor, type: number, value: 3 }
+          - { id: malus, type: number, value: 3 }
+          - { id: kampf, type: number, value: 1 }
+  - id: Ausrüstung
+    items:
+      - id: gear_1
+        label: Amboss-Amulett
+        fields:
+          - { id: quantity, type: number, value: 1 }
+          - { id: note, type: text, value: Aus eigener Schmiede }
+      - id: gear_2
+        label: Schmiedewerkzeug
+        fields:
+          - { id: quantity, type: number, value: 1 }
+          - { id: note, type: text, value:  }
+      - id: gear_3
+        label: Laterne
+        fields:
+          - { id: quantity, type: number, value: 1 }
+          - { id: note, type: text, value:  }

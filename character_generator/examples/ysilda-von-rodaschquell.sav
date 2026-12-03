@@ -1,0 +1,124 @@
+save_format: character_state_v2
+ap_total: 8000
+sections:
+  - id: Kopfzeile
+    items:
+      - id: character
+        label: Ysilda von Rodaschquell
+        fields:
+          - { id: race, type: select, value: Mensch }
+          - { id: profession, type: select, value: Geweihter }
+          - { id: culture, type: text, value: Mittelreich }
+          - { id: age, type: text, value: "37" }
+          - { id: home, type: text, value: Rommilys }
+          - { id: concept, type: text, value: Wandernde Heilerin der Peraine }
+  - id: Eigenschaften
+    items:
+      - { id: MU, value: 6 }
+      - { id: KL, value: 9 }
+      - { id: IN, value: 8 }
+      - { id: CH, value: 8 }
+      - { id: GE, value: 6 }
+      - { id: KK, value: 4 }
+      - { id: KO, value: 5 }
+  - id: Ressourcen
+    items:
+      - { id: LE, value: 4 }
+      - { id: KE, value: 8 }
+      - { id: MR, value: 3 }
+      - { id: Heldenpunkte, value: 2 }
+  - id: Talente
+    groups:
+      - id: koerper
+        items:
+          - { id: reiten, value: 1 }
+      - id: gesellschaft
+        items:
+          - { id: etikette, value: 3 }
+          - { id: lehren, value: 5 }
+          - { id: menschenkenntnis, value: 9 }
+          - { id: ueberzeugen, value: 7 }
+      - id: wissen
+        items:
+          - { id: alchemie, value: 9 }
+          - { id: goetter_und_kulte, value: 10 }
+          - { id: heilkunde, value: 13 }
+      - id: natur
+        items:
+          - { id: jagen, value: 1 }
+          - { id: sinnesschaerfe, value: 5 }
+          - { id: wildnisleben, value: 5 }
+  - id: gottheit
+    selected_value: peraine
+  - id: liturgiekenntnis
+    items:
+      - { id: liturgiekenntnis, value: 13 }
+  - id: erlernte_liturgien
+    items:
+      - id: liturgie_01
+        value: 2
+        fields:
+          - { id: name, type: select, value: heilwunder }
+      - id: liturgie_02
+        value: 2
+        fields:
+          - { id: name, type: select, value: kleiner_giftbann }
+      - id: liturgie_03
+        value: 2
+        fields:
+          - { id: name, type: select, value: pflanzengespuer }
+      - id: liturgie_04
+        value: 1
+        fields:
+          - { id: name, type: select, value: mahlzeit_segnen }
+      - id: liturgie_05
+        value: 1
+        fields:
+          - { id: name, type: select, value: kaelbchensegen }
+      - id: liturgie_06
+        value: 1
+        fields:
+          - { id: name, type: select, value: goettliches_zeichen }
+  - id: Sprachen
+    items:
+      - id: sprache_01
+        value: M
+        fields:
+          - { id: label, type: select, value: Garethi }
+      - id: sprache_02
+        value: 4
+        fields:
+          - { id: label, type: select, value: Bosparano }
+      - id: sprache_03
+        value: 4
+        fields:
+          - { id: label, type: select, value: Tulamydia }
+  - id: Waffen
+    items:
+      - id: weapon_1
+        label: Wanderstab
+        fields:
+          - { id: kampftalent, type: select, value: bewaffneter_nahkampf }
+          - { id: f1, type: number, value: 2 }
+          - { id: f2, type: number, value: 2 }
+          - { id: f3, type: number, value: 2 }
+          - { id: geschwindigkeit, type: number, value: 0 }
+          - { id: reichweite, type: number, value: 0 }
+          - { id: verbergen, type: number, value: 0 }
+  - id: Ausrüstung
+    items:
+      - id: gear_1
+        label: Heilerbeutel
+        fields:
+          - { id: quantity, type: number, value: 1 }
+          - { id: note, type: text, value: "Verbände, Wirselkraut" }
+      - id: gear_2
+        label: Ährenamulett
+        fields:
+          - { id: quantity, type: number, value: 1 }
+          - { id: note, type: text, value: Grünes Gewand dazu }
+      - id: gear_3
+        label: Saatgut
+        fields:
+          - { id: quantity, type: number, value: 1 }
+          - { id: note, type: text, value: Als Gabe für Bauern }

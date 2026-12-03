@@ -1,0 +1,118 @@
+save_format: character_state_v2
+ap_total: 6000
+sections:
+  - id: Kopfzeile
+    items:
+      - id: character
+        label: Fenwyn Liedtreu
+        fields:
+          - { id: race, type: select, value: Halbelf }
+          - { id: profession, type: select, value: Barde }
+          - { id: culture, type: text, value: Liebliches Feld }
+          - { id: age, type: text, value: "26" }
+          - { id: home, type: text, value: Vinsalt }
+          - { id: concept, type: text, value: Charmanter Spielmann mit losem Mundwerk }
+  - id: Eigenschaften
+    items:
+      - { id: MU, value: 6 }
+      - { id: KL, value: 5 }
+      - { id: IN, value: 7 }
+      - { id: CH, value: 8 }
+      - { id: GE, value: 6 }
+      - { id: KK, value: 4 }
+      - { id: KO, value: 4 }
+  - id: Ressourcen
+    items:
+      - { id: LE, value: 4 }
+      - { id: AE, value: 4 }
+      - { id: MR, value: 3 }
+      - { id: Heldenpunkte, value: 2 }
+  - id: Talente
+    groups:
+      - id: kampf
+        items:
+          - { id: bewaffneter_nahkampf, value: 8 }
+      - id: koerper
+        items:
+          - { id: akrobatik, value: 7 }
+          - { id: reiten, value: 2 }
+      - id: gesellschaft
+        items:
+          - { id: etikette, value: 10 }
+          - { id: gassenwissen, value: 8 }
+          - { id: menschenkenntnis, value: 10 }
+          - { id: ueberzeugen, value: 12 }
+          - { id: vortrag, value: 11 }
+      - id: wissen
+        items:
+          - { id: gelehrsamkeit, value: 2 }
+      - id: gauner
+        items:
+          - { id: imitieren, value: 8 }
+          - { id: gluecksspiel, value: 7 }
+          - { id: diebstahl, value: 3 }
+  - id: Zauber
+    groups:
+      - id: geistmagie
+        items:
+          - { id: einfluss, value: 5 }
+      - id: illusionsmagie
+        items:
+          - { id: illusion, value: 5 }
+  - id: Sprachen
+    items:
+      - id: sprache_01
+        value: M
+        fields:
+          - { id: label, type: select, value: Garethi }
+      - id: sprache_02
+        value: 6
+        fields:
+          - { id: label, type: select, value: Isdira }
+      - id: sprache_03
+        value: 3
+        fields:
+          - { id: label, type: select, value: Bosparano }
+      - id: sprache_04
+        value: 2
+        fields:
+          - { id: label, type: select, value: Tulamydia }
+  - id: Waffen
+    items:
+      - id: weapon_1
+        label: Rapier
+        fields:
+          - { id: kampftalent, type: select, value: bewaffneter_nahkampf }
+          - { id: f1, type: number, value: 1 }
+          - { id: f2, type: number, value: 4 }
+          - { id: f3, type: number, value: 0 }
+          - { id: geschwindigkeit, type: number, value: 0 }
+          - { id: reichweite, type: number, value: 0 }
+          - { id: verbergen, type: number, value: 1 }
+      - id: weapon_2
+        label: Dolch
+        fields:
+          - { id: kampftalent, type: select, value: bewaffneter_nahkampf }
+          - { id: f1, type: number, value: 1 }
+          - { id: f2, type: number, value: 3 }
+          - { id: f3, type: number, value: 0 }
+          - { id: geschwindigkeit, type: number, value: 0 }
+          - { id: reichweite, type: number, value: 0 }
+          - { id: verbergen, type: number, value: 2 }
+  - id: Ausrüstung
+    items:
+      - id: gear_1
+        label: Laute
+        fields:
+          - { id: quantity, type: number, value: 1 }
+          - { id: note, type: text, value: Mit Perlmutt eingelegt }
+      - id: gear_2
+        label: Liederbuch
+        fields:
+          - { id: quantity, type: number, value: 1 }
+          - { id: note, type: text, value:  }
+      - id: gear_3
+        label: Feine Kleidung
+        fields:
+          - { id: quantity, type: number, value: 1 }
+          - { id: note, type: text, value:  }

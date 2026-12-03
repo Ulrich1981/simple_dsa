@@ -28,6 +28,7 @@
     th { background: #edf3ef; }
     .wide { grid-column: 1 / -1; }
     .small, footer { font-size: 12px; color: var(--muted); }
+    .label-col td:first-child, .label-col th:first-child { white-space: nowrap; }
     footer { border-top: 1px solid var(--line); margin-top: 12px; padding-top: 6px; }
     @media screen and (max-width: 650px) {
       .sheet { margin: 8px; padding: 16px; }
@@ -138,7 +139,7 @@
             <tr><td>Schuppenpanzer</td><td>4</td><td>−4</td><td>−2</td></tr>
             <tr><td>Plattenpanzer</td><td>5</td><td>−5</td><td>−2</td></tr>
           </tbody></table>
-          <p><strong>Körper:</strong> Athletik, Klettern, Schwimmen, Körperbeherrschung, Ausweichen, Schleichen.</p>
+          <p><strong>Körper:</strong> Akrobatik, Schwimmen, Heimlichkeit. <strong>Kampf:</strong> auf die Schwelle aller Kampfproben, statt des Körpermalus.</p>
           <p><strong>Regeneration:</strong> jeweiliger LE-/AE-/KE-Talentwert / 2 (aufgerundet) pro Tag; Ruhe und Nahrung, Meditation bzw. Gebet.</p>
           <p><strong>Heilkunde:</strong> 10 Minuten, Verbandszeug, einmal täglich je Patient. QP / 2 LE (aufgerundet) über Nacht.</p>
           <p><strong>Trank / Heilzauber:</strong> QP LE sofort. <strong>0 LE:</strong> bewusstlos, ohne Hilfe sterbend.</p>
@@ -157,6 +158,13 @@
           <p><strong>Modifikationen:</strong> Aufschläge addieren und auf Erschwernis, Kosten und Zauberdauer verteilen. Eine zusätzliche Erschwerniskategorie bedeutet +5 Erschwernis.</p>
           <p class="formula">Positive Aufschläge insgesamt höchstens<br>Zauberwert / 3, abgerundet</p>
           <p>Elementwahl, besondere Wirkungen, Reichweite und Dauer zählen mit. Besondere Modifikatoren benötigen passende Ausbildung oder Quelle, aber keinen eigenen Talentwert und keine anderen Modifikatoren als Voraussetzung.</p>
+          <h3>Gemeinsame Modifikatoren der Lehrfächer</h3>
+          <table class="label-col"><thead><tr><th>Lehrfach</th><th>Modifikator</th></tr></thead><tbody>
+            <tr><td>Geistmagie</td><td>Subtil (+2): Die Zielperson erkennt die magische Ursache nicht; bei Zwang erscheint die Handlung als eigene Entscheidung. Auch für Geistigen Kontakt; bei Einfluss bereits enthalten.</td></tr>
+            <tr><td>Geistmagie</td><td>Bedingte Wirkung (+1): Wirkt nur bei einem festgelegten, wahrnehmbaren Auslöser. Ziele werden beim Wirken bestimmt; die Dauer beginnt sofort.</td></tr>
+            <tr><td>Beschwörung</td><td>Bindung (+2): Das Wesen befolgt während der Wirkungsdauer konkrete, ausführbare Befehle. Gilt für Elementare, Dämonen, Untote und Geister, nicht für Tiere. Kein zusätzlicher Aufschlag, wenn ein Modifikator die Bindung bereits enthält.</td></tr>
+          </tbody></table>
+          <p class="small"><strong>Illusion durchschauen:</strong> Sinnesschärfe (Spuren: Jagen) + MR auf die Schwelle; Qualität &gt; QP.</p>
         </section>
         <section>
           <h2>Allgemeine Zaubermodifikatoren</h2>
@@ -172,13 +180,7 @@
             <tr><td>Erschwernis, Kosten oder Zauberdauer erhöhen</td><td>−1 je erhöhter Kategorie</td></tr>
           </tbody></table>
           <p>Enthaltene Wirkungen nicht doppelt bezahlen; eigenständige Erweiterungen addieren. Eine Sofortwirkung wird durch längere Dauer nicht wiederholt.</p>
-          <p><strong>Elementwahl:</strong> Feuer ↔ Luft ↔ Eis ↔ Wasser ↔ Erz ↔ Humus ↔ Feuer. Eigenes Element ohne Aufschlag; angrenzend +1, missgünstig +2, gegenüber +3 Kategorien.</p>
-          <h3>Gemeinsame Modifikatoren der Lehrfächer</h3>
-          <table><thead><tr><th>Lehrfach</th><th>Modifikator</th></tr></thead><tbody>
-            <tr><td>Geistmagie</td><td>Subtil (+2): Die Zielperson erkennt die magische Ursache nicht; bei Zwang erscheint die Handlung als eigene Entscheidung.</td></tr>
-            <tr><td>Geistmagie</td><td>Bedingte Wirkung (+1): Wirkt nur bei einem festgelegten, wahrnehmbaren Auslöser. Ziele werden beim Wirken bestimmt; die Dauer beginnt sofort.</td></tr>
-            <tr><td>Beschwörung</td><td>Bindung (+2): Das Wesen befolgt während der Wirkungsdauer konkrete, ausführbare Befehle. Kein zusätzlicher Aufschlag, wenn ein Modifikator die Bindung bereits enthält.</td></tr>
-          </tbody></table>
+          <p><strong>Elementwahl:</strong> Feuer ↔ Luft ↔ Eis ↔ Wasser ↔ Erz ↔ Humus ↔ Feuer. Eigenes Element ohne Aufschlag; angrenzend +1, missgünstig +2, feindlich +3 Kategorien.</p>
         </section>
         <section class="wide">
           <h2>Magische Kategorien</h2>
@@ -208,8 +210,9 @@
             <tr><td>V</td><td>20</td><td>25, davon 3 permanent</td></tr>
             <tr><td>VI</td><td>25</td><td>30, davon 5 permanent</td></tr>
           </tbody></table>
-          <p><strong>Erfolg:</strong> volle Kosten. <strong>Misserfolg:</strong> halbe Kosten. Maximal Kenntniswert / 3 Modifikationskategorien, abgerundet.</p>
-          <p><strong>Modifikatoren:</strong> Bereich +2 Grade; Zielzahl verzehnfachen +1 Grad; Reichweite / Dauer +1 Grad je Kategorie. Aufschläge laut Regeltext auf Erschwernis, Kosten und Zauberdauer verteilbar.</p>
+          <p><strong>Erfolg:</strong> volle KP. <strong>Misserfolg:</strong> halbe KP.</p>
+          <p><strong>Modifikatoren</strong> erhöhen die verwendete Stufe: Bereich +2; Zielzahl verzehnfachen +1; Reichweite / Dauer +1 je Kategorie. Erschwernis und KP richten sich nach der erreichten Stufe. Höchstens Kenntniswert / 3 Stufen, abgerundet.</p>
+          <p><strong>Mirakel:</strong> Stoßgebet (1 Aktion), Liturgiekenntnisprobe, 5 KP: nächste Aktion +QP/2, nur im Sinne der Gottheit.</p>
         </section>
         <section>
           <h2>AP &amp; Ressourcen</h2>
@@ -221,7 +224,7 @@
             <tr><td>Heldenpunkte</td><td>100</td></tr>
             <tr><td>Liturgie, nicht kumulativ</td><td>Stufe × 100 AP</td></tr>
           </tbody></table>
-          <p><strong>Start:</strong> standardmäßig 4000 AP.</p>
+          <p><strong>Start-AP:</strong> 4000 aufstrebend · 6000 kompetent · 8000 erfahren · 10000 heroisch · 15000 überlebensgroß · 20000 legendär.</p>
           <p><strong>LE / AE / KE:</strong> 2 × Basis + 3 × Ressourcenwert. Basis jeweils halbe Eigenschaftssumme, aufgerundet:</p>
           <p>LE: KO + KO + KK · AE: KL + IN + CH<br>KE: MU + IN + CH · MR: MU + KL + KO</p>
           <p><strong>MR gesamt:</strong> Basis + MR-Wert − 10.<br><strong>HP gesamt:</strong> gekaufter HP-Wert.</p>

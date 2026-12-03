@@ -1,0 +1,109 @@
+save_format: character_state_v2
+ap_total: 4000
+sections:
+  - id: Kopfzeile
+    items:
+      - id: character
+        label: Gerbald Eichstetter
+        fields:
+          - { id: race, type: select, value: Mensch }
+          - { id: profession, type: select, value: Krieger }
+          - { id: culture, type: text, value: Weiden }
+          - { id: age, type: text, value: "19" }
+          - { id: home, type: text, value: Baliho }
+          - { id: concept, type: text, value: "Junger Knappe, frisch zum Ritter geschlagen" }
+  - id: Eigenschaften
+    items:
+      - { id: MU, value: 7 }
+      - { id: KL, value: 3 }
+      - { id: IN, value: 5 }
+      - { id: CH, value: 4 }
+      - { id: GE, value: 5 }
+      - { id: KK, value: 7 }
+      - { id: KO, value: 7 }
+  - id: Ressourcen
+    items:
+      - { id: LE, value: 5 }
+      - { id: MR, value: 1 }
+      - { id: Heldenpunkte, value: 1 }
+  - id: Talente
+    groups:
+      - id: kampf
+        items:
+          - { id: waffenloser_nahkampf, value: 8 }
+          - { id: bewaffneter_nahkampf, value: 8 }
+          - { id: schusswaffen, value: 3 }
+      - id: koerper
+        items:
+          - { id: reiten, value: 10 }
+          - { id: schwimmen, value: 2 }
+      - id: gesellschaft
+        items:
+          - { id: etikette, value: 5 }
+          - { id: ueberzeugen, value: 2 }
+      - id: wissen
+        items:
+          - { id: goetter_und_kulte, value: 2 }
+          - { id: kriegskunst, value: 5 }
+      - id: natur
+        items:
+          - { id: sinnesschaerfe, value: 5 }
+          - { id: wildnisleben, value: 2 }
+  - id: Sprachen
+    items:
+      - id: sprache_01
+        value: M
+        fields:
+          - { id: label, type: select, value: Garethi }
+      - id: sprache_02
+        value: 5
+        fields:
+          - { id: label, type: select, value: Bosparano }
+  - id: Waffen
+    items:
+      - id: weapon_1
+        label: Langschwert
+        fields:
+          - { id: kampftalent, type: select, value: bewaffneter_nahkampf }
+          - { id: f1, type: number, value: 3 }
+          - { id: f2, type: number, value: 2 }
+          - { id: f3, type: number, value: 0 }
+          - { id: geschwindigkeit, type: number, value: 0 }
+          - { id: reichweite, type: number, value: 0 }
+          - { id: verbergen, type: number, value: 1 }
+      - id: weapon_2
+        label: Schwert und Schild
+        fields:
+          - { id: kampftalent, type: select, value: bewaffneter_nahkampf }
+          - { id: f1, type: number, value: 3 }
+          - { id: f2, type: number, value: 1 }
+          - { id: f3, type: number, value: 2 }
+          - { id: geschwindigkeit, type: number, value: 0 }
+          - { id: reichweite, type: number, value: 0 }
+          - { id: verbergen, type: number, value: 0 }
+  - id: Rüstung
+    items:
+      - id: armor_1
+        label: Kettenhemd
+        fields:
+          - { id: armor_type, type: select, value: kettenhemd }
+          - { id: armor, type: number, value: 3 }
+          - { id: malus, type: number, value: 3 }
+          - { id: kampf, type: number, value: 1 }
+  - id: Ausrüstung
+    items:
+      - id: gear_1
+        label: Schlachtross
+        fields:
+          - { id: quantity, type: number, value: 1 }
+          - { id: note, type: text, value: Braune Stute „Hesindra“ }
+      - id: gear_2
+        label: Wappenrock
+        fields:
+          - { id: quantity, type: number, value: 1 }
+          - { id: note, type: text, value: Bärenkopf auf Grün }
+      - id: gear_3
+        label: Reisegepäck
+        fields:
+          - { id: quantity, type: number, value: 1 }
+          - { id: note, type: text, value:  }

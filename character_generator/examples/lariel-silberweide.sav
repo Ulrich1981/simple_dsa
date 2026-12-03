@@ -1,0 +1,108 @@
+save_format: character_state_v2
+ap_total: 4000
+sections:
+  - id: Kopfzeile
+    items:
+      - id: character
+        label: Lariel Silberweide
+        fields:
+          - { id: race, type: select, value: Elf }
+          - { id: profession, type: select, value: Jäger/Waldläufer }
+          - { id: culture, type: text, value: Auelfen }
+          - { id: age, type: text, value: "72" }
+          - { id: home, type: text, value: Auen am Großen Fluss }
+          - { id: concept, type: text, value: Neugierige Jägerin auf erster Reise zu den Menschen }
+  - id: Eigenschaften
+    items:
+      - { id: MU, value: 4 }
+      - { id: KL, value: 4 }
+      - { id: IN, value: 8 }
+      - { id: CH, value: 4 }
+      - { id: GE, value: 7 }
+      - { id: KK, value: 3 }
+      - { id: KO, value: 4 }
+  - id: Ressourcen
+    items:
+      - { id: LE, value: 4 }
+      - { id: AE, value: 3 }
+      - { id: MR, value: 2 }
+      - { id: Heldenpunkte, value: 1 }
+  - id: Talente
+    groups:
+      - id: kampf
+        items:
+          - { id: bewaffneter_nahkampf, value: 4 }
+          - { id: schusswaffen, value: 6 }
+      - id: koerper
+        items:
+          - { id: akrobatik, value: 4 }
+          - { id: schwimmen, value: 4 }
+      - id: natur
+        items:
+          - { id: jagen, value: 9 }
+          - { id: fesseln, value: 3 }
+          - { id: sinnesschaerfe, value: 9 }
+          - { id: wildnisleben, value: 9 }
+      - id: gauner
+        items:
+          - { id: heimlichkeit, value: 8 }
+  - id: Zauber
+    groups:
+      - id: erkenntnismagie
+        items:
+          - { id: wahrnehmung, value: 4 }
+      - id: lebensmagie
+        items:
+          - { id: heilung, value: 4 }
+      - id: beschwoerung
+        items:
+          - { id: tierherbeirufung, value: 4 }
+  - id: Sprachen
+    items:
+      - id: sprache_01
+        value: M
+        fields:
+          - { id: label, type: select, value: Isdira }
+      - id: sprache_02
+        value: 5
+        fields:
+          - { id: label, type: select, value: Garethi }
+  - id: Waffen
+    items:
+      - id: weapon_1
+        label: Elfenbogen
+        fields:
+          - { id: kampftalent, type: select, value: schusswaffen }
+          - { id: f1, type: number, value: 3 }
+          - { id: f2, type: number, value: 2 }
+          - { id: f3, type: number, value: 0 }
+          - { id: geschwindigkeit, type: number, value: 1 }
+          - { id: reichweite, type: number, value: 0 }
+          - { id: verbergen, type: number, value: 0 }
+      - id: weapon_2
+        label: Jagdmesser
+        fields:
+          - { id: kampftalent, type: select, value: bewaffneter_nahkampf }
+          - { id: f1, type: number, value: 1 }
+          - { id: f2, type: number, value: 3 }
+          - { id: f3, type: number, value: 0 }
+          - { id: geschwindigkeit, type: number, value: 0 }
+          - { id: reichweite, type: number, value: 0 }
+          - { id: verbergen, type: number, value: 2 }
+  - id: Ausrüstung
+    items:
+      - id: gear_1
+        label: Pfeile
+        fields:
+          - { id: quantity, type: number, value: 20 }
+          - { id: note, type: text, value: Weidenholz }
+      - id: gear_2
+        label: Kräuterbeutel
+        fields:
+          - { id: quantity, type: number, value: 1 }
+          - { id: note, type: text, value:  }
+      - id: gear_3
+        label: Flöte
+        fields:
+          - { id: quantity, type: number, value: 1 }
+          - { id: note, type: text, value: Aus Schilfrohr }

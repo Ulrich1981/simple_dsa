@@ -1,14 +1,6 @@
 var defText = `
 globals:
   ap_total: 4000
-  character_sheet:
-    ap_summary:
-      label: "Abenteuerpunkte"
-      fields:
-        - { id: start, label: "Gesamt AP", type: "number", value: 4000 }
-        - { id: tier, label: "Machtniveau", type: "header_field", field: "ap_tier" }
-        - { id: spent, label: "Ausgegeben", type: "output", output: "ap.spent" }
-        - { id: remaining, label: "Verbleibend", type: "output", output: "ap.remaining" }
   formulas:
     value_only:      { type: "value" }
     base_plus_value: { type: "sum" }
@@ -46,6 +38,19 @@ globals:
       params:
         terms:
           - { source: "section_item_field", section_id: "Rüstung", item_id: "armor_1", field_id: "armor" }
+    # Rüstungsmali werden negativ angezeigt: Körper gilt für Akrobatik, Schwimmen, Heimlichkeit; Kampf für Kampfproben
+    armor_body_penalty:
+      type: "scaled_sum_terms"
+      params:
+        scale: -1
+        terms:
+          - { source: "section_item_field", section_id: "Rüstung", item_id: "armor_1", field_id: "malus" }
+    armor_combat_penalty:
+      type: "scaled_sum_terms"
+      params:
+        scale: -1
+        terms:
+          - { source: "section_item_field", section_id: "Rüstung", item_id: "armor_1", field_id: "kampf" }
     weapon_damage_roll:
       type: "dice_plus_field"
       params:
@@ -60,48 +65,25 @@ sections:
       # Jede Zeile: frei beschreibbarer Name und Waffenwerte
       - id: character
         label: ""                  # frei befüllbar
-        state_path: "identity.name"
         fields:                    # zusätzliche Felder in dieser Zeile
           - id: race
             label: "Rasse"
-            state_path: "identity.race"
             type: "select"
             value: ""
             empty_label: "-- Rasse auswählen --"
             options: ["Mensch", "Elf", "Halbelf", "Zwerg"]
           - id: profession
             label: "Profession"
-            state_path: "identity.profession"
             type: "select"
             value: ""
             empty_label: "-- Profession auswählen --"
             options: ["Abenteurer", "Barde", "Dieb/Streuner", "Geweihter", "Jäger/Waldläufer", "Krieger", "Magier", "Magiedilettant", "Söldner"]
-          - { id: culture, label: "Kultur", type: "text", value: "", state_path: "identity.culture" }
-          - { id: age, label: "Alter", type: "text", value: "", state_path: "identity.age" }
-          - { id: home, label: "Heimat", type: "text", value: "", state_path: "identity.home" }
-          - { id: concept, label: "Konzept / Herkunft", type: "text", value: "", state_path: "identity.concept" }
-          - { id: appearance, label: "Erscheinung", type: "text", value: "", multiline: true, state_path: "identity.appearance", section: "erlernte_liturgien" }
-          - { id: ap_tier, label: "Machtniveau", type: "text", value: "", state_path: "ap.tier" }
-          - { id: combat_tactics, label: "Kampftaktik", type: "text", value: "", state_path: "combat.tactics", section: "Waffen" }
-          - { id: combat_money, label: "Geld / Wert", type: "text", value: "", state_path: "combat.money", section: "Waffen" }
-          - { id: combat_injuries, label: "Verletzungen", type: "text", value: "", state_path: "combat.injuries", section: "Rüstung" }
-          - { id: combat_fatigue, label: "Erschöpfung", type: "text", value: "", state_path: "combat.fatigue", section: "Rüstung" }
-          - { id: combat_initiative, label: "Initiative", type: "number", value: "", state_path: "combat.initiative", section: "Rüstung" }
-          - { id: combat_condition, label: "Besonderes", type: "text", value: "", state_path: "combat.condition", section: "Rüstung" }
-          - { id: magic_tradition, label: "Magische Tradition / besondere Modifikatoren", type: "text", value: "", multiline: true, state_path: "magic.tradition", section: "Zauber" }
-          - { id: background, label: "Hintergrund / Ziele", type: "text", value: "", multiline: true, state_path: "notes.background", section: "erlernte_liturgien" }
-          - { id: contacts, label: "Verbündete / Kontakte / Geheimnisse", type: "text", value: "", multiline: true, state_path: "notes.contacts", section: "erlernte_liturgien" }
-          - { id: knowledge, label: "Besondere Kenntnisse", type: "text", value: "", multiline: true, state_path: "notes.knowledge", section: "Talente" }
-          - { id: traits, label: "Vorteile / Nachteile", type: "text", value: "", multiline: true, state_path: "notes.traits", section: "Talente" }
+          - { id: culture, label: "Kultur", type: "text", value: "" }
+          - { id: age, label: "Alter", type: "text", value: "" }
+          - { id: home, label: "Heimat", type: "text", value: "" }
+          - { id: concept, label: "Konzept / Herkunft", type: "text", value: "" }
   - id: Eigenschaften
     label: "Eigenschaften"
-    a4_renderer: item_table
-    a4_calculation:
-      type: "value"
-      roles: { value: "value" }
-    a4_row_fields:
-      label: { type: "text", value_from: "label" }
-      value: { type: "number", state_path: "attribute.{item}", role: "value", attribute_from: "id" }
     calc_id: "value_only"
     cost_per_increment: 20
     items:
@@ -109,25 +91,12 @@ sections:
       - { id: KL, label: "Klugheit", value: 0 }
       - { id: IN, label: "Intuition", value: 0 }
       - { id: CH, label: "Charisma", value: 0 }
-      - { id: GE, label: "Geschicklichkeit", value: 0 }
+      - { id: GE, label: "Gewandtheit", value: 0 }
       - { id: KK, label: "Körperkraft", value: 0 }
       - { id: KO, label: "Konstitution", value: 0 }
   
   - id: Ressourcen
     label: "Ressourcen"
-    a4_renderer: item_table
-    a4_calculation:
-      type: "formula"
-      formula_id: "weighted_base_value"
-      roles: { base: "base", value: "value", total: "total" }
-    a4_row_fields:
-      label: { type: "text", value_from: "label" }
-      base: { type: "computed", role: "base" }
-      basis_formel: { type: "basis_formula" }
-      value: { type: "number", state_path: "resource.{item}", role: "value" }
-      total: { type: "computed", role: "total" }
-      gesamt_formel: { type: "calculation_formula" }
-      fields.current: { type: "number", state_path: "current.{item}", field_id: "current" }
     calc_id: "weighted_base_value"
     cost_per_increment: 20
     items:
@@ -139,11 +108,16 @@ sections:
           - { id: current, type: "number", value: 0 }
       - id: AE
         label: "Astralenergie"
-        show_if:
-          logic: "or"
+        # Magiebegabt: Elf, Halbelf, Magier oder Magiedilettant, aber nicht Geweihter. Der Anker wird bei den Zaubern wiederverwendet.
+        show_if: &magiebegabt
+          logic: "and"
           rules:
-            - { field: "Kopfzeile-character-race", operator: "equals", value: "Elf" }
-            - { field: "Kopfzeile-character-profession", operator: "in", values: ["Magier", "Magiedilettant"] }
+            # Geweihte haben nie Astralenergie, auch geweihte Elfen und Halbelfen nicht
+            - { field: "Kopfzeile-character-profession", operator: "not_equals", value: "Geweihter" }
+            - logic: "or"
+              rules:
+                - { field: "Kopfzeile-character-race", operator: "in", values: ["Elf", "Halbelf"] }
+                - { field: "Kopfzeile-character-profession", operator: "in", values: ["Magier", "Magiedilettant"] }
         basis: [KL, IN, CH]
         value: 0
         fields:
@@ -154,7 +128,7 @@ sections:
           field: "Kopfzeile-character-profession"
           operator: "equals"
           value: "Geweihter"
-        basis: [IN, CH, CH]
+        basis: [MU, IN, CH]
         value: 0
         fields:
           - { id: current, type: "number", value: 0 }
@@ -173,17 +147,11 @@ sections:
 
   - id: Talente
     label: "Talente"
-    a4_renderer: group_table
-    a4_calculation:
-      type: "basis_plus_value"
-      roles: { base: "base", value: "value", total: "total" }
-    a4_group_fields:
-      label: { type: "text", value_from: "label" }
-      base: { type: "computed", role: "base" }
-      value: { type: "number", state_path: "talent.{item}", role: "value" }
-      total: { type: "computed", role: "total" }
     calc_id: "base_plus_value"
     cost_per_increment: 5
+    # Steigerungsgrenze: Wert höchstens Basiswert (außer durch Heldenpunkte oder Artefakte)
+    max_value_from_basis: true
+    max_value_hint: "Über dem Basiswert, nur mit Heldenpunkten oder Artefakten"
     groups:
       - id: kampf
         label: "Kampftalente"
@@ -220,7 +188,7 @@ sections:
           - { id: kriegskunst, label: "Kriegskunst", value: 0 }
           - { id: magiekunde, label: "Magiekunde", value: 0 }
           - { id: gelehrsamkeit, label: "Gelehrsamkeit", value: 0 }
-          - { id: prophezeihen, label: "Prophezeihen", value: 0 }
+          - { id: prophezeihen, label: "Prophezeien", value: 0 }
           - { id: heilkunde, label: "Heilkunde", value: 0 }
       - id: natur
         label: "Naturtalente"
@@ -269,16 +237,6 @@ sections:
       - {id: "Drachisch", label: "Drachisch", value: 0}
   - id: Sprachen
     label: "Sprachen"
-    a4_renderer: repeatable_table
-    a4_calculation:
-      type: "basis_plus_value"
-      roles: { select: "label", value: "value", base: "base", total: "total" }
-    a4_row_fields:
-      label: { type: "select", state_path: "language.{row}.name", option_source: "Sprachenkatalog", field_id: "label" }
-      base: { type: "computed", role: "base" }
-      value: { type: "text", state_path: "language.{row}.value", role: "value" }
-      total: { type: "computed", role: "total" }
-    sheet_hint: "Basis: (KL + IN + CH) ÷ 2, aufgerundet. Sprachstufe M = Muttersprache."
     cost_per_increment: 2
     calc_id: "base_plus_value"
     basis: [KL, IN, CH]
@@ -309,21 +267,6 @@ sections:
 
   - id: Waffen
     label: "Waffen"
-    a4_renderer: repeatable_table
-    a4_save_value: 0
-    a4_calculation:
-      type: "weapon"
-      roles: { select: "kampftalent", value: "f1", precision: "f2", parry: "f3", hide: "verbergen", attack: "angriffswert", damage: "schaden_wurf", protection: "paradewert" }
-    a4_row_fields:
-      label: { type: "text", state_path: "weapon.{row}.name" }
-      kampftalent: { type: "select", state_path: "weapon.{row}.talent", option_source: "section_group", source_section: "Talente", group_id: "kampf", field_id: "kampftalent" }
-      f1: { type: "number", state_path: "weapon.{row}.damage", field_id: "f1" }
-      f2: { type: "number", state_path: "weapon.{row}.precision", field_id: "f2" }
-      f3: { type: "number", state_path: "weapon.{row}.parry", field_id: "f3" }
-      verbergen: { type: "number", state_path: "weapon.{row}.hide", field_id: "verbergen" }
-      angriffswert: { type: "computed", role: "weapon-attack" }
-      schaden_wurf: { type: "computed", role: "weapon-damage" }
-      paradewert: { type: "computed", role: "weapon-protection" }
     calc_id: "value_only"
     cost_per_increment: 0
     exclude_from_ap: true
@@ -342,6 +285,8 @@ sections:
           - { id: f1, type: "number", value: "" }
           - { id: f2, type: "number", value: "" }
           - { id: f3, type: "number", value: "" }
+          - { id: geschwindigkeit, type: "number", value: "" }
+          - { id: reichweite, type: "number", value: "" }
           - { id: verbergen, type: "number", value: "" }
 
   - id: Rüstungskatalog
@@ -388,20 +333,6 @@ sections:
 
   - id: Rüstung
     label: "Rüstung"
-    a4_renderer: item_table
-    a4_save_value: 0
-    a4_save_fields:
-      armor: { source: "selected_option", field: "armor" }
-      malus: { source: "selected_option", field: "malus" }
-      kampf: { source: "selected_option", field: "kampf" }
-    a4_calculation:
-      type: "armor"
-      roles: { select: "armor_type", armor: "armor", penalty: "kampf", current: "armor_current" }
-    a4_row_fields:
-      armor_type: { type: "select", state_path: "armor.type", field_id: "armor_type", option_source: "Rüstungskatalog", role: "select" }
-      armor: { type: "computed", role: "armor" }
-      kampf: { type: "computed", role: "penalty" }
-      armor_current: { type: "number", state_path: "armor.current", field_id: "armor", role: "current" }
     calc_id: "value_only"          # keine Berechnung
     cost_per_increment: 0          # keine Kosten
     exclude_from_ap: true        # nicht in AP-Zähler einbeziehen
@@ -425,12 +356,6 @@ sections:
           - { id: kampf, type: "number", value: 0 }
   - id: Ausrüstung
     label: "Ausrüstung"
-    a4_renderer: repeatable_table
-    a4_save_value: 0
-    a4_row_fields:
-      label: { type: "text", state_path: "gear.{row}.name" }
-      fields.quantity: { type: "number", state_path: "gear.{row}.quantity", field_id: "quantity" }
-      fields.note: { type: "text", state_path: "gear.{row}.note", field_id: "note" }
     calc_id: "value_only"          # keine Berechnung
     cost_per_increment: 0          # keine Kosten
     exclude_from_ap: true        # nicht in AP-Zähler einbeziehen
@@ -451,19 +376,11 @@ sections:
   
   - id: Zauber
     label: "Zauber"
-    a4_renderer: repeatable_table
-    a4_calculation:
-      type: "selected_group_basis_plus_value"
-      roles: { select: "label", formula: "group", value: "value", base: "base", total: "total" }
-    a4_row_fields:
-      label: { type: "select", state_path: "spell.{row}.id", option_source: "grouped_items", save_field: "selected" }
-      group: { type: "computed", role: "formula" }
-      value: { type: "number", state_path: "spell.{row}.value", role: "value" }
-      base: { type: "computed", role: "base" }
-      total: { type: "computed", role: "total" }
-    sheet_hint: "Wert = Steigerung; Gesamt = Basis + Wert."
     calc_id: "base_plus_value"
     cost_per_increment: 5
+    # Steigerungsgrenze: Wert höchstens Basiswert (außer durch Heldenpunkte oder Artefakte)
+    max_value_from_basis: true
+    max_value_hint: "Über dem Basiswert, nur mit Heldenpunkten oder Artefakten"
     repeatable_rows:
       enabled: true
       min_rows: 1
@@ -478,7 +395,7 @@ sections:
       - "Erschwernis, Kosten oder Zauberdauer senken (+1 Kategorie je Stufe)."
       - "Reichweite oder Wirkungsdauer senken (-1 Kategorie je Stufe)."
       - "Erschwernis, Kosten oder Zauberdauer erhöhen (-1 Kategorie je Stufe)."
-      - "Elementwahl: eigenes Element +0, angrenzend +1, missgünstig +2, gegenüber +3 Kategorien."
+      - "Elementwahl: eigenes Element +0, angrenzend +1, missgünstig +2, feindlich +3 Kategorien."
     item_details: {
   "magischer_schutz": {
     "basis": "KL, IN, CH",
@@ -489,7 +406,7 @@ sections:
     "wirkungsdauer": "1 Min",
     "wirkung": "Verleiht dem Ziel für die Wirkungsdauer magischen Rüstungsschutz in Höhe von QP/2 (aufgerundet). Er reduziert physischen Schaden gewöhnlicher und verzauberter Waffen sowie direkten magischen Schaden, höchstens bis 0 Schaden. Er schützt nicht vor Beherrschung, Täuschungen oder anderen schadenslosen Zaubereffekten. Mehrere Anwendungen dieses Zaubers stapeln sich nicht, nur der höchste Schutz gilt.",
     "modifikatoren": [
-      "Unsichtbar (+1 Kategorie): Schutz nicht sichtbar."
+      "Unsichtbar (+1 Kategorie): Der magische Schutz ist nicht sichtbar"
     ]
   },
   "magieresistenz": {
@@ -511,8 +428,7 @@ sections:
     "zauberdauer": "1 KR",
     "reichweite": "Nah",
     "wirkungsdauer": "Sofort",
-    "wirkung": "Beendet eine vor der Probe bestimmte aktive magische Wirkung, wenn QP mindestens deren ursprüngliche Qualität erreicht. Auch permanente Verzauberungen und magische Beschwörungsbindungen können aufgehoben werden. Dafür müssen aber zu den Zauberkosten ebenso viele permanente AsP verwendet werden, wie in den permanenten Zauber geflossen sind. Der materielle Träger einer Verzauberung bleibt erhalten. Bereits abgeschlossene Sofortwirkungen werden nicht rückgängig gemacht.",
-    "modifikatoren": []
+    "wirkung": "Beendet eine vor der Probe bestimmte aktive magische Wirkung, wenn QP mindestens deren ursprüngliche Qualität erreicht. Auch permanente Verzauberungen und magische Beschwörungsbindungen können aufgehoben werden. Dafür müssen aber zu den Zauberkosten ebenso viele permanente AsP verwendet werden, wie in den permanenten Zauber geflossen sind. Der materielle Träger einer Verzauberung bleibt erhalten. Bereits abgeschlossene Sofortwirkungen werden nicht rückgängig gemacht."
   },
   "artefaktbindung": {
     "basis": "KL, IN, CH",
@@ -521,11 +437,11 @@ sections:
     "zauberdauer": "1 KR",
     "reichweite": "Berührung",
     "wirkungsdauer": "1 Monat",
-    "wirkung": "Speichert einen bekannten Zaubereffekt in einem Gegenstand, einschließlich eines Zaubertranks. Der gespeicherte Zauber wird mit seinen gewählten Modifikationen gewirkt; seine erzielte Qualität wird gedeckelt durch die QP der Artefaktbindung. Die AsP des gespeicherten Zaubers kommen zu den Bindungskosten hinzu und werden nicht durch Modifikationen der Artefaktbindung verändert. Das Grundprofil speichert eine einmal auslösbare Wirkung. Ohne besonderen Auslöser aktiviert der Benutzer sie durch eine bewusste Berührung des Gegenstands, bei einem Trank durch dessen Einnahme. Beim Speichern werden Wirkung und Zielauswahl festgelegt; Reichweite und Wirkungsdauer des gespeicherten Zaubers gelten beim Auslösen vom Gegenstand aus. Es wird keine neue Zauberprobe abgelegt und keine weitere AsP-Zahlung fällig. Nach dem Auslösen ist die Ladung verbraucht. Die ungenutzte Bindung besteht bis zum Ende der Wirkungsdauer. Weitere verschiedene Zaubereffekte benötigen Mehrfachausprägung und jeweils eigene Zauberproben und AsP. Die Wirkungsdauer kann auf Permanent erhöht werden. Dies kostet zusätzlich zu den normalen Kosten 1 AsP permanent pr angfangene 10 AsP des gebundenen Zaubers. Dies geht nur für Zauber, die eine permanente Wirkung haben. Permanente Flammenlanzen oder Wesensbann funktionieren nicht.",
+    "wirkung": "Speichert einen bekannten Zaubereffekt in einem Gegenstand, einschließlich eines Zaubertranks. Der gespeicherte Zauber wird mit seinen gewählten Modifikationen gewirkt; seine erzielte Qualität wird gedeckelt durch die QP der Artefaktbindung. Die AsP des gespeicherten Zaubers kommen zu den Bindungskosten hinzu und werden nicht durch Modifikationen der Artefaktbindung verändert. Das Grundprofil speichert eine einmal auslösbare Wirkung. Ohne besonderen Auslöser aktiviert der Benutzer sie durch eine bewusste Berührung des Gegenstands, bei einem Trank durch dessen Einnahme. Beim Speichern werden Wirkung und Zielauswahl festgelegt; Reichweite und Wirkungsdauer des gespeicherten Zaubers gelten beim Auslösen vom Gegenstand aus. Es wird keine neue Zauberprobe abgelegt und keine weitere AsP-Zahlung fällig. Nach dem Auslösen ist die Ladung verbraucht. Die ungenutzte Bindung besteht bis zum Ende der Wirkungsdauer. Weitere verschiedene Zaubereffekte benötigen Mehrfachausprägung und jeweils eigene Zauberproben und AsP. Die Wirkungsdauer kann auf Permanent erhöht werden. Dies kostet zusätzlich zu den normalen Kosten 1 AsP permanent je angefangene 10 AsP des gebundenen Zaubers. Dies geht nur für Zauber, die eine permanente Wirkung haben. Permanente Flammenlanzen oder ein permanenter Wesenbann funktionieren nicht.",
     "modifikatoren": [
       "Ladungen (+1 Kategorie je zusätzlicher Ladung): Speichert weitere einzeln auslösbare Anwendungen derselben Wirkung. Der gebundene Zauber wird bei der Erstellung nur einmal gesprochen. Seine QP gelten dann für jede der Ladungen.",
       "Bedingung (+1 Kategorie): Legt einen äußerlich feststellbaren Auslöser fest, etwa Berührung durch eine bekannte Person, ein Kommandowort oder das Öffnen eines Behälters. Beim Eintreten wird eine passende Ladung ausgelöst, höchstens einmal pro Ereignis. Die Bedingung liest keine Gedanken und erkennt keine unbekannten Identitäten.",
-      "Intelligentes Artefakt (+5 Kategorien): Aktiviert sich selbstständig."
+      "Intelligentes Artefakt (+5 Kategorien): Wählt anhand seiner wahrnehmbaren Umgebung selbstständig zwischen gespeicherten Wirkungen und entscheidet über deren Auslösung. Seine Aufgaben und Entscheidungsmöglichkeiten werden beim Speichern festgelegt. Bedingung ist enthalten und wird nicht zusätzlich bezahlt. Das Artefakt gewinnt kein fremdes Wissen, liest keine Gedanken, wirkt keine unbekannten Zauber und erzeugt keine neuen Ladungen."
     ]
   },
   "einfluss": {
@@ -535,8 +451,7 @@ sections:
     "zauberdauer": "1 KR",
     "reichweite": "Nah",
     "wirkungsdauer": "1 Min",
-    "wirkung": "Verändert ein gewähltes Gefühl, etwa Angst, Wut, Liebe, Hass oder Schmerz. Das Ziel erlebt das Gefühl als eigene Regung und erkennt keine magische Ursache. Die QP bestimmen die Intensität: QP 1–3 erzeugen einen spürbaren Impuls, QP 4–6 ein stark handlungsleitendes Gefühl, QP 7–9 eine überwältigende Regung und QP 10+ eine das momentane Erleben beherrschende Emotion. Unmittelbar beeinträchtigte Zielaktionen sind um QP/2 erschwert. Das Gefühl kann zu dazu passendem Verhalten bewegen, erzwingt aber weder eine bestimmte Handlung noch eine Unterlassung und überwindet nicht Selbsterhaltung oder grundlegende Überzeugungen. Solcher Zwang gehört zum gleichnamigen Grundzauber. Bei unfreiwilliger Beeinflussung kommt die MR des Opfers als Erschwernis hinzu; bei mehreren Zielen die höchste MR + 1 pro weiterer Person.",
-    "modifikatoren": []
+    "wirkung": "Verändert ein gewähltes Gefühl, etwa Angst, Wut, Liebe, Hass oder Schmerz. Das Ziel erlebt das Gefühl als eigene Regung und erkennt keine magische Ursache. Die QP bestimmen die Intensität: QP 1–3 erzeugen einen spürbaren Impuls, QP 4–6 ein stark handlungsleitendes Gefühl, QP 7–9 eine überwältigende Regung und QP 10+ eine das momentane Erleben beherrschende Emotion. Unmittelbar beeinträchtigte Zielaktionen sind um QP/2 erschwert. Das Gefühl kann zu dazu passendem Verhalten bewegen, erzwingt aber weder eine bestimmte Handlung noch eine Unterlassung und überwindet nicht Selbsterhaltung oder grundlegende Überzeugungen. Solcher Zwang gehört zum gleichnamigen Grundzauber. Bei unfreiwilliger Beeinflussung kommt die MR des Opfers als Erschwernis hinzu; bei mehreren Zielen die höchste MR + 1 pro weiterer Person."
   },
   "bewusstseinstruebung": {
     "basis": "MU, IN, CH",
@@ -545,8 +460,7 @@ sections:
     "zauberdauer": "1 KR",
     "reichweite": "Nah",
     "wirkungsdauer": "1 Min",
-    "wirkung": "Trübt Konzentration und Zielklarheit. Bei QP 1–3 entsteht leichte Unruhe, bei QP 4–6 deutliche Ablenkung, bei QP 7–9 starke Verwirrung; ab QP 10 schläft das Ziel ein. Solange es wach ist, sind alle Proben des Ziels um QP/2 erschwert. Tiefe des Schlafs und Schwierigkeit des Aufweckens entsprechen der QP; starke Einflüsse oder Schmerz können es wecken. Bei unfreiwilliger Beeinflussung gelten die MR-Regeln von Einfluss.",
-    "modifikatoren": []
+    "wirkung": "Trübt Konzentration und Zielklarheit. Bei QP 1–3 entsteht leichte Unruhe, bei QP 4–6 deutliche Ablenkung, bei QP 7–9 starke Verwirrung; ab QP 10 schläft das Ziel ein. Solange es wach ist, sind alle Proben des Ziels um QP/2 erschwert. Tiefe des Schlafs und Schwierigkeit des Aufweckens entsprechen der QP; starke Einflüsse oder Schmerz können es wecken. Bei unfreiwilliger Beeinflussung gelten die MR-Regeln von Einfluss."
   },
   "zwang": {
     "basis": "MU, IN, CH",
@@ -567,8 +481,7 @@ sections:
     "zauberdauer": "1 KR",
     "reichweite": "Nah",
     "wirkungsdauer": "1 Min",
-    "wirkung": "Liest aktuelle Gedanken und erschließt mit steigender QP zunehmend tiefere Erinnerungen: QP 1–3 erfasst bewusste Gedanken und unmittelbare Absichten, QP 4–6 zusätzlich unmittelbar zusammenhängende Eindrücke und jüngere Erinnerungen, QP 7–9 zusammenhängende Erlebnisse aus der jüngeren Vergangenheit, QP 10+ auch ältere oder weniger präsente Erinnerungen, zunächst als Szenen oder Fragmente. Höhere QP erhöhen die Detailtiefe. Gefühle und aktuelle Gedanken gehören bereits zur Grundwirkung. Der Zauber liefert keine objektive Wahrheit; Irrtümer und falsche Überzeugungen bleiben erhalten. Unfreiwilliges Lesen muss die MR des Ziels überwinden; freiwilliger Austausch gehört zu Geistiger Kontakt.",
-    "modifikatoren": []
+    "wirkung": "Liest aktuelle Gedanken und erschließt mit steigender QP zunehmend tiefere Erinnerungen: QP 1–3 erfasst bewusste Gedanken und unmittelbare Absichten, QP 4–6 zusätzlich unmittelbar zusammenhängende Eindrücke und jüngere Erinnerungen, QP 7–9 zusammenhängende Erlebnisse aus der jüngeren Vergangenheit, QP 10+ auch ältere oder weniger präsente Erinnerungen, zunächst als Szenen oder Fragmente. Höhere QP erhöhen die Detailtiefe. Gefühle und aktuelle Gedanken gehören bereits zur Grundwirkung. Der Zauber liefert keine objektive Wahrheit; Irrtümer und falsche Überzeugungen bleiben erhalten. Unfreiwilliges Lesen muss die MR des Ziels überwinden; freiwilliger Austausch gehört zu Geistiger Kontakt."
   },
   "geistiger_kontakt": {
     "basis": "KL, IN, IN",
@@ -579,9 +492,10 @@ sections:
     "wirkungsdauer": "1 Min",
     "wirkung": "Übermittelt zwischen dem Zaubernden und einem lebenden Ziel freiwillig gewählte Sinneseindrücke, Gefühle oder kurze Botschaften. Der Kontakt ist in beide Richtungen offen; die Beteiligten können während der Wirkungsdauer abwechselnd senden und empfangen. Die QP bestimmen die Übermittlung: QP 1–3 vermittelt einen groben Eindruck oder eine kurze, einfache Botschaft, QP 4–6 eine klare Botschaft samt wesentlichem Zusammenhang, QP 7–9 zusätzliche Details und emotionale Färbungen, QP 10+ feine Unterschiede, Nebenumstände und Nuancen. Der Zauber ergänzt oder korrigiert keine Informationen. Ein nicht empfangsbereites lebendes Ziel kann die Übermittlung mit seiner MR abwehren; unfreiwilliges Auslesen bleibt Gedankenlesen. Gegenstände lassen sich durch einfache Fragen zu ihren aufgenommenen Erinnerungen befragen. Anzahl der Fragen = mindestens eine, sonst abgerundete QP/2; mögliche Ereignisalter = QP Monate und Komplexität der Fragen höchstens QP. QP 1–3 liefern kurze Eindrücke, QP 4–6 Antworten mit unmittelbarem Zusammenhang, QP 7–9 mehrere zusammenhängende Einzelheiten und QP 10+ ausführliche Antworten samt wahrgenommener emotionaler Färbung. Botschaften können mit Erhöhter Reichweite auch nahe und ferne bekannte Orte erreichen. Ein anhaltender wechselseitiger Bund benötigt einen Geistbund; für weitere Beteiligte gilt Mehrere Ziele.",
     "modifikatoren": [
-      "Vollständiges Teilen (+2 Kategorien): Übermittelt alle Sinne gleichzeitig.",
-      "Geistbund (+1 bis +4 Kategorien): Ermöglicht einen wechselseitigen Bund mit gemeinsamem Zaubern; höhere Stufen teilen zusätzlich AsP oder koordinieren den Kampf.",
-      "Lebewesenbefragung (+1 Kategorie): Befragt auch Pflanzen und einfache Tiere entsprechend ihrem Verständnis."
+      "Vollständiges Teilen (+2 Kategorien): Übermittelt alle verfügbaren Sinneseindrücke gleichzeitig, ob als Botschaft, über eine Verbindung oder beim Erschließen von Erinnerungen.",
+      "Geistbund (+1 bis +4 Kategorien): Schafft einen anhaltenden wechselseitigen mentalen Link und ermöglicht gemeinsames Zaubern; Stärke der Verbindung = QP. Der Grundaufschlag beträgt +1. AsP teilen oder vollständige telepathische Kommunikation erhöhen ihn jeweils um +1; perfekte Kampfkoordination erhöht ihn um +2. Die Aufschläge werden kombiniert, der Link aber nur einmal berechnet.",
+      "Lebewesenbefragung (+1 Kategorie): Erschließt den geistigen Kontakt auch zu Pflanzen und einfachen Tieren, entsprechend ihren begrenzten Wahrnehmungs- und Ausdrucksmöglichkeiten.",
+      "Subtil (+2 Kategorien, gemeinsamer Modifikator der Geistmagie): Kann auf jeden Zauber der Geistmagie und auf Geistigen Kontakt angewendet werden. Das Ziel erkennt die magische Ursache der Wirkung nicht. Bei Zwang hält es die erzwungene Handlung oder Unterlassung für eine eigene Entscheidung; bei Geistigem Kontakt kann die Übermittlung als Traum oder natürliches Zeichen erscheinen. Bei Einfluss ist diese Unauffälligkeit bereits Teil der Grundwirkung und wird nicht zusätzlich berechnet."
     ]
   },
   "wahrnehmung": {
@@ -593,9 +507,9 @@ sections:
     "wirkungsdauer": "1 Min",
     "wirkung": "Schärft einen beim Wirken gewählten Sinn. Für Proben, die auf diesem Sinn beruhen, erhält der Zaubernde während der Wirkungsdauer einen Bonus von QP. Das gilt für gewöhnliche Beobachtung ebenso wie für fachkundige Untersuchungen, etwa Spurensuche, das Erkennen einer Rüstungslücke oder die Untersuchung eines Stoffs. Der Zauber verbessert die Wahrnehmung, liefert aber keine automatischen Antworten und ersetzt weder Fachwissen noch nötige Hilfsmittel. Weitere Sinne benötigen Mehrfachausprägung. Magische Auren und Zauberstrukturen werden mit Analyse untersucht.",
     "modifikatoren": [
-      "Fernwahrnehmung (+1 oder +3 Kategorien): Verlegt einen Sinn an einen sichtbaren oder bekannten Ort; Reichweite wird separat erhöht.",
-      "Objektsuche (+2 Kategorien): Findet ein bekanntes Objekt an einem bekannten Ort; Reichweite wird separat erhöht.",
-      "Entziffern (+2 Kategorien): Erschließt verborgene oder verschlüsselte Informationen."
+      "Fernwahrnehmung (+1 oder +3 Kategorien): Verlagert den gewählten Sinn an einen sichtbaren oder persönlich bekannten Ort oder zu einem freiwilligen Boten (+1). Ein völlig unbekannter und nicht sichtbarer Ort kostet insgesamt +3; +1 wird dafür nicht zusätzlich bezahlt. Der QP-Bonus gilt auch dort für passende Wahrnehmungsproben. Die Entfernung wird separat mit Reichweite erhöhen von Selbst aus bezahlt. Die Wahrnehmung liefert nur Eindrücke, die der gewählte Sinn am Zielort erfassen könnte.",
+      "Objektsuche (+2 Kategorien): Spürt ein persönlich bekanntes Objekt an einem bekannten Ort auf und vermittelt dessen genaue Lage dort durch den gewählten Sinn. Fernwahrnehmung ist enthalten und wird nicht zusätzlich bezahlt. Der Ort muss innerhalb der Reichweite liegen, die von Selbst aus separat erhöht wird; auch Nahe und Ferne bekannte Orte sind zulässig. Für das Erkennen von Einzelheiten gilt der QP-Bonus. Andere unbekannte Gegenstände und magische Eigenschaften des gesuchten Objekts werden nicht automatisch erkannt.",
+      "Entziffern (+2 Kategorien): Erschließt verborgene oder verschlüsselte Informationen einer vorliegenden Schrift oder Botschaft, etwa eine unbekannte Sprache oder Schrift, eine Geheimschrift, eine Chiffre oder unsichtbar gemachte Zeichen. Fehlende oder zerstörte Textteile werden nicht ergänzt. Der Zauber vermittelt kein dauerhaftes Sprachwissen."
     ]
   },
   "analyse": {
@@ -607,7 +521,7 @@ sections:
     "wirkungsdauer": "1 Min",
     "wirkung": "Untersucht die magische Natur eines gewählten Wesens, Gegenstands oder Orts innerhalb der Reichweite. Bei einer gelungenen Probe erfährt der Zaubernde, ob dort Magie oder eine übernatürliche Aura vorhanden ist. Zusätzlich liefern die QP höchstens ebenso viele konkrete magische Befunde zur vorab gestellten Frage, etwa Art und Stärke einer Verzauberung, Aufbau und Funktionsweise ihrer Matrix, Quelle, verbleibende Dauer, Bindungen, vorhandene magische Schwächen oder ungenutzte magische Funktionen. Jeder Befund zählt einmal; wenn das Ziel weniger passende Merkmale besitzt, werden keine zusätzlichen erfunden. Lebens- und Geisterauren können auf diesem Weg ebenfalls erkannt werden. Normale körperliche Werte, Materialeigenschaften und mundane Begabungen gehören nicht zur Analyse. Elementwahl-Aufschläge gelten bei elementaren Untersuchungen. Magische Verschleierung wird wie eine vergleichende Probe abgewickelt: Ihre QP werden von den QP der Analyse abgezogen, mindestens bis 0. Für die verschleierten Informationen zählt nur dieser Qualitätsgewinn; er bestimmt die Anzahl der erkennbaren Befunde. Bei 0 werden weder die verborgene Magie noch ihre verschleierten Merkmale erkannt. Die Verschleierung selbst wird dadurch nicht aufgehoben. Auch die magische Tradition eines Wesens kann als Befund erkannt werden, soweit seine Aura entsprechende Merkmale trägt. Eine bloße Zugehörigkeit zu einer Gemeinschaft ohne magische Merkmale wird nicht enthüllt.",
     "modifikatoren": [
-      "Vergangenheitssicht (+4 Kategorien): Betrachtet ein berührtes Untersuchungsfeld in seiner Vergangenheit."
+      "Vergangenheitssicht (+4 Kategorien): Erschließt vergangene Ereignisse am gewählten Untersuchungsort durch magische Eindrücke. QP 1–3 liefern Fragmente, QP 4–6 erkennbare Einzelheiten, QP 7–9 zusammenhängende Szenen und QP 10+ feine Unterschiede. Fernwahrnehmung wird nicht zusätzlich benötigt; der Ort muss innerhalb der gegebenenfalls erhöhten Reichweite liegen. Die Erkenntnis ist auf Informationen begrenzt, die am Ort wahrnehmbar waren, nicht auf unausgesprochene Gedanken."
     ]
   },
   "illusion": {
@@ -619,9 +533,9 @@ sections:
     "wirkungsdauer": "1 Min",
     "wirkung": "Erzeugt oder verändert einen zusammenhängenden Eindruck eines gewählten Sinns: Sicht, Klang, Geruch, Geschmack oder Tastempfinden. Eine scheinbare Wand, ein Lichtzeichen oder ein kurzer Ruf sind mögliche Gestaltungen. Alle Personen, die den Sinneseindruck wahrnehmen können und sich innerhalb der Reichweite befinden, nehmen ihn wahr. Die Illusion erzeugt weder Materie noch echte Kräfte, Licht, Wärme oder Geräusche und kann daher nichts physisch blockieren oder bewegen.",
     "modifikatoren": [
-      "Sinnzerstörung (+1 Kategorie): Nimmt dem Ziel einen gewählten Sinn.",
-      "Bewegte Illusion (+1 Kategorie): Lässt die Illusion sich bewegen.",
-      "Interaktive Illusion (+3 Kategorien): Lässt die Illusion auf Berührung und Interaktion reagieren."
+      "Sinnzerstörung (+1 Kategorie): Unterdrückt beim Ziel alle Eindrücke des gewählten Sinns, statt einen bestimmten Eindruck zu erzeugen. Das Ziel nimmt für diesen Sinn nichts wahr; andere Sinne bleiben unbeeinflusst. Weitere Ziele oder eine Zone erfordern die passenden Ziel- oder Bereichsmodifikatoren.",
+      "Bewegte Illusion (+1 Kategorie): Lässt den Eindruck sich während der Wirkungsdauer nach einem beim Wirken festgelegten Ablauf bewegen oder verändern oder die Bewegungen eines gewählten Ziels nachahmen.",
+      "Interaktive Illusion (+3 Kategorien): Lässt den Eindruck auf einfache, vorher festgelegte Berührungen oder Handlungen reagieren, etwa ein Geräusch beim Öffnen einer scheinbaren Tür. Die Reaktion bleibt eine Sinnestäuschung: Sie übt keine Kraft aus, verhindert keine Bewegung und trifft keine eigenen Entscheidungen."
     ]
   },
   "maskierung": {
@@ -633,9 +547,9 @@ sections:
     "wirkungsdauer": "1 Min",
     "wirkung": "Verändert für einen Sinn die Erscheinung des Ziels, etwa Aussehen, Stimme, Geruch. Die Verkleidung hat keine Substanz.",
     "modifikatoren": [
-      "Verbergen (+1 Kategorie): Verbirgt die Erscheinung des Ziels.",
-      "Unauffälligkeit (-1 Kategorie): Lässt die Erscheinung gewöhnlicher wirken.",
-      "Auraverschleierung (+2 Kategorien): Verschleiert die Aura des Ziels."
+      "Verbergen (+1 Kategorie): Unterdrückt die eigene Signatur für einen Sinn vollständig. Also z.B. Unsichtbarkeit oder Unhörbarkeit.",
+      "Unauffälligkeit (-1 Kategorie): Macht die Erscheinung des Ziels für beiläufige Beobachter uninteressant, ohne sie unsichtbar zu machen. Gezielte Aufmerksamkeit, auffällige Handlungen oder ein direkter Angriff brechen den Zauber.",
+      "Auraverschleierung (+2 Kategorien): Verbirgt die magische Aura und Signatur des Ziels. Bei Analyse werden die QP der Verschleierung von den Analyse-QP abgezogen."
     ]
   },
   "zeichensetzung": {
@@ -647,8 +561,8 @@ sections:
     "wirkungsdauer": "1 Min",
     "wirkung": "Als Grundwirkung wird ein Träger gewählt: Schrift, Ruf oder Klang. Mehrfachausprägung kann weitere Träger für dieselbe Botschaft hinzufügen. Die Schrift erscheint auf einer berührten Oberfläche und umfasst höchstens 5xQP Wörter. Sie übersetzt nicht und vermittelt nur den gespeicherten Wortlaut. Ein Ruf oder Klang ist eine kurze Botschaft oder ein Geräusch mit einer Dauer von höchstens 5xQP Sekunden. Jede Person innerhalb der Reichweite kann ihn während der Wirkungsdauer einmal vollständig hören; für später Eintreffende wird er erneut abgespielt. Schrift bleibt während der Wirkungsdauer lesbar. Rufe und Klänge sind gegen Umgebungsgeräusche verstärkt. Unter schwierigen Hörbedingungen gelten die üblichen Modifikatoren auf Sinnesschärfe. Der Träger ist magisch und hinterlässt weder dauerhaftes Schriftmaterial noch eine echte Schallquelle. Bereits verstandene Informationen werden nach Ende der Wirkung nicht vergessen.",
     "modifikatoren": [
-      "Bedingung (+1 Kategorie): Macht das Zeichen nur unter einer festgelegten Bedingung wahrnehmbar.",
-      "Selbstzerstörung (+1 Kategorie, Voraussetzung: Bedingung): Lässt das Zeichen nach Nutzung oder unbefugtem Zugriff erlöschen."
+      "Bedingung (+1 Kategorie): Legt beim Wirken einen äußerlich feststellbaren Auslöser fest, der bestimmt, wann oder für wen Schrift, Ruf oder Klang wahrnehmbar wird. Möglich sind etwa ein bestimmtes Licht, ein gesprochenes Kennwort oder das Eintreffen einer beim Wirken benannten Person. Die Bedingung erkennt keine Gedanken und identifiziert keine unbekannten Personen.",
+      "Selbstzerstörung (+1 Kategorie): Legt fest, bei welchem Ereignis der Träger erlischt, etwa nach dem vollständigen Lesen oder Hören durch eine berechtigte Person oder wenn eine nicht berechtigte Person den Zugriff versucht."
     ]
   },
   "heilung": {
@@ -660,8 +574,8 @@ sections:
     "wirkungsdauer": "Sofort",
     "wirkung": "Behandelt genau ein ausgewähltes Leiden. Bei körperlichen Verletzungen werden QP LE geheilt. Ein bekanntes Gift oder eine Krankheit wird vollständig behandelt, wenn QP deren Stärke erreicht; bei geringerer QP wird deren Stufe um QP gesenkt. Akute mentale Belastungen wie Furcht und Stress werden behandelt, indem ihre Probenerschwernis um QP sinkt, höchstens bis 0.",
     "modifikatoren": [
-      "Regeneration (-1 Kategorie): Heilt eine gewöhnliche Verletzung oder Krankheit durch natürliche Regeneration.",
-      "Symptomlinderung (-1 Kategorie): Lindert die Beschwerden, ohne die Ursache zu heilen."
+      "Regeneration (-1 Kategorie): Statt sofort tritt die Heilwirkung bei der nächsten Nachtruhe ein. Bei Verletzungen werden dann QP LE geheilt; bei anderen Leiden wird die gewählte Behandlung erst dann wirksam.",
+      "Symptomlinderung (-1 Kategorie): Lindert nur die Beschwerden des gewählten Leidens, heilt aber nicht die Ursache und stellt keine verlorenen LE oder Strukturen wieder her."
     ]
   },
   "potenzierung": {
@@ -671,8 +585,7 @@ sections:
     "zauberdauer": "1 KR",
     "reichweite": "Selbst",
     "wirkungsdauer": "1 Min",
-    "wirkung": "Erhöht für die Wirkungsdauer eine gewählte körperliche oder geistige Eigenschaft oder einen bereits definierten numerischen Leistungswert um QP Punkte, ohne eine neue Gestalt zu erzeugen. Bei Eigenschaften gilt der Bonus für Proben, in die die Eigenschaft eingeht; dauerhaft eingetragene Werte, abgeleitete Ressourcen und andere Eigenschaften ändern sich nicht. Der Zaubernde legt vor dem Wirken genau einen Wert fest; nicht numerisch definierte Leistungswerte sind nicht betroffen.",
-    "modifikatoren": []
+    "wirkung": "Erhöht für die Wirkungsdauer eine gewählte körperliche oder geistige Eigenschaft oder einen bereits definierten numerischen Leistungswert um QP Punkte, ohne eine neue Gestalt zu erzeugen. Bei Eigenschaften gilt der Bonus für Proben, in die die Eigenschaft eingeht; dauerhaft eingetragene Werte, abgeleitete Ressourcen und andere Eigenschaften ändern sich nicht. Der Zaubernde legt vor dem Wirken genau einen Wert fest; nicht numerisch definierte Leistungswerte sind nicht betroffen."
   },
   "metamorphose": {
     "basis": "IN, CH, KO",
@@ -681,9 +594,9 @@ sections:
     "zauberdauer": "1 KR",
     "reichweite": "Berührung",
     "wirkungsdauer": "1 Min",
-    "wirkung": "Verleiht dem Ziel einen einzelnen körperlichen Aspekt einer besonders studierten Tier- oder Pflanzenart, etwa Katzenaugen, Wolfskrallen, Fischkiemen oder Borkenhaut. Nur das dafür nötige Körpermerkmal und seine natürliche Funktion verändern sich; die übrige Gestalt und die geistigen Eigenschaften bleiben erhalten. Weitere Aspekte können mit Mehrfachausprägung hinzugefügt werden. Eine vollständige Tier- oder Pflanzengestalt erfordert Vollständige Verwandlung. **Studierte Arten:** Für je begonnene 5 Punkte im dauerhaft erlernten Talentwert Gestaltwandel kann eine Tier- oder Pflanzenart gewählt werden: eine bei Talentwert 1–5, zwei bei 6–10, drei bei 11–15 und so weiter. Vorübergehende Talentveränderungen ändern diese erlernten Arten nicht. Jede gewählte Art muss durch eingehende Beobachtung und Studium besonders vertraut sein; bloßes Sehen oder allgemeines Wissen genügt nicht. Zulässig sind ausschließlich nichtmagische Tiere in ihrer natürlichen Größe zwischen einer Maus und einem Elefanten, einschließlich dieser Grenzen, sowie nichtmagische Pflanzen in einer zuvor studierten natürlichen Größe. Nur diese Arten stehen für Aspekte und vollständige Verwandlungen zur Verfügung.",
+    "wirkung": "Verleiht dem Ziel einen einzelnen körperlichen Aspekt einer besonders studierten Tier- oder Pflanzenart, etwa Katzenaugen, Wolfskrallen, Fischkiemen oder Borkenhaut. Nur das dafür nötige Körpermerkmal und seine natürliche Funktion verändern sich; die übrige Gestalt und die geistigen Eigenschaften bleiben erhalten. Weitere Aspekte können mit Mehrfachausprägung hinzugefügt werden. Eine vollständige Tier- oder Pflanzengestalt erfordert Vollständige Verwandlung. Studierte Arten: Für je begonnene 5 Punkte im dauerhaft erlernten Talentwert Gestaltwandel kann eine Tier- oder Pflanzenart gewählt werden: eine bei Talentwert 1–5, zwei bei 6–10, drei bei 11–15 und so weiter. Vorübergehende Talentveränderungen ändern diese erlernten Arten nicht. Jede gewählte Art muss durch eingehende Beobachtung und Studium besonders vertraut sein; bloßes Sehen oder allgemeines Wissen genügt nicht. Zulässig sind ausschließlich nichtmagische Tiere in ihrer natürlichen Größe zwischen einer Maus und einem Elefanten, einschließlich dieser Grenzen, sowie nichtmagische Pflanzen in einer zuvor studierten natürlichen Größe. Nur diese Arten stehen für Aspekte und vollständige Verwandlungen zur Verfügung.",
     "modifikatoren": [
-      "Vollständige Verwandlung (+2 Kategorien): Verwandelt das Ziel vollständig in eine bekannte Tiergestalt."
+      "Vollständige Verwandlung (+2 Kategorien): Verwandelt das Ziel vollständig in eine gewählte, besonders studierte Tier- oder Pflanzenart, einschließlich ihrer studierten natürlichen Größe und körperlichen Fähigkeiten. Zusätzliche Aspekte und Größenänderung werden dafür nicht separat berechnet. Die geistigen Eigenschaften des Ziels bleiben jeweils höchstens bis QP/2 erhalten. Pflanzenformen sind ortsgebunden und können ohne andere Wirkungen weder gehen noch sprechen. QP erzeugt keine zusätzlichen oder übernatürlichen Fähigkeiten. Die ursprüngliche Gestalt kehrt am Ende der Wirkungsdauer zurück."
     ]
   },
   "fortbewegung": {
@@ -693,8 +606,7 @@ sections:
     "zauberdauer": "1 KR",
     "reichweite": "Selbst",
     "wirkungsdauer": "5 Min",
-    "wirkung": "Ermöglicht dem Ziel die Fortbewegung durch ein gewähltes Medium (Luft, Wasser, Eis, Humus, Feuer oder Erz), etwa Flug, Schwimmen, Gleiten auf einer Oberfläche oder Durchdringen fester Materie. Dazu gehören die für den Aufenthalt im gewählten Medium nötigen Begleiteffekte: Das Ziel kann dort atmen und erhält gegen dessen unmittelbare Belastungen einen Bonus von QP auf Widerstandsproben sowie QP Schutzpunkte gegen Schaden. So ermöglicht dieselbe Grundwirkung Bewegung im Wasser samt Wasseratmung oder das Durchqueren von Glut samt Hitzeschutz. Diese Begleiteffekte benötigen keinen zusätzlichen Zauber und keine körperliche Verwandlung. Sie gelten nur für das gewählte Medium und schützen nicht vor unabhängigen Angriffen oder anderen Gefahren. Das Ziel bewegt sich mit höchstens QP Metern pro Kampfrunde und kann anhalten und die Richtung wechseln. Sein eigenes Gewicht sowie getragene Ausrüstung bis QP × 10 kg werden mitbewegt. Schwierige Manöver wie Kunstflug erfordern eine passende Körperbeherrschungsprobe mit einem Bonus von QP; gewöhnliche Lenkung benötigt keinen Modifikator. Weitere Medien benötigen Mehrfachausprägung; Elementwahl-Aufschläge gelten weiterhin. Der Zauber ersetzt weder Nahrung noch Wasser. Allgemeiner Schutz ohne Fortbewegung gehört zu Widerstand; tatsächliche Tiermerkmale wie Kiemen gehören zu Gestaltwandel.",
-    "modifikatoren": []
+    "wirkung": "Ermöglicht dem Ziel die Fortbewegung durch ein gewähltes Medium (Luft, Wasser, Eis, Humus, Feuer oder Erz), etwa Flug, Schwimmen, Gleiten auf einer Oberfläche oder Durchdringen fester Materie. Dazu gehören die für den Aufenthalt im gewählten Medium nötigen Begleiteffekte: Das Ziel kann dort atmen und erhält gegen dessen unmittelbare Belastungen einen Bonus von QP auf Widerstandsproben sowie QP Schutzpunkte gegen Schaden. So ermöglicht dieselbe Grundwirkung Bewegung im Wasser samt Wasseratmung oder das Durchqueren von Glut samt Hitzeschutz. Diese Begleiteffekte benötigen keinen zusätzlichen Zauber und keine körperliche Verwandlung. Sie gelten nur für das gewählte Medium und schützen nicht vor unabhängigen Angriffen oder anderen Gefahren. Das Ziel bewegt sich mit höchstens QP Metern pro Kampfrunde und kann anhalten und die Richtung wechseln. Sein eigenes Gewicht sowie getragene Ausrüstung bis QP × 10 kg werden mitbewegt. Schwierige Manöver wie Kunstflug erfordern eine passende Akrobatikprobe mit einem Bonus von QP; gewöhnliche Lenkung benötigt keinen Modifikator. Weitere Medien benötigen Mehrfachausprägung; Elementwahl-Aufschläge gelten weiterhin. Der Zauber ersetzt weder Nahrung noch Wasser. Allgemeiner Schutz ohne Fortbewegung gehört zu Widerstand; tatsächliche Tiermerkmale wie Kiemen gehören zu Gestaltwandel."
   },
   "telekinese": {
     "basis": "IN, GE, GE",
@@ -705,8 +617,8 @@ sections:
     "wirkungsdauer": "1 KR",
     "wirkung": "Bewegt ein Ziel mit magischer Kraft, etwa durch Heben, Ziehen oder Stoßen. Das bewegte Gewicht beträgt höchstens QP × 10 kg, die Geschwindigkeit höchstens QP Meter pro Kampfrunde. Während der Wirkungsdauer kann die gewählte Bewegung gelenkt werden. Die Kraft kann auch das Gewicht des Ziels aufheben, ohne es selbst zu bewegen. Einzelne Gegenstände lassen sich präzise bedienen, etwa ein Hebel oder ein Schloss; der Zauber ersetzt weder erforderliches Fachwissen noch das Überwinden einer Verriegelung. Für einen schwierigen mechanischen Eingriff ist eine passende Talentprobe mit Bonus QP erforderlich. Unfreiwillig bewegte Lebewesen erschweren die Zauberprobe um ihre MR und müssen innerhalb der Gewichtsgrenze liegen. Zusätzliche Ziele benötigen Mehrere Ziele. Magisches Versiegeln gehört zu Fixierung, Stoffumwandlung zu Transmutation.",
     "modifikatoren": [
-      "Kraftvoll (+1 Kategorie): Schaden 1W6 + QP/2 oder Hindernis durchbrechen.",
-      "Autonome Bewegung (+2 Kategorien): Lässt das Ziel sich während der Wirkungsdauer selbstständig bewegen."
+      "Kraftvoll (+1 Kategorie): Erlaubt einen Schadensangriff oder das gewaltsame Durchbrechen eines Hindernisses. Schaden = 1W6 + QP/2 (aufgerundet), abzüglich passender Rüstung. Weitere Schadensangriffe erfordern jeweils eine neue Probe und die vollen Zauberkosten; die Wirkungsdauer gewährt keine Wiederholungen. Ausnahme ist die Kombination mit Autonome Bewegung. Ohne diesen Modifikator verursacht die magische Bewegung selbst keinen Schaden.",
+      "Autonome Bewegung (+2 Kategorien): Lässt einen Gegenstand einen beim Wirken festgelegten Ablauf während der Wirkungsdauer ohne weitere Lenkung wiederholen, etwa Kehren, Rühren oder das Tragen einer Last zu einem bekannten Punkt. Allein verursacht der Gegenstand dabei keinen Schaden. Wird Autonome Bewegung mit Kraftvoll kombiniert (zusammen +3 Kategorien), kämpft der Gegenstand während der Wirkungsdauer selbstständig; abweichend von Kraftvoll ist dafür keine neue Probe je Angriff nötig. Er hat Basiswert QP und Talentwert QP (Schwelle 2 × QP), verursacht 1W6 + QP/2 (aufgerundet) Schaden und hat 5 × QP LE. Sinkt seine LE auf 0, endet die Wirkung."
     ]
   },
   "sphaerenoeffnung": {
@@ -718,8 +630,8 @@ sections:
     "wirkungsdauer": "1 Min",
     "wirkung": "Öffnet einen Übergang zwischen der stofflichen Welt und dem Limbus mit einem Durchmesser von QP Spann. Im Limbus kann der Zauber einen Ausgang in die stoffliche Welt öffnen. Die Öffnung führt ausschließlich in den Limbus beziehungsweise aus ihm zurück, niemals direkt in eine dämonische Ebene oder andere Sphäre. Dämonische Korruption droht durch die Öffnung allein nicht.",
     "modifikatoren": [
-      "Sog (+2 Kategorien): Zieht nahe Wesen/lose Objekte in den Limbus; kein automatischer Zusatzschaden.",
-      "Einbahnstraße (+1 Kategorie): Nur gewählte Richtung; mit Sog in den Limbus."
+      "Sog (+2 Kategorien): Die Öffnung zieht während der Wirkungsdauer Wesen und lose Gegenstände innerhalb von 5 Schritt um den Übergang mit QP Schritt pro Kampfrunde auf ihn zu. Ein Wesen kann pro Kampfrunde mit einer Probe auf KO + KK + GE widerstehen; eine gelungene Probe mit Qualität über QP verhindert seine Bewegung in dieser Runde.",
+      "Einbahnstraße (+1 Kategorie): Der Übergang lässt sich nur in einer beim Zaubern festgelegten Richtung passieren. Bei einer Öffnung mit Sog führt diese Richtung in den Limbus."
     ]
   },
   "elementare_manipulation": {
@@ -731,7 +643,7 @@ sections:
     "wirkungsdauer": "1 KR",
     "wirkung": "Erschafft, formt und lenkt eine einzelne Wirkung eines gewählten Elements, etwa zum Entzünden eines Lagerfeuers, als Feuerstrahl, Flammenwand, Wasserstrahl, Windstoß oder Konstruktion. Die gewünschte Form wird beim Wirken festgelegt. Ein entzündetes Lagerfeuer kann danach mit vorhandenem Brennstoff gewöhnlich weiterbrennen. Es wird höchstens QP Kubikmeter Material erzeugt. Sie verschwinden nach Ende der Wirkungsdauer und werden nicht innerhalb von Lebewesen erschaffen. Elementwahl-Aufschläge gelten weiterhin. Vorhandenes Material des gewählten Elements kann ebenso aus einem Volumen von höchstens QP Kubikmetern verdrängt werden. Sein Wiedereindringen kann für die Wirkungsdauer unterdrückt werden, etwa zum Freihalten eines kleinen Raums von Luft oder Wasser. Das Material wird weggelenkt, nicht vernichtet. Auch gewöhnliche Einwirkungen des gewählten Elements wie Wind oder Flammen können innerhalb dieses Volumens unterdrückt werden. Nach Ende der Wirkung gelten wieder die natürlichen Bedingungen. Ein gezielter Elementarangriff verursacht einmal 1W6 + QP/2 Schaden (aufgerundet), abzüglich passender Rüstung. Weitere gezielte Angriffe benötigen neue Proben und die vollen Zauberkosten. Eine ortsfeste schädliche Form wie eine Flammenwand verursacht diesen Schaden bei Berührung oder Durchqueren, höchstens einmal pro betroffenem Ziel und Kampfrunde. Ohne Kontakt entsteht kein Schaden. Die verlängerte Wirkungsdauer hält diese Gefahrenquelle aufrecht, erlaubt aber keine neuen unabhängigen Angriffe.",
     "modifikatoren": [
-      "Bewegliche Konstruktion (+2 Kategorien): Erschafft eine funktionsfähige bewegliche Konstruktion aus dem gewählten Element."
+      "Bewegliche Konstruktion (+2 Kategorien): Ergänzt funktionsfähige bewegliche Teile, etwa eine Tür oder eine Zugbrücke. Ihre Bewegung wird beim Wirken festgelegt oder vom Zaubernden innerhalb der Reichweite gelenkt. Der Modifikator verleiht weder eigene Entscheidungen noch Schadensangriffe. Unbewegliche Treppen und andere gezielt geformte Bauteile gehören bereits zur Grundwirkung."
     ]
   },
   "transmutation": {
@@ -741,8 +653,7 @@ sections:
     "zauberdauer": "1 KR",
     "reichweite": "Berührung",
     "wirkungsdauer": "Sofort",
-    "wirkung": "Verändert den Zustand vorhandener unbelebter Materie, etwa durch Erwärmen, Abkühlen, Schmelzen, Erstarren oder Zerfall. Die bearbeitete Menge beträgt höchstens QP kg. Der Zaubernde bestimmt vor der Probe die bekannte Ausgangsmaterie und den gewünschten Zustand; einzelne Teile eines Gegenstands können gezielt bearbeitet werden. Eine andere Stoffart erfordert Stoffwechsel. Die Bearbeitung ist sofort abgeschlossen; danach unterliegt das Material den gewöhnlichen Bedingungen, sodass geschmolzenes Metall beispielsweise wieder erhärten kann. Der Zauber erschafft keine zusätzliche Materie, Lebewesen oder magischen Eigenschaften. **Modifikationen nach Ausgangsmaterial:** Die folgende Tabelle nennt den vollständigen Aufschlag der gewählten Bearbeitung. Es wird genau ein Tabellenwert verwendet. Die Spalte Stoffwechsel enthält die Zustandsbearbeitung bereits; beide Spalten werden nicht addiert. Die Aufschläge sind Kategorien und werden wie üblich auf Erschwernis, AsP-Kosten und Zauberdauer verteilt, nicht unmittelbar als Zahlenwert auf die Probe addiert. | Ausgangsmaterial | Zustandsänderung | Stoffwechsel | | --- | ---: | ---: | | Flüssigkeiten, Stoff und ähnlich weiche Materialien | +0 | +2 | | Holz | +1 | +3 | | Stein | +2 | +4 | | Metall | +3 | +5 | | Gehärtete Legierungen | +4 | +6 | **Stoffwechsel:** Verwandelt die gewählte Materie in einen vollständig anderen, dem Zaubernden bekannten unbelebten Stoff. Ausgangsmenge und QP-Grenze bleiben unverändert. Die Zielstoffart wird beim Wirken festgelegt. Bei unterschiedlichen Ausgangsmaterialien derselben Bearbeitung zählt der höchste zutreffende Tabellenaufschlag.",
-    "modifikatoren": []
+    "wirkung": "Verändert den Zustand vorhandener unbelebter Materie, etwa durch Erwärmen, Abkühlen, Schmelzen, Erstarren oder Zerfall. Die bearbeitete Menge beträgt höchstens QP kg. Der Zaubernde bestimmt vor der Probe die bekannte Ausgangsmaterie und den gewünschten Zustand; einzelne Teile eines Gegenstands können gezielt bearbeitet werden. Eine andere Stoffart erfordert Stoffwechsel. Die Bearbeitung ist sofort abgeschlossen; danach unterliegt das Material den gewöhnlichen Bedingungen, sodass geschmolzenes Metall beispielsweise wieder erhärten kann. Der Zauber erschafft keine zusätzliche Materie, Lebewesen oder magischen Eigenschaften. Modifikationen nach Ausgangsmaterial: Die folgende Tabelle nennt den vollständigen Aufschlag der gewählten Bearbeitung. Es wird genau ein Tabellenwert verwendet. Die Spalte Stoffwechsel enthält die Zustandsbearbeitung bereits; beide Spalten werden nicht addiert. Die Aufschläge sind Kategorien und werden wie üblich auf Erschwernis, AsP-Kosten und Zauberdauer verteilt, nicht unmittelbar als Zahlenwert auf die Probe addiert. Flüssigkeiten, Stoff und ähnlich weiche Materialien: Zustandsänderung +0, Stoffwechsel +2. Holz: Zustandsänderung +1, Stoffwechsel +3. Stein: Zustandsänderung +2, Stoffwechsel +4. Metall: Zustandsänderung +3, Stoffwechsel +5. Gehärtete Legierungen: Zustandsänderung +4, Stoffwechsel +6. Stoffwechsel: Verwandelt die gewählte Materie in einen vollständig anderen, dem Zaubernden bekannten unbelebten Stoff. Ausgangsmenge und QP-Grenze bleiben unverändert. Die Zielstoffart wird beim Wirken festgelegt. Bei unterschiedlichen Ausgangsmaterialien derselben Bearbeitung zählt der höchste zutreffende Tabellenaufschlag."
   },
   "elementarbeschwoerung": {
     "basis": "MU, CH, CH",
@@ -753,7 +664,7 @@ sections:
     "wirkungsdauer": "1 Std",
     "wirkung": "Ruft einen niederen elementaren Diener für einen beim Wirken benannten Dienst herbei. Bei 1–3 QP erfüllt er eine einfache, ungefährliche Bitte; bei 4–6 QP einen klaren Auftrag mit mehreren Arbeitsschritten; bei 7–9 QP einen anspruchsvollen Dienst; ab 10 QP nimmt er auch einen riskanten Dienst an. Ohne Bindung entscheidet er selbst über die Ausführung und lehnt Dienste ab, die seinem Element oder seiner Natur widersprechen. QP erzwingen weder Selbstzerstörung noch dauerhafte Treue. Die magische Anwesenheit dauert gemäß Grundprofil. Für die Bannung gilt QP als Macht des gerufenen Wesens. Das gewählte Element unterliegt den Elementwahl-Regeln; mehrere Elemente benötigen Mehrfachausprägung und geeignete zusätzliche Ziele.",
     "modifikatoren": [
-      "Höhere Wesen (+3 oder +6 Kategorien): Ruft ein Dschinn oder einen Elementarherrn anstelle eines niederen Elementargeists."
+      "Höhere Wesen (+3 oder +6 Kategorien): +3 ruft einen Dschinn, +6 einen Elementarherrn. Es wird genau eine Stufe gewählt; +6 ist der vollständige Aufschlag und wird nicht zusätzlich mit +3 bezahlt. Die höhere Stufe erschließt die Fähigkeiten dieser Wesenart, nicht automatische Kontrolle."
     ]
   },
   "daemonenbeschwoerung": {
@@ -763,10 +674,10 @@ sections:
     "zauberdauer": "1 KR",
     "reichweite": "Berührung",
     "wirkungsdauer": "1 Std",
-    "wirkung": "Ruft einen niederen Dämon in einen vorbereiteten Ritualkreis am berührten Ort. Er ist zunächst nicht kontrolliert und muss durch Verhandlung, Bindung oder Pakt zur Kooperation bewegt werden. QP bestimmt seine Macht für die Bannung; bei passenden Verhandlungsproben mit dem gerufenen Wesen erhält der Beschwörer einen Bonus von QP/2 (aufgerundet). Die Art des Dämons und seine Fähigkeiten folgen der gewählten Domäne und Beschwörungsstufe, nicht allein den QP. Gewisse Dämonen benötigen ein Gefäß, in das sie einfahren können, beispielsweise Leichen für Dämonen der Domäne Thargunitoth oder Werkzeuge für gewisse Dämonen der Domäne Agrimoth. Diese müssen bei der Beschwörung bereitgestellt werden.",
+    "wirkung": "Ruft einen niederen Dämon in einen vorbereiteten Ritualkreis am berührten Ort. Er ist zunächst nicht kontrolliert und muss durch Verhandlung oder Bindung zur Kooperation bewegt werden. QP bestimmt seine Macht für die Bannung; bei passenden Verhandlungsproben mit dem gerufenen Wesen erhält der Beschwörer einen Bonus von QP/2 (aufgerundet). Die Art des Dämons und seine Fähigkeiten folgen der gewählten Domäne und Beschwörungsstufe, nicht allein den QP. Gewisse Dämonen benötigen ein Gefäß, in das sie einfahren können, beispielsweise Leichen für Dämonen der Domäne Thargunitoth oder Werkzeuge für gewisse Dämonen der Domäne Agrimoth. Diese müssen bei der Beschwörung bereitgestellt werden. Untote: Untote entstehen ausschließlich durch diesen Zauber. Der Beschwörer ruft einen Dämon der Domäne Thargunitoth, der in eine bereitgestellte Leiche fährt und sie belebt. Der belebte Körper gilt als Untoter: Bindung und Permanenz wirken auf ihn wie auf einen Dämon, und Wesenbann beendet die Belebung. Je Untotem wird eine Leiche benötigt; weitere Untote benötigen Mehrere Ziele.",
     "modifikatoren": [
-      "Gehörnter Dämon (+3 Kategorien je Horn): Ruft einen mächtigeren Dämon mit entsprechend vielen Hörnern.",
-      "Permanenz (+4 Kategorien): Dauerbindung/-belebung bis Bannung; 2 AsP permanent. Bindung und permanente Dauer enthalten."
+      "Gehörnter Dämon (+3 Kategorien je Horn): Ruft einen Dämon der gewählten Hornzahl. Die niedrigeren Hornstufen werden nicht zusätzlich bezahlt.",
+      "Permanenz (+4 Kategorien): Bindet den beschworenen Dämon oder die belebten Untoten permanent an den Beschwörer, bis die Bindung durch Bannung aufgehoben wird. Die Wirkung bindet 2 AsP permanent und ersetzt die allgemeine Verlängerung der Wirkungsdauer auf Permanent. Untote bleiben dauerhaft belebt; auch ein Dämon verschwindet nicht durch Zeitablauf."
     ]
   },
   "geisterbeschwoerung": {
@@ -776,10 +687,10 @@ sections:
     "zauberdauer": "1 KR",
     "reichweite": "Nah",
     "wirkungsdauer": "1 Std",
-    "wirkung": "Ruft einen Geist oder Kobold, nicht Dämonen oder Elementare. Beim Wirken kann eine geeignete Wesenart oder ein bestimmter, dem Beschwörer bekannter Geist gewählt werden; ein unbekannter Geist wird dadurch nicht identifiziert. QP bestimmt die Macht des gerufenen Wesens für die Bannung. Bei passenden Verhandlungsproben erhält der Beschwörer einen Bonus von QP/2 (aufgerundet); der Geist muss einer Bitte nicht zustimmen. Das allgemeine Korruptionsrisiko der Dämonenbeschwörung gilt hier nicht.",
+    "wirkung": "Ruft einen Geist oder Kobold, nicht Dämonen oder Elementare. Beim Wirken wird eine geeignete Wesenart gewählt; ein unbekannter Geist wird dadurch nicht identifiziert. QP bestimmt die Macht des gerufenen Wesens für die Bannung. Bei passenden Verhandlungsproben erhält der Beschwörer einen Bonus von QP/2 (aufgerundet); der Geist muss einer Bitte nicht zustimmen. Das allgemeine Korruptionsrisiko der Dämonenbeschwörung gilt hier nicht.",
     "modifikatoren": [
-      "Spezifischer Geist (+1 Kategorie): Ruft einen bestimmten, dem Zaubernden bekannten Geist.",
-      "Unsichtbar (+1 Kategorie): Hält den Geist für andere unsichtbar."
+      "Spezifischer Geist (+1 Kategorie): Ruft einen bestimmten, bekannten Geist",
+      "Unsichtbar (+1 Kategorie): Geist bleibt für andere unsichtbar"
     ]
   },
   "wesenbann": {
@@ -791,7 +702,7 @@ sections:
     "wirkungsdauer": "Sofort",
     "wirkung": "Verbannt ein ausgewähltes beschworenes oder unkörperliches Wesen, wenn QP mindestens dessen Macht erreicht. Dämonen und Elementare werden an ihren Herkunftsort zurückgesandt; ein Geist wird aus seiner gegenwärtigen Anwesenheit vertrieben. Bei einem Untoten endet die magische Belebung; der körperliche Überrest bleibt zurück. Eine permanente Beschwörungsbindung verhindert die Verbannung nicht. Weitere Wesen benötigen Mehrere Ziele. Der Zauber wirkt einmalig und errichtet keine anhaltende Sperre: Eine neue Beschwörung oder spätere Rückkehr wird nicht verhindert. Unabhängige Verzauberungen am Ort werden nicht aufgehoben; dafür gilt Zauberbann.",
     "modifikatoren": [
-      "Vernichtung (+4 Kategorien): Zerstört das gebannte unkörperliche Wesen vollständig, statt es nur zu vertreiben oder zurückzusenden. Materielle Körper und Überreste bleiben erhalten."
+      "Vernichtung (+4 Kategorien): Zerstört das gebannte unkörperliche Wesen vollständig, statt es nur zu vertreiben oder zurückzusenden. Materielle Körper und Überreste werden nicht zerstört."
     ]
   },
   "kraftuebertragung": {
@@ -803,8 +714,8 @@ sections:
     "wirkungsdauer": "Sofort",
     "wirkung": "Überträgt bis zu QP AsP von einem berührten, freiwilligen Geber auf einen berührten Empfänger. Der Zaubernde kann Geber oder Empfänger sein. Der Geber verliert genau die übertragene Menge; die Zauberkosten kommen hinzu. Es wird keine neue Astralenergie erschaffen. Der Empfänger benötigt einen eigenen AE-Vorrat, und dessen Höchstwert wird nicht überschritten. Die übertragene Energie bleibt erhalten, bis sie verbraucht wird. Mehrere Geber oder Empfänger benötigen Mehrere Ziele.",
     "modifikatoren": [
-      "Entzug (+2 Kategorien): Entzieht einem unfreiwilligen Geber Astralenergie; dessen MR erschwert die Probe.",
-      "Lebenskraft (+3 Kategorien): Wandelt freiwillig abgegebene LE bis zur Höhe der QP in AsP um."
+      "Entzug (+2 Kategorien): Entzieht einem unfreiwilligen Geber Astralenergie. Seine MR erschwert die Probe. Die übertragbare Menge bleibt auf QP und die vorhandenen AsP begrenzt.",
+      "Lebenskraft (+3 Kategorien): Wandelt freiwillig abgegebene LE in AsP um, höchstens QP LE zu ebenso vielen AsP."
     ]
   },
   "erinnerungsformung": {
@@ -814,8 +725,7 @@ sections:
     "zauberdauer": "1 KR",
     "reichweite": "Berührung",
     "wirkungsdauer": "1 Std",
-    "wirkung": "Verändert oder löscht die Erinnerung an ein bestimmtes Ereignis oder prägt einen gerade wahrgenommenen Eindruck besonders genau ein. Bei 1–3 QP wird ein einzelnes Detail verändert, gelöscht oder bewahrt, bei 4–6 QP eine kurze Szene, bei 7–9 QP ein zusammenhängendes Erlebnis und ab 10 QP dessen feine Einzelheiten. Die konkrete Erinnerung und die gewählte Behandlung werden vor der Probe festgelegt. Unfreiwillige Ziele erschweren die Probe um ihre MR. Eine veränderte Erinnerung ist für das Ziel subjektiv glaubhaft, kann aber durch widersprechende Beweise angezweifelt werden. Nach Ende einer befristeten Wirkung kehrt die ursprüngliche Erinnerung zurück, Besonders eingeprägte Eindrücke werden danach wieder gewöhnlich erinnert und können vergessen werden. Wirkungsdauer erhöhen kann die Wirkung von 1 Stunde auf Permanent verlängern (+5 Kategorien). Dafür werden keine permanenten AsP benötigt. Die Veränderung, Löschung oder genaue Einprägung bleibt dann ohne Zeitlimit bestehen, kann aber mit Zauberbann aufgehoben werden. Das Lernen neuer Informationen und das Bilden neuer Erinnerungen bleiben möglich.",
-    "modifikatoren": []
+    "wirkung": "Verändert oder löscht die Erinnerung an ein bestimmtes Ereignis oder prägt einen gerade wahrgenommenen Eindruck besonders genau ein. Bei 1–3 QP wird ein einzelnes Detail verändert, gelöscht oder bewahrt, bei 4–6 QP eine kurze Szene, bei 7–9 QP ein zusammenhängendes Erlebnis und ab 10 QP dessen feine Einzelheiten. Die konkrete Erinnerung und die gewählte Behandlung werden vor der Probe festgelegt. Unfreiwillige Ziele erschweren die Probe um ihre MR. Eine veränderte Erinnerung ist für das Ziel subjektiv glaubhaft, kann aber durch widersprechende Beweise angezweifelt werden. Nach Ende einer befristeten Wirkung kehrt die ursprüngliche Erinnerung zurück. Besonders eingeprägte Eindrücke werden danach wieder gewöhnlich erinnert und können vergessen werden. Wirkungsdauer erhöhen kann die Wirkung von 1 Stunde auf Permanent verlängern (+5 Kategorien). Dafür werden keine permanenten AsP benötigt. Die Veränderung, Löschung oder genaue Einprägung bleibt dann ohne Zeitlimit bestehen, kann aber mit Zauberbann aufgehoben werden. Das Lernen neuer Informationen und das Bilden neuer Erinnerungen bleiben möglich."
   },
   "spurenverwischung": {
     "basis": "IN, CH, GE",
@@ -824,7 +734,7 @@ sections:
     "zauberdauer": "1 KR",
     "reichweite": "Berührung",
     "wirkungsdauer": "1 Min",
-    "wirkung": "Verwischen die körperlichen Spuren eines berührten Ziels in einem gewählten Trägermedium. Vorhandene Spuren werden magisch verwischt; während der Wirkungsdauer entstehende Spuren des Ziels ebenfalls. Die bearbeiteten Spuren kehren danach nicht zurück. Eine erfolgreiche Spurensuche über der QP stellt höchstens fest, dass Spuren magisch verwischt wurden; sie rekonstruiert weder deren Verlauf noch den Verursacher.",
+    "wirkung": "Verwischt die körperlichen Spuren eines berührten Ziels in einem gewählten Trägermedium. Vorhandene Spuren werden magisch verwischt; während der Wirkungsdauer entstehende Spuren des Ziels ebenfalls. Die bearbeiteten Spuren kehren danach nicht zurück. Eine gelungene Spurensuche mit Sinnesschärfe oder Jagen und einer Qualität über der QP stellt höchstens fest, dass Spuren magisch verwischt wurden; sie rekonstruiert weder deren Verlauf noch den Verursacher.",
     "modifikatoren": [
       "Astrale Verwischung (+2 Kategorien): Verbirgt oder verwischt die astralen Merkmale und magischen Signaturen der verwischten Spuren."
     ]
@@ -838,9 +748,9 @@ sections:
     "wirkungsdauer": "1 Std",
     "wirkung": "Gestaltet die körperliche Struktur eines Lebewesens neu. Die Grundwirkung verändert ein vor der Probe festgelegtes äußerliches Merkmal, etwa Gesichtszüge, Haare, Haut oder den Wuchs einer Pflanze. Bei 1–3 QP sind kleine Änderungen möglich, bei 4–6 QP deutliche Änderungen eines Merkmals, bei 7–9 QP eine präzise neue Gestaltung und ab 10 QP besonders feine Einzelheiten. Weitere Merkmale benötigen Mehrfachausprägung. Die Veränderung ist tatsächlich körperlich, nicht bloß eine Verkleidung. Neue Eigenschaften, Heilung und Krankheiten sind nicht Teil dieser Gestaltung. Unfreiwillige Ziele erschweren die Probe um ihre MR. Die folgenden Modifikatoren erweitern dieselbe Strukturänderung auf die Größe, die Körpersubstanz oder die Verbindung mehrerer Körper. Nach Ende der Wirkungsdauer kehrt die ursprüngliche Gestalt zurück. Wirkungsdauer erhöhen kann Lebensformung von 1 Stunde auf Permanent verlängern (+5 Kategorien); zusätzlich zu den normalen Kosten wird dann 1 AsP permanent gebunden. Zauberbann kann die Verwandlung aufheben; Permanent verleiht keine Unzerstörbarkeit.",
     "modifikatoren": [
-      "Größenänderung (+2 Kategorien): Vergrößert oder verkleinert die Körper- oder Pflanzenhöhe höchstens auf das Doppelte beziehungsweise die Hälfte.",
-      "Elementargestalt (+3 Kategorien): Ersetzt Körpersubstanz durch ein gewähltes Element; Elementwahl-Aufschläge gelten zusätzlich.",
-      "Chimäre (+4 Kategorien): Verbindet Merkmale zweier bereitgestellter lebender Körper zu einer gemeinsamen Gestalt."
+      "Größenänderung (+2 Kategorien): Vergrößert oder verkleinert das Ziel auf höchstens das Doppelte beziehungsweise mindestens die Hälfte seiner ursprünglichen Körperhöhe oder Pflanzenhöhe. Weitere Eigenschaften steigen dadurch nicht automatisch.",
+      "Elementargestalt (+3 Kategorien): Ersetzt die Körpersubstanz durch ein beim Wirken gewähltes Element: Feuer, Luft, Eis, Wasser, Erz oder Humus. Die konkrete Form wird festgelegt, etwa Flammen, Luft oder Nebel, Eis, Wasser, Stein oder pflanzliches Gewebe. Bei 1–3 QP wird ein kleines Körperteil verändert, bei 4–6 QP eine Gliedmaße, bei 7–9 QP mehrere Gliedmaßen und ab 10 QP der ganze Körper. Elementwahl-Aufschläge gelten zusätzlich. Feste Stein- und Eisformen sind unbeweglich; Wasser kann fließen, Luft und Nebel können durch offene Spalten gelangen und werden von Wind beeinflusst. Flüssige und gasförmige Körperteile können keine festen Gegenstände greifen; luftdichte Hindernisse bleiben undurchdringlich. Die Gestalt verleiht keine selbstständigen Elementarangriffe oder beschworenen Diener. Vollständig verwandelte Körper benötigen keine gewöhnliche Atmung; geistige Eigenschaften bleiben erhalten. Getragene Ausrüstung verwandelt sich nicht mit. Die Form ist nicht unzerstörbar; Schäden bleiben bei der Rückverwandlung erhalten.",
+      "Chimäre (+4 Kategorien): Verbindet Merkmale zweier bereitgestellter, lebender Körper zu einer gemeinsamen Gestalt. Tiermerkmale müssen aus den mit Gestaltwandel besonders studierten Arten stammen. Bei QP unter 10 entstehen nur äußerliche Merkmale; ab QP 10 kann eine natürliche Fähigkeit des zweiten Körpers übernommen werden. Weitere Fähigkeiten benötigen Mehrfachausprägung. Der Zauber erzeugt weder Loyalität noch zusätzliche Intelligenz; die beteiligten Körper werden nach Ende der Wirkung wieder getrennt."
     ]
   },
   "widerstand": {
@@ -850,8 +760,7 @@ sections:
     "zauberdauer": "1 KR",
     "reichweite": "Berührung",
     "wirkungsdauer": "1 Std",
-    "wirkung": "Schützt vor einer gewählten gewöhnlichen Umweltbelastung wie Hitze, Kälte oder Witterung oder vor einem gewählten Element. Alle entsprechenden Widerstandsproben einen Bonus von QP. Elementarschaden wird um QP Schutzpunkte reduziert. Der Schutz gewährt weder Atemluft, Nahrung oder Wasser noch materielle Barrieren. Elementwahl-Aufschläge gelten.",
-    "modifikatoren": []
+    "wirkung": "Schützt vor einer gewählten gewöhnlichen Umweltbelastung wie Hitze, Kälte oder Witterung oder vor einem gewählten Element. Alle entsprechenden Widerstandsproben erhalten einen Bonus von QP. Elementarschaden wird um QP Schutzpunkte reduziert. Der Schutz gewährt weder Atemluft, Nahrung oder Wasser noch materielle Barrieren. Elementwahl-Aufschläge gelten."
   },
   "koerperliche_einschraenkung": {
     "basis": "IN, CH, KO",
@@ -862,7 +771,7 @@ sections:
     "wirkungsdauer": "1 Min",
     "wirkung": "Beeinträchtigt eine beim Wirken gewählte körperliche oder geistige Funktion, etwa Atmung, Sehvermögen, Gehör, die Bewegung eines Körperteils, Urteilsvermögen oder Persönlichkeit. Bei unfreiwilligen Zielen kommt deren MR als Erschwernis hinzu. Bei 1–3 QP entsteht eine leichte Störung, etwa Kurzatmigkeit, verschwommenes Sehen, Muskelsteifheit oder ein merklicher Verlust an Selbstsicherheit; bei 4–6 QP ist die Funktion deutlich eingeschränkt; bei 7–9 QP bleibt sie nur noch stark vermindert nutzbar. Solange die Funktion nutzbar bleibt, sind davon abhängige Proben um QP erschwert. Ab 10 QP fällt die gewählte Funktion vollständig aus, etwa als Blindheit, Taubheit, Lähmung des gewählten Körperteils oder Verlust der Fähigkeit, eigenständig zu urteilen. Handlungen, die diese Funktion zwingend benötigen, sind dann nicht möglich. Andere Funktionen bleiben unbeeinflusst. Weitere Funktionen können mit Mehrfachausprägung einbezogen werden. Die Einschränkung ist eine tatsächliche körperliche Funktionsstörung, keine Sinnestäuschung und kein geistiger Zwang. Die Wirkung verursacht weder bleibende Verletzungen noch zusätzlichen automatischen Schaden. Auch eine Atemblockade verursacht durch den Zauber allein keinen Erstickungsschaden. Nach Ende der Wirkungsdauer kehrt die betroffene Funktion zurück.",
     "modifikatoren": [
-      "Krankheit (+2 Kategorien): Ersetzt die Funktionsstörung durch die Symptome einer bekannten gewöhnlichen Krankheit oder fortschreitenden Verfalls bis Stufe QP."
+      "Krankheit (+2 Kategorien): Ersetzt die einzelne Funktionsstörung durch die Symptome einer dem Zaubernden bekannten gewöhnlichen Krankheit oder einen fortschreitenden körperlichen oder geistigen Verfall bis Stufe QP. Der Verlauf beginnt nach Abschluss des Zaubers und entwickelt sich während der Wirkungsdauer. Heilung kann ein gewöhnliches Leiden vorzeitig behandeln."
     ]
   },
   "teleportation": {
@@ -874,7 +783,7 @@ sections:
     "wirkungsdauer": "Sofort",
     "wirkung": "Versetzt das Ziel einmal an einen sichtbaren, persönlich bekannten oder zuvor markierten Ort. Die Reichweite bestimmt die Entfernung des Zielorts und wird von Selbst aus erhöht: +2 Kategorien für Nah, +3 für Sicht, +4 für nahe bekannte Orte und +5 für ferne bekannte Orte. Das Ziel nimmt getragene Ausrüstung bis QP × 10 kg mit. Bei 1–3 QP kann die Ankunft bis zu 10 Schritt, bei 4–6 QP bis zu 3 Schritt und bei 7–9 QP bis zu 1 Schritt vom festgelegten Punkt abweichen; ab 10 QP wird dieser genau erreicht. Die Spielleitung legt die Abweichung fest. Die Ankunft muss innerhalb der Reichweite an einem freien, tragfähigen Platz liegen; fehlt dort ein geeigneter Platz, scheitert die Versetzung. Der Zauber ermöglicht weder weitere Sprünge noch eine automatische Rückkehr und überschreitet keine Sphärengrenzen. Für zusätzlich versetzte Personen oder einzelne Gegenstände gilt Mehrere Ziele.",
     "modifikatoren": [
-      "Bewegtes Ziel (+2 Kategorien): Erlaubt die Ankunft bei einem beim Wirken eindeutig bestimmten bewegten Ziel innerhalb der erhöhten Reichweite."
+      "Bewegtes Ziel (+2 Kategorien): Erlaubt die Ankunft bei einem sich bewegenden, beim Wirken eindeutig bestimmten Ziel innerhalb der erhöhten Zielreichweite. Es gilt dessen Position beim Abschluss des Zaubers; die QP-Abweichung und die Anforderungen an einen geeigneten Ankunftsplatz bleiben bestehen."
     ]
   },
   "fixierung": {
@@ -884,8 +793,7 @@ sections:
     "zauberdauer": "1 KR",
     "reichweite": "Nah",
     "wirkungsdauer": "1 Min",
-    "wirkung": "Hält einen Gegenstand in seiner aktuellen Lage fest oder versiegelt eine vorhandene Verbindung, etwa ein Schloss, eine Tür oder aneinanderliegende Oberflächen. Wer die Fixierung durch Kraft oder einen mechanischen Eingriff lösen will, benötigt eine gelungene passende Probe mit einer Qualität über QP.",
-    "modifikatoren": []
+    "wirkung": "Hält einen Gegenstand in seiner aktuellen Lage fest oder versiegelt eine vorhandene Verbindung, etwa ein Schloss, eine Tür oder aneinanderliegende Oberflächen. Wer die Fixierung durch Kraft oder einen mechanischen Eingriff lösen will, benötigt eine gelungene passende Probe mit einer Qualität über QP."
   },
   "sphaerenreise": {
     "basis": "IN, GE, GE",
@@ -896,9 +804,9 @@ sections:
     "wirkungsdauer": "1 Min",
     "wirkung": "Löst das Bewusstsein des Zaubernden vorübergehend vom Körper und lässt es den nahen Limbus wahrnehmen und bereisen. Der Körper bleibt reglos zurück und muss geschützt werden. Der Geist bewegt sich mit höchstens QP Schritt pro Kampfrunde; QP ist zugleich der Bonus auf passende Orientierungsproben. Die Grundreichweite Selbst bezeichnet den eigenen Körper als Ausgangspunkt; für einen gezielt gewählten entfernten Wahrnehmungs- oder Kontaktort wird die Reichweite separat erhöht. Der Geist kann keine körperlichen Gegenstände bewegen, keine materiellen Angriffe ausführen und keinen fremden Körper übernehmen. Bei Ende der Wirkungsdauer kehrt er zum eigenen Körper zurück, sofern dieser noch lebt.",
     "modifikatoren": [
-      "Sphärenkontakt (+2 Kategorien): Ermöglicht einen Wahrnehmungs- und Gesprächskontakt zu einer gewählten Sphäre oder einem bekannten Verstorbenen.",
-      "Sichtbare Projektion (+2 Kategorien): Erzeugt am gewählten Ort ein körperloses, sichtbares Abbild, das wahrnehmen und sprechen kann.",
-      "Seelentausch (+4 Kategorien): Tauscht das Bewusstsein während der Wirkungsdauer mit einem bekannten lebenden Ziel; dessen MR erschwert die Probe, wenn es nicht zustimmt."
+      "Sphärenkontakt (+2 Kategorien): Ermöglicht einen Wahrnehmungs- und Gesprächskontakt zum Limbus, Feenreich oder zu einem bestimmten bekannten Verstorbenen im Totenreich. Die Kontaktart wird beim Wirken gewählt; es wird kein Wesen herbeigerufen. QP 1–3 vermitteln einzelne Eindrücke, QP 4–6 einen klaren Austausch, QP 7–9 zusammenhängende Einzelheiten und QP 10+ feine Nuancen. Niemand muss antworten. Der Körper bleibt bei dieser Anwendung wach; andere Sphären und körperliche Übergänge werden nicht erschlossen.",
+      "Sichtbare Projektion (+2 Kategorien): Lässt am gewählten Ort ein bewegtes, sichtbares Abbild des Zaubernden erscheinen, das wahrnehmen und sprechen kann. Der Ort muss persönlich bekannt sein und innerhalb der gegebenenfalls erhöhten Reichweite liegen. Das Abbild ist körperlos, trägt keine Gegenstände und richtet keinen Schaden an.",
+      "Seelentausch (+4 Kategorien): Tauscht während der Wirkungsdauer das Bewusstsein des Zaubernden mit dem eines bekannten lebenden Ziels innerhalb der gegebenenfalls erhöhten Reichweite. Dessen MR erschwert die Probe, wenn es nicht zustimmt. Geistige Eigenschaften und erlernte Fertigkeiten bleiben beim jeweiligen Bewusstsein; körperliche Eigenschaften folgen dem besetzten Körper. Magische oder geweihte Fähigkeiten werden nicht hinzugewonnen. Nach Ende der Wirkung kehren beide zurück, sofern beide Körper leben. Der Tod eines Körpers macht den Tausch nicht permanent; die Folgen bestimmt die Spielleitung."
     ]
   },
   "formgebung": {
@@ -910,7 +818,7 @@ sections:
     "wirkungsdauer": "Sofort",
     "wirkung": "Bearbeitet die Form eines vorhandenen unbelebten Gegenstands, etwa durch Nähen, Fügen, Verformen oder Reparieren. Höchstens QP Kubikmeter Material werden bearbeitet; Stoffart und Materialmenge bleiben erhalten. Bei 1–3 QP sind einfache Formen und grobe Reparaturen möglich, bei 4–6 QP passgenaue Bauteile und gewöhnliche Werkstücke, bei 7–9 QP feine Mechanismen und detailreiche Oberflächen, ab 10 QP besonders filigrane Formen und präzise abgestimmte Einzelteile. Der Zaubernde muss den gewünschten Aufbau kennen; QP ersetzt kein fehlendes Fachwissen. Zielgenaue Bearbeitung einzelner Teile und Wiederherstellung bekannter ursprünglicher Merkmale sind Teil der Grundwirkung. Fehlendes Material muss bereitgestellt werden. Die Bearbeitung ist sofort abgeschlossen und bleibt bestehen.",
     "modifikatoren": [
-      "Materialfusion (+1 Kategorie): Verbindet unterschiedliche Materialien dauerhaft und nahtlos an einer gewählten Kontaktfläche."
+      "Materialfusion (+1 Kategorie): Verbindet unterschiedliche Materialien dauerhaft und nahtlos an einer gewählten Kontaktfläche. Verändert weder die Stoffarten noch ihre sonstigen Eigenschaften."
     ]
   },
   "reinigung": {
@@ -922,7 +830,7 @@ sections:
     "wirkungsdauer": "Sofort",
     "wirkung": "Entfernt eine gewählte Art gewöhnlicher Verunreinigung von einem unbelebten Gegenstand, etwa Schmutz, Öl oder Gift- und Seuchenreste. Die gereinigte Fläche beträgt höchstens QP × 10 Quadratmeter; Verunreinigungen mit einer festgelegten Stärke werden bis Stufe QP vollständig entfernt. Bei höherer Stärke sinkt diese um QP. Gewöhnlicher Schmutz ohne Stufenwert wird innerhalb der Flächengrenze vollständig entfernt. Eingedrungene Verunreinigungen können ebenfalls behandelt werden, sofern ihre Art bekannt ist; zielgenaues Reinigen ist Teil der Grundwirkung. Weitere Verunreinigungsarten benötigen Mehrfachausprägung, weitere Gegenstände Mehrere Ziele. Der Gegenstand selbst wird weder repariert noch umgewandelt. Entfernte Verunreinigungen kehren nach dem Wirken nicht zurück.",
     "modifikatoren": [
-      "Magische Kontamination (+2 Kategorien): Entfernt oder trennt magische Verunreinigungen."
+      "Magische Kontamination (+2 Kategorien): Entfernt auch magische Verunreinigungen bis Stärke QP."
     ]
   },
   "tierherbeirufung": {
@@ -934,19 +842,16 @@ sections:
     "wirkungsdauer": "1 Std",
     "wirkung": "Ruft ein erreichbares natürliches Tier einer beim Wirken gewählten bekannten Art zum Zaubernden. Die Reichweite bestimmt, wo sich das Tier beim Wirken befinden darf; es kommt auf gewöhnlichem Weg und erscheint nicht sofort. Bei 1–3 QP nähert es sich vorsichtig, bei 4–6 QP nimmt es freiwilligen Kontakt auf, bei 7–9 QP ist es zu einem einfachen ungefährlichen Dienst bereit und ab 10 QP zu einem anspruchsvollen, seiner Natur entsprechenden Dienst. Fähigkeiten und körperliche Werte folgen dem Tier. Der Zauber erschafft kein fehlendes Tier und ruft weder Dämonen noch Elementare. Weitere Tiere benötigen Mehrere Ziele. Gefährliche Befehle oder vollständige Kontrolle erfordern Zwang, nicht den gemeinsamen Bindungsmodifikator der Wesenbeschwörung. Bei Ende der Wirkung bleibt ein natürliches Tier vorhanden und entscheidet wieder selbst über sein Verhalten.",
     "modifikatoren": [
-      "Magisches Tier (+3 Kategorien): Ruft statt eines natürlichen Tiers ein magisches Tier herbei."
+      "Magisches Tier (+3 Kategorien): Ruft statt eines natürlichen Tiers ein erreichbares magisches Tier einer bekannten Art herbei, etwa ein Einhorn oder einen Hippogriff. Es kommt wie bei der Grundwirkung auf gewöhnlichem Weg; die QP bestimmen ebenso seine Bereitschaft. Fähigkeiten und Werte folgen dem Tier. Ein fehlendes Tier wird nicht erschaffen. Weitere Tiere benötigen Mehrere Ziele."
     ]
   }
 }
     selectable_items:
       field_id: "selected"
-      add_label: "-- Zauber hinzufügen --"
+      add_label: "+ Zauber"
+      empty_label: "-- Zauber auswählen --"
       remove_label: "Entfernen"
-    include_in_ap_when:
-      logic: "or"
-      rules:
-        - { field: "Kopfzeile-character-race", operator: "equals", value: "Elf" }
-        - { field: "Kopfzeile-character-profession", operator: "in", values: ["Magier", "Magiedilettant"] }
+    include_in_ap_when: *magiebegabt
     groups:
       - id: metamagie
         label: "Metamagie"
@@ -963,7 +868,7 @@ sections:
         label: "Geistmagie"
         basis: [MU, IN, CH]
         common_modifiers:
-          - "Subtil (+2 Kategorien): Ursache bleibt unerkannt; Zwang wirkt wie ein eigener Entschluss. Bei Einfluss enthalten."
+          - "Subtil (+2 Kategorien): Ursache bleibt unerkannt; Zwang wirkt wie ein eigener Entschluss. Gilt auch für Geistigen Kontakt; bei Einfluss enthalten."
           - "Bedingte Wirkung (+1 Kategorie): Auslöser wird beim Wirken festgelegt; nur bestimmte Ziele. Wirkungsdauer läuft sofort."
         items:
           - {id: einfluss, label: "Einfluss", value: 0}
@@ -1033,12 +938,9 @@ sections:
 
   - id: gottheit
     label: "Gottheit"
-    a4_renderer: dropdown
-    a4_state_path: "rites.deity"
-    a4_option_label: "split_first_dash"
     empty_label: "Gottheit auswählen"
     items:
-      - {id: praios, label: "Praios - Gott der Sonne, Zeit und Gerechtigkeit", basis: [MU, KL, CH]}
+      - {id: praios, label: "Praios - Gott der Sonne, des Gesetzes und der Wahrheit", basis: [MU, KL, CH]}
       - {id: rondra, label: "Rondra - Göttin des Kampfes und des Sturms", basis: [MU, KK, CH]}
       - {id: efferd, label: "Efferd - Gott des Meeres und der Reisen", basis: [MU, KO, CH]}
       - {id: travia, label: "Travia - Göttin des Herdes und der Gastfreundschaft", basis: [KL, IN, CH]}
@@ -1054,11 +956,11 @@ sections:
   - id: liturgie_katalog
     label: "Liturgienkatalog"
     calc_id: "level_cost"
-    cost_per_increment: 50
+    cost_per_increment: 100
     exclude_from_ap: true
     show_if:
       field: "gottheit"
-      operator: "not_empty"
+      operator: "has_value"
     groups:
       - id: grundsegnungen
         label: "Primärsegnungen"
@@ -1081,7 +983,7 @@ sections:
         basis: [KL, IN, CH]
         show_if:
           field: "gottheit"
-          operator: "not_empty"
+          operator: "has_value"
         items:
           - {id: liturgiekenntnis, label: "Liturgiekenntnis", level: 1}
 
@@ -1099,7 +1001,6 @@ sections:
           - {id: innere_ruhe, label: "Innere Ruhe", level: 1}
           - {id: objektsegen, label: "Objektsegen", level: 1}
           - {id: sprachverstaendigung, label: "Sprachverständigung", level: 2}
-          - {id: handwerk_segnen, label: "Handwerk segnen", level: 2}
           - {id: initiation, label: "Initiation", level: 2}
           - {id: objektweihe, label: "Objektweihe", level: 2}
           - {id: heiliger_befehl, label: "Heiliger Befehl", level: 2}
@@ -1141,7 +1042,6 @@ sections:
           - {id: prophezeiung, label: "Prophezeiung", level: 1}
           - {id: objektsegen, label: "Objektsegen", level: 1}
           - {id: sprachverstaendigung, label: "Sprachverständigung", level: 2}
-          - {id: handwerk_segnen, label: "Handwerk segnen", level: 2}
           - {id: initiation, label: "Initiation", level: 2}
           - {id: objektweihe, label: "Objektweihe", level: 2}
           - {id: heiliger_befehl, label: "Heiliger Befehl", level: 2}
@@ -1172,7 +1072,6 @@ sections:
           - {id: objektsegen, label: "Objektsegen", level: 1}
           - {id: sprachverstaendigung, label: "Sprachverständigung", level: 2}
           - {id: tierempathie, label: "Tierempathie", level: 2}
-          - {id: handwerk_segnen, label: "Handwerk segnen", level: 2}
           - {id: initiation, label: "Initiation", level: 2}
           - {id: objektweihe, label: "Objektweihe", level: 2}
           - {id: heiliger_befehl, label: "Heiliger Befehl", level: 2}
@@ -1189,7 +1088,7 @@ sections:
           - {id: liturgieeinweisung, label: "Liturgieeinweisung", level: 4}
           - {id: ordination, label: "Ordination", level: 4}
           - {id: anathema, label: "Anathema", level: 5}
-          - {id: konsekreation, label: "Konsekration", level: 5}
+          - {id: konsekration, label: "Konsekration", level: 5}
 
       - id: travia_liturgien
         label: "Travia-Liturgien"
@@ -1204,7 +1103,6 @@ sections:
           - {id: mahlzeit_segnen, label: "Mahlzeit segnen", level: 1}
           - {id: objektsegen, label: "Objektsegen", level: 1}
           - {id: sprachverstaendigung, label: "Sprachverständigung", level: 2}
-          - {id: handwerk_segnen, label: "Handwerk segnen", level: 2}
           - {id: initiation, label: "Initiation", level: 2}
           - {id: objektweihe, label: "Objektweihe", level: 2}
           - {id: heiliger_befehl, label: "Heiliger Befehl", level: 2}
@@ -1225,7 +1123,7 @@ sections:
           - {id: liturgieeinweisung, label: "Liturgieeinweisung", level: 4}
           - {id: ordination, label: "Ordination", level: 4}
           - {id: anathema, label: "Anathema", level: 5}
-          - {id: konsekreation, label: "Konsekration", level: 5}
+          - {id: konsekration, label: "Konsekration", level: 5}
           - {id: gebet_der_sicheren_zuflucht, label: "Gebet der sicheren Zuflucht", level: 5}
           - {id: grosse_weihe_des_heimsteins, label: "Große Weihe des Heimsteins", level: 6}
           - {id: travias_verborgene_halle, label: "Travias verborgene Halle", level: 6}
@@ -1244,7 +1142,6 @@ sections:
           - {id: ruf_zur_ruhe, label: "Ruf zur Ruhe", level: 1}
           - {id: objektsegen, label: "Objektsegen", level: 1}
           - {id: sprachverstaendigung, label: "Sprachverständigung", level: 2}
-          - {id: handwerk_segnen, label: "Handwerk segnen", level: 2}
           - {id: traumwirken, label: "Traumwirken", level: 2}
           - {id: initiation, label: "Initiation", level: 2}
           - {id: objektweihe, label: "Objektweihe", level: 2}
@@ -1266,7 +1163,7 @@ sections:
           - {id: ordination, label: "Ordination", level: 4}
           - {id: nemekaths_zwiesprache, label: "Nemekaths Zwiesprache", level: 4}
           - {id: anathema, label: "Anathema", level: 5}
-          - {id: konsekreation, label: "Konsekration", level: 5}
+          - {id: konsekration, label: "Konsekration", level: 5}
 
       - id: hesinde_liturgien
         label: "Hesinde-Liturgien"
@@ -1281,7 +1178,6 @@ sections:
           - {id: sprechende_symbole, label: "Sprechende Symbole", level: 1}
           - {id: objektsegen, label: "Objektsegen", level: 1}
           - {id: sprachverstaendigung, label: "Sprachverständigung", level: 2}
-          - {id: handwerk_segnen, label: "Handwerk segnen", level: 2}
           - {id: initiation, label: "Initiation", level: 2}
           - {id: objektweihe, label: "Objektweihe", level: 2}
           - {id: heiliger_befehl, label: "Heiliger Befehl", level: 2}
@@ -1304,7 +1200,7 @@ sections:
           - {id: ordination, label: "Ordination", level: 4}
           - {id: alchimistische_erkenntnis, label: "Alchimistische Erkenntnis", level: 4}
           - {id: anathema, label: "Anathema", level: 5}
-          - {id: konsekreation, label: "Konsekration", level: 5}
+          - {id: konsekration, label: "Konsekration", level: 5}
           - {id: argelions_bannende_hand, label: "Argelions bannende Hand", level: 5}
           - {id: schoepferische_eingebung, label: "Schöpferische Eingebung", level: 5}
 
@@ -1320,7 +1216,6 @@ sections:
           - {id: prophezeiung, label: "Prophezeiung", level: 1}
           - {id: objektsegen, label: "Objektsegen", level: 1}
           - {id: sprachverstaendigung, label: "Sprachverständigung", level: 2}
-          - {id: handwerk_segnen, label: "Handwerk segnen", level: 2}
           - {id: initiation, label: "Initiation", level: 2}
           - {id: objektweihe, label: "Objektweihe", level: 2}
           - {id: heiliger_befehl, label: "Heiliger Befehl", level: 2}
@@ -1334,7 +1229,7 @@ sections:
           - {id: liturgieeinweisung, label: "Liturgieeinweisung", level: 4}
           - {id: ordination, label: "Ordination", level: 4}
           - {id: anathema, label: "Anathema", level: 5}
-          - {id: konsekreation, label: "Konsekration", level: 5}
+          - {id: konsekration, label: "Konsekration", level: 5}
 
       - id: tsa_liturgien
         label: "Tsa-Liturgien"
@@ -1352,7 +1247,6 @@ sections:
           - {id: wundersame_bluetenpracht, label: "Wundersame Blütenpracht", level: 1}
           - {id: sprachverstaendigung, label: "Sprachverständigung", level: 2}
           - {id: tierempathie, label: "Tierempathie", level: 2}
-          - {id: handwerk_segnen, label: "Handwerk segnen", level: 2}
           - {id: heilwunder, label: "Heilwunder", level: 2}
           - {id: initiation, label: "Initiation", level: 2}
           - {id: objektweihe, label: "Objektweihe", level: 2}
@@ -1369,7 +1263,7 @@ sections:
           - {id: ordination, label: "Ordination", level: 4}
           - {id: befreiung, label: "Befreiung", level: 4}
           - {id: anathema, label: "Anathema", level: 5}
-          - {id: konsekreation, label: "Konsekration", level: 5}
+          - {id: konsekration, label: "Konsekration", level: 5}
           - {id: tsas_wunderbare_erneuerung, label: "Tsas Wunderbare Erneuerung", level: 5}
           - {id: tsas_ewige_jugend, label: "Tsas ewige Jugend", level: 6}
 
@@ -1385,7 +1279,6 @@ sections:
           - {id: prophezeiung, label: "Prophezeiung", level: 1}
           - {id: objektsegen, label: "Objektsegen", level: 1}
           - {id: sprachverstaendigung, label: "Sprachverständigung", level: 2}
-          - {id: handwerk_segnen, label: "Handwerk segnen", level: 2}
           - {id: initiation, label: "Initiation", level: 2}
           - {id: objektweihe, label: "Objektweihe", level: 2}
           - {id: heiliger_befehl, label: "Heiliger Befehl", level: 2}
@@ -1408,7 +1301,7 @@ sections:
           - {id: nebelgestalt, label: "Nebelgestalt", level: 4}
           - {id: phexens_sternenwurf, label: "Phexens Sternenwurf", level: 4}
           - {id: anathema, label: "Anathema", level: 5}
-          - {id: konsekreation, label: "Konsekration", level: 5}
+          - {id: konsekration, label: "Konsekration", level: 5}
           - {id: phexens_meisterschluessel, label: "Phexens Meisterschlüssel", level: 5}
           - {id: phexens_schatten, label: "Phexens Schatten", level: 5}
           - {id: schattenlarve, label: "Schattenlarve", level: 6}
@@ -1427,7 +1320,6 @@ sections:
           - {id: mahlzeit_segnen, label: "Mahlzeit segnen", level: 1}
           - {id: objektsegen, label: "Objektsegen", level: 1}
           - {id: sprachverstaendigung, label: "Sprachverständigung", level: 2}
-          - {id: handwerk_segnen, label: "Handwerk segnen", level: 2}
           - {id: heilwunder, label: "Heilwunder", level: 2}
           - {id: initiation, label: "Initiation", level: 2}
           - {id: objektweihe, label: "Objektweihe", level: 2}
@@ -1445,7 +1337,7 @@ sections:
           - {id: liturgieeinweisung, label: "Liturgieeinweisung", level: 4}
           - {id: ordination, label: "Ordination", level: 4}
           - {id: anathema, label: "Anathema", level: 5}
-          - {id: konsekreation, label: "Konsekration", level: 5}
+          - {id: konsekration, label: "Konsekration", level: 5}
           - {id: fruehlingslobpreisung, label: "Frühlingslobpreisung", level: 5}
 
       - id: ingerimm_liturgien
@@ -1481,7 +1373,7 @@ sections:
           - {id: feuer_lenken, label: "Feuer lenken", level: 4}
           - {id: unterirdische_gefahr_erspueren, label: "Unterirdische Gefahr erspüren", level: 4}
           - {id: anathema, label: "Anathema", level: 5}
-          - {id: konsekreation, label: "Konsekration", level: 5}
+          - {id: konsekration, label: "Konsekration", level: 5}
           - {id: lavastroeme_lenken, label: "Lavaströme lenken", level: 5}
           - {id: schutz_vor_ingerimms_zorn, label: "Schutz vor Ingerimms Zorn", level: 5}
           - {id: schoepferische_eingebung, label: "Schöpferische Eingebung", level: 5}
@@ -1501,7 +1393,6 @@ sections:
           - {id: objektsegen, label: "Objektsegen", level: 1}
           - {id: rausch_loesen, label: "Rausch lösen", level: 1}
           - {id: sprachverstaendigung, label: "Sprachverständigung", level: 2}
-          - {id: handwerk_segnen, label: "Handwerk segnen", level: 2}
           - {id: traumwirken, label: "Traumwirken", level: 2}
           - {id: initiation, label: "Initiation", level: 2}
           - {id: objektweihe, label: "Objektweihe", level: 2}
@@ -1519,16 +1410,12 @@ sections:
           - {id: ordination, label: "Ordination", level: 4}
           - {id: befreiung, label: "Befreiung", level: 4}
           - {id: anathema, label: "Anathema", level: 5}
-          - {id: konsekreation, label: "Konsekration", level: 5}
+          - {id: konsekration, label: "Konsekration", level: 5}
           - {id: khablas_makelloser_leib, label: "Khablas makelloser Leib", level: 5}
           - {id: rahjas_sinnlichkeit, label: "Rahjas Sinnlichkeit", level: 6}
 
   - id: grundsegnungen
     label: "Primärsegnungen"
-    a4_renderer: item_table
-    a4_row_fields:
-      label: { type: "text", value_from: "label" }
-      level: { type: "text", value_from: "level" }
     calc_id: "value_only"
     exclude_from_ap: true
     items:
@@ -1547,20 +1434,11 @@ sections:
 
   - id: liturgiekenntnis
     label: "Liturgiekenntnis"
-    a4_renderer: item_table
-    a4_calculation:
-      type: "state_basis_plus_value"
-      state_field: "gottheit"
-      basis_by_state: true
-      roles: { base: "base", formula: "basis_formel", value: "value", total: "total" }
-    a4_row_fields:
-      label: { type: "text", value_from: "label" }
-      base: { type: "computed", role: "base" }
-      basis_formel: { type: "basis_formula", role: "formula" }
-      value: { type: "number", state_path: "rites.knowledge", role: "value" }
-      total: { type: "computed", role: "total" }
     calc_id: "base_plus_value"
     cost_per_increment: 5
+    # Steigerungsgrenze: Wert höchstens Basiswert (außer durch Heldenpunkte oder Artefakte)
+    max_value_from_basis: true
+    max_value_hint: "Über dem Basiswert, nur mit Heldenpunkten oder Artefakten"
     include_in_ap_when:
       logic: "and"
       rules:
@@ -1586,16 +1464,8 @@ sections:
 
   - id: erlernte_liturgien
     label: "Erlernte Liturgien"
-    a4_renderer: repeatable_table
-    a4_calculation:
-      type: "selected_level_cost"
-      roles: { select: "name", level: "total" }
-    a4_row_fields:
-      name: { type: "select", state_path: "liturgy.{row}.id", option_source: "dependent_select", field_id: "name" }
-      total: { type: "number", state_path: "liturgy.{row}.level", role: "level" }
-    sheet_hint: "Liturgien der gewählten Gottheit eintragen."
     calc_id: "level_cost"
-    cost_per_increment: 50
+    cost_per_increment: 100
     include_in_ap_when:
       logic: "and"
       rules:
@@ -1605,7 +1475,7 @@ sections:
       enabled: true
       min_rows: 1
       default_rows: 6
-      empty_label: "Zauber auswählen"
+      empty_label: "Liturgie auswählen"
       template_item_id: "liturgie_01"
       add_label: "+ Liturgie"
       remove_label: "Entfernen"

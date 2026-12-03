@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Python
+.venv/
+__pycache__/
+
+# Ungetrackte Quellmaterialien (nur lokale Referenz)
+*.pdf
+The_*_Tribunal.md
+\[AM5e\]*

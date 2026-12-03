@@ -1,12 +1,24 @@
-/* Grundlayout und Typografie */
+/* ------------------------------------------------------------------
+   Theme: heller Papierbogen. Farben und Schriften lassen sich pro System
+   über Einstellungen.theme im Layout-YAML überschreiben (siehe applyTheme
+   in app.js). Geometrie und Typografie kommen aus Einstellungen.print
+   und Einstellungen.typography.
+   ------------------------------------------------------------------ */
 :root {
-  --bg: #0f1420;
-  --card: #182032;
-  --text: #e6edf7;
-  --muted: #a8b3c7;
-  --accent: #4da3ff;
-  --border: #2a3550;
-  --sheet-width: 1600px;
+  --paper: #ffffff;
+  --desk: #e8edeb;
+  --ink: #202722;
+  --muted: #515c55;
+  --accent: #226447;
+  --line: #c5cfc8;
+  --wash: #edf3ef;
+  --body-font: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+  --heading-font: Georgia, "Times New Roman", serif;
+
+  --sheet-width: 194mm;          /* Inhaltsbreite, wird aus dem Layout gesetzt */
+  --page-margin: 8mm;            /* Seitenrand wie beim Druck */
+  --page-height: 281mm;          /* A4-Höhe abzüglich Rand */
+  --desk-gap: 12px;
   --base-font-size: 8pt;
   --base-line-height: 1.2;
   --table-header-font-size: 9pt;
@@ -18,115 +30,153 @@
 html, body {
   margin: 0;
   padding: 0;
-  background: var(--bg);
-  color: var(--text);
-  font-family: system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;
+  background: var(--desk);
+  color: var(--ink);
+  font-family: var(--body-font);
   font-size: var(--base-font-size);
   line-height: var(--base-line-height);
 }
-button, input, select, textarea { font: inherit; }
+button, input, select, textarea { font: inherit; color: inherit; }
+
 @media screen {
   html { scrollbar-gutter: stable; }
-  body { width: var(--sheet-width); zoom: var(--view-scale, 1); }
-}
-h3 {
-    display: block;
-    font-size: var(--heading-font-size);
-    margin-block-start: 0.1em;
-    margin-block-end: 0.1em;
-    margin-inline-start: 0px;
-    margin-inline-end: 0px;
-    font-weight: bold;
-    unicode-bidi: isolate;
+  /* Bildschirm = Druck: die Seite ist so breit wie ein A4-Blatt und wird per Zoom skaliert. */
+  body {
+    width: calc(var(--sheet-width) + 2 * var(--page-margin) + 2 * var(--desk-gap));
+    margin: 0 auto;
+    zoom: var(--view-scale, 1);
+  }
 }
 
+/* ---------- Kopfleiste mit Werkzeugen und AP ---------- */
 header {
   position: sticky;
   top: 0;
   z-index: 100;
-  padding: 2px 2px;
-  width: 100%;
-  max-width: var(--sheet-width);
-  background: var(--card);
-  margin: 0 auto;
-  border-bottom: 1px solid var(--border);
-  font-size: 0.85rem;
+  padding: 4px var(--desk-gap);
+  background: var(--desk);
+  border-bottom: 1px solid var(--line);
+  font-size: 7.5pt;
 }
-main {
-  padding: 2px;
-  width: 100%;
-  max-width: var(--sheet-width);
-  margin: 0 auto;
-}
-/* Toolbar & Stats */
 .toolbar {
   display: flex;
+  flex-wrap: wrap;
   gap: 4px;
   align-items: center;
-  flex-wrap: wrap;
-  margin-bottom: 3px;
+  margin-bottom: 4px;
 }
 button {
-  padding: 1px 3px;
-  font-size: 0.85em;
-  border: 1px solid #bbb;
-  background: #fff;
-  border-radius: 4px;
+  padding: 1px 6px;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  background: var(--paper);
   cursor: pointer;
 }
-button:hover { background: #f2f2f2; }
-.row-remove { display: grid; place-items: center; width: 1.3rem; height: 1.3rem; padding: 2px; }
-.row-remove img { display: block; width: 100%; height: 100%; }
-input[type="file"] { padding: 2px; }
+button:hover:not(:disabled) { border-color: var(--accent); }
+/* Wert über der Steigerungsgrenze (max_value_from_basis) */
+input.over-limit { color: #a3271b; background: #fbe9e6; font-weight: 600; }
+button:disabled { opacity: 0.45; cursor: default; }
+.save-status { margin-left: auto; color: var(--muted); }
+.zoom-controls { display: inline-flex; align-items: center; gap: 3px; }
+input[type="file"] { max-width: 16em; }
 
-/* Stats optisch wie eine Karte und gleiche Breite */
 .stats {
-  max-width: 1200px;
-  margin: 0 auto 2px auto;
   display: grid;
-  grid-template-columns: repeat(3, minmax(180px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
   gap: 4px;
 }
 .stat {
   display: flex;
-  align-items: center;
+  align-items: baseline;
   justify-content: space-between;
   gap: 4px;
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: 4px;
-  padding: 1px 3px;
+  padding: 1px 6px;
+  background: var(--paper);
+  border-left: 3px solid var(--accent);
+}
+.stat > div:last-child { font-weight: 700; font-variant-numeric: tabular-nums; }
+
+/* ---------- Seiten ---------- */
+main {
+  padding: var(--desk-gap);
+}
+.page-grid {
+  display: grid;
+  grid-template-columns: var(--grid-columns, repeat(2, minmax(0, 1fr)));
+  grid-auto-rows: var(--grid-row-height, auto);
+  gap: var(--grid-gap, 8px);
+  align-content: start;
+}
+@media screen {
+  .page {
+    min-height: var(--page-height);
+    margin: 0 auto var(--desk-gap);
+    padding: var(--page-margin);
+    background: var(--paper);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+  }
 }
 
-/* Karten und typografische Elemente */
+/* Seitenkopf: Titel links, Seitenzahl rechts */
+.page-header {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  border-bottom: 2px solid var(--accent);
+}
+.page-header h1 {
+  margin: 0 0 2px;
+  font: bold calc(var(--title-font-size) * 1.6) / 1.15 var(--heading-font);
+}
+.page-header > .row-controls { margin: 0 0 0 auto; }
+.page-number {
+  color: var(--muted);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- Bereiche (Karten) ---------- */
 .card {
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  padding: 2px;
-  margin-bottom: 6px;
+  min-width: 0;
   width: 100%;
 }
-.card h2 {
-  margin: 0 0 4px 0;
-  font-size: var(--title-font-size);
-  font-weight: 700;
+.area-wide { grid-column: 1 / -1; }
+.card-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 6px;
+  margin-bottom: 3px;
+  border-bottom: 1px solid var(--line);
+  break-after: avoid;
 }
-.group-title {
-  font-weight: 600;
-  margin-bottom: 4px;
+.card h2 {
+  margin: 0;
+  padding-bottom: 1px;
+  color: var(--accent);
+  font: bold var(--title-font-size) / 1.2 var(--heading-font);
+}
+.card-title > .row-controls { margin: 0 0 2px; }
+.card-title button { font-size: 0.9em; line-height: 1.2; }
+h3 {
+  margin: 3px 0 1px;
+  font-size: var(--heading-font-size);
+  font-weight: bold;
+  break-after: avoid;
 }
 .hint {
   color: var(--muted);
-  font-size: 0.95rem;
-  margin-bottom: 4px;
+  font-size: 0.9em;
+  margin-bottom: 2px;
 }
 .common-modifiers {
+  margin: 2px 0 4px;
+  padding-left: 6px;
   border-left: 2px solid var(--accent);
   color: var(--muted);
   font-size: 0.9em;
-  margin: 4px 0 6px;
-  padding-left: 6px;
 }
 .common-modifiers ul {
   display: grid;
@@ -138,323 +188,249 @@ input[type="file"] { padding: 2px; }
 .common-modifiers li { break-inside: avoid; overflow-wrap: anywhere; }
 .group-card .common-modifiers ul { grid-template-columns: 1fr; }
 
+.group-grid {
+  display: grid;
+  grid-template-columns: var(--group-cols, repeat(2, minmax(0, 1fr)));
+  gap: 4px 14px;
+}
+.group-card {
+  min-width: 0;
+  break-inside: avoid;
+}
+.split-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 14px;
+  align-items: start;
+}
+.row-controls {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 2px;
+}
+
+/* ---------- Tabellen (CSS-Grid aus buildTable) ---------- */
+.table-grid {
+  display: grid;
+  grid-template-columns: var(--cols, repeat(1, minmax(0, 1fr)));
+  gap: 0;
+  align-items: center;
+  align-content: start;
+}
+.table-grid > div {
+  min-width: 0;
+  padding: 1px 3px;
+  border-bottom: 1px solid var(--line);
+  font-size: var(--table-font-size, inherit);
+  line-height: var(--base-line-height);
+  white-space: normal;
+  overflow-wrap: anywhere;
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+}
+.table-grid > .header {
+  background: var(--wash);
+  color: var(--ink);
+  font-size: var(--table-header-font-size);
+  font-weight: 700;
+  overflow-wrap: normal;
+}
+.table-grid > .row-remove { border-bottom: 1px solid var(--line); }
+/* Berechnete Werte hervorheben */
+.table-grid [id^="row-computed"],
+.table-grid [id^="row-basis"],
+.table-grid [id^="row-total"] {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.table-grid h3 { font-size: inherit; margin: 0; }
+
+/* Feld-Layout (Kopfzeile u. ä.): Beschriftung über einer Linie */
+.table-grid.table-fields {
+  grid-template-columns: var(--field-cols, repeat(var(--field-columns, 1), minmax(0, 1fr)));
+  gap: 3px 10px;
+}
+.table-grid.table-fields > div {
+  display: block;
+  border-bottom: 0;
+  padding: 0;
+}
+.table-field > .header {
+  color: var(--muted);
+  font-size: 0.85em;
+  font-weight: 400;
+  background: none;
+}
+
+/* ---------- Eingaben: Unterstrich wie auf Papier ---------- */
+input, select, textarea {
+  min-width: 0;
+  border: 0;
+  border-bottom: 1px solid #87958b;
+  border-radius: 0;
+  background: transparent;
+  padding: 0 2px;
+  outline: none;
+}
+input:focus, select:focus, textarea:focus {
+  border-bottom: 2px solid var(--accent);
+  background: var(--wash);
+}
+textarea { border: 1px solid var(--line); resize: vertical; }
+input[type="file"] { border: 0; }
+.table-grid input,
+.table-grid select {
+  width: 100%;
+  font-size: var(--table-font-size, inherit);
+  line-height: var(--base-line-height);
+}
+.table-grid input.num,
+input.num {
+  width: 3ch;
+  min-width: 3ch;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+input.ap {
+  width: 5.5em;
+  text-align: right;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.print-select-control,
+.table-grid > .print-select-control { display: grid; min-width: 0; width: 100%; }
+.print-select-control > * { grid-area: 1 / 1; min-width: 0; width: 100%; }
+.print-select-value { display: none; }
+
+.dropdown-container label { display: block; margin-bottom: 2px; font-weight: 700; }
+.dropdown-container select { width: 100%; }
+
+/* ---------- Auswahllisten (Zauber, Liturgien …) ---------- */
+.selected-items {
+  display: grid;
+  grid-template-columns: repeat(var(--item-columns, 1), minmax(0, 1fr));
+  gap: 6px 14px;
+}
+.selected-item {
+  min-width: 0;
+  padding: 3px 0;
+  border-bottom: 1px solid var(--line);
+  overflow-wrap: anywhere;
+  break-inside: avoid;
+}
+.pending-item { display: flex; align-items: center; gap: 6px; }
+.pending-item select { flex: 1; }
+.selected-item h4 { margin: 4px 0 2px; font-size: 1.05em; }
+.selected-item ul { margin: 2px 0; padding-left: 16px; }
+.item-layout-grid {
+  display: grid;
+  grid-template-columns: var(--grid-columns);
+  gap: var(--grid-gap);
+  align-items: start;
+  align-content: start;
+}
+.item-layout-grid > * { min-width: 0; }
+.item-layout-grid .table-grid { width: auto; }
+
+.row-remove { display: grid; place-items: center; width: 1.3rem; height: 1.3rem; padding: 2px; }
+.row-remove img { display: block; width: 100%; height: 100%; }
+
+/* Leerzeilen zum handschriftlichen Ergänzen: nur im Druck, am Bildschirm gibt es "+"-Buttons */
+.blank-lines { display: none; }
+.blank-line { min-height: 1.6em; border-bottom: 1px solid var(--line); }
+
+/* ---------- Veraltete Einträge aus alten Spielständen ---------- */
 .deprecated-entry {
   display: grid;
   grid-template-columns: subgrid;
   grid-column: 1 / -1;
-  background: #6b2028;
-  color: #fff1f2;
-  border: 1px solid #f08b94;
-  border-radius: 4px;
-  padding: 6px;
-  margin: 4px 0;
+  margin: 3px 0;
+  padding: 4px;
+  background: #fbe9ea;
+  color: #6b1a22;
+  border: 1px solid #d98a92;
+  border-radius: 3px;
   overflow-wrap: anywhere;
 }
 .deprecated-detail { grid-column: 1 / -1; }
 .deprecated-label { font-weight: 700; }
 .deprecated-entry button { white-space: nowrap; }
 select.deprecated-value {
-  background: #6b2028;
-  color: #fff1f2;
-  border: 1px solid #f08b94;
+  background: #fbe9ea;
+  color: #6b1a22;
+  border-bottom-color: #b5424e;
 }
 
-.row-controls {
-  display: flex;
-  justify-content: flex-end;
-  margin-bottom: 4px;
-}
-
-.item-picker { width: 100%; max-width: 32rem; margin-bottom: 8px; }
-.selected-items { display: grid; grid-template-columns: repeat(var(--item-columns, 1), minmax(0, 1fr)); gap: 12px; }
-.selected-item { min-width: 0; border-bottom: 1px solid var(--border); padding: 6px 0; overflow-wrap: anywhere; }
-.item-layout-grid { display: grid; grid-template-columns: var(--grid-columns); gap: var(--grid-gap); align-items: start; align-content: start; }
-.item-layout-grid > * { min-width: 0; }
-.item-layout-grid .table-grid { width: auto; }
-.selected-item h4 { margin: 8px 0 3px; font-size: 1rem; }
-.selected-item ul { margin: 4px 0; padding-left: 20px; }
-.table-grid.table-fields { grid-template-columns: var(--field-cols, repeat(var(--field-columns, 1), minmax(0, 1fr))); gap: 6px; }
-.table-grid.table-fields .header { font-size: inherit; }
-.table-grid h3 { font-size: inherit; }
-.table-field > .header { margin-bottom: 2px; }
-.table-grid {
-  display: grid;
-  grid-template-columns: var(--cols, repeat(1, minmax(0,1fr)));
-  gap: 4px;
-}
-/* Generische Tabellenzellen: kleine Schrift, normaler Zeilenumbruch */
-.table-grid > div {
-  font-size: var(--table-font-size, 0.95rem);
-  line-height: var(--base-line-height);
-  white-space: normal;       /* erlaubt Umbruch innerhalb der Zelle */
-  word-wrap: break-word;     /* lange Wörter umbrechen */
-  overflow-wrap: anywhere;   /* bricht auch sehr lange Tokens (IDs) */
-}
-.print-select-control {
-  display: grid;
-  min-width: 0;
-}
-.print-select-control > * {
-  grid-area: 1 / 1;
-  min-width: 0;
-  width: 100%;
-  box-sizing: border-box;
-}
-.print-select-value { display: none; }
-
-/* Header etwas größer, aber weiterhin bruchfähig */
-.table-grid .header {
-  font-size: var(--table-header-font-size);
-  font-weight: 600;
-  white-space: normal;
-  overflow-wrap: normal;
-}
-
-/* Inputs passen sich an die Spaltenbreite an */
-.table-grid input[type="text"],
-.table-grid input[type="number"],
-.table-grid input {
-  width: 100%;
-  box-sizing: border-box;
-  font-size: var(--table-font-size, 0.95rem);
-  line-height: var(--base-line-height);
-}
-
-/* Override numeric inputs to stay compact inside table grids */
-.table-grid input.num {
-  width: 3ch;
-  min-width: 3ch;
-}
-
-/* Optional: maximale Zeilenhöhe mit Ellipsis, falls du harte Kürzung willst */
-.table-grid .truncate-2 {
-  display: -webkit-box;
-  line-clamp: 2;
-  -webkit-line-clamp: 2;     /* maximal 2 Zeilen */
-  -webkit-box-orient: vertical;
-  overflow: hidden;
-}
-
-/* Verpacke die gesamte Tabelle in einen Wrapper mit 2 Spalten und auto-flow */
-.eig-wrap {
-  display: grid;
-  grid-template-columns: 1fr 1fr;  /* zwei Spalten */
-  column-gap: 12px;
-  row-gap: 8px;
-}
-
-/* Jede "Mini-Tabelle-Zeile" (Name+Input) wird als grid in .table-2 dargestellt */
-.eig-row {
-  display: contents; /* erlaubt, dass die .table-2 Zellen direkt im eig-wrap-grid sitzen */
-}
-
-.header {
-  font-weight: 600;
-}
-
-/* Eingaben */
-input.num, input.ap {
-  padding: 1px 2px;
-  border: 1px solid #999;
-  border-radius: 8px;
-  background: #fff;
-}
-input.ap { width: 5.5rem; }
-input.num { width: 3ch; }
-
-/* Kopfzeilen-Grid (Header-Sektion aus YAML) */
-.char-head-row {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(160px, 1fr));
-  gap: 6px;
-}
-.char-head-row label {
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
-}
-.char-head-row input[type="text"] {
-  padding: 2px 2px;
-  border: 1px solid #bbb;
-  border-radius: 8px;
-}
-
-/* Gruppen-Paar-Layout (Talente/Zauber) */
-.group-rows {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 6px;
-}
-
-
-.group-grid {
-  display: grid;
-  grid-template-columns: var(--group-cols, repeat(2, minmax(0,1fr)));
-  gap: 6px;
-}
-
-.group-card {
-  /* dein bestehendes Styling */
-  width: 100%;
-  page-break-inside: avoid;
-  break-inside: avoid;
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  padding: 2px;
-}
-
-/* Bereichsbreite – Steuerung über Parent-Layout/Spalten via data-attributes optional */
-.area-wide  { width: 100%; }
-.area-narrow{ width: 100%; }
-
-/* Seitencontainer + Grid */
-.page {
-  margin-bottom: 16px;
-  display: grid;
-  grid-template-columns: 1fr 1fr;  /* zwei Spalten */
-  gap: 8px;
-}
-
-/* Volle Breite: über beide Spalten */
-.area-wide {
-  grid-column: 1 / -1;  /* nimmt beide Spalten ein */
-}
-
-/* Halbe Breite bleibt Standard (eine Spalte) */
-
-.split-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr); /* wird im JS dynamisch überschrieben */
-  gap: 8px;
-}
-
-/* Seiten-Grid – per CSS-Variablen steuerbar */
-.page-grid {
-  display: grid;
-  grid-template-columns: var(--grid-columns, repeat(2, minmax(0,1fr))); /* fallback 2 Spalten */
-  grid-auto-rows: var(--grid-row-height, auto);
-  gap: var(--grid-gap, 8px);
-}
-
-/* Optional: Visuelle Kontrolle bei Debug */
-.page-grid.debug .card { outline: 1px dashed rgba(255,255,255,0.15); }
-
-
-/* Druck */
+/* ---------- Druck ---------- */
 @media print {
-  @page { size: A4 portrait; margin: 8mm; }
-  :root {
-    --bg: #fff;
-    --card: #fff;
-    --text: #000;
-    --muted: #555;
-    --accent: #000;
-    --border: #bbb;
+  input.over-limit { background: none; }
+  /* Im Druck zählt der Browser die tatsächlichen Blätter; eine Layoutseite kann über mehrere Blätter laufen. */
+  @page {
+    size: A4 portrait;
+    margin: 8mm;
+    @bottom-right {
+      content: "Seite " counter(page) " / " counter(pages);
+      font: 6.5pt "Trebuchet MS", sans-serif;
+      color: #515c55;
+    }
   }
-  header { position: static; }
-  .toolbar, .row-controls, .item-picker, input[type="file"] { display: none !important; }
+  .page-number { display: none; }
+  html, body { background: #fff; }
+  header { position: static; padding: 0; border: 0; background: none; }
+  .toolbar, .row-controls, .pending-item, input[type="file"] { display: none !important; }
+  .stats { margin-bottom: 4px; }
+  .stat { padding: 0 3px; }
   button, .print-hide { visibility: hidden !important; }
-  .card, .group-card { page-break-inside: auto; box-shadow: none; }
-  .print-page-break-before { page-break-before: always; }
-  .print-page-break-after  { page-break-after: always; }
-  .deprecated-entry {
-    background: #ffe0e0;
-    color: #700;
-    border-color: #a00;
-    print-color-adjust: exact;
-    -webkit-print-color-adjust: exact;
-    break-inside: avoid;
-  }
-}
-
-
-/* Geweihte-specific styles */
-.deity-dropdown {
-    width: 100%;
-  padding: 6px;
-    border: 1px solid #ccc;
-    border-radius: 4px;
-    font-size: 13px;
-    background-color: white;
-    margin-bottom: 6px;
-}
-
-.deity-dropdown:focus {
-    outline: none;
-    border-color: #007bff;
-    box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
-}
-
-.liturgy-group {
-  margin-bottom: 8px;
-  padding: 6px;
-    border: 1px solid #e0e0e0;
-    border-radius: 6px;
-    background-color: #f9f9f9;
-}
-
-.liturgy-group .group-title {
-  font-weight: bold;
-  font-size: 14px;
-  color: #333;
-  margin-bottom: 6px;
-  padding-bottom: 5px;
-  border-bottom: 1px solid #ddd;
-}
-
-.liturgy-group .talent-item {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 5px 0;
-    border-bottom: 1px solid #eee;
-}
-
-.liturgy-group .talent-item:last-child {
-    border-bottom: none;
-}
-
-.liturgy-group .talent-label {
-    flex: 1;
-    font-size: 14px;
-}
-
-.liturgy-group .talent-input {
-    flex: 0 0 80px;
-    text-align: center;
-}
-
-.liturgy-group .talent-cost {
-    flex: 0 0 80px;
-    text-align: right;
-    font-size: 12px;
-    color: #666;
-}
-
-.liturgy-group .talent-value {
-    width: 60px;
-    padding: 4px;
-    border: 1px solid #ccc;
-    border-radius: 3px;
-    text-align: center;
-}
-
-/* Hide deity-specific liturgy groups by default */
-.liturgy-group[data-deity] {
-    display: none;
-}
-
-/* Show liturgy groups when deity is selected */
-.liturgy-group[data-deity].visible {
+  main { padding: 0; }
+  .page { margin: 0; padding: 0; box-shadow: none; }
+  .print-page-break-before { break-before: page; }
+  .print-page-break-after  { break-after: page; }
+  .group-card, .selected-item, .table-grid > div { break-inside: avoid; }
+  .blank-lines { display: grid; }
+  .page-header { break-after: avoid; }
+  input:focus, select:focus { background: none; }
+  input, select, textarea { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  /* Auswahlfelder als reiner Text drucken: ohne Pfeil und ohne "-- auswählen --" bei leerer Auswahl */
+  .print-select-control > select { display: none; }
+  .print-select-value {
     display: block;
+    min-height: 1.2em;
+    padding: 0 2px;
+    border-bottom: 1px solid #87958b;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  /* Platzhalter ("0") nicht drucken: leere Felder bleiben zum Ausfüllen frei */
+  ::placeholder { color: transparent; }
+  .table-grid > .header, .stat, .deprecated-entry { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
 }
 
-/* Special styling for Liturgiekenntnis (always visible) */
-.liturgy-group#liturgiekenntnis_section {
-    background-color: #fff3cd;
-    border-color: #ffeaa7;
-}
-
-.liturgy-group#liturgiekenntnis_section .group-title {
-    color: #856404;
+/* ---------- Schmale Bildschirme (Handy) ----------
+   Ein auf Handybreite verkleinertes A4-Blatt wäre unlesbar. Unterhalb von 700px
+   wird der Bogen deshalb einspaltig und in normaler Schriftgröße dargestellt. */
+@media screen and (max-width: 700px) {
+  body { width: auto; zoom: 1; font-size: 13px; }
+  .zoom-controls { display: none; }
+  header { padding: 4px 8px; font-size: 12px; }
+  .stats { grid-template-columns: 1fr; }
+  .save-status { margin-left: 0; width: 100%; }
+  main { padding: 6px; }
+  .page { min-height: 0; padding: 10px; }
+  .page-grid { grid-template-columns: minmax(0, 1fr) !important; }
+  .page-grid > * { grid-column: 1 / -1 !important; grid-row: auto !important; }
+  .page-header h1 { font-size: 20px; }
+  .card h2 { font-size: 16px; }
+  h3 { font-size: 14px; }
+  .group-grid, .split-grid, .selected-items, .item-layout-grid,
+  .common-modifiers ul { grid-template-columns: minmax(0, 1fr) !important; }
+  .item-layout-grid > * { grid-column: 1 / -1 !important; }
+  /* Tabellen in normaler Größe; sehr breite Tabellen (Waffen) scrollen seitlich */
+  .table-grid { --table-font-size: 13px !important; --table-header-font-size: 12px !important; font-size: 13px !important; }
+  .card { overflow-x: auto; }
+  .table-grid:not(.table-fields) { min-width: calc(var(--col-count, 1) * 4.5em); }
+  .table-grid.table-fields { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+  .table-grid input.num { width: 3.5ch; min-width: 3.5ch; }
 }

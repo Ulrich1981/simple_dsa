@@ -9,21 +9,23 @@
 <body>
   <header>
     <div class="toolbar">
-      <button id="printBtn">Drucken</button>
-      <button id="saveBtn">Speichern</button>
-      <a class="sheet-link" href="simple_dsa_character_sheet.html">A4-Charakterbogen</a>
-      <span class="zoom-controls" role="group" aria-label="Bogenansicht skalieren">
-        <button id="zoomOutBtn" type="button" aria-label="Bogen verkleinern" title="Bogen verkleinern">-</button>
-        <span id="zoomLevel" aria-live="polite">100%</span>
-        <button id="zoomInBtn" type="button" aria-label="Bogen vergrößern" title="Bogen vergrößern">+</button>
-      </span>
-      <input id="fileInput" type="file" accept=".sav,.yaml,.yml">
+      <button id="printBtn" type="button">Drucken</button>
+      <button id="saveBtn" type="button" title="Charakter als .sav-Datei herunterladen">Datei speichern</button>
+      <button id="loadBtn" type="button" title="Charakter aus einer .sav-Datei laden">Datei laden</button>
+      <input id="fileInput" type="file" accept=".sav,.yaml,.yml" hidden>
+      <button id="clearBtn" type="button" title="Alle Eingaben löschen">Leeren</button>
       <span id="sampleCharacterControls" hidden>
         <select id="sampleCharacterSelect" aria-label="Beispielcharakter auswählen">
           <option value="">-- Beispielcharakter auswählen --</option>
         </select>
         <button id="loadSampleCharacterBtn" type="button" disabled>Beispiel laden</button>
       </span>
+      <span class="zoom-controls" role="group" aria-label="Bogenansicht skalieren">
+        <button id="zoomOutBtn" type="button" aria-label="Bogen verkleinern" title="Bogen verkleinern">-</button>
+        <span id="zoomLevel" aria-live="polite">100%</span>
+        <button id="zoomInBtn" type="button" aria-label="Bogen vergrößern" title="Bogen vergrößern">+</button>
+      </span>
+      <span id="saveStatus" class="save-status" aria-live="polite"></span>
     </div>
     <div class="stats">
       <div class="stat"><div>AP gesamt:</div><div id="apTotal"></div></div>
@@ -42,8 +44,29 @@
         defs: 'simple_dsa_definitions.js',
         layout: 'simple_dsa_layout.js',
         examples: [
-          { label: 'Alrik von Eichenwacht (Krieger)', url: 'examples/alrik-von-eichenwacht.sav' },
-          { label: 'Ilyra Falkenstern (Legendäre Magierin)', url: 'examples/ilyra-falkenstern.sav' }
+          { label: 'Alrik von Eichenwacht (Krieger, Aufstrebend)', url: 'examples/alrik-von-eichenwacht.sav' },
+          { label: 'Gerbald Eichstetter (Krieger, Aufstrebend)', url: 'examples/gerbald-eichstetter.sav' },
+          { label: 'Lariel Silberweide (Jäger/Waldläufer, Aufstrebend)', url: 'examples/lariel-silberweide.sav' },
+          { label: 'Hjalla Ragnarsdottir (Magiedilettant, Aufstrebend)', url: 'examples/hjalla-ragnarsdottir.sav' },
+          { label: 'Bargasch, Sohn des Dorgrim (Geweihter, Aufstrebend)', url: 'examples/bargasch-sohn-des-dorgrim.sav' },
+          { label: 'Fenwyn Liedtreu (Barde, Kompetent)', url: 'examples/fenwyn-liedtreu.sav' },
+          { label: 'Rashid ibn Kasim (Söldner, Kompetent)', url: 'examples/rashid-ibn-kasim.sav' },
+          { label: 'Selinde Aurelius (Magier, Kompetent)', url: 'examples/selinde-aurelius.sav' },
+          { label: 'Wendelin Moorbach (Abenteurer, Kompetent)', url: 'examples/wendelin-moorbach.sav' },
+          { label: 'Xorbasch, Sohn des Ombrim (Krieger, Erfahren)', url: 'examples/xorbasch-sohn-des-ombrim.sav' },
+          { label: 'Ysilda von Rodaschquell (Geweihter, Erfahren)', url: 'examples/ysilda-von-rodaschquell.sav' },
+          { label: 'Zahira „die Elster“ (Dieb/Streuner, Erfahren)', url: 'examples/zahira-die-elster.sav' },
+          { label: 'Ilmariel Schneeauge (Jäger/Waldläufer, Erfahren)', url: 'examples/ilmariel-schneeauge.sav' },
+          { label: 'Rondrik von Hirschfurten (Geweihter, Heroisch)', url: 'examples/rondrik-von-hirschfurten.sav' },
+          { label: 'Tarion Sternwind (Magier, Heroisch)', url: 'examples/tarion-sternwind.sav' },
+          { label: 'Darja Brezinskaja (Magiedilettant, Heroisch)', url: 'examples/darja-brezinskaja.sav' },
+          { label: 'Hagen von Ehrenstein (Söldner, Überlebensgroß)', url: 'examples/hagen-von-ehrenstein.sav' },
+          { label: 'Calendriel Morgentau (Barde, Überlebensgroß)', url: 'examples/calendriel-morgentau.sav' },
+          { label: 'Bruder Answald (Geweihter, Überlebensgroß)', url: 'examples/bruder-answald.sav' },
+          { label: 'Ilyra Falkenstern (Magier, Legendär)', url: 'examples/ilyra-falkenstern.sav' },
+          { label: 'Coran Nebelhand (Dieb/Streuner, Legendär)', url: 'examples/coran-nebelhand.sav' },
+          { label: 'Gerda Halvarsdottir (Krieger, Legendär)', url: 'examples/gerda-halvarsdottir.sav' },
+          { label: 'Faenwen Sternensang (Jäger/Waldläufer, Legendär)', url: 'examples/faenwen-sternensang.sav' }
         ]
       },
       ars: {
@@ -76,6 +99,7 @@
       const cfg = SYSTEM_CONFIG[systemId];
       document.title = `Charaktergenerator - ${cfg.label}`;
       window.CHARACTER_EXAMPLES = cfg.examples || [];
+      window.CHARACTER_STORAGE_KEY = `charaktergenerator.${systemId}`;
 
       await loadScript(cfg.defs);
       await loadScript(cfg.layout);
@@ -85,10 +109,12 @@
       const zoomOutBtn = document.getElementById('zoomOutBtn');
       const zoomInBtn = document.getElementById('zoomInBtn');
       const zoomLevel = document.getElementById('zoomLevel');
+      const MAX_FIT_SCALE = 1.5;
       let zoom = 1;
       const fitToWidth = () => {
         const width = form.offsetWidth;
-        if (width) document.documentElement.style.setProperty('--view-scale', String(document.documentElement.clientWidth / width * zoom));
+        // Das A4-Blatt füllt die Fensterbreite, wird aber höchstens auf MAX_FIT_SCALE vergrößert.
+        if (width) document.documentElement.style.setProperty('--view-scale', String(Math.min(document.documentElement.clientWidth / width, MAX_FIT_SCALE) * zoom));
         zoomLevel.textContent = `${Math.round(zoom * 100)}%`;
         zoomOutBtn.disabled = zoom <= 0.5;
         zoomInBtn.disabled = zoom >= 1;

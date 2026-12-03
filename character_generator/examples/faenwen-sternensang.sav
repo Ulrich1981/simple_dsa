@@ -1,0 +1,128 @@
+save_format: character_state_v2
+ap_total: 20000
+sections:
+  - id: Kopfzeile
+    items:
+      - id: character
+        label: Faenwen Sternensang
+        fields:
+          - { id: race, type: select, value: Elf }
+          - { id: profession, type: select, value: Jäger/Waldläufer }
+          - { id: culture, type: text, value: Waldelfen }
+          - { id: age, type: text, value: "340" }
+          - { id: home, type: text, value: Reichsforst }
+          - { id: concept, type: text, value: "Hüterin des Waldes, Bogenschützin ohne Fehl" }
+  - id: Eigenschaften
+    items:
+      - { id: MU, value: 12 }
+      - { id: KL, value: 9 }
+      - { id: IN, value: 15 }
+      - { id: CH, value: 8 }
+      - { id: GE, value: 16 }
+      - { id: KK, value: 7 }
+      - { id: KO, value: 10 }
+  - id: Ressourcen
+    items:
+      - { id: LE, value: 8 }
+      - { id: AE, value: 11 }
+      - { id: MR, value: 5 }
+      - { id: Heldenpunkte, value: 3 }
+  - id: Talente
+    groups:
+      - id: kampf
+        items:
+          - { id: bewaffneter_nahkampf, value: 8 }
+          - { id: schusswaffen, value: 18 }
+      - id: koerper
+        items:
+          - { id: akrobatik, value: 11 }
+          - { id: schwimmen, value: 6 }
+      - id: gesellschaft
+        items:
+          - { id: menschenkenntnis, value: 5 }
+          - { id: vortrag, value: 5 }
+      - id: wissen
+        items:
+          - { id: goetter_und_kulte, value: 3 }
+          - { id: heilkunde, value: 8 }
+      - id: natur
+        items:
+          - { id: jagen, value: 17 }
+          - { id: fesseln, value: 3 }
+          - { id: sinnesschaerfe, value: 16 }
+          - { id: wildnisleben, value: 16 }
+      - id: gauner
+        items:
+          - { id: heimlichkeit, value: 14 }
+  - id: Zauber
+    groups:
+      - id: erkenntnismagie
+        items:
+          - { id: wahrnehmung, value: 16 }
+      - id: illusionsmagie
+        items:
+          - { id: spurenverwischung, value: 11 }
+      - id: lebensmagie
+        items:
+          - { id: heilung, value: 9 }
+          - { id: lebensformung, value: 5 }
+          - { id: widerstand, value: 9 }
+      - id: bewegungsmagie
+        items:
+          - { id: fortbewegung, value: 14 }
+      - id: beschwoerung
+        items:
+          - { id: tierherbeirufung, value: 11 }
+  - id: Sprachen
+    items:
+      - id: sprache_01
+        value: M
+        fields:
+          - { id: label, type: select, value: Isdira }
+      - id: sprache_02
+        value: 10
+        fields:
+          - { id: label, type: select, value: Garethi }
+      - id: sprache_03
+        value: 9
+        fields:
+          - { id: label, type: select, value: Asdharia }
+  - id: Waffen
+    items:
+      - id: weapon_1
+        label: Elfenbogen
+        fields:
+          - { id: kampftalent, type: select, value: schusswaffen }
+          - { id: f1, type: number, value: 3 }
+          - { id: f2, type: number, value: 2 }
+          - { id: f3, type: number, value: 0 }
+          - { id: geschwindigkeit, type: number, value: 1 }
+          - { id: reichweite, type: number, value: 0 }
+          - { id: verbergen, type: number, value: 0 }
+      - id: weapon_2
+        label: Jagdmesser
+        fields:
+          - { id: kampftalent, type: select, value: bewaffneter_nahkampf }
+          - { id: f1, type: number, value: 1 }
+          - { id: f2, type: number, value: 3 }
+          - { id: f3, type: number, value: 0 }
+          - { id: geschwindigkeit, type: number, value: 0 }
+          - { id: reichweite, type: number, value: 0 }
+          - { id: verbergen, type: number, value: 2 }
+  - id: Ausrüstung
+    items:
+      - id: gear_1
+        label: Pfeile
+        fields:
+          - { id: quantity, type: number, value: 30 }
+          - { id: note, type: text, value: Mit Eichelhäherfedern }
+      - id: gear_2
+        label: Umhang
+        fields:
+          - { id: quantity, type: number, value: 1 }
+          - { id: note, type: text, value: Moosgrün }
+      - id: gear_3
+        label: Bausch Seidenmoos
+        fields:
+          - { id: quantity, type: number, value: 1 }
+          - { id: note, type: text, value:  }

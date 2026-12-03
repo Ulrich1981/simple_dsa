@@ -55,6 +55,150 @@ test('sheet geometry and typography come from the layout configuration', () => {
   assert.equal(r.run("document.documentElement.style['--base-line-height']"), '1.2');
 });
 
+test('theme colours and fonts come from the layout configuration and reset between systems', () => {
+  const r = runtime();
+  r.run(`
+    document.documentElement = { style: {
+      setProperty(key, value) { this[key] = value; },
+      removeProperty(key) { delete this[key]; }
+    } };
+    init(JSON.stringify({ sections: [] }), JSON.stringify({ Einstellungen: {
+      theme: { accent: '#8a1c1c', heading_font: 'Garamond, serif', unknown_key: 'ignored' }
+    } }));
+  `);
+  assert.equal(r.run("document.documentElement.style['--accent']"), '#8a1c1c');
+  assert.equal(r.run("document.documentElement.style['--heading-font']"), 'Garamond, serif');
+  assert.equal(r.run("Object.keys(document.documentElement.style).some(key => key.includes('unknown'))"), false);
+  r.reset();
+  assert.equal(r.run("document.documentElement.style['--accent']"), undefined);
+});
+
+test('pages get a configured header and are numbered over visible pages only', () => {
+  const r = runtime();
+  r.run(`
+    document.createElement = tag => ({
+      tag, children: [], className: '', style: {},
+      appendChild(child) { this.children.push(child); return child; },
+      querySelector(selector) { return this.children.find(child => '.' + child.className === selector) || null; }
+    });
+    var shown = renderPageHeader({ titel: 'Charakterbogen' });
+    var hiddenTitle = renderPageHeader({ titel: 'Zauber', seitenkopf: false });
+    var untitled = renderPageHeader({});
+    var page = header => ({ style: { display: '' }, querySelector: selector => header.querySelector(selector) });
+    var second = renderPageHeader({ titel: 'Zauber' });
+    var third = renderPageHeader({ titel: 'Liturgien' });
+    var pages = [page(shown), page(second), page(third)];
+    pages[1].style.display = 'none';
+    numberPages(pages);
+  `);
+  assert.equal(r.run('shown.className'), 'page-header');
+  assert.equal(r.run('shown.children[0].tag'), 'h1');
+  assert.equal(r.run('shown.children[0].textContent'), 'Charakterbogen');
+  assert.equal(r.run('hiddenTitle'), null);
+  assert.equal(r.run('untitled'), null);
+  assert.equal(r.run('shown.children[1].textContent'), 'Seite 1 / 2');
+  assert.equal(r.run('third.children[1].textContent'), 'Seite 2 / 2');
+});
+
+test('areas show a configured hint below the title and blank lines at the end', () => {
+  const r = runtime();
+  r.run(`
+    document.createElement = tag => ({
+      tag, children: [], className: '',
+      appendChild(child) { this.children.push(child); return child; },
+      insertBefore(child, before) {
+        const index = before ? this.children.indexOf(before) : this.children.length;
+        this.children.splice(index, 0, child);
+        return child;
+      }
+    });
+    var titled = document.createElement('div');
+    titled.appendChild(document.createElement('h2'));
+    titled.appendChild(document.createElement('div'));
+    applyAreaExtras(titled, { titel_anzeigen: true, hinweis: 'Stufe M = Muttersprache.', leerzeilen: 3 });
+    var untitled = document.createElement('div');
+    untitled.appendChild(document.createElement('div'));
+    applyAreaExtras(untitled, { hinweis: 'Oben', leerzeilen: 'x' });
+  `);
+  assert.equal(r.run('titled.children[0].tag'), 'h2');
+  assert.equal(r.run('titled.children[1].textContent'), 'Stufe M = Muttersprache.');
+  assert.equal(r.run('titled.children.at(-1).className'), 'blank-lines');
+  assert.equal(r.run('titled.children.at(-1).children.length'), 3);
+  assert.equal(r.run('untitled.children[0].textContent'), 'Oben');
+  assert.equal(r.run('untitled.children.length'), 2);
+});
+
+test('autosave stores the v2 save per system key and restores it, ignoring broken data', () => {
+  const r = runtime();
+  r.run(`
+    var store = {};
+    var localStorage = {
+      getItem: key => (key in store ? store[key] : null),
+      setItem: (key, value) => { store[key] = value; },
+      removeItem: key => { delete store[key]; }
+    };
+    state.values.retained = 2;
+    writeAutosave();
+    var withoutKey = Object.keys(store).length;
+    var CHARACTER_STORAGE_KEY = 'charaktergenerator.test';
+    writeAutosave();
+    var savedText = store[CHARACTER_STORAGE_KEY];
+    var loaded = null;
+    loadCharacterDocument = doc => { loaded = doc; };
+    var restored = restoreAutosave();
+    store[CHARACTER_STORAGE_KEY] = '{kaputt';
+    var restoredBroken = restoreAutosave();
+    localStorage.setItem = () => { throw new Error('voll'); };
+    writeAutosave();
+  `);
+  assert.equal(r.run('withoutKey'), 0);
+  const saved = r.json('JSON.parse(savedText)');
+  assert.equal(saved.save_format, 'character_state_v2');
+  assert.equal(r.run('restored'), true);
+  assert.equal(r.json('loaded').save_format, 'character_state_v2');
+  assert.equal(r.run('restoredBroken'), false);
+  assert.equal(r.run('autosaveReady'), false, 'autosave must stay off until boot has restored the last state');
+});
+
+test('nested conditions combine and/or, and hidden items cost no AP', () => {
+  const gifted = {
+    logic: 'and',
+    rules: [
+      { field: 'profession', operator: 'not_equals', value: 'Geweihter' },
+      { logic: 'or', rules: [
+        { field: 'race', operator: 'equals', value: 'Elf' },
+        { field: 'profession', operator: 'in', values: ['Magier'] }
+      ] }
+    ]
+  };
+  const r = runtime({
+    sections: [
+      { id: 'Eigenschaften', items: [{ id: 'A', value: 0 }] },
+      { id: 'Res', calc_id: 'value_only', cost_per_increment: 10, items: [
+        { id: 'LE', value: 0 },
+        { id: 'AE', value: 0, show_if: gifted }
+      ] }
+    ]
+  });
+  r.run(`
+    Object.assign(document, { createElement: () => ({ addEventListener() {} }), querySelector: () => null, querySelectorAll: () => [] });
+    els.apTotalBox = { querySelector: () => null, appendChild() {}, innerHTML: '' };
+    els.apSpent = {}; els.apRemaining = {};
+    var spentFor = values => {
+      Object.assign(state.values, { race: '', profession: '' }, values, { LE: 1, AE: 2 });
+      recalc();
+      return Number(els.apSpent.textContent);
+    };
+  `);
+  const cost = value => value * (value + 1) / 2 * 10;
+  assert.equal(r.run("matchesCondition(" + JSON.stringify(gifted) + ", { race: 'Elf', profession: 'Krieger' })"), true);
+  assert.equal(r.run("matchesCondition(" + JSON.stringify(gifted) + ", { race: 'Elf', profession: 'Geweihter' })"), false);
+  assert.equal(r.run("matchesCondition(" + JSON.stringify(gifted) + ", { race: 'Mensch', profession: 'Krieger' })"), false);
+  assert.equal(r.run("matchesCondition(null, {})"), true);
+  assert.equal(r.run("spentFor({ race: 'Mensch', profession: 'Magier' })"), cost(1) + cost(2));
+  assert.equal(r.run("spentFor({ race: 'Elf', profession: 'Geweihter' })"), cost(1), 'AE of a consecrated elf must not cost AP');
+});
+
 test('selectable entry layout is controlled by the layout reference', () => {
   const r = runtime();
   r.run(`
@@ -91,10 +235,10 @@ test('selectable entry layout is controlled by the layout reference', () => {
     const defaults = document.createElement('div');
     renderSelectableItems(section, {}, defaults);
   `);
-  assert.equal(r.run("configured.children[1].style['--item-columns']"), 3);
-  assert.equal(r.run("configured.children[1].children[0].style['--grid-columns']"), '60fr 40fr');
-  assert.equal(r.run('configured.children[1].children[0].children[0].style.gridColumnEnd'), 'span 2');
-  r.run('const table = configured.children[1].children[0].children[0].children[0]');
+  assert.equal(r.run("configured.children[0].style['--item-columns']"), 3);
+  assert.equal(r.run("configured.children[0].children[0].style['--grid-columns']"), '60fr 40fr');
+  assert.equal(r.run('configured.children[0].children[0].children[0].style.gridColumnEnd'), 'span 2');
+  r.run('const table = configured.children[0].children[0].children[0].children[0]');
   assert.equal(r.run('table.style.fontSize'), '7pt');
   assert.equal(r.run("table.style['--table-font-size']"), '7pt');
   assert.equal(r.run("table.style['--table-header-font-size']"), '7pt');
@@ -105,8 +249,8 @@ test('selectable entry layout is controlled by the layout reference', () => {
   assert.equal(r.run('table.children[1].children[1].textContent'), 'Shown');
   assert.equal(r.run('table.children[2].children[1].textContent'), '0');
   assert.equal(r.run('table.children[3].children[1].children.length'), 2);
-  assert.equal(r.run("defaults.children[1].style['--item-columns']"), 1);
-  assert.equal(r.run('defaults.children[1].children[0].children.length'), 0);
+  assert.equal(r.run("defaults.children[0].style['--item-columns']"), 1);
+  assert.equal(r.run('defaults.children[0].children[0].children.length'), 0);
   r.run(`
     let removedId;
     const actionTable = buildTable([section.groups[0].items[0]], section,
@@ -119,6 +263,36 @@ test('selectable entry layout is controlled by the layout reference', () => {
   assert.equal(r.run('removeButton.title'), 'Remove: Ability');
   r.run('removeButton.listeners.click()');
   assert.equal(r.run('removedId'), 'retained');
+});
+
+test('"+" adds an empty selection card; choosing an entry selects it and closes the card', () => {
+  const r = runtime();
+  r.run(`
+    document.createElement = tag => ({
+      tag, children: [], dataset: {}, className: '', properties: {},
+      style: { setProperty() {} }, classList: { add() {}, contains() { return false; } },
+      appendChild(child) { this.children.push(child); return child; },
+      setAttribute(key, value) { this.properties[key] = value; },
+      addEventListener(event, handler) { (this.listeners ||= {})[event] = handler; }
+    });
+    var renders = 0;
+    render = () => { renders++; };
+    recalc = () => {};
+    var section = sections[1];
+    section.selectable_items = { field_id: 'selected', add_label: '+ Add', empty_label: '-- choose --' };
+    var entries = section.groups[0].items.map(item => ({ item, prefix: 'Skills-new', group: section.groups[0] }));
+    pendingSelections[section.id] = 1;
+    var card = renderPendingSelection(section, entries);
+    var select = card.children[0];
+    select.value = 'retained';
+    select.listeners.change();
+  `);
+  assert.equal(r.run('card.className'), 'selected-item pending-item');
+  assert.equal(r.run('select.children[0].textContent'), '-- choose --');
+  assert.equal(r.run('select.children.length'), 2);
+  assert.equal(r.run('isItemSelected(section, section.groups[0].items[0], "Skills-new")'), true);
+  assert.equal(r.run('pendingSelections[section.id]'), 0);
+  assert.equal(r.run('renders'), 1);
 });
 
 test('selectable entries retain zero-valued selections through saves', () => {
@@ -163,6 +337,21 @@ test('legacy learned entries are selected and removal releases their progression
   assert.equal(r.run("isItemSelected(sections[1], sections[1].groups[0].items[0], 'Skills-new')"), false);
 });
 
+function plainRuleText(markdown){
+  const lines = markdown.split('\n');
+  const out = [];
+  for (let i = 0; i < lines.length; i++) {
+    if (!lines[i].trim().startsWith('|')) { out.push(lines[i]); continue; }
+    const table = [];
+    while (i < lines.length && lines[i].trim().startsWith('|')) table.push(lines[i++]);
+    i--;
+    const rows = table.map(line => line.trim().replace(/^\||\|$/g, '').split('|').map(cell => cell.trim()));
+    const [head, , ...body] = rows;
+    out.push(body.map(row => `${row[0]}: ` + head.slice(1).map((h, k) => `${h} ${row[k + 1]}`).join(', ') + '.').join(' '));
+  }
+  return out.join(' ').replace(/\*\*/g, '').replace(/\s+/g, ' ').trim();
+}
+
 test('DSA compact descriptions retain profiles and modifier costs for all 38 spells', () => {
   const source = fs.readFileSync(`${__dirname}/simple_dsa_definitions.js`, 'utf8');
   const config = vm.runInNewContext(`${source}\ndefText`);
@@ -180,10 +369,12 @@ test('DSA compact descriptions retain profiles and modifier costs for all 38 spe
     const modifierSection = block.split('**Modifikatoren:**')[1]?.split(/^#### /m)[0] || '';
     const modifiers = modifierSection.split('\n').filter(line => line.startsWith('- **')).map(line => line.slice(2).replace(/\*\*/g, ''));
     const modifierKey = text => text.slice(0, text.indexOf('):') + 1);
-    const compactModifiers = details[id].modifikatoren || [];
+    // Shared group modifiers that the rules extend to single spells (e.g. Subtil for Geistiger Kontakt) are listed in addition.
+    const compactModifiers = (details[id].modifikatoren || []).filter(text => !text.includes('gemeinsamer Modifikator'));
     assert.deepEqual(compactModifiers.map(modifierKey), modifiers.map(modifierKey), label);
     assert(compactModifiers.every(text => text.includes('): ') && text.split('): ')[1].trim()), label);
-    const ruleEffect = block.split('**Wirkung:**')[1]?.split(/^\*\*Modifikatoren:\*\*|^#### /m)[0].replace(/\s+/g, ' ').trim();
+    // The sheet shows plain text: bold markers are dropped and Markdown tables become sentences.
+    const ruleEffect = plainRuleText(block.split('**Wirkung:**')[1]?.split(/^\*\*Modifikatoren:\*\*|^#### /m)[0] || '');
     assert.equal(details[id].wirkung, ruleEffect, label);
     assert.equal(Object.hasOwn(details[id], 'qualitaet'), false, label);
     assert(Object.values(details[id]).every(value => typeof value === 'string' || Array.isArray(value)));
@@ -443,7 +634,7 @@ test('eight DSA spell categories share one basis each in rules and generator, re
     }))
   }));
   assert.deepEqual(groups.map(g => [g.id, g.label, g.basis, g.items.length]), expected);
-  assert.equal((spellConfig.match(/basis:/g) || []).length, 8);
+  assert.equal((spellConfig.match(/^\s+basis:/gm) || []).length, 8);
   assert.equal(new Set(groups.flatMap(g => g.items.map(i => i.id))).size, 38);
   for (const group of groups) {
     const chapter = rules.split(`## ${group.label}\n`)[1].split(/^##? /m)[0];
@@ -520,4 +711,30 @@ test('DSA spell details do not define spell examples', () => {
     assert.equal(Object.hasOwn(detail, 'beispiele'), false, id);
     assert.equal(Object.hasOwn(detail, 'examples'), false, id);
   }
+});
+
+test('values above their basis are marked when the section limits them to the basis', () => {
+  const r = runtime({ sections: [
+    { id: 'Eigenschaften', items: [{ id: 'A', value: 4 }] },
+    { id: 'Limited', calc_id: 'base_plus_value', cost_per_increment: 1, max_value_from_basis: true, max_value_hint: 'Zu hoch',
+      items: [{ id: 'x', basis: ['A', 'A', 'A'], value: 0 }] },
+    { id: 'Free', calc_id: 'base_plus_value', cost_per_increment: 1, items: [{ id: 'y', basis: ['A', 'A', 'A'], value: 0 }] }
+  ] });
+  r.run(`
+    const inputs = {};
+    const fakeInput = id => inputs[id] ||= { tagName: 'INPUT', value: '', title: '', classes: new Set(),
+      classList: { toggle(c, on){ on ? inputs[id].classes.add(c) : inputs[id].classes.delete(c); } },
+      removeAttribute(a){ inputs[id][a] = ''; } };
+    globalThis.inputs = inputs; globalThis.fakeInput = fakeInput;
+  `);
+  // basis = ceil(12 / 2) = 6
+  assert.equal(r.run(`markBasisLimit(sections[1], 'x', 7, 6)`), false); // element missing: no crash
+  r.run(`document.getElementById = id => fakeInput(id)`);
+  assert.equal(r.run(`markBasisLimit(sections[1], 'x', 7, 6)`), true);
+  assert.equal(r.run(`inputs.x.classes.has('over-limit')`), true);
+  assert.equal(r.run(`inputs.x.title`), 'Zu hoch (Basis 6)');
+  assert.equal(r.run(`markBasisLimit(sections[1], 'x', 6, 6)`), false);
+  assert.equal(r.run(`inputs.x.classes.has('over-limit')`), false);
+  assert.equal(r.run(`markBasisLimit(sections[2], 'y', 9, 6)`), false);
+  assert.equal(r.run(`inputs.y === undefined || !inputs.y.classes.has('over-limit')`), true);
 });

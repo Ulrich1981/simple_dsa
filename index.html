@@ -107,6 +107,7 @@
                 <button class="nav-btn" onclick="loadMode('rulebook')">Regelwerk</button>
                 <button class="nav-btn" onclick="loadMode('generator')">Charaktergenerator</button>
                 <button id="cheatsheetBtn" class="nav-btn" onclick="loadMode('cheatsheet')">Cheatsheet</button>
+                <button id="worldBtn" class="nav-btn" onclick="loadMode('world')">Welt</button>
             </div>
         </div>
     </div>
@@ -144,19 +145,24 @@
 
         // Load rulebook
         function loadRulebook(system) {
+            if (system === 'ars') loadMarkdownPage('ars_magica', 'Ars Magica-Regelwerk');
+            else loadMarkdownPage('simple_dsa', 'Simple-DSA-Regelwerk');
+        }
+
+        // Markdown-Seite anzeigen: auf GitHub Pages die von Pages erzeugte .html, sonst die .md (gerendert mit marked)
+        function loadMarkdownPage(name, title) {
             showLoading();
 
-            const rulebook = system === 'ars' ? 'ars_magica' : 'simple_dsa';
             const frame = document.createElement('iframe');
-            frame.title = system === 'ars' ? 'Ars Magica-Regelwerk' : 'Simple-DSA-Regelwerk';
+            frame.title = title;
             document.getElementById('contentArea').replaceChildren(frame);
 
             if (window.location.hostname.endsWith('.github.io')) {
-                frame.src = `${rulebook}.html`;
+                frame.src = `${name}.html`;
                 return;
             }
 
-            const markdownFile = `${rulebook}.md`;
+            const markdownFile = `${name}.md`;
             if (window.location.protocol === 'file:') {
                 frame.src = markdownFile;
                 return;
@@ -200,13 +206,17 @@
 
         function loadMode(mode) {
             const system = selectedSystem();
-            if (mode === 'cheatsheet' && system !== 'dsa') {
+            // Cheatsheet und Weltbeschreibung (Aventurien) gibt es nur für Simple DSA
+            if ((mode === 'cheatsheet' || mode === 'world') && system !== 'dsa') {
                 showHome();
                 return;
             }
-            setActiveButton(mode === 'rulebook' ? 'Regelwerk' : mode === 'cheatsheet' ? 'Cheatsheet' : 'Charaktergenerator');
+            const buttonLabels = { rulebook: 'Regelwerk', cheatsheet: 'Cheatsheet', world: 'Welt', generator: 'Charaktergenerator' };
+            setActiveButton(buttonLabels[mode] || 'Charaktergenerator');
             if (mode === 'rulebook') {
                 loadRulebook(system);
+            } else if (mode === 'world') {
+                loadMarkdownPage('aventurien', 'Aventurien – die Welt von Simple DSA');
             } else if (mode === 'cheatsheet') {
                 const frame = document.createElement('iframe');
                 frame.src = 'simple_dsa_cheatsheet.html';
@@ -228,6 +238,8 @@
                         <li><strong>System:</strong> Wähle das gewünschte Regelsystem aus</li>
                         <li><strong>Regelwerk:</strong> Öffnet das Regelwerk des gewählten Systems</li>
                         <li><strong>Charaktergenerator:</strong> Öffnet den Generator des gewählten Systems</li>
+                        <li><strong>Cheatsheet:</strong> Kurzreferenz für den Spieltisch (nur Simple DSA)</li>
+                        <li><strong>Welt:</strong> Einführung in Aventurien um 1000 BF (nur Simple DSA)</li>
                     </ul>
                 </div>
             `;
@@ -239,13 +251,14 @@
             if (select) {
                 select.addEventListener('change', () => {
                     document.getElementById('cheatsheetBtn').hidden = select.value !== 'dsa';
+                    document.getElementById('worldBtn').hidden = select.value !== 'dsa';
                     const active = document.querySelector('.nav-btn.active');
                     if (!active) return;
                     if (active.textContent === 'Regelwerk') {
                         loadMode('rulebook');
                     } else if (active.textContent === 'Charaktergenerator') {
                         loadMode('generator');
-                    } else if (active.textContent === 'Cheatsheet') {
+                    } else if (active.textContent === 'Cheatsheet' || active.textContent === 'Welt') {
                         showHome();
                     }
                 });
