@@ -61,7 +61,9 @@ Kein Build-Schritt, keine Abhängigkeiten außer js-yaml (CDN) im Generator und 
 - Darstellung: Der Bogen ist ein helles A4-Blatt, am Bildschirm wie im Druck (`Einstellungen.print.content_width: 194mm`). Unter 700 px wird er einspaltig. Layout-Optionen:
   - pro System `Einstellungen.theme` (Farben, Schriften);
   - pro Seite `titel` und `seitenkopf: false`;
-  - pro Bereich `titel_anzeigen`, `hinweis` und `leerzeilen` (nur im Druck).
+  - pro Tabellenspalte `show_if`: Regel gegen die Felder der eigenen Zeile; die Spalte erscheint nur, wenn eine Zeile sie braucht, sonst bleibt die Zelle leer (z. B. Parade nur bei Nahkampfwaffen);
+  - pro Bereich `titel_anzeigen`, `hinweis` und `leerzeilen` (Linien zum Ausfüllen nur im Druck; am Bildschirm bleibt ihr Platz frei).
+  - Am Bildschirm teilt `paginatePages` jede Layoutseite in A4-Blätter auf wie der Druck (Blöcke rutschen aufs nächste Blatt, Seitenzahl unten rechts); `alignAreaContent` lässt den Inhalt nebeneinanderliegender Bereiche auf gleicher Höhe beginnen.
 - Der aktuelle Charakter wird automatisch im localStorage gespeichert, als v2-Spielstand unter `charaktergenerator.<system>`.
 - Sichtbarkeitsoperatoren: `equals`, `not_equals`, `in`, `not_in`, `has_value`, `is_empty`, `greater_than`, `less_than`, `greater_equal`, `less_equal`. Keine neuen erfinden, wenn diese reichen.
 - AP- und Stat-Zähler müssen nach jeder relevanten Eingabe synchron bleiben.

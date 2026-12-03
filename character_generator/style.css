@@ -109,12 +109,42 @@ main {
 }
 @media screen {
   .page {
+    position: relative;
     min-height: var(--page-height);
     margin: 0 auto var(--desk-gap);
     padding: var(--page-margin);
     background: var(--paper);
     box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
   }
+  /* Aufteilung in A4-Blätter wie im Druck (paginatePages in app.js): Blätter mit Tischfarbe dazwischen */
+  .page.sheet-paged {
+    min-height: var(--sheet-min-height);
+    background: repeating-linear-gradient(to bottom,
+      var(--paper) 0, var(--paper) var(--sheet-height),
+      transparent var(--sheet-height), transparent var(--sheet-pitch));
+    box-shadow: none;
+  }
+  .sheet-paged .page-number { display: none; }
+  .sheet-push { margin-top: var(--sheet-push) !important; }
+}
+/* Messhilfe für die Blattgröße */
+.sheet-probe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: var(--page-margin);
+  height: var(--page-height);
+  visibility: hidden;
+  pointer-events: none;
+}
+/* Seitenzahl unten rechts auf jedem Blatt, wie die Fußzeile im Druck */
+.sheet-footer {
+  position: absolute;
+  right: var(--page-margin);
+  color: var(--muted);
+  font-size: 6.5pt;
+  font-variant-numeric: tabular-nums;
+  pointer-events: none;
 }
 
 /* Seitenkopf: Titel links, Seitenzahl rechts */
@@ -337,8 +367,11 @@ input.ap {
 .row-remove { display: grid; place-items: center; width: 1.3rem; height: 1.3rem; padding: 2px; }
 .row-remove img { display: block; width: 100%; height: 100%; }
 
-/* Leerzeilen zum handschriftlichen Ergänzen: nur im Druck, am Bildschirm gibt es "+"-Buttons */
-.blank-lines { display: none; }
+/* Leerzeilen zum handschriftlichen Ergänzen: Linien nur im Druck. Am Bildschirm bleibt ihr Platz frei,
+   damit die Blattaufteilung dem Druck entspricht; zum Ergänzen gibt es dort die "+"-Buttons. */
+.blank-lines { display: grid; visibility: hidden; }
+/* Inhalt nebeneinanderliegender Bereiche auf gleiche Höhe bringen (alignAreaContent in app.js) */
+.area-align { margin-top: var(--area-align); }
 .blank-line { min-height: 1.6em; border-bottom: 1px solid var(--line); }
 
 /* ---------- Veraltete Einträge aus alten Spielständen ---------- */
@@ -376,7 +409,7 @@ select.deprecated-value {
       color: #515c55;
     }
   }
-  .page-number { display: none; }
+  .page-number, .sheet-footer, .sheet-probe { display: none; }
   html, body { background: #fff; }
   header { position: static; padding: 0; border: 0; background: none; }
   .toolbar, .row-controls, .pending-item, input[type="file"] { display: none !important; }
@@ -388,7 +421,7 @@ select.deprecated-value {
   .print-page-break-before { break-before: page; }
   .print-page-break-after  { break-after: page; }
   .group-card, .selected-item, .table-grid > div { break-inside: avoid; }
-  .blank-lines { display: grid; }
+  .blank-lines { visibility: visible; }
   .page-header { break-after: avoid; }
   input:focus, select:focus { background: none; }
   input, select, textarea { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
@@ -419,6 +452,7 @@ select.deprecated-value {
   .save-status { margin-left: 0; width: 100%; }
   main { padding: 6px; }
   .page { min-height: 0; padding: 10px; }
+  .blank-lines { display: none; }
   .page-grid { grid-template-columns: minmax(0, 1fr) !important; }
   .page-grid > * { grid-column: 1 / -1 !important; grid-row: auto !important; }
   .page-header h1 { font-size: 20px; }

@@ -100,6 +100,85 @@ test('pages get a configured header and are numbered over visible pages only', (
   assert.equal(r.run('third.children[1].textContent'), 'Seite 2 / 2');
 });
 
+test('screen sheets: blocks crossing a sheet end move to the next sheet like in print', () => {
+  const r = runtime();
+  // Blatt: 100 Inhalt, Abstand bis zum nächsten Inhaltsbeginn 20 -> pitch 120
+  assert.equal(r.run('findSheetOverflow([{ top: 0, height: 50 }, { top: 60, height: 40 }], 100, 120)'), null);
+  assert.deepEqual(r.json('findSheetOverflow([{ top: 0, height: 50 }, { top: 90, height: 20 }, { top: 95, height: 30 }], 100, 120)'),
+    { index: 1, top: 90, shift: 30 });
+  // im Zwischenraum begonnen, zweites Blatt übervoll, zu hoher Block wird übergangen
+  assert.deepEqual(r.json('findSheetOverflow([{ top: 105, height: 5 }], 100, 120)'), { index: 0, top: 105, shift: 15 });
+  assert.deepEqual(r.json('findSheetOverflow([{ top: 200, height: 50 }], 100, 120)'), { index: 0, top: 200, shift: 40 });
+  assert.equal(r.run('findSheetOverflow([{ top: 0, height: 150 }, { top: 10, height: 0 }], 100, 120)'), null);
+  // AP-Leiste über dem ersten Blatt verkürzt nur dieses
+  assert.deepEqual(r.json('findSheetOverflow([{ top: 70, height: 20 }], 100, 120, 15)'), { index: 0, top: 70, shift: 50 });
+  assert.equal(r.run('findSheetOverflow([{ top: 200, height: 20 }], 100, 120, 15)'), null);
+  assert.equal(r.run('sheetCount(0, 120)'), 1);
+  assert.equal(r.run('sheetCount(100, 120)'), 1);
+  assert.equal(r.run('sheetCount(130, 120)'), 2);
+});
+
+test('page numbers and sheet footers count sheets over visible pages', () => {
+  const r = runtime();
+  r.run(`
+    var label = () => ({ textContent: '' });
+    var page = (sheets, display = '') => {
+      const number = label();
+      const footers = Array.from({ length: sheets || 1 }, label);
+      return { number, footers, style: { display }, dataset: sheets ? { sheets: String(sheets) } : {},
+        querySelector: () => number, querySelectorAll: () => footers };
+    };
+    var pages = [page(2), page(3, 'none'), page(0), page(3)];
+    numberPages(pages);
+  `);
+  assert.equal(r.run('pages[0].number.textContent'), 'Seite 1 / 6');
+  assert.equal(r.run('pages[0].footers[1].textContent'), 'Seite 2 / 6');
+  assert.equal(r.run('pages[2].number.textContent'), 'Seite 3 / 6');
+  assert.equal(r.run('pages[3].footers[2].textContent'), 'Seite 6 / 6');
+});
+
+test('table columns with show_if appear only when a row uses them and stay empty in other rows', () => {
+  const r = runtime();
+  r.run(`
+    document.createElement = tag => ({
+      tag, children: [], className: '', textContent: '', dataset: {},
+      style: { setProperty(key, value) { this[key] = value; } },
+      appendChild(child) { this.children.push(child); return child; }
+    });
+    var sec = { id: 'Gear', items: [
+      { id: 'a', label: 'Schwert', fields: [{ id: 'art', value: '' }] },
+      { id: 'b', label: 'Bogen', fields: [{ id: 'art', value: '' }] }
+    ] };
+    var ref = { tabelle: { columns: [
+      { key: 'label', type: 'label', header: 'Name' },
+      { key: 'label', type: 'label', header: 'Fern', show_if: { field: 'art', operator: 'equals', value: 'fern' } }
+    ] } };
+    var texts = table => table.children.map(cell => cell.className === 'cell-unused' ? '-' : cell.textContent);
+    state.values['Gear-a-art'] = 'nah';
+    state.values['Gear-b-art'] = 'nah';
+    var none = texts(buildTable(sec.items, sec, ref));
+    state.values['Gear-b-art'] = 'fern';
+    var some = texts(buildTable(sec.items, sec, ref));
+  `);
+  assert.deepEqual(r.json('none'), ['Name', 'Schwert', 'Bogen']);
+  assert.deepEqual(r.json('some'), ['Name', 'Fern', 'Schwert', '-', 'Bogen', 'Bogen']);
+  assert.deepEqual(r.json('rowConditionState(sec, sec.items[1])'), { label: 'Bogen', value: '', art: 'fern' });
+});
+
+test('state-dependent basis appears in the basis hint and formula text', () => {
+  const r = runtime();
+  r.run(`
+    var sec = { id: 'Kenntnis', basis_by_state: { field: 'patron', mapping: { a: ['A', 'B', 'B'] } } };
+    var it = { id: 'k' };
+    var before = [basisHintText(sectionBasisList(sec)), basisFormulaText(sec, it)];
+    state.values.patron = 'a';
+  `);
+  assert.deepEqual(r.json('before'), ['', '-']);
+  assert.equal(r.run('basisHintText(sectionBasisList(sec))'), 'Basis aus (A + B + B) / 2, gerundet');
+  assert.equal(r.run('basisFormulaText(sec, it)'), 'A + B + B / 2');
+  assert.equal(r.run('basisHintText(sectionBasisList({ basis: ["A"] }))'), 'Basis aus (A) / 2, gerundet');
+});
+
 test('areas show a configured hint below the title and blank lines at the end', () => {
   const r = runtime();
   r.run(`
@@ -571,6 +650,22 @@ test('repeatable zero-valued rows retain their identities and do not inherit tem
   assert.equal(r.run('state.values.known'), 0);
   assert.equal(r.run('state.values.second'), 0);
   assert.deepEqual(r.json('sections[2].items.map(i => i.id)'), ['known', 'second']);
+});
+
+test('removing a repeatable row deletes it above the minimum and clears it at the minimum', () => {
+  const r = runtime();
+  r.run(`
+    sections[2].repeatable_rows = { min_rows: 1 };
+    sections[2].items.push(cloneItemTemplate(sections[2].items[0], 'second'));
+    state.values.known = 4;
+    state.values.second = 7;
+    removeRepeatableRow(sections[2], 'known', { rerender: false });
+  `);
+  assert.deepEqual(r.json('sections[2].items.map(i => i.id)'), ['second']);
+  assert.equal(r.run('state.values.known'), undefined);
+  r.run(`removeRepeatableRow(sections[2], 'second', { rerender: false })`);
+  assert.deepEqual(r.json('sections[2].items.map(i => i.id)'), ['second']);
+  assert.equal(r.run('state.values.second'), 0);
 });
 
 test('deleting a deprecated entry releases its AP and removes it from future saves', () => {

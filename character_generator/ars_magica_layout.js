@@ -5,7 +5,7 @@ Seiten:
     grid:
       columns_percent: [25, 25, 25, 25]
       row_height: "auto"
-      gap: "6px"
+      gap: "14px 10px"
     page_break_before: auto
     page_break_after: auto
     druck_header_footer: false

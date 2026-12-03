@@ -281,7 +281,7 @@ sections:
       - id: weapon_1
         label: ""
         fields:
-          - { id: kampftalent, type: "select", value: "", options_from: { section_id: "Talente", group_id: "kampf" } }
+          - { id: kampftalent, type: "select", value: "", options_from: { section_id: "Talente", group_id: "kampf" }, rerender_on_change: true }
           - { id: f1, type: "number", value: "" }
           - { id: f2, type: "number", value: "" }
           - { id: f3, type: "number", value: "" }
@@ -400,10 +400,10 @@ sections:
   "magischer_schutz": {
     "basis": "KL, IN, CH",
     "erschwernis": "0",
-    "kosten": "10",
+    "kosten": "20",
     "zauberdauer": "1 KR",
-    "reichweite": "Selbst",
-    "wirkungsdauer": "1 Min",
+    "reichweite": "Berührung",
+    "wirkungsdauer": "5 Min",
     "wirkung": "Verleiht dem Ziel für die Wirkungsdauer magischen Rüstungsschutz in Höhe von QP/2 (aufgerundet). Er reduziert physischen Schaden gewöhnlicher und verzauberter Waffen sowie direkten magischen Schaden, höchstens bis 0 Schaden. Er schützt nicht vor Beherrschung, Täuschungen oder anderen schadenslosen Zaubereffekten. Mehrere Anwendungen dieses Zaubers stapeln sich nicht, nur der höchste Schutz gilt.",
     "modifikatoren": [
       "Unsichtbar (+1 Kategorie): Der magische Schutz ist nicht sichtbar"
@@ -412,10 +412,10 @@ sections:
   "magieresistenz": {
     "basis": "KL, IN, CH",
     "erschwernis": "0",
-    "kosten": "10",
+    "kosten": "20",
     "zauberdauer": "1 KR",
-    "reichweite": "Selbst",
-    "wirkungsdauer": "1 Min",
+    "reichweite": "Berührung",
+    "wirkungsdauer": "5 Min",
     "wirkung": "Erhöht die Magieresistenz des Ziels für die Wirkungsdauer um QP/2 (aufgerundet). Der erhöhte MR-Wert gilt sowohl für die Abwehr von Zaubern als auch für Proben, bei denen MR ausdrücklich als Bonus verwendet wird, etwa beim Durchschauen von Illusionen. Er gewährt keinen Rüstungsschutz. Mehrere Anwendungen dieses Zaubers stapeln sich nicht, nur die höchste zusätzliche MR gilt.",
     "modifikatoren": [
       "Reflektierend (+2 Kategorien): Wirft einen einzelnen direkt gegen das geschützte Ziel gerichteten Zauber zurück, wenn dessen Probe ohne die zusätzliche MR gelungen wäre, durch sie aber scheitert. Für den ursprünglichen Wirker wird derselbe Wurf gegen dieselbe Zauberschwelle verwendet, nun mit seiner eigenen MR statt der MR des geschützten Ziels. Flächenwirkungen und verzauberte Waffen werden nicht reflektiert. Ein bereits reflektierter Zauber kann nicht erneut reflektiert werden."
@@ -424,17 +424,17 @@ sections:
   "bann": {
     "basis": "KL, IN, CH",
     "erschwernis": "0",
-    "kosten": "20",
+    "kosten": "25",
     "zauberdauer": "1 KR",
-    "reichweite": "Nah",
+    "reichweite": "Sicht",
     "wirkungsdauer": "Sofort",
     "wirkung": "Beendet eine vor der Probe bestimmte aktive magische Wirkung, wenn QP mindestens deren ursprüngliche Qualität erreicht. Auch permanente Verzauberungen und magische Beschwörungsbindungen können aufgehoben werden. Dafür müssen aber zu den Zauberkosten ebenso viele permanente AsP verwendet werden, wie in den permanenten Zauber geflossen sind. Der materielle Träger einer Verzauberung bleibt erhalten. Bereits abgeschlossene Sofortwirkungen werden nicht rückgängig gemacht."
   },
   "artefaktbindung": {
     "basis": "KL, IN, CH",
     "erschwernis": "0",
-    "kosten": "30 + gespeicherter Zauber",
-    "zauberdauer": "1 KR",
+    "kosten": "10 + gespeicherter Zauber",
+    "zauberdauer": "1 Std",
     "reichweite": "Berührung",
     "wirkungsdauer": "1 Monat",
     "wirkung": "Speichert einen bekannten Zaubereffekt in einem Gegenstand, einschließlich eines Zaubertranks. Der gespeicherte Zauber wird mit seinen gewählten Modifikationen gewirkt; seine erzielte Qualität wird gedeckelt durch die QP der Artefaktbindung. Die AsP des gespeicherten Zaubers kommen zu den Bindungskosten hinzu und werden nicht durch Modifikationen der Artefaktbindung verändert. Das Grundprofil speichert eine einmal auslösbare Wirkung. Ohne besonderen Auslöser aktiviert der Benutzer sie durch eine bewusste Berührung des Gegenstands, bei einem Trank durch dessen Einnahme. Beim Speichern werden Wirkung und Zielauswahl festgelegt; Reichweite und Wirkungsdauer des gespeicherten Zaubers gelten beim Auslösen vom Gegenstand aus. Es wird keine neue Zauberprobe abgelegt und keine weitere AsP-Zahlung fällig. Nach dem Auslösen ist die Ladung verbraucht. Die ungenutzte Bindung besteht bis zum Ende der Wirkungsdauer. Weitere verschiedene Zaubereffekte benötigen Mehrfachausprägung und jeweils eigene Zauberproben und AsP. Permanente Artefakte: Für ein permanentes Artefakt müssen beide Wirkungsdauern auf Permanent erhöht werden: die der Artefaktbindung (+1 Kategorie, von 1 Monat auf Permanent) und die des gespeicherten Zaubers mit Wirkungsdauer erhöhen. Der Aufschlag des gespeicherten Zaubers zählt zu dessen eigenen Modifikationen und unterliegt seiner Talentwert-Grenze. Die gespeicherte Wirkung ist dann dauerhaft aktiv, mit Bedingung immer dann, wenn die Bedingung erfüllt ist; Ladungen werden dabei nicht verbraucht. Zusätzlich zu den normalen Kosten wird 1 AsP permanent je angefangene 10 AsP des gespeicherten Zaubers gebunden. Möglich ist das nur für gespeicherte Zauber mit anhaltender Wirkung, deren Wirkungsdauer also nicht Sofort ist, etwa Magischer Schutz, Magieresistenz oder Illusion. Sofortwirkungen wie Schaden, Heilung oder Wesenbann können nicht permanent gebunden werden; eine permanente Flammenlanze oder ein permanenter Wesenbann ist daher ausgeschlossen.",
@@ -447,28 +447,28 @@ sections:
   "einfluss": {
     "basis": "MU, IN, CH",
     "erschwernis": "0",
-    "kosten": "10",
+    "kosten": "15",
     "zauberdauer": "1 KR",
     "reichweite": "Nah",
-    "wirkungsdauer": "1 Min",
+    "wirkungsdauer": "5 Min",
     "wirkung": "Verändert ein gewähltes Gefühl, etwa Angst, Wut, Liebe, Hass oder Schmerz. Das Ziel erlebt das Gefühl als eigene Regung und erkennt keine magische Ursache. Die QP bestimmen die Intensität: QP 1–3 erzeugen einen spürbaren Impuls, QP 4–6 ein stark handlungsleitendes Gefühl, QP 7–9 eine überwältigende Regung und QP 10+ eine das momentane Erleben beherrschende Emotion. Unmittelbar beeinträchtigte Zielaktionen sind um QP/2 erschwert. Das Gefühl kann zu dazu passendem Verhalten bewegen, erzwingt aber weder eine bestimmte Handlung noch eine Unterlassung und überwindet nicht Selbsterhaltung oder grundlegende Überzeugungen. Solcher Zwang gehört zum gleichnamigen Grundzauber. Bei unfreiwilliger Beeinflussung kommt die MR des Opfers als Erschwernis hinzu; bei mehreren Zielen die höchste MR + 1 pro weiterer Person."
   },
   "bewusstseinstruebung": {
     "basis": "MU, IN, CH",
     "erschwernis": "0",
-    "kosten": "10",
+    "kosten": "15",
     "zauberdauer": "1 KR",
     "reichweite": "Nah",
-    "wirkungsdauer": "1 Min",
+    "wirkungsdauer": "5 Min",
     "wirkung": "Trübt Konzentration und Zielklarheit. Bei QP 1–3 entsteht leichte Unruhe, bei QP 4–6 deutliche Ablenkung, bei QP 7–9 starke Verwirrung; ab QP 10 schläft das Ziel ein. Solange es wach ist, sind alle Proben des Ziels um QP/2 erschwert. Tiefe des Schlafs und Schwierigkeit des Aufweckens entsprechen der QP; starke Einflüsse oder Schmerz können es wecken. Bei unfreiwilliger Beeinflussung gelten die MR-Regeln von Einfluss."
   },
   "zwang": {
     "basis": "MU, IN, CH",
     "erschwernis": "0",
-    "kosten": "10",
+    "kosten": "15",
     "zauberdauer": "1 KR",
     "reichweite": "Nah",
-    "wirkungsdauer": "1 Min",
+    "wirkungsdauer": "5 Min",
     "wirkung": "Erzwingt während der Wirkungsdauer eine einzelne, klar festgelegte Handlung oder Unterlassung oder wahrheitsgemäße Antworten auf konkrete Fragen. Bei Antworten bestimmt die QP Anzahl und Detailtiefe: höchstens QP/2 Fragen, mindestens eine; QP 1–3 liefert eine knappe Antwort, QP 4–6 zusätzlich den unmittelbaren Zusammenhang, QP 7–9 relevante Einschränkungen und QP 10+ wichtige Einzelheiten und Zusammenhänge. Der Zauber erzwingt keine unbekannten Informationen; eine Antwort beendet ihn nicht vorzeitig. Bei einer Lähmung kann das Ziel bei QP 1–9 noch sprechen, ab QP 10 ist sie vollständig. Unfreiwillige Ziele wehren sich mit ihrer MR.",
     "modifikatoren": [
       "Selektiv (-1 Kategorie): Beschränkt den Zwang auf eine einzelne Körperfunktion oder einen eng abgegrenzten Teil der gewählten Handlung, etwa nur Sprache, Hände oder Beine."
@@ -486,10 +486,10 @@ sections:
   "geistiger_kontakt": {
     "basis": "KL, IN, IN",
     "erschwernis": "0",
-    "kosten": "10",
+    "kosten": "20",
     "zauberdauer": "1 KR",
-    "reichweite": "Nah",
-    "wirkungsdauer": "1 Min",
+    "reichweite": "Sicht",
+    "wirkungsdauer": "5 Min",
     "wirkung": "Übermittelt zwischen dem Zaubernden und einem lebenden Ziel freiwillig gewählte Sinneseindrücke, Gefühle oder kurze Botschaften. Der Kontakt ist in beide Richtungen offen; die Beteiligten können während der Wirkungsdauer abwechselnd senden und empfangen. Die QP bestimmen die Übermittlung: QP 1–3 vermittelt einen groben Eindruck oder eine kurze, einfache Botschaft, QP 4–6 eine klare Botschaft samt wesentlichem Zusammenhang, QP 7–9 zusätzliche Details und emotionale Färbungen, QP 10+ feine Unterschiede, Nebenumstände und Nuancen. Der Zauber ergänzt oder korrigiert keine Informationen. Ein nicht empfangsbereites lebendes Ziel kann die Übermittlung mit seiner MR abwehren; unfreiwilliges Auslesen bleibt Gedankenlesen. Gegenstände lassen sich durch einfache Fragen zu ihren aufgenommenen Erinnerungen befragen. Anzahl der Fragen = mindestens eine, sonst abgerundete QP/2; mögliche Ereignisalter = QP Monate und Komplexität der Fragen höchstens QP. QP 1–3 liefern kurze Eindrücke, QP 4–6 Antworten mit unmittelbarem Zusammenhang, QP 7–9 mehrere zusammenhängende Einzelheiten und QP 10+ ausführliche Antworten samt wahrgenommener emotionaler Färbung. Botschaften können mit Erhöhter Reichweite auch nahe und ferne bekannte Orte erreichen. Ein anhaltender wechselseitiger Bund benötigt einen Geistbund; für weitere Beteiligte gilt Mehrere Ziele.",
     "modifikatoren": [
       "Vollständiges Teilen (+2 Kategorien): Übermittelt alle verfügbaren Sinneseindrücke gleichzeitig, ob als Botschaft, über eine Verbindung oder beim Erschließen von Erinnerungen.",
@@ -501,10 +501,10 @@ sections:
   "wahrnehmung": {
     "basis": "KL, IN, IN",
     "erschwernis": "0",
-    "kosten": "10",
+    "kosten": "15",
     "zauberdauer": "1 KR",
     "reichweite": "Selbst",
-    "wirkungsdauer": "1 Min",
+    "wirkungsdauer": "5 Min",
     "wirkung": "Schärft einen beim Wirken gewählten Sinn. Für Proben, die auf diesem Sinn beruhen, erhält der Zaubernde während der Wirkungsdauer einen Bonus von QP. Das gilt für gewöhnliche Beobachtung ebenso wie für fachkundige Untersuchungen, etwa Spurensuche, das Erkennen einer Rüstungslücke oder die Untersuchung eines Stoffs. Der Zauber verbessert die Wahrnehmung, liefert aber keine automatischen Antworten und ersetzt weder Fachwissen noch nötige Hilfsmittel. Weitere Sinne benötigen Mehrfachausprägung. Magische Auren und Zauberstrukturen werden mit Analyse untersucht.",
     "modifikatoren": [
       "Fernwahrnehmung (+1 oder +3 Kategorien): Verlagert den gewählten Sinn an einen sichtbaren oder persönlich bekannten Ort oder zu einem freiwilligen Boten (+1). Ein völlig unbekannter und nicht sichtbarer Ort kostet insgesamt +3; +1 wird dafür nicht zusätzlich bezahlt. Der QP-Bonus gilt auch dort für passende Wahrnehmungsproben. Die Entfernung wird separat mit Reichweite erhöhen von Selbst aus bezahlt. Die Wahrnehmung liefert nur Eindrücke, die der gewählte Sinn am Zielort erfassen könnte.",
@@ -527,10 +527,10 @@ sections:
   "illusion": {
     "basis": "IN, CH, GE",
     "erschwernis": "0",
-    "kosten": "10",
+    "kosten": "20",
     "zauberdauer": "1 KR",
-    "reichweite": "Nah",
-    "wirkungsdauer": "1 Min",
+    "reichweite": "Sicht",
+    "wirkungsdauer": "5 Min",
     "wirkung": "Erzeugt oder verändert einen zusammenhängenden Eindruck eines gewählten Sinns: Sicht, Klang, Geruch, Geschmack oder Tastempfinden. Eine scheinbare Wand, ein Lichtzeichen oder ein kurzer Ruf sind mögliche Gestaltungen. Alle Personen, die den Sinneseindruck wahrnehmen können und sich innerhalb der Reichweite befinden, nehmen ihn wahr. Die Illusion erzeugt weder Materie noch echte Kräfte, Licht, Wärme oder Geräusche und kann daher nichts physisch blockieren oder bewegen.",
     "modifikatoren": [
       "Sinnzerstörung (+1 Kategorie): Unterdrückt beim Ziel alle Eindrücke des gewählten Sinns, statt einen bestimmten Eindruck zu erzeugen. Das Ziel nimmt für diesen Sinn nichts wahr; andere Sinne bleiben unbeeinflusst. Weitere Ziele oder eine Zone erfordern die passenden Ziel- oder Bereichsmodifikatoren.",
@@ -541,10 +541,10 @@ sections:
   "maskierung": {
     "basis": "IN, CH, GE",
     "erschwernis": "0",
-    "kosten": "10",
+    "kosten": "20",
     "zauberdauer": "1 KR",
     "reichweite": "Berührung",
-    "wirkungsdauer": "1 Min",
+    "wirkungsdauer": "1 Std",
     "wirkung": "Verändert für einen Sinn die Erscheinung des Ziels, etwa Aussehen, Stimme, Geruch. Die Verkleidung hat keine Substanz.",
     "modifikatoren": [
       "Verbergen (+1 Kategorie): Unterdrückt die eigene Signatur für einen Sinn vollständig. Also z.B. Unsichtbarkeit oder Unhörbarkeit.",
@@ -556,9 +556,9 @@ sections:
     "basis": "IN, CH, GE",
     "erschwernis": "0",
     "kosten": "10",
-    "zauberdauer": "1 KR",
+    "zauberdauer": "1 Min",
     "reichweite": "Nah",
-    "wirkungsdauer": "1 Min",
+    "wirkungsdauer": "1 Std",
     "wirkung": "Als Grundwirkung wird ein Träger gewählt: Schrift, Ruf oder Klang. Mehrfachausprägung kann weitere Träger für dieselbe Botschaft hinzufügen. Die Schrift erscheint auf einer berührten Oberfläche und umfasst höchstens 5xQP Wörter. Sie übersetzt nicht und vermittelt nur den gespeicherten Wortlaut. Ein Ruf oder Klang ist eine kurze Botschaft oder ein Geräusch mit einer Dauer von höchstens 5xQP Sekunden. Jede Person innerhalb der Reichweite kann ihn während der Wirkungsdauer einmal vollständig hören; für später Eintreffende wird er erneut abgespielt. Schrift bleibt während der Wirkungsdauer lesbar. Rufe und Klänge sind gegen Umgebungsgeräusche verstärkt. Unter schwierigen Hörbedingungen gelten die üblichen Modifikatoren auf Sinnesschärfe. Der Träger ist magisch und hinterlässt weder dauerhaftes Schriftmaterial noch eine echte Schallquelle. Bereits verstandene Informationen werden nach Ende der Wirkung nicht vergessen.",
     "modifikatoren": [
       "Bedingung (+1 Kategorie): Legt beim Wirken einen äußerlich feststellbaren Auslöser fest, der bestimmt, wann oder für wen Schrift, Ruf oder Klang wahrnehmbar wird. Möglich sind etwa ein bestimmtes Licht, ein gesprochenes Kennwort oder das Eintreffen einer beim Wirken benannten Person. Die Bedingung erkennt keine Gedanken und identifiziert keine unbekannten Personen.",
@@ -581,19 +581,19 @@ sections:
   "potenzierung": {
     "basis": "IN, CH, KO",
     "erschwernis": "0",
-    "kosten": "10",
+    "kosten": "20",
     "zauberdauer": "1 KR",
-    "reichweite": "Selbst",
-    "wirkungsdauer": "1 Min",
+    "reichweite": "Berührung",
+    "wirkungsdauer": "5 Min",
     "wirkung": "Erhöht für die Wirkungsdauer eine gewählte körperliche oder geistige Eigenschaft oder einen bereits definierten numerischen Leistungswert um QP Punkte, ohne eine neue Gestalt zu erzeugen. Bei Eigenschaften gilt der Bonus für Proben, in die die Eigenschaft eingeht; dauerhaft eingetragene Werte, abgeleitete Ressourcen und andere Eigenschaften ändern sich nicht. Der Zaubernde legt vor dem Wirken genau einen Wert fest; nicht numerisch definierte Leistungswerte sind nicht betroffen."
   },
   "metamorphose": {
     "basis": "IN, CH, KO",
     "erschwernis": "0",
-    "kosten": "20",
+    "kosten": "30",
     "zauberdauer": "1 KR",
     "reichweite": "Berührung",
-    "wirkungsdauer": "1 Min",
+    "wirkungsdauer": "1 Std",
     "wirkung": "Verleiht dem Ziel einen einzelnen körperlichen Aspekt einer besonders studierten Tier- oder Pflanzenart, etwa Katzenaugen, Wolfskrallen, Fischkiemen oder Borkenhaut. Nur das dafür nötige Körpermerkmal und seine natürliche Funktion verändern sich; die übrige Gestalt und die geistigen Eigenschaften bleiben erhalten. Weitere Aspekte können mit Mehrfachausprägung hinzugefügt werden. Eine vollständige Tier- oder Pflanzengestalt erfordert Vollständige Verwandlung. Studierte Arten: Für je begonnene 5 Punkte im dauerhaft erlernten Talentwert Gestaltwandel kann eine Tier- oder Pflanzenart gewählt werden: eine bei Talentwert 1–5, zwei bei 6–10, drei bei 11–15 und so weiter. Vorübergehende Talentveränderungen ändern diese erlernten Arten nicht. Jede gewählte Art muss durch eingehende Beobachtung und Studium besonders vertraut sein; bloßes Sehen oder allgemeines Wissen genügt nicht. Zulässig sind ausschließlich nichtmagische Tiere in ihrer natürlichen Größe zwischen einer Maus und einem Elefanten, einschließlich dieser Grenzen, sowie nichtmagische Pflanzen in einer zuvor studierten natürlichen Größe. Nur diese Arten stehen für Aspekte und vollständige Verwandlungen zur Verfügung.",
     "modifikatoren": [
       "Vollständige Verwandlung (+2 Kategorien): Verwandelt das Ziel vollständig in eine gewählte, besonders studierte Tier- oder Pflanzenart, einschließlich ihrer studierten natürlichen Größe und körperlichen Fähigkeiten. Zusätzliche Aspekte und Größenänderung werden dafür nicht separat berechnet. Die geistigen Eigenschaften des Ziels bleiben jeweils höchstens bis QP/2 erhalten. Pflanzenformen sind ortsgebunden und können ohne andere Wirkungen weder gehen noch sprechen. QP erzeugt keine zusätzlichen oder übernatürlichen Fähigkeiten. Die ursprüngliche Gestalt kehrt am Ende der Wirkungsdauer zurück."
@@ -611,10 +611,10 @@ sections:
   "telekinese": {
     "basis": "IN, GE, GE",
     "erschwernis": "0",
-    "kosten": "5",
+    "kosten": "15",
     "zauberdauer": "1 KR",
     "reichweite": "Nah",
-    "wirkungsdauer": "1 KR",
+    "wirkungsdauer": "1 Min",
     "wirkung": "Bewegt ein Ziel mit magischer Kraft, etwa durch Heben, Ziehen oder Stoßen. Das bewegte Gewicht beträgt höchstens QP × 10 kg, die Geschwindigkeit höchstens QP Meter pro Kampfrunde. Während der Wirkungsdauer kann die gewählte Bewegung gelenkt werden. Die Kraft kann auch das Gewicht des Ziels aufheben, ohne es selbst zu bewegen. Einzelne Gegenstände lassen sich präzise bedienen, etwa ein Hebel oder ein Schloss; der Zauber ersetzt weder erforderliches Fachwissen noch das Überwinden einer Verriegelung. Für einen schwierigen mechanischen Eingriff ist eine passende Talentprobe mit Bonus QP erforderlich. Unfreiwillig bewegte Lebewesen erschweren die Zauberprobe um ihre MR und müssen innerhalb der Gewichtsgrenze liegen. Zusätzliche Ziele benötigen Mehrere Ziele. Magisches Versiegeln gehört zu Fixierung, Stoffumwandlung zu Transmutation.",
     "modifikatoren": [
       "Kraftvoll (+1 Kategorie): Erlaubt einen Schadensangriff oder das gewaltsame Durchbrechen eines Hindernisses. Schaden = 1W6 + QP/2 (aufgerundet), abzüglich passender Rüstung. Weitere Schadensangriffe erfordern jeweils eine neue Probe und die vollen Zauberkosten; die Wirkungsdauer gewährt keine Wiederholungen. Ausnahme ist die Kombination mit Autonome Bewegung. Ohne diesen Modifikator verursacht die magische Bewegung selbst keinen Schaden.",
@@ -637,9 +637,9 @@ sections:
   "elementare_manipulation": {
     "basis": "KL, KK, KO",
     "erschwernis": "0",
-    "kosten": "5",
+    "kosten": "10",
     "zauberdauer": "1 KR",
-    "reichweite": "Nah",
+    "reichweite": "Sicht",
     "wirkungsdauer": "1 KR",
     "wirkung": "Erschafft, formt und lenkt eine einzelne Wirkung eines gewählten Elements, etwa zum Entzünden eines Lagerfeuers, als Feuerstrahl, Flammenwand, Wasserstrahl, Windstoß oder Konstruktion. Die gewünschte Form wird beim Wirken festgelegt. Ein entzündetes Lagerfeuer kann danach mit vorhandenem Brennstoff gewöhnlich weiterbrennen. Es wird höchstens QP Kubikmeter Material erzeugt. Sie verschwinden nach Ende der Wirkungsdauer und werden nicht innerhalb von Lebewesen erschaffen. Elementwahl-Aufschläge gelten weiterhin. Vorhandenes Material des gewählten Elements kann ebenso aus einem Volumen von höchstens QP Kubikmetern verdrängt werden. Sein Wiedereindringen kann für die Wirkungsdauer unterdrückt werden, etwa zum Freihalten eines kleinen Raums von Luft oder Wasser. Das Material wird weggelenkt, nicht vernichtet. Auch gewöhnliche Einwirkungen des gewählten Elements wie Wind oder Flammen können innerhalb dieses Volumens unterdrückt werden. Nach Ende der Wirkung gelten wieder die natürlichen Bedingungen. Ein gezielter Elementarangriff verursacht einmal 1W6 + QP/2 Schaden (aufgerundet), abzüglich passender Rüstung. Weitere gezielte Angriffe benötigen neue Proben und die vollen Zauberkosten. Eine ortsfeste schädliche Form wie eine Flammenwand verursacht diesen Schaden bei Berührung oder Durchqueren, höchstens einmal pro betroffenem Ziel und Kampfrunde. Ohne Kontakt entsteht kein Schaden. Die verlängerte Wirkungsdauer hält diese Gefahrenquelle aufrecht, erlaubt aber keine neuen unabhängigen Angriffe.",
     "modifikatoren": [
@@ -658,8 +658,8 @@ sections:
   "elementarbeschwoerung": {
     "basis": "MU, CH, CH",
     "erschwernis": "0",
-    "kosten": "40",
-    "zauberdauer": "1 KR",
+    "kosten": "20",
+    "zauberdauer": "1 Std",
     "reichweite": "Nah",
     "wirkungsdauer": "1 Std",
     "wirkung": "Ruft einen niederen elementaren Diener für einen beim Wirken benannten Dienst herbei. Bei 1–3 QP erfüllt er eine einfache, ungefährliche Bitte; bei 4–6 QP einen klaren Auftrag mit mehreren Arbeitsschritten; bei 7–9 QP einen anspruchsvollen Dienst; ab 10 QP nimmt er auch einen riskanten Dienst an. Ohne Bindung entscheidet er selbst über die Ausführung und lehnt Dienste ab, die seinem Element oder seiner Natur widersprechen. QP erzwingen weder Selbstzerstörung noch dauerhafte Treue. Die magische Anwesenheit dauert gemäß Grundprofil. Für die Bannung gilt QP als Macht des gerufenen Wesens. Das gewählte Element unterliegt den Elementwahl-Regeln; mehrere Elemente benötigen Mehrfachausprägung und geeignete zusätzliche Ziele.",
@@ -670,8 +670,8 @@ sections:
   "daemonenbeschwoerung": {
     "basis": "MU, CH, CH",
     "erschwernis": "0",
-    "kosten": "40",
-    "zauberdauer": "1 KR",
+    "kosten": "20",
+    "zauberdauer": "1 Std",
     "reichweite": "Berührung",
     "wirkungsdauer": "1 Std",
     "wirkung": "Ruft einen niederen Dämon in einen vorbereiteten Ritualkreis am berührten Ort. Er ist zunächst nicht kontrolliert und muss durch Verhandlung oder Bindung zur Kooperation bewegt werden. QP bestimmt seine Macht für die Bannung; bei passenden Verhandlungsproben mit dem gerufenen Wesen erhält der Beschwörer einen Bonus von QP/2 (aufgerundet). Die Art des Dämons und seine Fähigkeiten folgen der gewählten Domäne und Beschwörungsstufe, nicht allein den QP. Gewisse Dämonen benötigen ein Gefäß, in das sie einfahren können, beispielsweise Leichen für Dämonen der Domäne Thargunitoth oder Werkzeuge für gewisse Dämonen der Domäne Agrimoth. Diese müssen bei der Beschwörung bereitgestellt werden. Untote: Untote entstehen ausschließlich durch diesen Zauber. Der Beschwörer ruft einen Dämon der Domäne Thargunitoth, der in eine bereitgestellte Leiche fährt und sie belebt. Der belebte Körper gilt als Untoter: Bindung und Permanenz wirken auf ihn wie auf einen Dämon, und Wesenbann beendet die Belebung. Je Untotem wird eine Leiche benötigt; weitere Untote benötigen Mehrere Ziele.",
@@ -683,8 +683,8 @@ sections:
   "geisterbeschwoerung": {
     "basis": "MU, CH, CH",
     "erschwernis": "0",
-    "kosten": "25",
-    "zauberdauer": "1 KR",
+    "kosten": "5",
+    "zauberdauer": "1 Std",
     "reichweite": "Nah",
     "wirkungsdauer": "1 Std",
     "wirkung": "Ruft einen Geist oder Kobold, nicht Dämonen oder Elementare. Beim Wirken wird eine geeignete Wesenart gewählt; ein unbekannter Geist wird dadurch nicht identifiziert. QP bestimmt die Macht des gerufenen Wesens für die Bannung. Bei passenden Verhandlungsproben erhält der Beschwörer einen Bonus von QP/2 (aufgerundet); der Geist muss einer Bitte nicht zustimmen. Das allgemeine Korruptionsrisiko der Dämonenbeschwörung gilt hier nicht.",
@@ -731,9 +731,9 @@ sections:
     "basis": "IN, CH, GE",
     "erschwernis": "0",
     "kosten": "10",
-    "zauberdauer": "1 KR",
+    "zauberdauer": "1 Min",
     "reichweite": "Berührung",
-    "wirkungsdauer": "1 Min",
+    "wirkungsdauer": "1 Std",
     "wirkung": "Verwischt die körperlichen Spuren eines berührten Ziels in einem gewählten Trägermedium. Vorhandene Spuren werden magisch verwischt; während der Wirkungsdauer entstehende Spuren des Ziels ebenfalls. Die bearbeiteten Spuren kehren danach nicht zurück. Eine gelungene Spurensuche mit Sinnesschärfe oder Jagen und einer Qualität über der QP stellt höchstens fest, dass Spuren magisch verwischt wurden; sie rekonstruiert weder deren Verlauf noch den Verursacher.",
     "modifikatoren": [
       "Astrale Verwischung (+2 Kategorien): Verbirgt oder verwischt die astralen Merkmale und magischen Signaturen der verwischten Spuren."
@@ -765,9 +765,9 @@ sections:
   "koerperliche_einschraenkung": {
     "basis": "IN, CH, KO",
     "erschwernis": "0",
-    "kosten": "10",
+    "kosten": "15",
     "zauberdauer": "1 KR",
-    "reichweite": "Berührung",
+    "reichweite": "Nah",
     "wirkungsdauer": "1 Min",
     "wirkung": "Beeinträchtigt eine beim Wirken gewählte körperliche oder geistige Funktion, etwa Atmung, Sehvermögen, Gehör, die Bewegung eines Körperteils, Urteilsvermögen oder Persönlichkeit. Bei unfreiwilligen Zielen kommt deren MR als Erschwernis hinzu. Bei 1–3 QP entsteht eine leichte Störung, etwa Kurzatmigkeit, verschwommenes Sehen, Muskelsteifheit oder ein merklicher Verlust an Selbstsicherheit; bei 4–6 QP ist die Funktion deutlich eingeschränkt; bei 7–9 QP bleibt sie nur noch stark vermindert nutzbar. Solange die Funktion nutzbar bleibt, sind davon abhängige Proben um QP erschwert. Ab 10 QP fällt die gewählte Funktion vollständig aus, etwa als Blindheit, Taubheit, Lähmung des gewählten Körperteils oder Verlust der Fähigkeit, eigenständig zu urteilen. Handlungen, die diese Funktion zwingend benötigen, sind dann nicht möglich. Andere Funktionen bleiben unbeeinflusst. Weitere Funktionen können mit Mehrfachausprägung einbezogen werden. Die Einschränkung ist eine tatsächliche körperliche Funktionsstörung, keine Sinnestäuschung und kein geistiger Zwang. Die Wirkung verursacht weder bleibende Verletzungen noch zusätzlichen automatischen Schaden. Auch eine Atemblockade verursacht durch den Zauber allein keinen Erstickungsschaden. Nach Ende der Wirkungsdauer kehrt die betroffene Funktion zurück.",
     "modifikatoren": [
@@ -777,11 +777,11 @@ sections:
   "teleportation": {
     "basis": "IN, GE, GE",
     "erschwernis": "0",
-    "kosten": "10",
+    "kosten": "25",
     "zauberdauer": "1 KR",
-    "reichweite": "Selbst",
+    "reichweite": "Sicht",
     "wirkungsdauer": "Sofort",
-    "wirkung": "Versetzt das Ziel einmal an einen sichtbaren, persönlich bekannten oder zuvor markierten Ort. Die Reichweite bestimmt die Entfernung des Zielorts und wird von Selbst aus erhöht: +2 Kategorien für Nah, +3 für Sicht, +4 für nahe bekannte Orte und +5 für ferne bekannte Orte. Das Ziel nimmt getragene Ausrüstung bis QP × 10 kg mit. Bei 1–3 QP kann die Ankunft bis zu 10 Schritt, bei 4–6 QP bis zu 3 Schritt und bei 7–9 QP bis zu 1 Schritt vom festgelegten Punkt abweichen; ab 10 QP wird dieser genau erreicht. Die Spielleitung legt die Abweichung fest. Die Ankunft muss innerhalb der Reichweite an einem freien, tragfähigen Platz liegen; fehlt dort ein geeigneter Platz, scheitert die Versetzung. Der Zauber ermöglicht weder weitere Sprünge noch eine automatische Rückkehr und überschreitet keine Sphärengrenzen. Für zusätzlich versetzte Personen oder einzelne Gegenstände gilt Mehrere Ziele.",
+    "wirkung": "Versetzt das Ziel einmal an einen sichtbaren, persönlich bekannten oder zuvor markierten Ort. Die Reichweite bestimmt die Entfernung des Zielorts. Das Grundprofil erreicht jeden sichtbaren Ort; nahe bekannte Orte kosten +1 Kategorie, ferne bekannte Orte +2 Kategorien. Ein Zielort in der unmittelbaren Umgebung erlaubt Reichweite verringern auf Nah (-1 Kategorie). Das Ziel nimmt getragene Ausrüstung bis QP × 10 kg mit. Bei 1–3 QP kann die Ankunft bis zu 10 Schritt, bei 4–6 QP bis zu 3 Schritt und bei 7–9 QP bis zu 1 Schritt vom festgelegten Punkt abweichen; ab 10 QP wird dieser genau erreicht. Die Spielleitung legt die Abweichung fest. Die Ankunft muss innerhalb der Reichweite an einem freien, tragfähigen Platz liegen; fehlt dort ein geeigneter Platz, scheitert die Versetzung. Der Zauber ermöglicht weder weitere Sprünge noch eine automatische Rückkehr und überschreitet keine Sphärengrenzen. Für zusätzlich versetzte Personen oder einzelne Gegenstände gilt Mehrere Ziele.",
     "modifikatoren": [
       "Bewegtes Ziel (+2 Kategorien): Erlaubt die Ankunft bei einem sich bewegenden, beim Wirken eindeutig bestimmten Ziel innerhalb der erhöhten Zielreichweite. Es gilt dessen Position beim Abschluss des Zaubers; die QP-Abweichung und die Anforderungen an einen geeigneten Ankunftsplatz bleiben bestehen."
     ]
@@ -789,19 +789,19 @@ sections:
   "fixierung": {
     "basis": "IN, GE, GE",
     "erschwernis": "0",
-    "kosten": "10",
+    "kosten": "20",
     "zauberdauer": "1 KR",
     "reichweite": "Nah",
-    "wirkungsdauer": "1 Min",
+    "wirkungsdauer": "1 Std",
     "wirkung": "Hält einen Gegenstand in seiner aktuellen Lage fest oder versiegelt eine vorhandene Verbindung, etwa ein Schloss, eine Tür oder aneinanderliegende Oberflächen. Wer die Fixierung durch Kraft oder einen mechanischen Eingriff lösen will, benötigt eine gelungene passende Probe mit einer Qualität über QP."
   },
   "sphaerenreise": {
     "basis": "IN, GE, GE",
     "erschwernis": "0",
-    "kosten": "10",
+    "kosten": "20",
     "zauberdauer": "1 KR",
     "reichweite": "Selbst",
-    "wirkungsdauer": "1 Min",
+    "wirkungsdauer": "1 Std",
     "wirkung": "Löst das Bewusstsein des Zaubernden vorübergehend vom Körper und lässt es den nahen Limbus wahrnehmen und bereisen. Der Körper bleibt reglos zurück und muss geschützt werden. Der Geist bewegt sich mit höchstens QP Schritt pro Kampfrunde; QP ist zugleich der Bonus auf passende Orientierungsproben. Die Grundreichweite Selbst bezeichnet den eigenen Körper als Ausgangspunkt; für einen gezielt gewählten entfernten Wahrnehmungs- oder Kontaktort wird die Reichweite separat erhöht. Der Geist kann keine körperlichen Gegenstände bewegen, keine materiellen Angriffe ausführen und keinen fremden Körper übernehmen. Bei Ende der Wirkungsdauer kehrt er zum eigenen Körper zurück, sofern dieser noch lebt.",
     "modifikatoren": [
       "Sphärenkontakt (+2 Kategorien): Ermöglicht einen Wahrnehmungs- und Gesprächskontakt zum Limbus, Feenreich oder zu einem bestimmten bekannten Verstorbenen im Totenreich. Die Kontaktart wird beim Wirken gewählt; es wird kein Wesen herbeigerufen. QP 1–3 vermitteln einzelne Eindrücke, QP 4–6 einen klaren Austausch, QP 7–9 zusammenhängende Einzelheiten und QP 10+ feine Nuancen. Niemand muss antworten. Der Körper bleibt bei dieser Anwendung wach; andere Sphären und körperliche Übergänge werden nicht erschlossen.",
@@ -836,9 +836,9 @@ sections:
   "tierherbeirufung": {
     "basis": "MU, CH, CH",
     "erschwernis": "0",
-    "kosten": "10",
+    "kosten": "15",
     "zauberdauer": "1 KR",
-    "reichweite": "Nah",
+    "reichweite": "Sicht",
     "wirkungsdauer": "1 Std",
     "wirkung": "Ruft ein erreichbares natürliches Tier einer beim Wirken gewählten bekannten Art zum Zaubernden. Die Reichweite bestimmt, wo sich das Tier beim Wirken befinden darf; es kommt auf gewöhnlichem Weg und erscheint nicht sofort. Bei 1–3 QP nähert es sich vorsichtig, bei 4–6 QP nimmt es freiwilligen Kontakt auf, bei 7–9 QP ist es zu einem einfachen ungefährlichen Dienst bereit und ab 10 QP zu einem anspruchsvollen, seiner Natur entsprechenden Dienst. Fähigkeiten und körperliche Werte folgen dem Tier. Der Zauber erschafft kein fehlendes Tier und ruft weder Dämonen noch Elementare. Weitere Tiere benötigen Mehrere Ziele. Gefährliche Befehle oder vollständige Kontrolle erfordern Zwang, nicht den gemeinsamen Bindungsmodifikator der Wesenbeschwörung. Bei Ende der Wirkung bleibt ein natürliches Tier vorhanden und entscheidet wieder selbst über sein Verhalten.",
     "modifikatoren": [

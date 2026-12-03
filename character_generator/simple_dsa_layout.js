@@ -6,7 +6,7 @@ Seiten:
     grid:
       columns_percent: [20, 20, 35, 25]
       row_height: "auto"
-      gap: "6px"
+      gap: "14px 10px"
     page_break_before: auto
     page_break_after: auto
     druck_header_footer: false
@@ -92,9 +92,10 @@ Seiten:
             - { key: "kampftalent", type: "input.select", header: "Kampftalent", col_width: "minmax(0, 1.4fr)" }
             - { key: "f1", type: "input.number_text", header: "Schaden+", col_width: "minmax(0, 1.1fr)" }
             - { key: "f2", type: "input.number_text", header: "Präzision", col_width: "minmax(0, 1.05fr)" }
-            - { key: "f3", type: "input.number_text", header: "Parade", col_width: "minmax(0, 1fr)" }
-            - { key: "geschwindigkeit", type: "input.number_text", header: "Geschw.", col_width: "minmax(0, 1fr)" }
-            - { key: "reichweite", type: "input.number_text", header: "Reichw.", col_width: "minmax(0, 1fr)" }
+            # Parade nur im Nahkampf, Geschwindigkeit und Reichweite nur im Fernkampf (ohne Kampftalent: alle Spalten)
+            - { key: "f3", type: "input.number_text", header: "Parade", col_width: "minmax(0, 1fr)", show_if: { field: kampftalent, operator: not_in, values: [wurfwaffen, schusswaffen] } }
+            - { key: "geschwindigkeit", type: "input.number_text", header: "Geschw.", col_width: "minmax(0, 1fr)", show_if: { field: kampftalent, operator: not_in, values: [waffenloser_nahkampf, bewaffneter_nahkampf] } }
+            - { key: "reichweite", type: "input.number_text", header: "Reichw.", col_width: "minmax(0, 1fr)", show_if: { field: kampftalent, operator: not_in, values: [waffenloser_nahkampf, bewaffneter_nahkampf] } }
             - { key: "verbergen", type: "input.number_text", header: "Verbergen", col_width: "minmax(0, 1.1fr)" }
             - { key: "angriffswert", type: "computed", header: "Angriff", formula_id: "weapon_attack_value", col_width: "minmax(0, 0.8fr)" }
             - { key: "schaden_wurf", type: "computed", header: "Schaden", formula_id: "weapon_damage_roll", col_width: "minmax(0, 0.9fr)" }
@@ -114,7 +115,6 @@ Seiten:
             - { key: "armor", type: "computed", header: "RS", formula_id: "armor_rs", col_width: "max-content" }
             - { key: "malus", type: "computed", header: "Körper", formula_id: "armor_body_penalty", col_width: "max-content" }
             - { key: "kampf", type: "computed", header: "Kampf", formula_id: "armor_combat_penalty", col_width: "max-content" }
-            - { key: "armor_current", type: "input.number_text", header: "Aktuell", col_width: "max-content" }
 
       - ref: Sprachen
         titel_anzeigen: true
@@ -152,7 +152,7 @@ Seiten:
     grid:
       columns_percent: [25, 25, 25, 25]
       row_height: "auto"
-      gap: "6px"
+      gap: "14px 10px"
     page_break_before: always
     page_break_after: auto
     druck_header_footer: false
@@ -220,7 +220,7 @@ Seiten:
     grid:
       columns_percent: [25, 25, 25, 25]
       row_height: "auto"
-      gap: "6px"
+      gap: "14px 10px"
     page_break_before: always
     page_break_after: auto
     druck_header_footer: false
@@ -256,7 +256,6 @@ Seiten:
           columns:
             - { key: "label", type: "label",            header: "Talent" }
             - { key: "base",  type: "computed",         header: "Basis", formula_id: "display_basis" }
-            - { key: "basis_formel", type: "computed", header: "Basisformel", formula_id: "display_basis_formula" }
             - { key: "value", type: "input.number_text", header: "Wert" }
             - { key: "total", type: "computed",         header: "Gesamt", formula_id: "display_total" }
             - { key: "weihegrad", type: "input.text", header: "Weihegrad" }

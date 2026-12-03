@@ -436,15 +436,17 @@ function addRepeatableRow(sec){
   recalc();
 }
 
-function removeRepeatableRow(sec, itemId){
+// Entfernt eine Zeile; ist die Mindestzahl erreicht, wird die Zeile stattdessen geleert.
+function removeRepeatableRow(sec, itemId, { rerender = true } = {}){
   const cfg = getRepeatableConfig(sec);
   if (!cfg) return;
-  if ((sec.items || []).length <= cfg.min_rows) return;
-
   const idx = (sec.items || []).findIndex(it => it.id === itemId);
   if (idx < 0) return;
-  const [removed] = sec.items.splice(idx, 1);
-  if (removed) dropItemState(sec, removed);
+  const item = sec.items[idx];
+  dropItemState(sec, item);
+  if (sec.items.length > cfg.min_rows) sec.items.splice(idx, 1);
+  else seedItemState(sec, item);
+  if (rerender) { render(); recalc(); }
 }
 
 function restoreRepeatableItemsFromSave(currentSec, savedItems){
@@ -640,15 +642,35 @@ function selectedLevelCostValue(sec, it){
   return parseNum(sourceItem?.level ?? 0);
 }
 
+// Basis einer Sektion: fest (basis) oder abhängig von einem Feld (basis_by_state, z. B. je Gottheit).
+function sectionBasisList(sec){
+  if (sec?.basis_by_state) {
+    const dynamic = sec.basis_by_state.mapping?.[String(state.values[sec.basis_by_state.field] ?? '')];
+    if (Array.isArray(dynamic) && dynamic.length) return dynamic;
+  }
+  return sec?.basis || [];
+}
+
+function basisHintText(basisList){
+  return basisList?.length ? `Basis aus (${basisList.join(' + ')}) / 2, gerundet` : '';
+}
+
+// Basis-Hinweise unter dem Titel nachführen, wenn die Basis vom Zustand abhängt.
+function updateBasisHints(){
+  document.querySelectorAll?.('[data-basis-section]')?.forEach(hint => {
+    const sec = sections.find(candidate => candidate.id === hint.dataset.basisSection);
+    hint.textContent = basisHintText(sectionBasisList(sec));
+    hint.style.display = hint.textContent ? '' : 'none';
+  });
+}
+
 function computeBasisAndTotal(sec, it, valueKeyPrefix = null){
   const group = findGroupByValueKeyPrefix(sec, valueKeyPrefix);
-  const itemBasis = (Array.isArray(it.basis) && it.basis.length) ? it.basis : (sec.basis || []);
-  const dynamicBasis = sec.basis_by_state
-    ? sec.basis_by_state.mapping?.[String(state.values[sec.basis_by_state.field] ?? '')]
-    : null;
   const basis = group
     ? basisFrom(it.basis?.length ? it.basis : (group.basis || []))
-    : basisFrom(dynamicBasis || itemBasis);
+    : basisFrom(sec.basis_by_state && sectionBasisList(sec).length
+      ? sectionBasisList(sec)
+      : ((Array.isArray(it.basis) && it.basis.length) ? it.basis : (sec.basis || [])));
   const calcId = it.overrides?.calc_id || sec.calc_id;
   const valueKey = valueKeyPrefix
     ? generateKey(sec, it, 'value', valueKeyPrefix)
@@ -663,7 +685,7 @@ function computeBasisAndTotal(sec, it, valueKeyPrefix = null){
 
 function basisFormulaText(sec, it, valueKeyPrefix = null){
   const group = findGroupByValueKeyPrefix(sec, valueKeyPrefix);
-  const basisList = it.basis?.length ? it.basis : (group?.basis || sec.basis || []);
+  const basisList = it.basis?.length ? it.basis : (group?.basis || sectionBasisList(sec));
   if (!basisList.length) return '-';
   return `${basisList.join(' + ')} / 2`;
 }
@@ -1067,7 +1089,7 @@ function updateVisibility() {
         });
     });
     updateItemVisibility(currentState);
-    numberPages([...document.querySelectorAll('[data-page-id]')]);
+    schedulePagination();
 }
 
 // Einzelne Einträge mit show_if (z. B. AE nur für Magiebegabte): alle Zellen der Zeile ein- oder ausblenden.
@@ -1236,13 +1258,187 @@ function renderPageHeader(page){
   return header;
 }
 
-// Seitenzahlen zählen nur sichtbare Seiten, damit Bildschirm und Druck übereinstimmen.
+// Seitenzahlen zählen die Blätter der sichtbaren Seiten, damit Bildschirm und Druck übereinstimmen.
+// Eine Layoutseite kann über mehrere Blätter laufen (data-sheets, gesetzt von paginatePages).
 function numberPages(pageElements){
   const visible = pageElements.filter(pageEl => pageEl.style.display !== 'none');
-  visible.forEach((pageEl, index) => {
+  const sheetsOf = pageEl => Math.max(1, parseInt(pageEl.dataset?.sheets, 10) || 1);
+  const total = visible.reduce((sum, pageEl) => sum + sheetsOf(pageEl), 0);
+  let next = 1;
+  visible.forEach(pageEl => {
     const number = pageEl.querySelector('.page-number');
-    if (number) number.textContent = `Seite ${index + 1} / ${visible.length}`;
+    if (number) number.textContent = `Seite ${next} / ${total}`;
+    [...(pageEl.querySelectorAll?.('.sheet-footer') || [])].forEach((footer, index) => {
+      footer.textContent = `Seite ${next + index} / ${total}`;
+    });
+    next += sheetsOf(pageEl);
   });
+}
+
+// ---------- Bildschirmansicht = Druckansicht ----------
+// Am Bildschirm wird jede Layoutseite in A4-Blätter aufgeteilt, so wie es der Browser beim Drucken tut:
+// Blöcke, die im Druck nicht zerteilt werden (Tabellenzeilen, Gruppen, Einträge), rutschen aufs nächste
+// Blatt, Überschriften wandern mit dem folgenden Block mit. Die Verschiebungen gelten nur am Bildschirm.
+const SHEET_BLOCKS = '.page-header, .card-title, h3, .area-hint, .group-card, .selected-item, .blank-line, .table-grid > *';
+const SHEET_KEEP_WITH_NEXT = '.page-header, .card-title, h3, .area-hint';
+
+// Erster (oberster) Block, der über das Ende eines Blattes hinausragt, als { index, top, shift } oder null.
+// Koordinaten relativ zum Inhaltsbeginn des ersten Blattes; pitch = Blatt plus Abstand zum nächsten.
+// firstOffset verkürzt nur das erste Blatt (im Druck steht dort die AP-Leiste über der Seite).
+// Blöcke, die höher als ein Blatt sind, lassen sich nicht verschieben und werden übergangen.
+function findSheetOverflow(boxes, contentHeight, pitch, firstOffset = 0){
+  let found = null;
+  boxes.forEach((box, index) => {
+    if (!(box.height > 0) || box.height > contentHeight) return;
+    const sheet = Math.floor(box.top / pitch);
+    const end = sheet * pitch + contentHeight - (sheet === 0 ? firstOffset : 0);
+    if (box.top + box.height <= end + 0.5) return;
+    if (!found || box.top < found.top - 0.5) found = { index, top: box.top, shift: (sheet + 1) * pitch - box.top };
+  });
+  return found;
+}
+
+function sheetCount(bottom, pitch){
+  return Math.max(1, Math.floor(Math.max(0, bottom - 0.5) / pitch) + 1);
+}
+
+function isRendered(el){
+  return !!el.getClientRects?.().length && !el.classList.contains('sheet-probe') && !el.classList.contains('sheet-footer');
+}
+
+// Überschriften bleiben beim folgenden Block: ist der Block das erste Element nach einer Überschrift, wird diese verschoben.
+function keepWithPrevious(el, page){
+  let node = el;
+  while (node && node !== page) {
+    let prev = node.previousElementSibling;
+    while (prev && !isRendered(prev)) prev = prev.previousElementSibling;
+    if (prev) return prev.matches(SHEET_KEEP_WITH_NEXT) ? keepWithPrevious(prev, page) : el;
+    node = node.parentElement;
+  }
+  return el;
+}
+
+// In Raster-Containern (Tabellen) rutscht die ganze Zeile mit.
+function rowMates(el){
+  const parent = el.parentElement;
+  const display = parent ? getComputedStyle(parent).display : '';
+  if (!/grid|flex/.test(display)) return [el];
+  const top = el.getBoundingClientRect().top;
+  return [...parent.children].filter(child => isRendered(child) && Math.abs(child.getBoundingClientRect().top - top) < 1);
+}
+
+function pushToNextSheet(el, cssPx){
+  const current = parseFloat(getComputedStyle(el).marginTop) || 0;
+  el.style.setProperty('--sheet-push', `${current + cssPx}px`);
+  el.classList.add('sheet-push');
+}
+
+// Nebeneinanderliegende Bereiche: Hinweiszeilen unter dem Titel verschieben den Inhalt nur in einem davon.
+// Der Inhalt aller Bereiche einer Rasterzeile beginnt deshalb auf gleicher Höhe (gilt auch im Druck).
+const AREA_LEAD = '.card-title, .hint, .row-controls';
+function alignAreaContent(page){
+  const scale = (() => { const r = page.getBoundingClientRect(); return page.offsetHeight ? r.height / page.offsetHeight : 1; })();
+  const rows = new Map();
+  [...page.children].filter(child => child.classList.contains('card') && isRendered(child)).forEach(card => {
+    const content = [...card.children].find(child => isRendered(child) && !child.matches(AREA_LEAD));
+    if (!content || content === card.firstElementChild) return;
+    const top = Math.round(card.getBoundingClientRect().top);
+    if (!rows.has(top)) rows.set(top, []);
+    rows.get(top).push({ content, offset: content.getBoundingClientRect().top - top });
+  });
+  rows.forEach(entries => {
+    if (entries.length < 2) return;
+    const max = Math.max(...entries.map(entry => entry.offset));
+    entries.forEach(({ content, offset }) => {
+      if (max - offset < 1) return;
+      content.style.setProperty('--area-align', `${(max - offset) / scale}px`);
+      content.classList.add('area-align');
+    });
+  });
+}
+
+function resetSheetLayout(page){
+  page.querySelectorAll('.area-align').forEach(el => { el.classList.remove('area-align'); el.style.removeProperty('--area-align'); });
+  page.classList.remove('sheet-paged');
+  ['--sheet-height', '--sheet-pitch', '--sheet-min-height'].forEach(prop => page.style.removeProperty(prop));
+  delete page.dataset.sheets;
+  page.querySelectorAll('.sheet-push').forEach(el => { el.classList.remove('sheet-push'); el.style.removeProperty('--sheet-push'); });
+  page.querySelectorAll('.sheet-footer, .sheet-probe').forEach(el => el.remove());
+}
+
+// topOffset: Höhe, die im Druck vor der Seite steht (die AP-Leiste über dem ersten Blatt).
+function layoutSheets(page, topOffset){
+  const probe = createDiv(undefined, 'sheet-probe');
+  page.appendChild(probe);
+  const probeRect = probe.getBoundingClientRect();
+  const scale = probe.offsetHeight ? probeRect.height / probe.offsetHeight : 1;  // Bogen-Zoom
+  const contentHeight = probeRect.height;
+  const margin = probeRect.width;
+  probe.remove();
+  if (!(contentHeight > 0)) return;
+  const sheetHeight = contentHeight + 2 * margin;
+  const pitch = sheetHeight + (parseFloat(getComputedStyle(page).marginBottom) || 0) * scale;
+  const origin = () => page.getBoundingClientRect().top + margin;
+
+  const stuck = new Set();
+  let last = null;
+  for (let guard = 0; guard < 500; guard++) {
+    const blocks = [...page.querySelectorAll(SHEET_BLOCKS)].filter(el => !stuck.has(el));
+    const top0 = origin();
+    const boxes = blocks.map(el => { const r = el.getBoundingClientRect(); return { top: r.top - top0, height: r.height }; });
+    const hit = findSheetOverflow(boxes, contentHeight, pitch, topOffset);
+    if (!hit) break;
+    const block = blocks[hit.index];
+    if (last && last.el === block && Math.abs(last.top - hit.top) < 0.5) { stuck.add(block); continue; }
+    last = { el: block, top: hit.top };
+    let target = keepWithPrevious(block, page);
+    let shift = hit.shift;
+    if (target !== block) {
+      const targetTop = target.getBoundingClientRect().top - top0;
+      if (hit.top + boxes[hit.index].height - targetTop <= contentHeight) shift += hit.top - targetTop;
+      else target = block;
+    }
+    rowMates(target).forEach(el => pushToNextSheet(el, shift / scale));
+  }
+
+  const top0 = origin();
+  const bottom = Math.max(0, ...[...page.children].filter(isRendered).map(child => child.getBoundingClientRect().bottom - top0));
+  const sheets = sheetCount(bottom, pitch);
+  page.dataset.sheets = String(sheets);
+  page.classList.add('sheet-paged');
+  page.style.setProperty('--sheet-height', `${sheetHeight / scale}px`);
+  page.style.setProperty('--sheet-pitch', `${pitch / scale}px`);
+  page.style.setProperty('--sheet-min-height', `${(sheets * pitch - (pitch - sheetHeight)) / scale}px`);
+  for (let index = 0; index < sheets; index++) {
+    const footer = createDiv('', 'sheet-footer');
+    footer.style.top = `${(index * pitch + sheetHeight - margin * 0.7) / scale}px`;
+    page.appendChild(footer);
+  }
+}
+
+function paginatePages(){
+  const pages = [...(els.root?.querySelectorAll?.('[data-page-id]') || [])];
+  pages.forEach(resetSheetLayout);
+  const narrow = window.matchMedia?.('(max-width: 700px)').matches;
+  if (!narrow) {
+    pages.filter(page => page.style.display !== 'none').forEach(alignAreaContent);
+    const stats = document.querySelector('header .stats');
+    const statsRect = stats?.getBoundingClientRect();
+    const statsOffset = statsRect?.height ? statsRect.height * 1.1 : 0;
+    pages.filter(page => page.style.display !== 'none')
+      .forEach((page, index) => layoutSheets(page, index === 0 ? statsOffset : 0));
+  }
+  numberPages(pages);
+}
+
+let paginationTimer = 0;
+function schedulePagination(){
+  if (typeof window === 'undefined' || !window.getComputedStyle) {
+    numberPages([...(document.querySelectorAll?.('[data-page-id]') || [])]);
+    return;
+  }
+  clearTimeout(paginationTimer);
+  paginationTimer = setTimeout(paginatePages, 30);
 }
 
 // Optionale Bereichsangaben aus dem Layout: hinweis (Text unter dem Titel) und leerzeilen (Linien zum Ausfüllen im Druck).
@@ -1355,6 +1551,15 @@ function pageVisible(page, currentState = {}){
 }
 
 
+// Werte einer Zeile für zeilenbezogene Regeln (show_if an Tabellenspalten): Feld-ID -> Wert, dazu label und value.
+function rowConditionState(sec, it, valueKeyPrefix = null){
+  const rowState = { label: it.label ?? '', value: state.values[generateKey(sec, it, 'value', valueKeyPrefix)] ?? it.value ?? '' };
+  (it.fields || []).forEach(field => {
+    rowState[field.id] = state.values[generateKey(sec, it, field.id, valueKeyPrefix)] ?? field.value ?? '';
+  });
+  return rowState;
+}
+
 function buildTable(items, sec, ref, opts = {}){
   const {
     baseOverride = null,
@@ -1380,6 +1585,12 @@ function buildTable(items, sec, ref, opts = {}){
       return { key, type: t, header: h };
     });
   }
+
+  // Spalten mit show_if gelten zeilenweise: Die Regel prüft die Felder der eigenen Zeile.
+  // Eine Spalte erscheint, wenn mindestens eine Zeile sie braucht; in den übrigen Zeilen bleibt die Zelle leer.
+  const rowState = it => rowConditionState(sec, it, valueKeyPrefix);
+  const cellUsed = (col, it) => !col.show_if || matchesCondition(col.show_if, rowState(it));
+  if (items.length) columns = columns.filter(col => items.some(it => cellUsed(col, it)));
 
   // 2) Table-Grid
   const table = document.createElement('div');
@@ -1446,6 +1657,10 @@ function buildTable(items, sec, ref, opts = {}){
     const k = col.key;
     const content = get(data || it, k, null);
     cellContainer = table;
+    if (!cellUsed(col, it)) {
+      push(createDiv('', 'cell-unused'));
+      continue;
+    }
     if (fieldsLayout) {
       if (['label', 'heading', 'readonly_text', 'list'].includes(t) &&
           (content === null || content === '' || (Array.isArray(content) && !content.length))) continue;
@@ -1882,7 +2097,14 @@ function renderSection(sec, ref){
     card.appendChild(titleRow);
   }
   // Rechenhinweise und gemeinsame Modifikatoren erscheinen auch ohne Bereichstitel.
-  if (sec.basis?.length){ const hint=createDiv(`Basis aus (${sec.basis.join(' + ')}) / 2, gerundet`,'hint'); card.appendChild(hint); }
+  if (sec.basis?.length || sec.basis_by_state){
+    const hint = createDiv(basisHintText(sectionBasisList(sec)), 'hint');
+    if (sec.basis_by_state) {
+      hint.dataset.basisSection = sec.id;
+      if (!hint.textContent) hint.style.display = 'none';
+    }
+    card.appendChild(hint);
+  }
   const formulaHint = sectionFormulaHint(sec);
   if (formulaHint) card.appendChild(createDiv(formulaHint, 'hint'));
   renderCommonModifiers(card, sec.common_modifiers);
@@ -1943,7 +2165,6 @@ function renderSection(sec, ref){
           ? {
               header: '',
               removeLabel: repeatableCfg.remove_label,
-              canRemove: () => (sec.items || []).length > repeatableCfg.min_rows,
               remove: (it) => removeRepeatableRow(sec, it.id)
             }
           : null
@@ -2078,6 +2299,7 @@ sections.forEach(sec => {
   els.apSpent.textContent = String(spent);
   els.apRemaining.textContent = String(remaining);
   updateConfiguredStatsDisplay();
+  updateBasisHints();
   updateVisibility();
   scheduleAutosave();
 }
@@ -2571,6 +2793,9 @@ function boot(){
   restoreAutosave();            // überschreibt den leeren Bogen mit dem letzten Stand
   autosaveReady = true;         // erst danach speichern, sonst würde der leere Bogen den Stand überschreiben
   wireButtons();                // Buttons/IO
+  // Schriften und Wechsel zur Handyansicht ändern die Blattaufteilung.
+  document.fonts?.ready?.then(schedulePagination);
+  window.matchMedia?.('(max-width: 700px)').addEventListener?.('change', schedulePagination);
 }
 
 if (document.readyState === 'loading') {
