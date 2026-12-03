@@ -55,7 +55,10 @@ sections:
     selected_value: boron
   - id: liturgiekenntnis
     items:
-      - { id: liturgiekenntnis, value: 19 }
+      - id: liturgiekenntnis
+        value: 19
+        fields:
+          - { id: weihegrad, type: text, value: IV }
   - id: erlernte_liturgien
     items:
       - id: liturgie_01

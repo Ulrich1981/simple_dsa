@@ -53,7 +53,10 @@ sections:
     selected_value: ingerimm
   - id: liturgiekenntnis
     items:
-      - { id: liturgiekenntnis, value: 8 }
+      - id: liturgiekenntnis
+        value: 8
+        fields:
+          - { id: weihegrad, type: text, value: II }
   - id: erlernte_liturgien
     items:
       - id: liturgie_01

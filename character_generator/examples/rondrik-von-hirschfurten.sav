@@ -54,7 +54,10 @@ sections:
     selected_value: rondra
   - id: liturgiekenntnis
     items:
-      - { id: liturgiekenntnis, value: 14 }
+      - id: liturgiekenntnis
+        value: 14
+        fields:
+          - { id: weihegrad, type: text, value: III }
   - id: erlernte_liturgien
     items:
       - id: liturgie_01

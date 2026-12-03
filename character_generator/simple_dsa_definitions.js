@@ -437,7 +437,7 @@ sections:
     "zauberdauer": "1 KR",
     "reichweite": "Berührung",
     "wirkungsdauer": "1 Monat",
-    "wirkung": "Speichert einen bekannten Zaubereffekt in einem Gegenstand, einschließlich eines Zaubertranks. Der gespeicherte Zauber wird mit seinen gewählten Modifikationen gewirkt; seine erzielte Qualität wird gedeckelt durch die QP der Artefaktbindung. Die AsP des gespeicherten Zaubers kommen zu den Bindungskosten hinzu und werden nicht durch Modifikationen der Artefaktbindung verändert. Das Grundprofil speichert eine einmal auslösbare Wirkung. Ohne besonderen Auslöser aktiviert der Benutzer sie durch eine bewusste Berührung des Gegenstands, bei einem Trank durch dessen Einnahme. Beim Speichern werden Wirkung und Zielauswahl festgelegt; Reichweite und Wirkungsdauer des gespeicherten Zaubers gelten beim Auslösen vom Gegenstand aus. Es wird keine neue Zauberprobe abgelegt und keine weitere AsP-Zahlung fällig. Nach dem Auslösen ist die Ladung verbraucht. Die ungenutzte Bindung besteht bis zum Ende der Wirkungsdauer. Weitere verschiedene Zaubereffekte benötigen Mehrfachausprägung und jeweils eigene Zauberproben und AsP. Die Wirkungsdauer kann auf Permanent erhöht werden. Dies kostet zusätzlich zu den normalen Kosten 1 AsP permanent je angefangene 10 AsP des gebundenen Zaubers. Dies geht nur für Zauber, die eine permanente Wirkung haben. Permanente Flammenlanzen oder ein permanenter Wesenbann funktionieren nicht.",
+    "wirkung": "Speichert einen bekannten Zaubereffekt in einem Gegenstand, einschließlich eines Zaubertranks. Der gespeicherte Zauber wird mit seinen gewählten Modifikationen gewirkt; seine erzielte Qualität wird gedeckelt durch die QP der Artefaktbindung. Die AsP des gespeicherten Zaubers kommen zu den Bindungskosten hinzu und werden nicht durch Modifikationen der Artefaktbindung verändert. Das Grundprofil speichert eine einmal auslösbare Wirkung. Ohne besonderen Auslöser aktiviert der Benutzer sie durch eine bewusste Berührung des Gegenstands, bei einem Trank durch dessen Einnahme. Beim Speichern werden Wirkung und Zielauswahl festgelegt; Reichweite und Wirkungsdauer des gespeicherten Zaubers gelten beim Auslösen vom Gegenstand aus. Es wird keine neue Zauberprobe abgelegt und keine weitere AsP-Zahlung fällig. Nach dem Auslösen ist die Ladung verbraucht. Die ungenutzte Bindung besteht bis zum Ende der Wirkungsdauer. Weitere verschiedene Zaubereffekte benötigen Mehrfachausprägung und jeweils eigene Zauberproben und AsP. Permanente Artefakte: Für ein permanentes Artefakt müssen beide Wirkungsdauern auf Permanent erhöht werden: die der Artefaktbindung (+1 Kategorie, von 1 Monat auf Permanent) und die des gespeicherten Zaubers mit Wirkungsdauer erhöhen. Der Aufschlag des gespeicherten Zaubers zählt zu dessen eigenen Modifikationen und unterliegt seiner Talentwert-Grenze. Die gespeicherte Wirkung ist dann dauerhaft aktiv, mit Bedingung immer dann, wenn die Bedingung erfüllt ist; Ladungen werden dabei nicht verbraucht. Zusätzlich zu den normalen Kosten wird 1 AsP permanent je angefangene 10 AsP des gespeicherten Zaubers gebunden. Möglich ist das nur für gespeicherte Zauber mit anhaltender Wirkung, deren Wirkungsdauer also nicht Sofort ist, etwa Magischer Schutz, Magieresistenz oder Illusion. Sofortwirkungen wie Schaden, Heilung oder Wesenbann können nicht permanent gebunden werden; eine permanente Flammenlanze oder ein permanenter Wesenbann ist daher ausgeschlossen.",
     "modifikatoren": [
       "Ladungen (+1 Kategorie je zusätzlicher Ladung): Speichert weitere einzeln auslösbare Anwendungen derselben Wirkung. Der gebundene Zauber wird bei der Erstellung nur einmal gesprochen. Seine QP gelten dann für jede der Ladungen.",
       "Bedingung (+1 Kategorie): Legt einen äußerlich feststellbaren Auslöser fest, etwa Berührung durch eine bekannte Person, ein Kommandowort oder das Öffnen eines Behälters. Beim Eintreten wird eine passende Ladung ausgelöst, höchstens einmal pro Ereignis. Die Bedingung liest keine Gedanken und erkennt keine unbekannten Identitäten.",
@@ -941,16 +941,16 @@ sections:
     empty_label: "Gottheit auswählen"
     items:
       - {id: praios, label: "Praios - Gott der Sonne, des Gesetzes und der Wahrheit", basis: [MU, KL, CH]}
-      - {id: rondra, label: "Rondra - Göttin des Kampfes und des Sturms", basis: [MU, KK, CH]}
-      - {id: efferd, label: "Efferd - Gott des Meeres und der Reisen", basis: [MU, KO, CH]}
+      - {id: rondra, label: "Rondra - Göttin des Krieges und des Kampfes", basis: [MU, KK, CH]}
+      - {id: efferd, label: "Efferd - Gott der Meere und Winde", basis: [MU, KO, CH]}
       - {id: travia, label: "Travia - Göttin des Herdes und der Gastfreundschaft", basis: [KL, IN, CH]}
-      - {id: boron, label: "Boron - Gott des Todes und des Schweigens", basis: [MU, IN, CH]}
-      - {id: hesinde, label: "Hesinde - Göttin der Weisheit und Magie", basis: [KL, IN, CH]}
-      - {id: firun, label: "Firun - Gott der Jagd und des Winters", basis: [MU, KO, CH]}
-      - {id: tsa, label: "Tsa - Göttin der Erneuerung und Wiedergeburt", basis: [KL, IN, CH]}
-      - {id: phex, label: "Phex - Gott des Handels und der Diebe", basis: [MU, IN, CH]}
-      - {id: peraine, label: "Peraine - Göttin der Landwirtschaft und Heilung", basis: [KL, IN, CH]}
-      - {id: ingerimm, label: "Ingerimm - Gott des Feuers und der Handwerkskunst", basis: [MU, KK, CH]}
+      - {id: boron, label: "Boron - Gott des Todes und der Ruhe", basis: [MU, IN, CH]}
+      - {id: hesinde, label: "Hesinde - Göttin des Wissens und der Magie", basis: [KL, IN, CH]}
+      - {id: firun, label: "Firun - Gott der Jagd und Kälte", basis: [MU, KO, CH]}
+      - {id: tsa, label: "Tsa - Göttin der Erneuerung und Heilung", basis: [KL, IN, CH]}
+      - {id: phex, label: "Phex - Gott der Diebe und Händler", basis: [MU, IN, CH]}
+      - {id: peraine, label: "Peraine - Göttin der Landwirtschaft und Fruchtbarkeit", basis: [KL, IN, CH]}
+      - {id: ingerimm, label: "Ingerimm - Gott des Feuers und Handwerks", basis: [MU, KK, CH]}
       - {id: rahja, label: "Rahja - Göttin der Liebe und des Rausches", basis: [IN, GE, CH]}
 
   - id: liturgie_katalog
@@ -1460,7 +1460,12 @@ sections:
         ingerimm: [MU, KK, CH]
         rahja: [IN, GE, CH]
     items:
-      - {id: liturgiekenntnis, label: "Liturgiekenntnis", value: 0}
+      - id: liturgiekenntnis
+        label: "Liturgiekenntnis"
+        value: 0
+        fields:
+          # Weihegrad 0-6: wird im Spiel verliehen, kostet keine AP und wird nicht berechnet
+          - { id: weihegrad, type: "text", value: "" }
 
   - id: erlernte_liturgien
     label: "Erlernte Liturgien"

@@ -78,11 +78,11 @@ sections:
         label: Leichte Armbrust
         fields:
           - { id: kampftalent, type: select, value: schusswaffen }
-          - { id: f1, type: number, value: 4 }
+          - { id: f1, type: number, value: 3 }
           - { id: f2, type: number, value: 1 }
           - { id: f3, type: number, value: 0 }
-          - { id: geschwindigkeit, type: number, value: 1 }
-          - { id: reichweite, type: number, value: 0 }
+          - { id: geschwindigkeit, type: number, value: 0 }
+          - { id: reichweite, type: number, value: 1 }
           - { id: verbergen, type: number, value: 1 }
   - id: Rüstung
     items:

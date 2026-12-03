@@ -292,7 +292,7 @@ Sprachen (20 AP):
 
 • Tulamydia 4 (20 AP)
 
-Liturgien (980 AP):
+Liturgien (980 AP, Weihegrad II):
 
 • Liturgiekenntnis 8 (180 AP)
 
@@ -541,7 +541,7 @@ Beispiel: Alrik kämpft gegen 3 Orks. Er führt eine vergleichende Probe gegen 2
 
 ### Grundprinzip
 
-Jede Nahkampfwaffe wird durch Waffenpunkte definiert, die auf verschiedene Eigenschaften verteilt werden. Jede Waffe hat 6 Waffenpunkte, die beliebig verteilft werden können:
+Jede Nahkampfwaffe wird durch Waffenpunkte definiert, die auf verschiedene Eigenschaften verteilt werden. Jede Waffe hat 6 Waffenpunkte, die beliebig verteilt werden können:
 
 ### Waffeneigenschaften
 
@@ -614,7 +614,7 @@ Darüber hinaus ist kein gezielter Schuss möglich.
 
 ### Grundprinzip
 
-Jede Fernkampfwaffe wird durch Waffenpunkte definiert, die auf verschiedene Eigenschaften verteilt werden. Jede Waffe hat 6 Waffenpunkte, die beliebig verteilft werden können.
+Jede Fernkampfwaffe wird durch Waffenpunkte definiert, die auf verschiedene Eigenschaften verteilt werden. Jede Waffe hat 6 Waffenpunkte, die beliebig verteilt werden können.
 
 ### Waffeneigenschaften
 
@@ -624,11 +624,13 @@ Schaden:
 
 Reichweite (Grundreichweite):
 
-• 0 Punkte: Nah
+• 0 Punkte: 10 Schritt (Wurfwaffen, kurze Distanz)
 
-• 1 Punkt: Mittel
+• 1 Punkt: 25 Schritt
 
-• 2 Punkte: Weit
+• 2 Punkte: 50 Schritt
+
+Die Grundreichweite legt die drei Entfernungsbänder fest (siehe Reichweiten): bis Grundreichweite ohne Erschwernis, bis zur doppelten mit +5, bis zur vierfachen mit +10.
 
 Geschwindigkeit (Nachladezeit):
 
@@ -656,16 +658,19 @@ Verbergen:
 
 ### Beispielwaffen
 
-| Waffe | Schaden | Präzision | Geschw. | Verbergen |
-| --- | --- | --- | --- | --- |
-| Kurzbogen | +2 | +1 | 3 (1 KR) | 0 |
-| Langbogen | +3 | +1 | 2 (2 KR) | 0 |
-| Kompositbogen | +3 | +2 | 1 (3 KR) | 0 |
-| Leichte Armbrust | +4 | +1 | 1 (3 KR) | 1 |
-| Schwere Armbrust | +6 | 0 | 0 (4 KR) | 0 |
-| Wurfmesser | +1 | +1 | 3 (1 KR) | 2 |
-| Wurfspeer | +3 | 0 | 2 (2 KR) | 1 |
-| Schleuder | +2 | +1 | 1 (3 KR) | 2 |
+| Waffe | Schaden | Reichweite | Geschw. | Präzision | Verbergen |
+| --- | --- | --- | --- | --- | --- |
+| Kurzbogen | +2 | 1 (25 Schritt) | 3 (1 KR) | +0 | 0 |
+| Langbogen | +3 | 2 (50 Schritt) | 1 (3 KR) | +0 | 0 |
+| Kompositbogen | +3 | 1 (25 Schritt) | 1 (3 KR) | +1 | 0 |
+| Leichte Armbrust | +3 | 1 (25 Schritt) | 0 (4 KR) | +1 | 1 |
+| Schwere Armbrust | +5 | 1 (25 Schritt) | 0 (4 KR) | +0 | 0 |
+| Wurfmesser | +1 | 0 (10 Schritt) | 2 (2 KR) | +1 | 2 |
+| Wurfbeil | +3 | 0 (10 Schritt) | 2 (2 KR) | +0 | 1 |
+| Wurfspeer | +3 | 0 (10 Schritt) | 2 (2 KR) | +0 | 1 |
+| Schleuder | +2 | 1 (25 Schritt) | 1 (3 KR) | +0 | 2 |
+
+Jede Beispielwaffe verteilt genau 6 Waffenpunkte. Bei Geschwindigkeit steht in Klammern die Nachladezeit.
 
 ## Fernkampf-Modifikatoren
 
@@ -911,11 +916,11 @@ Beispiel: Elementare Manipulation hat immer das Grundprofil Erschwernis 0, Koste
 | 9 | 35 | 45 |  |  | Permanent* |
 | 10 | 40 | 50 |  |  |  |
 
-Leere Felder sind keine verfügbaren Kategorien des jeweiligen Parameters. Selbst und Berührung bezeichnen die unmittelbaren Ziele, Nah die unmittelbare Umgebung, Sicht ein sichtbares Ziel. Die mit * bezeichneten Reichweiten zu bekannten Orten sind nur für ausdrücklich geeignete Wirkungen zugänglich, insbesondere Botschaften mit Geistigem Kontakt sowie die Modifikatoren zur Teleportation und Objektsuche. Für dauerhafte magische Bindungen gelten außerdem die besonderen Permanenzregeln des jeweiligen Grundzaubers.
+Leere Felder sind keine verfügbaren Kategorien des jeweiligen Parameters. Selbst und Berührung bezeichnen die unmittelbaren Ziele, Nah die unmittelbare Umgebung, Sicht ein sichtbares Ziel. Die mit * bezeichneten Reichweiten zu bekannten Orten sind nur für diese Wirkungen zugänglich: Botschaften mit Geistigem Kontakt, Teleportation, Fernwahrnehmung und Objektsuche bei Wahrnehmung sowie Sphärenreise einschließlich ihrer Modifikatoren. Alle anderen Wirkungen erreichen höchstens Sicht. Der Zielort muss persönlich bekannt sein; ein bloß beschriebener Ort genügt nicht. Für dauerhafte magische Bindungen gelten außerdem die besonderen Permanenzregeln des jeweiligen Grundzaubers.
 
 ### Modifikatoren
 
-Modifikatoren verändern das gemeinsame Grundprofil oder erweitern seine Wirkung. Ihre Aufschläge werden addiert und als zusätzliche Kategorien auf Erschwernis, Kosten und Zauberdauer verteilt. Eine zusätzliche Erschwerniskategorie erhöht die Erschwernis um 5; Kosten und Zauberdauer steigen gemäß Kategorie-Tabelle. Bei Artefaktbindung wird nur der Kostenanteil der Bindung verschoben, nicht der unverändert hinzukommende gespeicherte Zauber.
+Modifikatoren verändern das gemeinsame Grundprofil oder erweitern seine Wirkung. Ihre Aufschläge werden addiert und als zusätzliche Kategorien auf Erschwernis, Kosten und Zauberdauer verteilt. Eine zusätzliche Erschwerniskategorie erhöht die Erschwernis um 5; Kosten und Zauberdauer steigen gemäß Kategorie-Tabelle.
 
 Folgende Modifikationen sind möglich:
 
@@ -1166,7 +1171,7 @@ Lehrfächer haben keinen eigenen Steigerungswert. Sie ordnen verwandte magische 
 | KL, IN, CH | 0 | 30 + gespeicherter Zauber | 1 KR | Berührung | 1 Monat |
 
 **Wirkung:** Speichert einen bekannten Zaubereffekt in einem Gegenstand, einschließlich eines Zaubertranks. Der gespeicherte Zauber wird mit seinen gewählten Modifikationen gewirkt; seine erzielte Qualität wird gedeckelt durch die QP der Artefaktbindung. Die AsP des gespeicherten Zaubers kommen zu den Bindungskosten hinzu und werden nicht durch Modifikationen der Artefaktbindung verändert. Das Grundprofil speichert eine einmal auslösbare Wirkung. Ohne besonderen Auslöser aktiviert der Benutzer sie durch eine bewusste Berührung des Gegenstands, bei einem Trank durch dessen Einnahme. Beim Speichern werden Wirkung und Zielauswahl festgelegt; Reichweite und Wirkungsdauer des gespeicherten Zaubers gelten beim Auslösen vom Gegenstand aus. Es wird keine neue Zauberprobe abgelegt und keine weitere AsP-Zahlung fällig. Nach dem Auslösen ist die Ladung verbraucht. Die ungenutzte Bindung besteht bis zum Ende der Wirkungsdauer. Weitere verschiedene Zaubereffekte benötigen Mehrfachausprägung und jeweils eigene Zauberproben und AsP.
-Die Wirkungsdauer kann auf Permanent erhöht werden. Dies kostet zusätzlich zu den normalen Kosten 1 AsP permanent je angefangene 10 AsP des gebundenen Zaubers. Dies geht nur für Zauber, die eine permanente Wirkung haben. Permanente Flammenlanzen oder ein permanenter Wesenbann funktionieren nicht. 
+**Permanente Artefakte:** Für ein permanentes Artefakt müssen beide Wirkungsdauern auf Permanent erhöht werden: die der Artefaktbindung (+1 Kategorie, von 1 Monat auf Permanent) und die des gespeicherten Zaubers mit Wirkungsdauer erhöhen. Der Aufschlag des gespeicherten Zaubers zählt zu dessen eigenen Modifikationen und unterliegt seiner Talentwert-Grenze. Die gespeicherte Wirkung ist dann dauerhaft aktiv, mit Bedingung immer dann, wenn die Bedingung erfüllt ist; Ladungen werden dabei nicht verbraucht. Zusätzlich zu den normalen Kosten wird 1 AsP permanent je angefangene 10 AsP des gespeicherten Zaubers gebunden. Möglich ist das nur für gespeicherte Zauber mit anhaltender Wirkung, deren Wirkungsdauer also nicht Sofort ist, etwa Magischer Schutz, Magieresistenz oder Illusion. Sofortwirkungen wie Schaden, Heilung oder Wesenbann können nicht permanent gebunden werden; eine permanente Flammenlanze oder ein permanenter Wesenbann ist daher ausgeschlossen.
 
 **Modifikatoren:**
 - **Ladungen (+1 Kategorie je zusätzlicher Ladung):** Speichert weitere einzeln auslösbare Anwendungen derselben Wirkung. Der gebundene Zauber wird bei der Erstellung nur einmal gesprochen. Seine QP gelten dann für jede der Ladungen.
@@ -1178,7 +1183,7 @@ Die Wirkungsdauer kann auf Permanent erhöht werden. Dies kostet zusätzlich zu 
 - **Applicatus Argelist:** Bedingung (+1 Kategorie), Zauberdauer erhöhen (-2 Kategorien: 1 KR auf 1 Minute)
 - **Arcanovi Zauberding:** Grundzauber
 - **Sigillus Custodis, Variante a (bis zur Wintersonnenwende):** Bedingung (+1 Kategorie für bis zu sieben berechtigte Personen)
-- **Sigillus Custodis, Variante b (Permanent):** Bedingung (+1 Kategorie für bis zu sieben berechtigte Personen), Wirkungsdauer erhöhen (+1 Kategorie von 1 Monat auf Permanent), 1 AsP permanent
+- **Sigillus Custodis, Variante b (Permanent):** Artefaktbindung mit Bedingung (+1 Kategorie für bis zu sieben berechtigte Personen) und Wirkungsdauer erhöhen (+1 Kategorie: 1 Monat auf Permanent). Der gespeicherte Zauber Fixierung erhält ebenfalls Wirkungsdauer erhöhen (+7 Kategorien: 1 Minute auf Permanent; Fixierung mindestens Talentwert 21), bezahlt über Zauberdauer erhöhen (-6 Kategorien: 1 KR auf 24 Stunden) und +1 Erschwerniskategorie, sodass seine Kosten bei 10 AsP bleiben. Dafür wird 1 AsP permanent gebunden.
 
 ### Kraftübertragung
 
@@ -1947,7 +1952,7 @@ Die Liturgiekenntnis funktioniert wie ein Talent und folgt dem Basiswert + Talen
 
 | Gottheit | Basiswert | Beschreibung |
 |----------|-----------|--------------|
-| Praios | (MU + KL + CH) ÷ 2 | Gott der Sonne, Zeit und Gerechtigkeit |
+| Praios | (MU + KL + CH) ÷ 2 | Gott der Sonne, des Gesetzes und der Wahrheit |
 | Rondra | (MU + KK + CH) ÷ 2 | Göttin des Krieges und des Kampfes |
 | Efferd | (MU + KO + CH) ÷ 2 | Gott der Meere und Winde |
 | Travia | (KL + IN + CH) ÷ 2 | Göttin des Herdes und der Gastfreundschaft |
@@ -1972,7 +1977,7 @@ Die Liturgiekenntnis funktioniert wie ein Talent und folgt dem Basiswert + Talen
 
 ### Stufe und Weihegrad
 
-Liturgien haben **Stufe 0 bis VI**. Eine Liturgie kann nur gewirkt werden, wenn die Gottheit des Geweihten sie gewährt und die verwendete Stufe seinen Weihegrad nicht übersteigt. Mehrere Gottheiten können dieselbe Liturgie gewähren. Der Katalog nennt jeweils die niedrigste Stufe einer Liturgie; ihre Beschreibung nennt stärkere Ausprägungen und deren Mindeststufe. Beim Wirken wählt der Geweihte genau eine Ausprägung. Die verwendete Stufe muss mindestens deren Mindeststufe erreichen; weitere Modifikationen addieren ihre Stufen dazu. Ausprägungen wirken nicht gleichzeitig.
+Liturgien haben **Stufe 0 bis VI**. Der **Weihegrad** (0 bis VI) zeigt den Rang eines Geweihten in seiner Kirche. Er wird weder berechnet noch mit AP gekauft, sondern im Spiel verliehen und erhöht, etwa nach einer Prüfung, einer Weihehandlung oder besonderen Verdiensten; die Spielleitung entscheidet darüber. Den Weihegrad zu Spielbeginn legt die Spielleitung passend zum Machtniveau fest. Die Primärsegnungen (Stufe 0) stehen jedem Geweihten offen. Liturgien lassen sich nur bis zur Stufe des eigenen Weihegrads erlernen. Eine Liturgie kann nur gewirkt werden, wenn die Gottheit des Geweihten sie gewährt und die verwendete Stufe seinen Weihegrad nicht übersteigt. Mehrere Gottheiten können dieselbe Liturgie gewähren. Der Katalog nennt jeweils die niedrigste Stufe einer Liturgie; ihre Beschreibung nennt stärkere Ausprägungen und deren Mindeststufe. Beim Wirken wählt der Geweihte genau eine Ausprägung. Die verwendete Stufe muss mindestens deren Mindeststufe erreichen; weitere Modifikationen addieren ihre Stufen dazu. Ausprägungen wirken nicht gleichzeitig.
 
 ### Grundmechanik
 
@@ -2193,11 +2198,11 @@ Um ein Mirakel zu wirken, ist ein Stoßgebet nötig (1 Aktion), sowie eine Litur
 Für die nächste Aktion ist die entsprechende Eigenschaft oder das entsprechende Talent um QP/2 des Geweihten erhöht.
 Es können nur Aktionen beeinflusst werden, die dem Wesen der Gottheit entsprechen.
 
-## Praios - Gott der Sonne, Zeit und Gerechtigkeit
+## Praios - Gott der Sonne, des Gesetzes und der Wahrheit
 
 ### Beschreibung
 
-Praios ist der Herr der Sonne und des Lichts, Hüter der Zeit und oberster Richter über Recht und Unrecht. Seine Geweihten sind Kämpfer gegen die Finsternis, sowohl im wörtlichen als auch im übertragenen Sinne. Sie stehen für Gerechtigkeit, Ordnung und Wahrheit. Praios verabscheut Lügen, Chaos und alles, was im Verborgenen geschieht.
+Praios ist der Herr der Sonne und des Lichts, Hüter von Gesetz und Ordnung und oberster Richter über Recht und Unrecht. Seine Geweihten sind Kämpfer gegen die Finsternis, sowohl im wörtlichen als auch im übertragenen Sinne. Sie stehen für Gerechtigkeit, Ordnung und Wahrheit. Praios verabscheut Lügen, Chaos und alles, was im Verborgenen geschieht.
 
 ### Mirakel-Möglichkeiten
 

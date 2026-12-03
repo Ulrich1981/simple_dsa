@@ -52,7 +52,10 @@ sections:
     selected_value: peraine
   - id: liturgiekenntnis
     items:
-      - { id: liturgiekenntnis, value: 13 }
+      - id: liturgiekenntnis
+        value: 13
+        fields:
+          - { id: weihegrad, type: text, value: II }
   - id: erlernte_liturgien
     items:
       - id: liturgie_01

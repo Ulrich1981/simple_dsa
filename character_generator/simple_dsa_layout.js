@@ -259,6 +259,7 @@ Seiten:
             - { key: "basis_formel", type: "computed", header: "Basisformel", formula_id: "display_basis_formula" }
             - { key: "value", type: "input.number_text", header: "Wert" }
             - { key: "total", type: "computed",         header: "Gesamt", formula_id: "display_total" }
+            - { key: "weihegrad", type: "input.text", header: "Weihegrad" }
 
       - ref: grundsegnungen
         titel_anzeigen: true
