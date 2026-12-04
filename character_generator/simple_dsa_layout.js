@@ -78,7 +78,7 @@ Seiten:
             - { key: "total", type: "computed", header: "Gesamt", formula_id: "display_total", col_width: "max-content" }
       - ref: Waffen
         titel_anzeigen: true
-        hinweis: "Je Waffe 6 Waffenpunkte. Parade nur im Nahkampf, Geschwindigkeit und Reichweite nur im Fernkampf."
+        hinweis: "Je Waffe 8 Waffenpunkte. Parade nur im Nahkampf, Geschwindigkeit und Reichweite nur im Fernkampf."
         grid_span:
           col_start: 1
           col_span: 3

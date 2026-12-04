@@ -418,7 +418,7 @@ sections:
     "wirkungsdauer": "5 Min",
     "wirkung": "Erhöht die Magieresistenz des Ziels für die Wirkungsdauer um QP/2 (aufgerundet). Der erhöhte MR-Wert gilt sowohl für die Abwehr von Zaubern als auch für Proben, bei denen MR ausdrücklich als Bonus verwendet wird, etwa beim Durchschauen von Illusionen. Er gewährt keinen Rüstungsschutz. Mehrere Anwendungen dieses Zaubers stapeln sich nicht, nur die höchste zusätzliche MR gilt.",
     "modifikatoren": [
-      "Reflektierend (+2 Kategorien): Wirft einen einzelnen direkt gegen das geschützte Ziel gerichteten Zauber zurück, wenn dessen Probe ohne die zusätzliche MR gelungen wäre, durch sie aber scheitert. Für den ursprünglichen Wirker wird derselbe Wurf gegen dieselbe Zauberschwelle verwendet, nun mit seiner eigenen MR statt der MR des geschützten Ziels. Flächenwirkungen und verzauberte Waffen werden nicht reflektiert. Ein bereits reflektierter Zauber kann nicht erneut reflektiert werden."
+      "Reflektierend (+2 Kategorien): Wirft direkt gegen das geschützte Ziel gerichtete Zauber zurück, wenn dessen Probe ohne die zusätzliche MR gelungen wäre, durch sie aber scheitert. Für den ursprünglichen Wirker wird derselbe Wurf gegen dieselbe Zauberschwelle verwendet, nun mit seiner eigenen MR statt der MR des geschützten Ziels. Flächenwirkungen und verzauberte Waffen werden nicht reflektiert. Ein bereits reflektierter Zauber kann nicht erneut reflektiert werden."
     ]
   },
   "bann": {

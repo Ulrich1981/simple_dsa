@@ -139,7 +139,7 @@ Die folgenden Richtwerte helfen dabei, das gewünschte Machtniveau einer Gruppe 
 | Start-AP | Machtniveau | Einordnung |
 | ---: | --- | --- |
 | 4.000 | Aufstrebend | Unerfahrene Abenteurer mit ersten Schwerpunkten |
-| 6.000 | Kompetent | Standard: vielseitige Helden mit klaren Stärken |
+| 6.000 | Kompetent | Vielseitige Helden mit klaren Stärken |
 | 8.000 | Erfahren | Routiniert und in mehreren Bereichen stark |
 | 10.000 | Heroisch | Außergewöhnliche Figuren für große Herausforderungen |
 | 15.000 | Überlebensgroß | Helden, deren Taten die Region prägen |
@@ -182,6 +182,12 @@ Talente sind in sechs Gruppen geordnet. Alle Talente einer Gruppe teilen sich di
 
 Waffenlos und Bewaffnet sind Nahkampftalente, Wurfwaffen und Schusswaffen Fernkampftalente. Akrobatik umfasst Klettern, Springen, Ausweichen und Körperbeherrschung; Heimlichkeit umfasst Schleichen und Verstecken. Spuren werden mit Sinnesschärfe gesucht, Spuren von Wild auch mit Jagen. Liturgiekenntnis wird wie ein Talent gesteigert, hat aber eine von der Gottheit abhängige Basis (siehe Geweihte und Liturgien).
 
+## Sprachen
+
+Sprachen werden wie Talente gesteigert, aber mit Faktor 2. Alle Sprachen haben die Basis aus KL, IN, CH; der Sprachwert ist Basiswert + Talentwert.
+
+Die Muttersprache wird mit M notiert. Sie kostet keine AP und wird fließend beherrscht.
+
 ## Charaktertypen
 
 ### Gewöhnlicher Held
@@ -198,7 +204,7 @@ Kann alle Talente erlernen, aber keine Zauber oder Liturgien.
 
 ### Magier
 
-• Mindestinvestition: 1000 AP in Zauber, Astralpunkte und Magietheorie
+• Mindestinvestition: 1000 AP in Zauber, Astralpunkte und Magiekunde
 
 • Mindestens ein Zauber muss auf mindestens Wert 7 erlernt werden
 
@@ -240,7 +246,7 @@ Falls zutreffend, wähle und steigere deine übernatürlichen Fähigkeiten.
 
 ### Schritt 6: Ausrüstung
 
-Wähle passende Ausrüstung für deinen Charakter (siehe Ausrüstungskapitel).
+Wähle passende Ausrüstung für deinen Charakter (siehe Kampf & Ausrüstung).
 
 ### Schritt 7: Hintergrund
 
@@ -503,13 +509,13 @@ Mehrere Charaktere können bei einer Aufgabe zusammenarbeiten:
 
 ### Grundmechanik
 
-Nahkampf funktioniert über vergleichende Proben. Beide Kämpfer würfeln gleichzeitig auf ihre Nahkampftalente.
+Ein Nahkampf ist eine vergleichende Probe (siehe Vergleichende Proben) auf das Nahkampftalent. Beide Kämpfer würfeln gleichzeitig. Abweichend von einer normalen Probe gilt:
 
-• Beide Proben gelingen: Der Kämpfer mit der höheren Qualität gewinnt
+• Die Präzision der Waffe erhöht die Schwelle, der Kampfmalus der Rüstung senkt sie (siehe Rüstungen).
 
-• Nur eine Probe gelingt: Dieser Kämpfer gewinnt automatisch
+• Der Gewinner trifft und richtet Schaden an (siehe Schaden).
 
-• Beide Proben scheitern: Niemand trifft, der Kampf geht weiter
+• Scheitern beide Proben, trifft niemand und der Kampf geht weiter.
 
 ### Defensiv kämpfen
 
@@ -523,7 +529,9 @@ Der Gewinner richtet Schaden an:
 
 Schaden = Qualitätsdifferenz ÷ 2 (aufgerundet) – Parade + Waffenschaden (aber mindestens Schadensbonus der Waffe)
 
-Beispiel: Rondriane gewinnt mit Qualitätsdifferenz 6 und führt ein Schwert (1W6+2). Sie richtet 3 + 1W6+2 = 1W6+5 Schaden an.
+Der Rüstungsschutz des Getroffenen wird anschließend abgezogen.
+
+Beispiel: Rondriane gewinnt mit Qualitätsdifferenz 6 und führt ein Langschwert (1W6+4). Sie richtet 3 + 1W6+4 = 1W6+7 Schaden an.
 
 ### Überzahl
 
@@ -541,7 +549,7 @@ Beispiel: Alrik kämpft gegen 3 Orks. Er führt eine vergleichende Probe gegen 2
 
 ### Grundprinzip
 
-Jede Nahkampfwaffe wird durch Waffenpunkte definiert, die auf verschiedene Eigenschaften verteilt werden. Jede Waffe hat 6 Waffenpunkte, die beliebig verteilt werden können:
+Jede Nahkampfwaffe wird durch Waffenpunkte definiert, die auf verschiedene Eigenschaften verteilt werden. Jede Waffe hat 8 Waffenpunkte, die beliebig verteilt werden können:
 
 ### Waffeneigenschaften
 
@@ -549,17 +557,17 @@ Grundschaden: 1W6
 
 Schadensbonus (Mindestschaden bei jedem Treffer vor Rüstung):
 
-• 0-6 Punkte: +0-+6 Schadensbonus
+• 0-8 Punkte: +0-+8 Schadensbonus
 
-Schwellwerterhöhung (Präzision/Balance):
+Präzision:
 
-• 0-6 Punkte: +0-+6 auf Nahkampfproben
+• 0-8 Punkte: +0-+8 auf Nahkampfproben
 
 Parade (Parierwaffe/Schild):
 
 Reduziert nach verlorenem Duell den Schaden des Gegners um den Wert.
 
-• 0-6 Punkte: 0-6 Punkte Qualitätsreduzierung
+• 0-8 Punkte: 0-8 Punkte Qualitätsreduzierung
 
 Verbergen:
 
@@ -573,30 +581,36 @@ Verbergen:
 
 ### Beispielwaffen
 
-| Waffe | Schaden | Schwellwert | Parade | Verbergen |
+| Waffe | Schaden | Präzision | Parade | Verbergen |
 | --- | --- | --- | --- | --- |
-| Dolch (1H) | +1 | +3 | 0 | 2 |
-| Kurzschwert (1H) | +2 | +2 | 0 | 2 |
-| Langschwert (1H) | +3 | +2 | 0 | 1 |
-| Streitkolben (1H) | +5 | 0 | 0 | 1 |
-| Schwert und Schild (2H) | +3 | +1 | 2 | 0 |
-| Zweihänder (2H) | +5 | +1 | 0 | 0 |
-| Kriegshammer (2H) | +6 | 0 | 0 | 0 |
-| Hellebarde (2H) | +3 | +2 | 1 | 0 |
+| Dolch (1H) | +2 | +4 | 0 | 2 |
+| Kurzschwert (1H) | +3 | +3 | 0 | 2 |
+| Langschwert (1H) | +4 | +3 | 0 | 1 |
+| Streitkolben (1H) | +7 | 0 | 0 | 1 |
+| Schwert und Schild (2H) | +4 | +1 | 3 | 0 |
+| Zweihänder (2H) | +6 | +2 | 0 | 0 |
+| Kriegshammer (2H) | +8 | 0 | 0 | 0 |
+| Hellebarde (2H) | +4 | +2 | 2 | 0 |
+
+Jede Beispielwaffe verteilt genau 8 Waffenpunkte.
 
 ## Fernkampf
 
 ### Grundmechanik
 
-Fernkampf verwendet einfache Proben gegen eine Schwelle, die durch Modifikatoren verändert wird.
+Fernkampf folgt den Regeln des Nahkampfs mit diesen Unterschieden:
 
-Probe: Basiswert + Fernkampftalent - Modifikatoren mit W20 unterwürfeln
+• Der Schütze legt eine einfache Probe auf sein Fernkampftalent ab, keine vergleichende Probe. Das Ziel würfelt nicht.
+
+• Reichweite und Fernkampf-Modifikatoren erschweren die Probe.
+
+• Defensiv kämpfen und Überzahl gelten nicht.
 
 ### Schaden
 
-Grundschaden: Waffe + Qualität ÷ 2 (aufgerundet) -Parade des Gegners
+Schaden = Qualität ÷ 2 (aufgerundet) – Parade + Waffenschaden
 
-Rüstungsschutz: Wird vom Schaden abgezogen
+An die Stelle der Qualitätsdifferenz tritt die Qualität des Schützen. Parade und Rüstungsschutz des Ziels wirken wie im Nahkampf.
 
 ### Reichweiten
 
@@ -614,13 +628,9 @@ Darüber hinaus ist kein gezielter Schuss möglich.
 
 ### Grundprinzip
 
-Jede Fernkampfwaffe wird durch Waffenpunkte definiert, die auf verschiedene Eigenschaften verteilt werden. Jede Waffe hat 6 Waffenpunkte, die beliebig verteilt werden können.
+Fernkampfwaffen werden wie Nahkampfwaffen aus 8 Waffenpunkten gebaut. Schadensbonus, Präzision und Verbergen funktionieren gleich. Parade gibt es nicht, dafür Reichweite und Geschwindigkeit.
 
 ### Waffeneigenschaften
-
-Schaden:
-
-• 0 Punkte: 1W6+0 bis 6 Punkte: 1W6+6
 
 Reichweite (Grundreichweite):
 
@@ -641,36 +651,21 @@ Geschwindigkeit (Nachladezeit):
 • 2 Punkte: 2 KR Nachladezeit
 
 • 3 Punkte: 1 KR Nachladezeit
-
-Präzision:
-
-• 0-6 Punkte: +0-+6 auf Fernkampfproben
-
-Verbergen:
-
-• 0 Punkte: Die Waffe ist sehr groß und kann nicht verborgen werden. Außerdem kann man mit der Waffe nicht in beengter Umgebung kämpfen (z.B. Kriegshammer, Schwert und Schild).
-
-• 1 Punkt: Die Waffe ist zu groß, um sie zu verbergen, aber klein genug, um sie in beengter Umgebung zu verwenden (z.B. Rapier, Knüppel)
-
-• 2 Punkte: Die Waffe ist klein genug, um verborgen getragen zu werden zu können. Aufmerksame Personen können eine vergleichende Sinnesschärfe Probe gegen Heimlichkeit des Charakters ablegen, um die Waffe zu entdecken (z.B. Dolch).
-
-• 4 Punkte: Die Waffe ist so klein und verborgen, dass selbst bei einer Durchsuchung eine vergleichende Probe abgelegt werden muss, um die Waffe zu entdecken (z.B. Messer im Gehstock)
-
 ### Beispielwaffen
 
 | Waffe | Schaden | Reichweite | Geschw. | Präzision | Verbergen |
 | --- | --- | --- | --- | --- | --- |
-| Kurzbogen | +2 | 1 (25 Schritt) | 3 (1 KR) | +0 | 0 |
-| Langbogen | +3 | 2 (50 Schritt) | 1 (3 KR) | +0 | 0 |
-| Kompositbogen | +3 | 1 (25 Schritt) | 1 (3 KR) | +1 | 0 |
-| Leichte Armbrust | +3 | 1 (25 Schritt) | 0 (4 KR) | +1 | 1 |
-| Schwere Armbrust | +5 | 1 (25 Schritt) | 0 (4 KR) | +0 | 0 |
-| Wurfmesser | +1 | 0 (10 Schritt) | 2 (2 KR) | +1 | 2 |
-| Wurfbeil | +3 | 0 (10 Schritt) | 2 (2 KR) | +0 | 1 |
-| Wurfspeer | +3 | 0 (10 Schritt) | 2 (2 KR) | +0 | 1 |
-| Schleuder | +2 | 1 (25 Schritt) | 1 (3 KR) | +0 | 2 |
+| Kurzbogen | +3 | 1 (25 Schritt) | 3 (1 KR) | +1 | 0 |
+| Langbogen | +4 | 2 (50 Schritt) | 1 (3 KR) | +1 | 0 |
+| Kompositbogen | +4 | 1 (25 Schritt) | 2 (2 KR) | +1 | 0 |
+| Leichte Armbrust | +4 | 1 (25 Schritt) | 0 (4 KR) | +2 | 1 |
+| Schwere Armbrust | +6 | 1 (25 Schritt) | 0 (4 KR) | +1 | 0 |
+| Wurfmesser | +2 | 0 (10 Schritt) | 2 (2 KR) | +2 | 2 |
+| Wurfbeil | +4 | 0 (10 Schritt) | 2 (2 KR) | +1 | 1 |
+| Wurfspeer | +4 | 1 (25 Schritt) | 2 (2 KR) | +0 | 1 |
+| Schleuder | +3 | 1 (25 Schritt) | 1 (3 KR) | +1 | 2 |
 
-Jede Beispielwaffe verteilt genau 6 Waffenpunkte. Bei Geschwindigkeit steht in Klammern die Nachladezeit.
+Jede Beispielwaffe verteilt genau 8 Waffenpunkte. Bei Geschwindigkeit steht in Klammern die Nachladezeit.
 
 ## Fernkampf-Modifikatoren
 
@@ -760,19 +755,19 @@ Für Kampfproben gilt stattdessen der gesonderte Malus aus der Spalte „Kampf�
 
 ## Kampfbeispiel
 
-Rondriane (Bewaffnet 6, Basiswert 7, Schwelle 13) kämpft gegen einen Ork (Bewaffnet 4, Basiswert 6, Schwelle 10).
+Rondriane (Bewaffnet 6, Basiswert 7, Langschwert +3, Schwelle 16) kämpft gegen einen Ork (Bewaffnet 4, Basiswert 6, Schwelle 10).
 
 Beide führen vergleichende Proben durch:
 
-• Rondriane würfelt 8 → Probe gelingt, Qualität = 13 - 8 = 5
+• Rondriane würfelt 8 → Probe gelingt, Qualität = MIN (16 - 8, 6) = 6
 
 • Ork würfelt 12 → Probe scheitert
 
-Rondriane gewinnt automatisch (nur ihre Probe gelang) und richtet Schaden an:
+Rondriane gewinnt automatisch (nur ihre Probe gelang) und richtet mit ihrem Langschwert (1W6+4) Schaden an:
 
-Schaden = 5÷2 + Waffenschaden = 3 + 1W6+2 = 1W6+5
+Schaden = 6÷2 + Waffenschaden = 3 + 1W6+4 = 1W6+7
 
-Der Ork trägt Lederrüstung (RS 1), erleidet also 1W6+4 Schaden.
+Der Ork trägt Lederrüstung (RS 1), erleidet also 1W6+6 Schaden.
 
 # Regeneration & Heilung
 
