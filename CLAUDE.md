@@ -13,8 +13,15 @@ Ars Magica dient als Machbarkeitsnachweis: Es zeigt, dass ein neues Rollenspiels
   - Charaktergenerator: lädt `character_generator/index.html?system=<system>` in einem iframe.
   - Cheatsheet und Welt (`aventurien.md`): nur für DSA.
   - Auf GitHub Pages (`*.github.io`) rendert Pages die `.md` selbst zu `.html`; deshalb lädt `index.html` dort `<system>.html`. Diese HTML-Dateien liegen nicht im Repo, und das ist so gewollt.
-- `aventurien.md`: Weltbeschreibung (Völker, Professionen, Regionen, Götter). Gespielt wird um **1000 BF**: Kaiser Hal regiert, Borbarad ist nur eine Legende, Schattenlande gibt es nicht. Neue Weltinhalte müssen zu dieser Zeit passen. Die Ankerlinks sind feste ASCII-`<a id>`, weil `marked` und GitHub Pages Überschriften-IDs unterschiedlich bilden.
-- `welt/`: ausführliche Seiten zu einzelnen Völkern, Professionen und Regionen (`voelker/`, `professionen/`, `regionen/`), verlinkt aus `aventurien.md`. Bilder in `welt/bilder/` sind nur gemeinfreie oder CC0-Werke, mit Nachweis in `welt/bilder/QUELLEN.md`; keine DSA-Illustrationen. Die Karten in `welt/karte/` sind eigene schematische SVGs und werden mit `python3 welt/karte/karten.py` erzeugt (neue Region: Eintrag in `REGION_PAGES`). `index.html` rendert die Unterseiten wie `aventurien.md`; Links auf `.md` laden die Zielseite im selben Rahmen.
+- `aventurien.md`: Weltbeschreibung (Völker, Professionen, Regionen, Götter). Gespielt wird um **1000 BF**: Kaiser Hal regiert, Borbarad ist nur eine Legende, Schattenlande gibt es nicht. Neue Weltinhalte müssen zu dieser Zeit passen. Die Ankerlinks sind feste ASCII-`<a id>`, weil `marked` und GitHub Pages Überschriften-IDs unterschiedlich bilden. Die Datei enthält die ganze Weltbeschreibung in einem Dokument, auch die ausführlichen Abschnitte zu Völkern, Professionen und Regionen samt Herkunfts-Porträts und Bildquellen. Aufbau:
+  - Kapitel sind `##`, Unterkapitel (z. B. eine Region) `###`, deren Abschnitte `####`, Geschichtentitel `#####`.
+  - Vor jedem Kapitel und Unterkapitel steht ein fester Anker `<a id>`.
+  - Unter jedem `###` steht eine Navigationszeile `<small class="kapitelnav">` mit Links zum Inhaltsverzeichnis, zum Kapitelanfang und zum nächsten Unterkapitel.
+  - Das Inhaltsverzeichnis listet alle Kapitel und Unterkapitel.
+  - Neue Unterkapitel: Anker, Navigationszeile und Eintrag im Inhaltsverzeichnis ergänzen und die Navigationszeile des vorigen Unterkapitels anpassen.
+- `welt/`: Medien zu `aventurien.md`.
+  - `welt/bilder/` enthält nur gemeinfreie oder CC0-Werke, keine DSA-Illustrationen. Die Nachweise stehen in `aventurien.md` unter `#bildquellen`.
+  - `welt/karte/` enthält eigene schematische SVG-Karten. Sie werden mit `python3 welt/karte/karten.py` erzeugt; für eine neue Region einen Eintrag in `REGION_PAGES` ergänzen.
 - `simple_dsa_cheatsheet.html`: Kurzreferenz für den Spieltisch, eigenständiges HTML.
 - `dsa_simulator.py`: einmaliger Test der Kampfregeln (pandas). Wird nicht gepflegt; nur ändern, wenn das ausdrücklich verlangt wird.
 - `character_generator/`

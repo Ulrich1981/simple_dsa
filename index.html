@@ -150,7 +150,7 @@
         }
 
         // Markdown-Seite anzeigen: auf GitHub Pages die von Pages erzeugte .html, sonst die .md (gerendert mit marked).
-        // name ist ein Pfad ohne Endung relativ zur Startseite, z. B. 'aventurien' oder 'welt/regionen/thorwal'.
+        // name ist ein Pfad ohne Endung relativ zur Startseite, z. B. 'aventurien'.
         function loadMarkdownPage(name, title, hash) {
             showLoading();
 
@@ -197,9 +197,16 @@
                         figure.karte img { border: 1px solid #d0d7de; }
                         figure.uebersicht { max-width: 560px; margin: 1.5em auto; }
                         figure.hochformat { float: left; width: 38%; margin: 0.3em 1.5em 1em 0; }
-                        h2 { clear: both; }
+                        h2, h3, h4 { clear: both; }
+                        h2 { font-size: 1.8em; }
+                        h3 { font-size: 1.45em; }
+                        h4 { font-size: 1.2em; }
+                        h5 { font-size: 1em; }
+                        .kapitelnav { display: block; margin-top: -0.6em; font-size: 0.8em; }
+                        .kapitelnav a { color: #57606a; text-decoration: none; }
+                        .kapitelnav a:hover { text-decoration: underline; }
                         .geschichte { clear: both; margin: 2em 0; padding: 1.2em 1.6em; background: #faf6ee; border-left: 4px solid #b08d57; font-family: Georgia, 'Times New Roman', serif; font-size: 1.05em; }
-                        .geschichte h3 { margin-top: 0.2em; }
+                        .geschichte h5 { margin-top: 0.2em; font-size: 1.25em; line-height: 1.25; }
                         @media (max-width: 700px) { figure.karte, figure.hochformat { float: none; width: auto; margin: 1.5em 0; } }
                     </style></head><body>${window.marked.parse(markdown)}</body></html>`;
                 })
