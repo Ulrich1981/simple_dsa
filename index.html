@@ -149,8 +149,9 @@
             else loadMarkdownPage('simple_dsa', 'Simple-DSA-Regelwerk');
         }
 
-        // Markdown-Seite anzeigen: auf GitHub Pages die von Pages erzeugte .html, sonst die .md (gerendert mit marked)
-        function loadMarkdownPage(name, title) {
+        // Markdown-Seite anzeigen: auf GitHub Pages die von Pages erzeugte .html, sonst die .md (gerendert mit marked).
+        // name ist ein Pfad ohne Endung relativ zur Startseite, z. B. 'aventurien' oder 'welt/regionen/thorwal'.
+        function loadMarkdownPage(name, title, hash) {
             showLoading();
 
             const frame = document.createElement('iframe');
@@ -158,7 +159,7 @@
             document.getElementById('contentArea').replaceChildren(frame);
 
             if (window.location.hostname.endsWith('.github.io')) {
-                frame.src = `${name}.html`;
+                frame.src = `${name}.html${hash ? '#' + hash : ''}`;
                 return;
             }
 
@@ -175,7 +176,10 @@
                 })
                 .then(markdown => {
                     if (!window.marked) throw new Error('Markdown-Renderer nicht verfügbar');
-                    frame.srcdoc = `<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><style>
+                    // <base> lässt relative Bild- und Linkpfade relativ zur .md-Datei auflösen
+                    const baseHref = new URL(markdownFile, window.location.href).href;
+                    frame.addEventListener('load', () => wireMarkdownFrame(frame, hash), { once: true });
+                    frame.srcdoc = `<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><base href="${baseHref}"><style>
                         body { max-width: 960px; margin: 0 auto; padding: 24px; color: #202124; font: 16px/1.6 system-ui, sans-serif; }
                         h1, h2, h3, h4 { line-height: 1.25; margin-top: 1.5em; }
                         table { border-collapse: collapse; display: block; max-width: 100%; overflow-x: auto; }
@@ -185,9 +189,52 @@
                         code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
                         blockquote { margin-left: 0; padding-left: 1em; color: #57606a; border-left: 3px solid #d0d7de; }
                         img { max-width: 100%; }
+                        thead:not(:has(th:not(:empty))) { display: none; }
+                        figure { margin: 1.5em 0; }
+                        figure img { display: block; width: 100%; height: auto; border-radius: 4px; }
+                        figcaption { margin-top: 0.4em; font-size: 0.85em; color: #57606a; }
+                        figure.karte { float: right; width: 44%; margin: 0.3em 0 1em 1.5em; }
+                        figure.karte img { border: 1px solid #d0d7de; }
+                        figure.uebersicht { max-width: 560px; margin: 1.5em auto; }
+                        figure.hochformat { float: left; width: 38%; margin: 0.3em 1.5em 1em 0; }
+                        h2 { clear: both; }
+                        .geschichte { clear: both; margin: 2em 0; padding: 1.2em 1.6em; background: #faf6ee; border-left: 4px solid #b08d57; font-family: Georgia, 'Times New Roman', serif; font-size: 1.05em; }
+                        .geschichte h3 { margin-top: 0.2em; }
+                        @media (max-width: 700px) { figure.karte, figure.hochformat { float: none; width: auto; margin: 1.5em 0; } }
                     </style></head><body>${window.marked.parse(markdown)}</body></html>`;
                 })
                 .catch(() => { frame.src = markdownFile; });
+        }
+
+        // Links in einer gerenderten Markdown-Seite: Anker scrollen, .md-Links laden die Zielseite, alles andere öffnet einen neuen Tab
+        function wireMarkdownFrame(frame, hash) {
+            const doc = frame.contentDocument;
+            if (!doc) return;
+            const scrollToId = id => {
+                const target = id && doc.getElementById(decodeURIComponent(id));
+                if (target) target.scrollIntoView();
+            };
+            scrollToId(hash);
+            const siteRoot = new URL('.', window.location.href);
+            doc.addEventListener('click', event => {
+                const link = event.target.closest('a[href]');
+                if (!link) return;
+                const href = link.getAttribute('href');
+                if (href.startsWith('#')) {
+                    event.preventDefault();
+                    scrollToId(href.slice(1));
+                    return;
+                }
+                const url = new URL(link.href);
+                if (url.origin === siteRoot.origin && url.pathname.endsWith('.md') && url.pathname.startsWith(siteRoot.pathname)) {
+                    event.preventDefault();
+                    const name = decodeURIComponent(url.pathname.slice(siteRoot.pathname.length, -'.md'.length));
+                    loadMarkdownPage(name, frame.title, url.hash.slice(1));
+                    return;
+                }
+                link.target = '_blank';
+                link.rel = 'noopener';
+            });
         }
 
         // Load character generator

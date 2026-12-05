@@ -20,6 +20,26 @@ Dieser Text ist eine Einführung in **Aventurien**, die Spielwelt von *Das Schwa
 10. [Heldenideen und Abenteueraufhänger](#heldenideen)
 11. [Quellen und Weiterlesen](#quellen)
 
+### Ausführliche Seiten
+
+Eigene Seiten mit Bildern, Hintergrund, einer Kurzgeschichte und Material für den Spieltisch:
+
+| Völker | Professionen | Regionen |
+|---|---|---|
+| [Menschen](welt/voelker/menschen.md) | [Abenteurer](welt/professionen/abenteurer.md) | [Das Mittelreich](welt/regionen/mittelreich.md) |
+| [Elfen](welt/voelker/elfen.md) | [Barde](welt/professionen/barde.md) | [Das Liebliche Feld](welt/regionen/liebliches-feld.md) |
+| [Halbelfen](welt/voelker/halbelfen.md) | [Dieb / Streuner](welt/professionen/dieb-streuner.md) | [Thorwal](welt/regionen/thorwal.md) |
+| [Zwerge](welt/voelker/zwerge.md) | [Geweihter](welt/professionen/geweihter.md) | [Nostria und Andergast](welt/regionen/nostria-andergast.md) |
+| | [Jäger / Waldläufer](welt/professionen/jaeger-waldlaeufer.md) | [Svellttal und Orkland](welt/regionen/svellttal-orkland.md) |
+| | [Krieger](welt/professionen/krieger.md) | [Das Bornland](welt/regionen/bornland.md) |
+| | [Magier](welt/professionen/magier.md) | [Der Hohe Norden](welt/regionen/hoher-norden.md) |
+| | [Magiedilettant](welt/professionen/magiedilettant.md) | [Die Tulamidenlande](welt/regionen/tulamidenlande.md) |
+| | [Söldner](welt/professionen/soeldner.md) | [Die Khôm und das Kalifat](welt/regionen/khom.md) |
+| | | [Aranien](welt/regionen/aranien.md) |
+| | | [Maraskan](welt/regionen/maraskan.md) |
+| | | [Al'Anfa und der Süden](welt/regionen/al-anfa.md) |
+| | | [Zwergen- und Elfenlande](welt/regionen/zwergen-elfenlande.md) |
+
 ---
 
 <a id="ueberblick"></a>
@@ -91,6 +111,8 @@ Die Menschen sind das zahlreichste und vielfältigste Volk Aventuriens. „Mensc
 
 Porträts der Kulturen mit Weltbild, Auszugsgründen und Vorurteilen stehen unter [Herkunft zum Leben erwecken](#herkunft).
 
+**Ausführlich:** [Menschen](welt/voelker/menschen.md)
+
 ### Elfen
 
 Elfen sind schlank, hochgewachsen und haben spitze Ohren und große, schräg stehende Augen. Sie können Jahrhunderte, ja Jahrtausende alt werden. Jeder Elf trägt eine **angeborene magische Begabung** in sich, die Elfen *mandra* nennen. Ihre Zauber wirken sie nicht mit Formeln, sondern in Liedern und Ritualen. Ihre Sprache heißt **Isdira**.
@@ -110,17 +132,23 @@ Mehr zum elfischen Denken, zu Gründen für den Auszug und zu elfischen Vorurtei
 
 > **In Simple DSA:** Elfen verfügen über **Astralenergie** und können Zauber erlernen. Das gilt nicht für geweihte Elfen: Wer die Weihe empfängt, verzichtet auf seine Zauberkraft.
 
+**Ausführlich:** [Elfen](welt/voelker/elfen.md)
+
 ### Halbelfen
 
 Halbelfen haben einen menschlichen und einen elfischen Elternteil. Sie bleiben lange jugendlich, werden aber selten älter als hundert Jahre. Zwischen zwei Welten fühlen sie sich oft keiner ganz zugehörig. Das macht sie zu geborenen Wanderern, Vermittlern und Außenseitern. Häufig trifft man sie in Grenzorten wie Lowangen im Svellttal oder im Dominium Donnerbach. Mehr unter [Herkunft: Halbelfen](#herkunft-halbelfen).
 
 > **In Simple DSA:** Halbelfen haben das elfische Erbe der Zauberkraft. Wie Elfen verfügen sie über **Astralenergie** und können Zauber erlernen, auch ohne Magierausbildung. Geweihte Halbelfen verzichten wie geweihte Elfen auf ihre Zauberkraft.
 
+**Ausführlich:** [Halbelfen](welt/voelker/halbelfen.md)
+
 ### Zwerge
 
 Die Zwerge nennen sich selbst **Angroschim**, Kinder des Angrosch. Unter den Menschen heißt dieser Gott Ingerimm. Zwerge sind klein, breit und kräftig, etwa 1,30 bis 1,40 Schritt groß, und werden 300 bis 400 Jahre alt. Sie leben in Sippen tief in den Bergen, schürfen Erz und Edelsteine und sind die besten Schmiede Aventuriens. Armbrust und Addiermaschine sind zwergische Erfindungen.
 
 Ein Zwerg wird mit der **Feuertaufe** erwachsen; die Ehe heißt **Bund von Feuer und Erz**. Zwerge sind stur, ehrlich bis zur Unhöflichkeit und vergessen weder einen Gefallen noch eine Kränkung. Mit Drachen und Orks verbindet sie eine alte Feindschaft, mit Elfen ein gegenseitiges, leises Misstrauen. Mehr unter [Herkunft: Zwerge](#herkunft-zwerge).
+
+**Ausführlich:** [Zwerge – Kinder aus Feuer und Erz](welt/voelker/zwerge.md)
 
 | Zwergenvolk | Heimat | Wesen |
 |---|---|---|
@@ -440,11 +468,15 @@ Der Glücksritter ohne feste Ausbildung: ein verlorener Bauernsohn, eine fortgel
 
 *Typische Talente:* breit gestreut, je nach Lebensgeschichte.
 
+**Ausführlich:** [Abenteurer](welt/professionen/abenteurer.md)
+
 ### Barde
 
 Sänger, Geschichtenerzähler und Nachrichtenbringer. In Aventurien ziehen Barden von Hof zu Hof und von Schenke zu Schenke. Sie kennen Lieder über alte Helden und Gerüchte über neue. Thorwalsche Skalden, horasische Troubadoure und tulamidische Märchenerzähler haben alle denselben Kern: Sie bewegen Herzen.
 
 *Typische Talente:* Vortrag, Überzeugen, Etikette, Menschenkenntnis.
+
+**Ausführlich:** [Barde](welt/professionen/barde.md)
 
 ### Dieb / Streuner
 
@@ -452,11 +484,15 @@ Gassenkinder, Taschendiebe, Hehler und Fassadenkletterer. In Städten wie Gareth
 
 *Typische Talente:* Heimlichkeit, Diebstahl, Schlösser knacken, Gassenwissen.
 
+**Ausführlich:** [Dieb / Streuner](welt/professionen/dieb-streuner.md)
+
 ### Geweihter
 
 Diener einer der Zwölfgötter, ausgestattet mit göttlicher Macht, der **Karmaenergie**. Geweihte sind Seelsorger, Richter, Heiler oder Streiter, je nach Gottheit: eine Rondra-Geweihte zieht mit dem Schwert gegen das Böse, ein Peraine-Geweihter pflegt Kranke, ein Boron-Geweihter wacht schweigend über die Toten. Jeder Geweihte dient genau einer Gottheit und trägt ihre Gebote in die Welt.
 
 *Typische Talente:* Götter und Kulte, Liturgiekenntnis, dazu die Talente der eigenen Gottheit.
+
+**Ausführlich:** [Geweihter](welt/professionen/geweihter.md)
 
 ### Jäger / Waldläufer
 
@@ -464,11 +500,15 @@ Fährtenleser und Fallensteller, Grenzgänger zwischen Zivilisation und Wildnis.
 
 *Typische Talente:* Wildnisleben, Jagen, Sinnesschärfe, Schusswaffen.
 
+**Ausführlich:** [Jäger / Waldläufer](welt/professionen/jaeger-waldlaeufer.md)
+
 ### Krieger
 
 Ausgebildete Kämpfer mit Ehrenkodex. Im Mittelreich besuchen Krieger Kriegerakademien und erhalten einen Kriegerbrief. Viele verehren **Rondra**, die Göttin des ehrenhaften Kampfes. Daneben gibt es Ritter, Gardisten, Leibwächter und Ordenskrieger.
 
 *Typische Talente:* Bewaffnet, Kriegskunst, Reiten, Etikette.
+
+**Ausführlich:** [Krieger](welt/professionen/krieger.md)
 
 ### Magier
 
@@ -484,11 +524,15 @@ Bekannte Akademien sind die *Akademie Schwert und Stab* zu Gareth und die *Akade
 
 *Typische Talente:* Magiekunde, Gelehrsamkeit, Alchemie, dazu Zauber.
 
+**Ausführlich:** [Magier – Gelehrte der Zauberei](welt/professionen/magier.md)
+
 ### Magiedilettant
 
 Ein Mensch oder Zwerg mit einem Funken Zauberkraft, aber ohne Ausbildung. Vielleicht kann die Schäferin das Wetter spüren, vielleicht leuchten die Augen des Schmieds im Dunkeln. Dilettanten beherrschen nur wenige Zauber und werden oft für Hexen gehalten. Das ist ein guter Grund, die Heimat zu verlassen.
 
 *In Simple DSA:* zwei Grundzauber aus verschiedenen Lehrfächern, Zauberwert höchstens 3 bei der Erschaffung.
+
+**Ausführlich:** [Magiedilettant](welt/professionen/magiedilettant.md)
 
 ### Söldner
 
@@ -496,11 +540,18 @@ Kämpfer gegen Bezahlung, ohne Kriegerbrief und oft ohne Skrupel. Söldner haben
 
 *Typische Talente:* Bewaffnet, Schusswaffen, Gassenwissen, Schätzen.
 
+**Ausführlich:** [Söldner](welt/professionen/soeldner.md)
+
 ---
 
 <a id="regionen"></a>
 
 ## Die Regionen
+
+<figure class="uebersicht">
+<img src="welt/karte/aventurien.svg" alt="Schematische Karte Aventuriens mit den Regionen, wichtigen Städten, Flüssen und Gebirgen.">
+<figcaption>Aventurien um 1000 BF, schematisch und nicht maßstabsgetreu.</figcaption>
+</figure>
 
 Aventurien wird grob in **Hohen Norden, Nordaventurien, Mittelaventurien, Südaventurien** und den **Tiefen Süden** gegliedert. Die großen Mächte um 1000 BF sind das Mittelreich, das Liebliche Feld, Thorwal, das Bornland, das Kalifat der Novadis und Al'Anfa.
 
@@ -514,6 +565,8 @@ Kaiser Hal gilt als prachtliebender, den schönen Künsten zugetaner Herrscher, 
 
 *Gut für:* klassische Ritter- und Heldengeschichten, Intrigen am Hof, Kämpfe gegen Räuber, Orks und Untote.
 
+**Ausführlich:** [Das Mittelreich](welt/regionen/mittelreich.md)
+
 ### Das Liebliche Feld
 
 **Hauptstadt:** Vinsalt · **Weitere Städte:** Kuslik, Grangor, Methumis
@@ -521,6 +574,8 @@ Kaiser Hal gilt als prachtliebender, den schönen Künsten zugetaner Herrscher, 
 Erbe des alten Bosparan und seiner Horas-Kaiser, ein Land der Künste, der Wissenschaft und der Ränke. Hier trägt man Spitzenkragen und Degen, besucht Theater und Akademien und ersticht seine Rivalen mit einem Lächeln. Das Klima ist mild, die Weinberge reich.
 
 *Gut für:* Mantel-und-Degen-Abenteuer, Diebeszüge, Intrigen und Detektivgeschichten.
+
+**Ausführlich:** [Das Liebliche Feld](welt/regionen/liebliches-feld.md)
 
 ### Thorwal
 
@@ -530,17 +585,23 @@ Das Land der Seefahrer an der rauen Westküste. Thorwaler fahren in Drachenboote
 
 *Gut für:* Seefahrt, Raubzüge, Ehrenhändel, Sagen und Skaldenlieder.
 
+**Ausführlich:** [Thorwal – Land der Drachenboote](welt/regionen/thorwal.md)
+
 ### Nostria und Andergast
 
 Zwei kleine, rückständige Königreiche im Nordwesten, die sich seit Jahrhunderten in einem endlosen Krieg um ein paar Grenzdörfer befinden. Dichte Wälder, Hexen, Druiden und abergläubische Bauern prägen das Land.
 
 *Gut für:* Märchenstimmung, Hexenjagden, Grenzkonflikte mit einer Prise Humor.
 
+**Ausführlich:** [Nostria und Andergast](welt/regionen/nostria-andergast.md)
+
 ### Svellttal und Orkland
 
 Das **Svellttal** ist ein Grenzland zwischen den Reichen der Menschen und dem **Orkland**, der Heimat der Orkstämme. Die Freie Stadt **Lowangen** ist ein Schmelztiegel aus Händlern, Abenteurern und Flüchtlingen. Hier gilt oft das Recht des Stärkeren.
 
 *Gut für:* Grenzland-Abenteuer, Orkkriege, Karawanen und Wildnisreisen.
+
+**Ausführlich:** [Svellttal und Orkland](welt/regionen/svellttal-orkland.md)
 
 ### Das Bornland
 
@@ -550,25 +611,35 @@ Ein Land der Birkenwälder, Sümpfe und langen Winter im Nordosten. Der Landadel
 
 *Gut für:* Abenteuer in der Kälte, Feudalkonflikte, Handelsreisen.
 
+**Ausführlich:** [Das Bornland](welt/regionen/bornland.md)
+
 ### Der Hohe Norden
 
 Eis, Tundra und endlose Wälder. Hier leben die nomadischen **Nivesen** mit ihren Rentierherden, die **Firnelfen** und versprengte Siedler. Im Osten ragt das **Eherne Schwert** auf, das höchste Gebirge Aventuriens, Heimat von Drachen und Geheimnissen.
 
 *Gut für:* Überlebensabenteuer, Expeditionen, Begegnungen mit uralten Mächten.
 
+**Ausführlich:** [Der Hohe Norden](welt/regionen/hoher-norden.md)
+
 ### Die Tulamidenlande
 
-**Städte:** Fasar, Khunchom, Rashdul, Mherwed
+**Städte:** Fasar, Khunchom, Rashdul
 
 Das Land der Tulamiden am Fluss **Mhanadi**: uralte Städte, Basare, Märchenerzähler und Magie, die älter ist als jede Gildenakademie. **Fasar** gilt als eine der gefährlichsten und ältesten Städte des Kontinents; **Khunchom** beherbergt die berühmte Magierakademie *Drachenei*. Hier verhandelt man lange, schwört bei den Göttern und trägt Krummsäbel.
 
 *Gut für:* Abenteuer im Stil von Tausendundeiner Nacht, Magierintrigen, Schatzsuchen in alten Ruinen.
 
+**Ausführlich:** [Die Tulamidenlande](welt/regionen/tulamidenlande.md)
+
 ### Die Khôm und das Kalifat
+
+**Hauptstadt des Kalifats:** Mherwed
 
 Die große Wüste im Süden Mittelaventuriens, Heimat der **Novadis**. Sie glauben an **Rastullah**, den einen Gott, und leben nach strengen Geboten. Wasser ist Leben, Gastfreundschaft heilig, Rache eine Pflicht.
 
 *Gut für:* Wüstendurchquerungen, Ehre und Blutrache, Kulturbegegnungen.
+
+**Ausführlich:** [Die Khôm und das Kalifat](welt/regionen/khom.md)
 
 ### Aranien
 
@@ -578,11 +649,15 @@ Ein reiches Land am Meer, in dem Frauen herrschen und Männer die Rolle einnehme
 
 *Gut für:* Hofintrigen, Handel, das Spiel mit Rollenerwartungen.
 
+**Ausführlich:** [Aranien](welt/regionen/aranien.md)
+
 ### Maraskan
 
 Eine tropische Insel vor der Ostküste, voller giftiger Tiere, dichter Dschungel und eigenwilliger Menschen. Die Maraskaner verehren das Zwillingspaar **Rur und Gror** und haben eine Philosophie, die Fremde selten verstehen. Seit einigen Jahren steht die Insel unter der Besatzung des Mittelreichs. Kaiserliche Garnisonen halten die Städte, doch im Dschungel kämpfen maraskanische Rebellen weiter.
 
 *Gut für:* Dschungelabenteuer, Rebellion, Paranoia und Exotik.
+
+**Ausführlich:** [Maraskan](welt/regionen/maraskan.md)
 
 ### Al'Anfa und der Süden
 
@@ -590,9 +665,13 @@ Eine tropische Insel vor der Ostküste, voller giftiger Tiere, dichter Dschungel
 
 *Gut für:* Piratengeschichten, Intrigen in Prunkpalästen, Regenwald-Expeditionen, Befreiung von Sklaven.
 
+**Ausführlich:** [Al'Anfa und der Süden](welt/regionen/al-anfa.md)
+
 ### Zwergen- und Elfenlande
 
 Die großen Zwergenreiche liegen in den Gebirgen: **Xorlosch** ist die heilige Urheimat, **Tosch Mur** im Amboss die Feste der Ambosszwerge. Die Waldelfen leben vor allem in den **Salamandersteinen**, tief im Wald, wo Menschen selten willkommen sind.
+
+**Ausführlich:** [Zwergen- und Elfenlande](welt/regionen/zwergen-elfenlande.md)
 
 ---
 
@@ -725,3 +804,5 @@ Dieser Text ist ein Fan-Entwurf für die eigene Spielrunde. *Das Schwarze Auge*,
 - [Wiki Aventurica – Magier](https://de.wiki-aventurica.de/wiki/Magier)
 - [Aventurischer Almanach – Leseprobe Völker (Ulisses)](https://www.teilzeithelden.de/wp-content/uploads/2016/01/US25002_AventurischerAlmanach_Voelker.pdf)
 - [DSA-Schnellstartregeln (Ulisses)](https://www.ulisses-spiele.de/assets/download/DSA-Schnellstartregeln.pdf)
+
+Die Bilder auf den ausführlichen Seiten sind gemeinfreie historische Gemälde und Illustrationen, keine DSA-Illustrationen; Nachweise stehen unter [Bildquellen](welt/bilder/QUELLEN.md). Die Karten sind eigene, schematische Zeichnungen.
