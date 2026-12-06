@@ -36,8 +36,7 @@ sections:
           - { id: wurfwaffen, value: 6 }
       - id: koerper
         items:
-          - { id: akrobatik, value: 5 }
-          - { id: schwimmen, value: 8 }
+          - { id: akrobatik, value: 8 }
       - id: gesellschaft
         items:
           - { id: vortrag, value: 5 }

@@ -234,11 +234,11 @@ Der Regen hatte die Karawane in den Hof des „Zweiten Schwans“ in Lowangen ge
 
 Wirtin Ilmgard kannte das. Lowangen lag am Rand der Welt, wie die Leute aus dem Süden sagten, oder in ihrer Mitte, wie die Leute aus Lowangen fanden. Hier kam jeder durch. Sie stellte Becher auf den Tisch, ohne zu fragen, und hörte zu.
 
-Am Fenster saß ein Thorwaler, der so laut lachte, dass die Fensterläden klapperten. Ihm gegenüber ein junger Ritter aus Garetien, der sich bemühte, nicht zu zeigen, dass ihn das Lachen störte. Neben dem Kamin hatte sich ein Novadi niedergelassen, den Rücken zur Wand, und lehnte den Wein ab, den der Thorwaler ihm hinschob, mit einer Höflichkeit, die schärfer war als jede Klinge. In der Ecke saß eine Norbardin mit ihrer Tochter und zählte etwas in einem kleinen Buch, und daneben ein tulamidischer Händler, der bereits zum dritten Mal versuchte, ihr einen Teppich zu verkaufen.
+Am Fenster saß ein Thorwaler, der so laut lachte, dass die Fensterläden klapperten. Ihm gegenüber ein Fuhrmann aus Garetien, der sich bemühte, nicht zu zeigen, dass ihn das Lachen störte. Neben dem Kamin hatte sich ein Novadi niedergelassen, den Rücken zur Wand, und lehnte den Wein ab, den der Thorwaler ihm hinschob, mit einer Höflichkeit, die schärfer war als jede Klinge. In der Ecke saß eine Norbardin mit ihrer Tochter und zählte etwas in einem kleinen Buch, und daneben ein tulamidischer Händler, der bereits zum dritten Mal versuchte, ihr einen Teppich zu verkaufen.
 
 „Bei uns“, sagte der Thorwaler, „würde man über den Preis abstimmen.“
 
-„Bei uns“, sagte der Ritter, „würde der Herr den Preis festlegen.“
+„Bei uns“, sagte der Fuhrmann, „würde der Herr den Preis festlegen.“
 
 „Bei uns“, sagte der Tulamide und lächelte, „würde man darüber reden, bis die Sonne aufgeht. Und dann noch ein wenig.“
 
@@ -246,7 +246,7 @@ Der Novadi sagte nichts. Er sah zu, wie die Tochter der Norbardin, ein Mädchen 
 
 „Warum trinkst du keinen Wein?“, fragte sie auf Garethi.
 
-Die Gaststube wurde still. Der Ritter legte die Hand an den Schwertgriff, ohne es zu merken. Die Mutter hob den Kopf.
+Die Gaststube wurde still. Der Fuhrmann legte die Hand an sein Messer, ohne es zu merken. Die Mutter hob den Kopf.
 
 Der Novadi sah das Mädchen lange an. Dann antwortete er, langsam, in einem Garethi, das klang wie Sand, der über Stein rieselt: „Weil mein Gott es so will. Und weil ich in der Wüste geboren bin, wo man einen klaren Kopf braucht, um am Leben zu bleiben.“
 
@@ -254,9 +254,9 @@ Der Novadi sah das Mädchen lange an. Dann antwortete er, langsam, in einem Gare
 
 Der Novadi lächelte, zum ersten Mal an diesem Abend. „Dann haben wir beide strenge Götter.“
 
-„Ich habe eine strenge Mutter“, sagte das Mädchen, „das ist schlimmer“, und die ganze Gaststube lachte, der Thorwaler am lautesten, der Ritter ein wenig verlegen, der Tulamide mit einem Seitenblick auf die Mutter, der ihn den Teppichhandel kostete.
+„Ich habe eine strenge Mutter“, sagte das Mädchen, „das ist schlimmer“, und die ganze Gaststube lachte, der Thorwaler am lautesten, der Fuhrmann ein wenig verlegen, der Tulamide mit einem Seitenblick auf die Mutter, der ihn den Teppichhandel kostete.
 
-Ilmgard stellte dem Novadi einen Becher heißen Tee hin, mit Honig, wie man ihn im Süden trank. Er nickte ihr zu. Dann holte er ein kleines Holzspiel aus seiner Tasche, Steine und ein Brett, und zeigte dem Mädchen, wie man es spielt. Bald saßen der Thorwaler und der Ritter daneben und stritten über die Regeln, und der Tulamide behauptete, das Spiel sei eigentlich in Fasar erfunden worden.
+Ilmgard stellte dem Novadi einen Becher heißen Tee hin, mit Honig, wie man ihn im Süden trank. Er nickte ihr zu. Dann holte er ein kleines Holzspiel aus seiner Tasche, Steine und ein Brett, und zeigte dem Mädchen, wie man es spielt. Bald saßen der Thorwaler und der Fuhrmann daneben und stritten über die Regeln, und der Tulamide behauptete, das Spiel sei eigentlich in Fasar erfunden worden.
 
 Später, als alle schliefen, wischte Ilmgard die Tische ab und dachte, dass es in Lowangen eigentlich immer so war. Elf Fremde, elf Götter, elf Arten, einen Preis auszuhandeln. Und am Ende ein Spiel, über das alle streiten konnten.
 
@@ -290,9 +290,9 @@ Später, als alle schliefen, wischte Ilmgard die Tische ab und dachte, dass es i
 > *„Ihr Menschen fragt, wie alt wir werden. Wir fragen, wie lange ein Lied dauert. Es dauert, solange jemand singt.“*
 > — Lariel Silberweide, Waldelfe aus den Salamandersteinen
 
-<figure>
-<img src="welt/bilder/elfen-tanz.jpg" alt="Im Abendlicht tanzt ein Reigen hell gekleideter, schwebender Gestalten über eine Wiese, im Hintergrund ein kahler Baum und ein ferner Reiter.">
-<figcaption>Ein Reigen in der Dämmerung, von fern beobachtet. <em>Nils Blommér, 1850 (gemeinfrei)</em></figcaption>
+<figure class="hochformat">
+<img src="welt/bilder/elfen-wald.jpg" alt="Ein alter, dämmriger Wald mit hohen, moosbewachsenen Stämmen, zwischen denen von fern Licht hereinfällt; im Vordergrund ein stiller Waldtümpel.">
+<figcaption>Ein alter Wald. <em>Asher Brown Durand, 1855 (gemeinfrei)</em></figcaption>
 </figure>
 
 | | |
@@ -309,7 +309,9 @@ Später, als alle schliefen, wischte Ilmgard die Tische ab und dachte, dass es i
 
 Elfen sind schön auf eine Art, die Menschen verunsichert. Sie sind hochgewachsen und schlank, ihre Bewegungen sind leicht und ohne Eile, und ihre großen, schräg stehenden Augen scheinen Dinge zu sehen, die anderen entgehen. Ihre spitzen Ohren hören das Rascheln einer Maus im Laub und die Lüge in einer freundlichen Stimme. Sie altern kaum sichtbar: Ein Elf, der aussieht wie ein junger Mann, hat vielleicht schon den Großvater des Fürsten gekannt, der ihn heute bewirtet.
 
-Was Menschen an Elfen am meisten befremdet, ist ihr Verhältnis zur Zeit. Ein Sommer ist für einen Elfen ein Atemzug, ein Menschenleben ein langer Tag. Elfen haben Geduld, die an Gleichgültigkeit grenzt, und sie können in einem Augenblick zornig oder ausgelassen werden und im nächsten alles vergessen haben. Eile gilt ihnen als Zeichen dafür, dass etwas aus dem Gleichgewicht geraten ist. Besitz verstehen die meisten nicht: Der Apfel gehört dem, der ihn isst, der Bogen dem, der ihn gerade braucht. Und Scham über den eigenen Körper ist ihnen ebenso fremd wie Geld.
+Was Menschen an Elfen am meisten befremdet, ist ihr Verhältnis zur Zeit. Ein Sommer ist für einen Elfen ein Atemzug, ein Menschenleben ein langer Tag. Elfen haben eine Geduld, die Menschen für Kälte halten, und ein Gedächtnis, das sie erschreckt: Ein Elf erinnert sich an den Wald, der dort stand, wo heute ein Dorf liegt, und an den Namen dessen, der ihn gerodet hat. Elfen lachen selten laut und zürnen selten offen, aber sie vergessen nichts. Eile gilt ihnen als Zeichen dafür, dass etwas aus dem Gleichgewicht geraten ist. Besitz verstehen die meisten nicht: Der Apfel gehört dem, der ihn isst, der Bogen dem, der ihn gerade braucht.
+
+Über allem liegt eine leise Trauer. Die Elfen wissen, dass ihre große Zeit vorüber ist. Ihre Vorfahren, die Hochelfen, bauten Städte aus Licht und Stein und gingen an ihrem eigenen Hochmut zugrunde, lange bevor die Menschen das Land beherrschten. Die heutigen Elfen sind wenige, ihre Wälder werden kleiner, und Jahr für Jahr rücken Axt und Pflug der Menschen ein Stück näher. Sie stemmen sich nicht gegen diesen Lauf der Dinge. Aber sie singen von dem, was war, damit es nicht ganz vergeht.
 
 #### Mandra und das Lied
 
@@ -325,20 +327,15 @@ Elfen beten zu niemandem. Sie sehen die Welt bewegt von zwei Kräften: **nurdra*
 
 Die größte Angst eines Elfen trägt den Namen **badoc**: unelfisch werden, des Elfischen beraubt. Badoc wird, wer Besitz anhäuft, nach Macht strebt, berechnet statt fühlt, und wer das Lied verlernt. Was genau badoc ist, darüber streiten die Elfen selbst; für eine Waldelfe ist schon ein Haus mit verschlossener Tür bedenklich, für einen Auelfen erst der Händler, der seine Sippe betrügt. Gefürchtet wird es von allen. Ein Elf, der badoc geworden ist, wird gemieden, und keiner singt mehr mit ihm.
 
-<figure class="karte">
-<img src="welt/bilder/elfen-wald.jpg" alt="Morgenlicht fällt durch einen dichten, nebligen Kiefernwald, Bärenjunge klettern auf einem umgestürzten Baumstamm.">
-<figcaption>Morgen im tiefen Wald. <em>Iwan Schischkin und Konstantin Sawizki, 1889 (gemeinfrei)</em></figcaption>
-</figure>
-
 #### Leben in der Sippe
 
-Elfen leben in kleinen **Sippen** von ein paar Dutzend Köpfen, ohne Fürsten, ohne Gesetze, ohne Rangordnung. Man folgt denen, deren Rat sich bewährt hat, und wer anderer Meinung ist, geht seiner eigenen Wege, bis die Meinungen wieder zusammenfinden. Die Sippe jagt, sammelt, singt und erzählt. Ihre Behausungen wachsen aus lebendigem Holz, aus Ranken, Ästen und Moos, und sie sind so mit dem Wald verflochten, dass ein Mensch an einem Elfendorf vorbeigehen kann, ohne es zu bemerken.
+Elfen leben in kleinen **Sippen** von ein paar Dutzend Köpfen, ohne Fürsten, ohne Gesetze, ohne Rangordnung. Man folgt denen, deren Rat sich bewährt hat, und wer anderer Meinung ist, geht seiner eigenen Wege, bis die Meinungen wieder zusammenfinden. Die Sippe jagt, sammelt, singt und erzählt, und sie wacht über ihren Wald. Elfische Bogenschützen gehören zu den besten Aventuriens; wer mit Feuer und Axt in einen Elfenwald kommt, lernt sie kennen, bevor er sie sieht. Ihre Behausungen wachsen aus lebendigem Holz, aus Ranken, Ästen und Moos, und sie sind so mit dem Wald verflochten, dass ein Mensch an einem Elfendorf vorbeigehen kann, ohne es zu bemerken.
 
 Jeder Elf sucht im Lauf seines Lebens nach seinem **Lebenszweck**: einer Aufgabe, einem Ort, einem Lied, das nur er singen kann. Manche finden ihn nach wenigen Jahrzehnten, manche nach Jahrhunderten, manche nie. Wer ihn erfüllt hat, beginnt sanft zu verwelken, und die Sippe singt für ihn, bis er geht. Deshalb ziehen so viele junge Elfen hinaus: Der Zweck, den sie suchen, liegt nicht immer im eigenen Wald.
 
 #### Die Elfenvölker
 
-**Auelfen** leben in den Flussauen, oft nahe an menschlichen Dörfern. Sie sind die Elfen, die Menschen am häufigsten treffen: neugierig, gesellig, mit einem Sinn für Handel und Tausch. Sie kennen Geld, verstehen es aber eher als lustiges Spiel denn als Wert. Ein Auelf auf dem Jahrmarkt ist kein seltener Anblick, und viele Halbelfen haben einen auelfischen Elternteil.
+**Auelfen** leben in den Flussauen, oft nahe an menschlichen Dörfern. Sie sind die Elfen, die Menschen am häufigsten treffen: neugierig, gesellig, mit einem Sinn für Handel und Tausch. Sie kennen Geld, halten es aber für eine Sitte der Menschen, die man mitmacht, ohne sie ernst zu nehmen. Ein Auelf auf dem Jahrmarkt ist kein seltener Anblick, und viele Halbelfen haben einen auelfischen Elternteil.
 
 **Waldelfen** leben tief in den alten Wäldern, vor allem in den **Salamandersteinen**. Sie sind zurückgezogen, traditionsbewusst und misstrauisch gegenüber allem, was nach Rauch und Eisen riecht. Wer ungebeten in ihr Gebiet eindringt, merkt es meist erst, wenn ein Pfeil vor seinen Füßen im Boden steckt, als freundliche erste Warnung. → [Herkunft: Elfen](#herkunft-elfen)
 
@@ -348,6 +345,11 @@ Jeder Elf sucht im Lauf seines Lebens nach seinem **Lebenszweck**: einer Aufgabe
 
 Von den **Hochelfen**, die vor langer Zeit Städte aus Licht und Stein bauten, sind nur Ruinen, Lieder und Rätsel geblieben. Wer in einem alten Wald einen Torbogen findet, in den Zeichen eingeschnitten sind, die kein Gelehrter lesen kann, steht vielleicht vor einem ihrer Überreste. → [Zwergen- und Elfenlande](#region-zwergen-elfenlande)
 
+<figure class="karte">
+<img src="welt/bilder/elfen-ruinen.jpg" alt="Im Mondlicht ragt eine einzelne, von Ranken umwachsene Säule aus den Ruinen einer Stadt am Ufer eines stillen Sees.">
+<figcaption>Was von einer großen Zeit bleibt. <em>Thomas Cole, 1836 (gemeinfrei)</em></figcaption>
+</figure>
+
 #### Elfen und die anderen Völker
 
 Elfen und **Menschen** faszinieren einander. Elfen finden Menschen laut, gierig und kurzlebig, aber auch rührend, mutig und manchmal erstaunlich musikalisch. Menschen halten Elfen für schön, hochnäsig, unsterblich und allwissend; die ersten beiden Urteile sind oft richtig, die letzten beiden nie. Mit **Zwergen** verbindet die Elfen ein altes, leises Misstrauen: Zwerge wühlen im Stein und hören das Lied nicht, Elfen singen, wenn gearbeitet werden müsste. Die **Orks** sind für Elfen ein Übel, das nur nimmt und nichts zurückgibt.
@@ -356,27 +358,39 @@ Elfen und **Menschen** faszinieren einander. Elfen finden Menschen laut, gierig 
 
 ##### Der Köhler
 
-Answin war Köhler, wie sein Vater und dessen Vater, und er hatte gelernt, dass der Wald nachts andere Geräusche macht als am Tag. Er kannte das Knacken der Äste, wenn ein Hirsch vorbeizog, das Kratzen des Dachses, das Seufzen des Meilers, wenn das Holz darin langsam zu Kohle wurde. Was er in jener Nacht hörte, kannte er nicht.
+Wulf war Köhler, wie sein Vater und dessen Vater, und er hatte gelernt, dass der Wald nachts andere Geräusche macht als am Tag. Er kannte das Knacken der Äste, wenn ein Hirsch vorbeizog, das Kratzen des Dachses, das Seufzen des Meilers, wenn das Holz darin langsam zu Kohle wurde.
 
-Es war Gesang. Kein Lied, das man in der Schenke singt, ohne Worte, die er verstand, und doch war es, als würde es von etwas erzählen, das er vergessen hatte. Answin hatte sich am Nachmittag die Hand am Meiler verbrannt, schlimm, die Haut war rot und schon voller Blasen. Er stand auf, die Hand an die Brust gedrückt, und folgte dem Gesang.
+In jener Nacht hörte er nichts. Gar nichts. Davon wachte er auf.
 
-Am Rand der Lichtung blieb er stehen. Auf der Wiese, die er seit dreißig Jahren kannte, tanzten Gestalten im Mondlicht. Sie waren hell gekleidet, ihr Haar fiel ihnen offen über die Schultern, und ihre Füße schienen das Gras kaum zu berühren. Es waren vielleicht zwanzig, vielleicht mehr, und sie bewegten sich wie Nebel über einem Fluss: alle zusammen und jede für sich.
+Der Meiler rauchte still vor sich hin, das Feuer davor war heruntergebrannt. Am Rand der Lichtung, dort, wo die Quelle aus dem Fels kam, stand jemand.
 
-Answins Großmutter hatte ihm von solchen Nächten erzählt. Wer den Elfen beim Tanz zusieht, hatte sie gesagt, der kommt erst nach hundert Jahren nach Hause, oder er kommt gar nicht wieder. Answin wusste, dass er umkehren sollte. Er blieb trotzdem stehen.
+Wulf griff nach der Axt. Ein Pfeil fuhr neben seiner Hand in den Boden, so nah, dass die Federn sein Handgelenk streiften. Er ließ die Axt liegen.
 
-Eine der Gestalten löste sich aus dem Reigen und kam auf ihn zu. Sie war groß, größer als er, und ihre Augen waren im Mondlicht hell wie Wasser. Sie betrachtete ihn ohne Angst und ohne Freundlichkeit, so wie man ein Reh betrachtet, das zu nahe ans Feuer gekommen ist.
+Die Gestalt kam näher. Sie war groß, größer als jeder Mann im Dorf, in einen Mantel gehüllt, der im Mondlicht die Farbe von Baumrinde hatte, und auf ihrem Bogen lag schon der nächste Pfeil. Ihr Gesicht war glatt und jung. Ihre Augen waren es nicht.
 
-„Du bist der, der den Wald verbrennt“, sagte sie. Ihre Stimme hatte einen fremden Klang, als würde sie jedes Wort ein wenig singen.
+„Dein Meiler raucht an der Quelle“, sagte die Elfe. Ihre Stimme war leise, und jedes Wort klang, als hätte sie es lange abgewogen. „Das Wasser schmeckt nach Asche, bis hinunter zu den Weiden. Die Hirsche trinken nicht mehr dort.“
 
-„Nur das tote Holz“, sagte Answin. Seine Stimme zitterte. „Nur was der Sturm geworfen hat. Mein Vater hat es so gehalten und ich auch.“
+„Ich nehme nur totes Holz“, sagte Wulf. Seine Stimme zitterte. „Nur was der Sturm geworfen hat. Mein Vater hat es so gehalten und ich auch.“
 
-Sie schwieg lange. Dann nahm sie seine verbrannte Hand in ihre beiden Hände, ohne zu fragen, und begann leise zu summen. Es war ein Ton, der klang, als käme er aus dem Boden. Answin spürte, wie die Hitze aus seiner Haut wich, wie wenn man die Hand in einen kalten Bach hält, nur tiefer.
+„Ich weiß.“ Sie sah an ihm vorbei, auf den Meiler, auf die Quelle, auf die alte Eiche dahinter. „Der Vater deines Vaters hat an dieser Stelle gestanden. Er hat mir ein Versprechen gegeben, als die Eiche dort so dünn war wie dein Arm: dass sein Feuer die Quelle nicht berührt. Er hat es gehalten, solange er lebte.“
 
-„Das tote Holz ist zerza“, sagte sie, als sie fertig war. „Du gibst es dem Feuer, das Feuer gibt es dem Boden. Das ist gut.“ Sie ließ seine Hand los. „Aber dein Meiler raucht an der Quelle. Bring ihn weg von dort.“
+Wulf sah die Eiche an. Sie war älter als das Dorf.
 
-Dann drehte sie sich um und ging zurück zum Reigen, und als Answin blinzelte, war die Wiese leer und nur noch Tau im Gras.
+„Er ist lange tot“, sagte er schließlich.
 
-Er kam nicht nach hundert Jahren nach Hause, sondern im Morgengrauen. Seine Hand war heil, nur eine helle Stelle blieb, wie eine Narbe, die schon Jahre alt ist. Er erzählte niemandem davon. Aber im Frühling baute er seinen Meiler neu, eine halbe Meile weiter flussab, weg von der Quelle. Und manchmal, in hellen Nächten, ließ er am Waldrand einen Laib Brot liegen. Am Morgen war er immer fort. Wahrscheinlich die Füchse.
+„Ja.“ Für einen Augenblick lag etwas in ihrem Gesicht, das Wulf nicht verstand: eine Trauer, die nicht ihm galt und nicht seinem Großvater, sondern etwas viel Älterem. „Ihr geht so schnell. Man lernt einen von euch kennen, und wenn man sich umdreht, ist er Erde, und sein Enkel hat das Versprechen nie gehört.“
+
+Sie zog ihren Pfeil aus dem Boden und sah auf Wulfs Hand. Er hatte sie sich am Nachmittag am Meiler verbrannt, die Haut war rot und voller Blasen. Ohne zu fragen, nahm sie die Hand in ihre und summte einen einzigen tiefen Ton, der klang, als käme er aus dem Boden. Die Hitze wich aus der Haut, wie wenn man die Hand in einen kalten Bach hält, nur tiefer.
+
+„Bring deinen Meiler fort von der Quelle“, sagte sie. „Dann gilt das Versprechen weiter.“
+
+Dann war sie fort, und Wulf hatte sie nicht gehen sehen.
+
+Im Frühling baute er seinen Meiler neu, eine halbe Meile weiter flussab. Er erzählte seinem Sohn davon und später seinem Enkel, und er sagte ihnen, sie sollten es nicht vergessen.
+
+Als er alt war, so alt, dass er nicht mehr in den Wald ging, saß er an einem Herbstabend vor seiner Hütte. Am Waldrand stand eine große Gestalt in einem Mantel von der Farbe der Baumrinde und sah zu ihm herüber, und ihr Gesicht war so glatt und jung wie in jener Nacht. Sie hob die Hand, nur ein wenig. Wulf hob seine, die mit der hellen Stelle, wo einmal die Brandblase gewesen war.
+
+Dann war der Waldrand leer.
 
 </div>
 
@@ -392,7 +406,7 @@ Er kam nicht nach hundert Jahren nach Hause, sondern im Morgengrauen. Seine Hand
 
 Dazu kommt ***mandra***, die Seelenkraft, die in jedem Elfen fließt und aus der elfische Zauberei entsteht: harmonisch, im Einklang mit der Welt, gesungen statt gesprochen. Ihr Gegenbegriff ist ***taubra***, erzwungene, willkürliche Magie, wie sie Elfen bei den Gildenmagiern der Menschen sehen.
 
-**Alltag:** Waldelfen leben in kleinen Sippen tief in den Wäldern, vor allem in den Salamandersteinen. Ihre Behausungen wachsen aus lebendigem Holz, oft kaum vom Wald zu unterscheiden. Sie jagen, sammeln, singen und erzählen; Geld, Eigentum und Scham kennen sie nicht, und eine feste Rangordnung gibt es nicht: Man hört auf die, deren Rat sich bewährt hat. Zeit vergeht für Elfen anders. Ein Sommer ist ein Atemzug, und Eile gilt als Zeichen dafür, dass etwas nicht stimmt. Jeder Elf sucht nach seinem eigenen Lebenszweck. Hat er ihn erfüllt, beginnt er sanft zu verwelken.
+**Alltag:** Waldelfen leben in kleinen Sippen tief in den Wäldern, vor allem in den Salamandersteinen. Ihre Behausungen wachsen aus lebendigem Holz, oft kaum vom Wald zu unterscheiden. Sie jagen, sammeln, singen, erzählen und bewachen ihren Wald; Geld und Eigentum kennen sie nicht, und eine feste Rangordnung gibt es nicht: Man hört auf die, deren Rat sich bewährt hat. Zeit vergeht für Elfen anders. Ein Sommer ist ein Atemzug, und Eile gilt als Zeichen dafür, dass etwas nicht stimmt. Jeder Elf sucht nach seinem eigenen Lebenszweck. Hat er ihn erfüllt, beginnt er sanft zu verwelken.
 
 **Heilig:** die Sippe und ihr gemeinsames Lied, der lebendige Wald, Gastfreundschaft gegenüber denen, die der Wald duldet. **Schande:** Gier, Lüge aus Berechnung, ein Baum, der ohne Not fällt, ein Versprechen, das man bricht.
 
@@ -415,7 +429,7 @@ Dazu kommt ***mandra***, die Seelenkraft, die in jedem Elfen fließt und aus der
 - *Orks:* „Sie nehmen und geben nichts zurück. Wo sie durchziehen, verstummt der Wald.“
 - *Gildenmagier:* „Sie zwingen die Kraft, statt ihr zuzuhören. Das ist taubra, und es endet nicht gut.“
 
-**So sehen dich die anderen:** hochnäsig, launisch, unheimlich schön, gefährlich mit dem Bogen und unberechenbar mit Zaubern. Viele Menschen halten Elfen für unsterblich und allwissend; beides stimmt nicht.
+**So sehen dich die anderen:** hochmütig, unnahbar, unheimlich schön, gefährlich mit dem Bogen und unberechenbar mit Zaubern. Viele Menschen halten Elfen für unsterblich und allwissend; beides stimmt nicht.
 
 **Fragen an deinen Helden:**
 
@@ -425,9 +439,9 @@ Dazu kommt ***mandra***, die Seelenkraft, die in jedem Elfen fließt und aus der
 
 #### Am Spieltisch
 
-**Elfen in Simple DSA:** Elfen verfügen über **Astralenergie** und können Zauber erlernen, ohne Magier zu sein. Wie sie zaubern, ob singend, summend oder tanzend, ist Beschreibung und ändert die Regeln nicht. Ein Elf, der die Weihe empfängt, verzichtet auf seine Zauberkraft; da Elfen keine Götter verehren, ist das eine sehr ungewöhnliche Wahl, die eine gute Geschichte braucht. Gut passen Jäger und Waldläufer, Barden, Abenteurer und Krieger mit dem Bogen.
+**Elfen in Simple DSA:** Elfen verfügen über **Astralenergie** und können Zauber erlernen, ohne Magier zu sein. Wie sie zaubern, ob singend oder summend, ist Beschreibung und ändert die Regeln nicht. Ein Elf, der die Weihe empfängt, verzichtet auf seine Zauberkraft; da Elfen keine Götter verehren, ist das eine sehr ungewöhnliche Wahl, die eine gute Geschichte braucht. Gut passen Jäger und Waldläufer, Barden, Abenteurer und Krieger mit dem Bogen.
 
-**Einen Elfen spielen:** Lass dir Zeit, wo die anderen hetzen, und werde ungeduldig, wo sie trödeln. Staune über Dinge, die Menschen selbstverständlich finden: Geld, Türschlösser, Uhren, Schuldscheine. Halte Abstand zu allem, was nach Besitz riecht, und frag dich jeden Abend leise, ob du heute ein wenig badoc geworden bist. Fragen, die helfen:
+**Einen Elfen spielen:** Lass dir Zeit, wo die anderen hetzen. Sprich von Dingen, die für die Menschen längst Geschichte sind, als wären sie gestern gewesen, und trauere ein wenig um das, was dein Volk verloren hat. Staune über Dinge, die Menschen selbstverständlich finden: Geld, Türschlösser, Uhren, Schuldscheine. Halte Abstand zu allem, was nach Besitz riecht, und frag dich jeden Abend leise, ob du heute ein wenig badoc geworden bist. Fragen, die helfen:
 
 - Was suchst du in der Welt der Menschen, und weiß deine Sippe davon?
 - Welches Lied hast du zuletzt im Salasandra geteilt?
@@ -472,7 +486,7 @@ Dazu kommt ***mandra***, die Seelenkraft, die in jedem Elfen fließt und aus der
 
 #### Dazwischen
 
-Ein Halbelf gehört zu zwei Völkern und zu keinem ganz. Bei Menschen ist er zu still, zu schön, zu langsam im Altern, und die Leute erzählen sich hinter seinem Rücken, dass seine Mutter wohl mit dem Elfenvolk getanzt habe. Bei Elfen ist er zu laut, zu ungeduldig, zu sehr von der Zeit getrieben, und er hört ihr Lied nur wie durch eine Wand. Die meisten Halbelfen lernen früh, beides zu verbergen: die Ohren unter dem Haar, die Hast hinter einer ruhigen Miene, je nachdem, wo sie gerade sind.
+Ein Halbelf gehört zu zwei Völkern und zu keinem ganz. Bei Menschen ist er zu still, zu schön, zu langsam im Altern, und die Leute erzählen sich hinter seinem Rücken, dass seine Mutter sich wohl mit dem Elfenvolk eingelassen habe. Bei Elfen ist er zu laut, zu ungeduldig, zu sehr von der Zeit getrieben, und er hört ihr Lied nur wie durch eine Wand. Die meisten Halbelfen lernen früh, beides zu verbergen: die Ohren unter dem Haar, die Hast hinter einer ruhigen Miene, je nachdem, wo sie gerade sind.
 
 Dieses Dazwischen ist Last und Gabe zugleich. Halbelfen sind oft die besten Vermittler, Übersetzer und Kundschafter, die es gibt, weil sie die Vorurteile beider Seiten von innen kennen. Sie sind geborene Wanderer. Wer nirgends ganz zu Hause ist, kann überall ein wenig zu Hause sein.
 
@@ -491,8 +505,8 @@ Halbelfen leben länger als Menschen und kürzer als Elfen. Sie bleiben lange ju
 Viele Halbelfen ziehen deshalb irgendwann fort. Nicht weil sie fliehen, sondern weil sie die Abschiede nicht mehr ertragen. Sie werden Wanderer, Abenteurer, Boten, und sie lernen, Freundschaften für eine Weile zu schließen statt für immer.
 
 <figure class="karte">
-<img src="welt/bilder/halbelfen-wanderer.jpg" alt="Ein Wanderer mit Stock steht von hinten gesehen auf einem Felsen und blickt über ein Meer aus Nebel und Bergkuppen.">
-<figcaption>Zwischen den Welten. <em>Caspar David Friedrich, um 1817 (gemeinfrei)</em></figcaption>
+<img src="welt/bilder/halbelfen-nebel.jpg" alt="Morgennebel liegt über einem bewaldeten Gebirge, nur einzelne Kuppen und Baumwipfel ragen heraus.">
+<figcaption>Zwischen den Welten. <em>Caspar David Friedrich, 1808 (gemeinfrei)</em></figcaption>
 </figure>
 
 #### Das elfische Erbe
@@ -503,7 +517,7 @@ Wie Halbelfen zaubern, hängt davon ab, wo sie es gelernt haben. Wer bei Elfen a
 
 #### Wie die anderen sie sehen
 
-**Menschen** sehen in Halbelfen oft das Elfische und begegnen ihnen mit derselben Mischung aus Bewunderung und Misstrauen wie den Elfen selbst. In abgelegenen Dörfern gelten sie schnell als Wechselbälger, als Unglücksbringer oder als Beweis, dass irgendwer sich mit dem Feenvolk eingelassen hat. In Städten sind sie eher eine Kuriosität, und wer gut aussieht und gut singen kann, hat es leichter.
+**Menschen** sehen in Halbelfen oft das Elfische und begegnen ihnen mit derselben Mischung aus Bewunderung und Misstrauen wie den Elfen selbst. In abgelegenen Dörfern gelten sie schnell als Wechselbälger, als Unglücksbringer oder als Beweis, dass irgendwer sich mit den Spitzohren eingelassen hat. In Städten sind sie eher eine Kuriosität, und wer gut aussieht und gut singen kann, hat es leichter.
 
 **Elfen** sind meist freundlich zu Halbelfen, aber auf eine Weise, die verletzen kann: wie zu einem Gast, der nicht ganz versteht, wo er ist. Manche Sippen nehmen Halbelfen auf, andere nicht. Kaum eine hält sie für ihresgleichen.
 
@@ -668,7 +682,7 @@ Von allen Feinden der Zwerge sind die **Drachen** die ältesten. Drachen horten 
 
 Mit den **Orks** gibt es nichts zu bereden. Sie überfallen die Bingen, seit es Bingen gibt, und die Zwerge vergessen keinen Überfall.
 
-Das Verhältnis zu den **Elfen** ist kühl. Elfen sind leichtfertig, sagen die Zwerge, singen statt zu arbeiten und erinnern sich nicht an das, was sie gestern versprochen haben. Elfen finden Zwerge taub für alles Lebendige. Wenn ein Zwerg und ein Elf trotzdem Freunde werden, ist das eine der stabilsten Freundschaften, die es gibt, weil beide wissen, was sie dafür überwinden mussten.
+Das Verhältnis zu den **Elfen** ist kühl. Elfen sind hochmütig, sagen die Zwerge, singen statt zu arbeiten und tun, als gehöre ihnen jeder Baum, nur weil sie ihn haben wachsen sehen. Elfen finden Zwerge taub für alles Lebendige. Wenn ein Zwerg und ein Elf trotzdem Freunde werden, ist das eine der stabilsten Freundschaften, die es gibt, weil beide wissen, was sie dafür überwinden mussten.
 
 Mit den **Menschen** treiben Zwerge Handel, und viele Zwerge leben in menschlichen Städten als Schmiede, Baumeister und Geldwechsler. Man schätzt sich, versteht sich aber nur halb: Menschen leben zu schnell, Zwerge zu langsam.
 
@@ -728,7 +742,7 @@ Als Gilma am Abend ihren Namen unten an die Wand meißelte, stand ihr Vater nebe
 **Blick auf die anderen:**
 
 - *Menschen:* „Fleißig sind sie, das muss man ihnen lassen. Aber sie sterben, bevor sie etwas richtig gelernt haben.“
-- *Elfen:* „Flatterhaft. Singen, wenn sie arbeiten sollten, und vergessen, was sie gestern gesagt haben.“
+- *Elfen:* „Hochmütig. Singen, wenn sie arbeiten sollten, und reden von jedem Baum, als hätten sie ihn selbst gepflanzt.“
 - *Orks:* „Feinde seit Anbeginn. Da gibt es nichts zu bereden.“
 - *Drachen:* „Gierige Diebe, die auf fremdem Gold schlafen. Angrosch wird es ihnen heimzahlen, und wir helfen ihm dabei.“
 
@@ -738,7 +752,7 @@ Als Gilma am Abend ihren Namen unten an die Wand meißelte, stand ihr Vater nebe
 
 #### Am Spieltisch
 
-**Zwerge in Simple DSA:** Zwerge haben keine angeborene Zauberkraft wie Elfen. Ein zwergischer Held kann aber Magiedilettant sein, denn auch unter Zwergen wird hin und wieder jemand mit einem Funken Astralkraft geboren, oder als Geweihter Angrosch dienen; im Charaktergenerator wählst du dafür **Ingerimm**. Am besten passen Krieger, Söldner, Abenteurer und Handwerker mit Kampferfahrung.
+**Zwerge in Simple DSA:** Zwerge haben keine angeborene Zauberkraft wie Elfen. Ein zwergischer Held kann aber Magiedilettant sein, denn auch unter Zwergen wird hin und wieder jemand mit einem Funken Astralkraft geboren, oder als Geweihter Angrosch dienen; im Charaktergenerator wählst du dafür **Ingerimm**. Am besten passen Krieger, Söldner, Abenteurer und Handwerker mit Kampferfahrung; das Talent **Handwerk** gehört zu fast jedem Zwerg.
 
 **Einen Zwerg spielen:** Denk in Jahrzehnten, nicht in Tagen. Halte jedes Versprechen, auch die dummen. Bewerte alles, was du in die Hand nimmst, nach seiner Machart. Zeig Gefühle selten, aber dann richtig. Und vergiss nie, wer dir einen Gefallen getan hat oder eine Kränkung zugefügt.
 
@@ -1141,7 +1155,7 @@ Als die Frau zu Hause ihre Börse öffnete, waren darin vier Kreuzer und ein Sil
 
 #### Am Spieltisch
 
-**Diebe in Simple DSA:** Ein Dieb oder Streuner ist ein **gewöhnlicher Held**: Er kann alle Talente lernen, aber keine Zauber und keine Liturgien. Typische Talente sind **Heimlichkeit**, **Diebstahl**, **Schlösser knacken** und **Gassenwissen**, dazu Akrobatik, Menschenkenntnis, Überzeugen und eine kleine Waffe, die sich gut verstecken lässt.
+**Diebe in Simple DSA:** Ein Dieb oder Streuner ist ein **gewöhnlicher Held**: Er kann alle Talente lernen, aber keine Zauber und keine Liturgien. Typische Talente sind **Heimlichkeit**, **Fingerfertigkeit**, **Schlösser knacken** und **Gassenwissen**, dazu Athletik, Menschenkenntnis, Überzeugen und eine kleine Waffe, die sich gut verstecken lässt.
 
 **Einen Dieb spielen:** Dein Held sieht die Welt anders als die anderen: Wo sie eine Tür sehen, sieht er ein Schloss; wo sie einen Fürsten sehen, sieht er eine Börse; wo sie einen Wachmann sehen, sieht er einen Mann, der seinen Lohn zu spät bekommt. Er hat Regeln, auch wenn sie nicht die des Gesetzes sind. Fragen, die helfen:
 
@@ -1424,7 +1438,7 @@ Als sie Jorbe am Abend davon erzählte, nickte er nur langsam. Dann stand er auf
 
 **Typische Talente:** Wildnisleben, Jagen, Sinnesschärfe, Schusswaffen.
 
-**Jäger und Waldläufer in Simple DSA:** Jäger sind gewöhnliche Helden. Sie können alle Talente lernen, aber keine Zauber oder Liturgien. Typisch sind **Wildnisleben**, **Jagen**, **Sinnesschärfe** und **Schusswaffen**, dazu oft **Fesseln** (für Fallen und Knoten), **Heimlichkeit** und **Heilkunde** für die Versorgung unterwegs. Wer Firun oder Ifirn nicht nur verehrt, sondern ihnen dient, spielt einen **Geweihten des Firun**; siehe [Geweihte](#profession-geweihter).
+**Jäger und Waldläufer in Simple DSA:** Jäger sind gewöhnliche Helden. Sie können alle Talente lernen, aber keine Zauber oder Liturgien. Typisch sind **Wildnisleben**, **Jagen**, **Sinnesschärfe** und **Schusswaffen**, dazu oft **Heimlichkeit** und **Heilkunde** für die Versorgung unterwegs. Fallen stellt man mit Jagen, Knoten und Fesseln gehören zu Wildnisleben. Wer Firun oder Ifirn nicht nur verehrt, sondern ihnen dient, spielt einen **Geweihten des Firun**; siehe [Geweihte](#profession-geweihter).
 
 **Einen Jäger spielen:** Du redest wenig und siehst viel. Du misstraust Städten, Papier und Leuten, die laut sind. Du teilst dein Essen, ohne darüber zu sprechen, und du wirst unruhig, wenn du zu lange unter einem Dach schläfst. Fragen, die helfen:
 
@@ -1455,17 +1469,17 @@ Als sie Jorbe am Abend davon erzählte, nickte er nur langsam. Dann stand er auf
 > *„Jeder Narr kann ein Schwert schwingen. Ein Krieger weiß, wann er es ziehen muss, und, was schwerer ist, wann er es in der Scheide lässt.“*
 > — Wahlspruch über dem Tor einer Kriegerakademie in Weiden
 
-<figure class="hochformat">
-<img src="welt/bilder/krieger-ritterschlag.jpg" alt="Eine Edelfrau in weißem Kleid berührt mit einem Schwert die Schulter eines knienden Ritters, Gefolgsleute sehen zu.">
-<figcaption>Der Ritterschlag. <em>Edmund Blair Leighton, 1901 (gemeinfrei)</em></figcaption>
+<figure>
+<img src="welt/bilder/krieger-fechtbuch.jpg" alt="Buchmalerei: Zwei Fechter in Wams und Beinlingen stehen sich mit Langschwertern gegenüber, der eine setzt zum Hieb an, der andere bindet die Klinge.">
+<figcaption>Ein Lehrstück aus dem Fechtbuch. <em>Hans Talhoffer, 15. Jahrhundert (gemeinfrei)</em></figcaption>
 </figure>
 
 | | |
 |---|---|
-| **Ausbildung** | mehrere Jahre an einer Kriegerakademie, als Knappe bei einem Ritter oder in einem Orden |
-| **Abschluss** | der **Kriegerbrief**, eine gesiegelte Urkunde der Akademie; für Ritter der Ritterschlag |
+| **Ausbildung** | mehrere Jahre an einer Kriegerakademie oder Fechtschule, bei einem Lehrmeister oder in einem Orden |
+| **Abschluss** | der **Kriegerbrief**, eine gesiegelte Urkunde der Akademie |
 | **Göttin** | **Rondra**, die Herrin des ehrenhaften Kampfes, des Sturms und des Donners |
-| **Wo man sie findet** | Heer und Garde, Burgen und Grenzfesten, Leibwachen, Duellplätze, Turniere |
+| **Wo man sie findet** | Heer und Garde, Stadtwachen, Grenzfesten, Leibwachen, Fechtschulen, Duellplätze, Turniere |
 | **Kodex** | Ehre, Treue, Schutz der Schwachen, offener Kampf |
 | **Ansehen** | hoch, vor allem im Mittelreich; Krieger gelten als Stütze der Ordnung |
 
@@ -1473,11 +1487,11 @@ Als sie Jorbe am Abend davon erzählte, nickte er nur langsam. Dann stand er auf
 
 Kämpfen kann in Aventurien fast jeder ein bisschen. Bauern greifen zur Mistgabel, Händler tragen Kurzschwerter, und in jedem Dorf gibt es einen, der als junger Mann bei den Soldaten war. Ein **Krieger** aber ist mehr: Er hat gelernt, mit Waffen umzugehen, wie andere ein Handwerk lernen, und er hat einen Kodex geschworen, der sagt, wofür er kämpfen darf und wofür nicht.
 
-Der klassische Weg führt an eine **Kriegerakademie**. Die meisten liegen im Mittelreich, viele in Weiden, Garetien und den Nordmarken, wo die Ritterlichkeit noch etwas gilt. Die Eleven kommen oft schon mit zehn oder zwölf Jahren, und die Ausbildung ist hart: Morgens Laufen in voller Rüstung, mittags Fechten bis zur Erschöpfung, abends Kriegskunst, Wappenkunde, Etikette und Gebete an Rondra. Wer zu langsam ist, wird ausgelacht; wer feige ist, wird fortgeschickt. Reiten, Schwimmen, Lanzenstechen, der Umgang mit Schild, Speer, Axt und Armbrust gehören dazu. Und immer wieder Disziplin.
+Der klassische Weg führt an eine **Kriegerakademie**. Die bekanntesten liegen im Mittelreich, in Gareth, Weiden und den Nordmarken; aber auch das Liebliche Feld, Al'Anfa und die großen Städte der Tulamiden haben ihre Kriegerschulen, jede mit eigenem Stil. Die Eleven kommen oft schon mit zehn oder zwölf Jahren, und die Ausbildung ist hart: Morgens Laufen in voller Rüstung, mittags Fechten bis zur Erschöpfung, abends Kriegskunst, Wappenkunde, Etikette und Gebete an Rondra. Wer zu langsam ist, wird ausgelacht; wer feige ist, wird fortgeschickt. Reiten, Schwimmen, Ringen, der Umgang mit Schild, Speer, Axt und Armbrust gehören dazu. Und immer wieder Disziplin.
 
 Am Ende steht die **Abschlussprüfung**, ein Zweikampf vor dem Kollegium der Lehrmeister und oft auch eine Probe der Tapferkeit, über die die Absolventen später nur ungern sprechen. Wer sie besteht, erhält den **Kriegerbrief**: eine gesiegelte Urkunde, die ihn als ausgebildeten, ehrbaren Kämpfer ausweist. Der Brief öffnet Türen. Er empfiehlt seinen Träger für Stellen in Heer und Garde, bei Hofe und als Leibwächter, und er sagt jedem Fremden: Dieser hier hat geschworen, ehrenhaft zu kämpfen. Wer diesen Schwur bricht, kann den Brief verlieren, und damit seinen guten Namen.
 
-Daneben gibt es andere Wege. Junge Adlige dienen als **Knappen** bei einem Ritter, bis dieser sie für würdig hält und ihr Lehnsherr ihnen den **Ritterschlag** gibt. **Ordenskrieger** werden in den Ordenshäusern der Kirchen ausgebildet, oft im Dienst von Rondra oder Praios. Und anderswo sieht das Kriegerleben ganz anders aus: Liebfelder Fechtmeister unterrichten in Fechtschulen, die mehr Wert auf Eleganz legen als auf Rüstung; Novadis lernen den Säbel von Vater und Onkel; Thorwaler lernen die Axt im Ringkampf und auf dem Schiff.
+Daneben gibt es andere Wege. Manche lernen bei einem einzelnen **Lehrmeister**, einem alten Veteranen oder Fechtmeister, der sich ein paar Schüler hält und ihnen am Ende selbst einen Brief ausstellt. **Ordenskrieger** werden in den Ordenshäusern der Kirchen ausgebildet, oft im Dienst von Rondra oder Praios. Und anderswo sieht das Kriegerleben ganz anders aus: Liebfelder Fechtmeister unterrichten in Fechtschulen, die mehr Wert auf Eleganz legen als auf Rüstung; Novadis lernen den Säbel von Vater und Onkel; Thorwaler lernen die Axt im Ringkampf und auf dem Schiff.
 
 #### Rondra und der Kodex
 
@@ -1494,19 +1508,21 @@ Dieser Kodex ist der Stolz der Krieger und zugleich ihre Last. Er macht sie vert
 Rondras Sohn **Kor** dagegen ist der Gott des blutigen Kampfes um des Kampfes und des Soldes willen. Krieger reden nicht gern über ihn. Söldner dafür umso mehr; siehe [Söldner](#profession-soeldner).
 
 <figure>
-<img src="welt/bilder/krieger-nachtwache.jpg" alt="Ein junger Ritter kniet allein vor einem Altar in einer dunklen Kirche und hält sein Schwert aufrecht vor sich.">
-<figcaption>Die Nacht vor dem Schwur. <em>John Pettie, 1884 (gemeinfrei)</em></figcaption>
+<img src="welt/bilder/krieger-fechtschule.jpg" alt="Kupferstich: In einem hohen Saal mit großen Fenstern üben viele Fechter paarweise mit Schwertern und Stangenwaffen, Zuschauer stehen an den Wänden.">
+<figcaption>Eine Fechtschule. <em>Willem Swanenburgh nach Johannes Woudanus, 1610 (gemeinfrei)</em></figcaption>
 </figure>
 
-#### Ritter, Gardisten, Duellanten
+#### Gardisten, Grenzkrieger, Duellanten
 
 Krieger findet man überall, wo Ordnung verteidigt werden muss:
 
-- **Ritter** sind Krieger mit Land. Sie haben ein Lehen von ihrem Herrn erhalten und schulden ihm dafür Heerfolge. Ein Ritter im Mittelreich ist Grundherr, Richter und Beschützer seiner Bauern zugleich, und je nachdem, wie ernst er das nimmt, lieben oder fürchten sie ihn.
 - **Gardisten** bewachen Städte, Burgen und Fürstenhöfe. Der Dienst ist langweilig, bis er es plötzlich nicht mehr ist.
 - **Leibwächter** begleiten Händler, Adlige und Gesandte. Ein Krieger mit Kriegerbrief ist teurer als ein Söldner, aber man kann ihm den Rücken zuwenden.
 - **Grenzkrieger** halten die Festungen an den Rändern des Reiches, gegen Orks in den Nordmarken und im Svellttal, gegen Räuber in den Wäldern.
 - **Duellanten** verdienen ihr Geld damit, für andere Ehrenhändel auszufechten. Im Lieblichen Feld ist das fast ein eigener Beruf.
+- **Fechtmeister** unterrichten an Akademien, an Fürstenhöfen und in eigenen Fechtschulen. Mancher Veteran verdient so sein Brot, wenn die Knie für das Feld nicht mehr taugen.
+
+**Krieger und Ritter:** Ritter ist kein Beruf, sondern ein Stand. Ein Ritter ist ein Adliger, der von seinem Herrn ein Lehen erhalten hat und ihm dafür Heerfolge schuldet; er ist Grundherr, Richter und Beschützer seiner Bauern zugleich. Viele Ritter haben als Knappen gedient oder eine Akademie besucht und sind ihrer Ausbildung nach Krieger. Die meisten Krieger aber sind keine Ritter: Sie sind Bürgerkinder, Bauernsöhne und Handwerkertöchter, Nachgeborene ohne Erbe, die sich ihren Platz mit dem Kriegerbrief verdienen. Ein Ritter als Held ist in Simple DSA ein Krieger, dessen Geschichte ihm Adel und Lehen gibt.
 
 #### Krieger in der Welt
 
@@ -1518,7 +1534,7 @@ Viele junge Krieger ziehen nach der Akademie auf **Queste**: um sich einen Namen
 
 ##### Der dritte Hieb
 
-Der Kriegerbrief war vier Wochen alt, und Answin von Brückhain trug ihn in einer Ledertasche auf der Brust, so wie andere ein Amulett tragen.
+Der Kriegerbrief war vier Wochen alt, und Answin aus Brückhain, Sohn eines Hufschmieds, trug ihn in einer Ledertasche auf der Brust, so wie andere ein Amulett tragen.
 
 Der Räuber, der ihm im Hohlweg gegenüberstand, hatte keinen Brief. Er hatte eine schartige Axt, einen zerrissenen Mantel und die Augen eines Mannes, der seit Tagen nicht geschlafen hatte. Hinter Answin, auf dem Wagen, saß die Kaufmannsfrau mit ihren beiden Töchtern und betete laut zu Travia.
 
@@ -1556,13 +1572,13 @@ An diesem Abend, im Tempel der Rondra, kniete Answin lange vor dem Altar. Er wus
 
 #### Am Spieltisch
 
-**Typische Talente:** Bewaffnet, Kriegskunst, Reiten, Etikette.
+**Typische Talente:** Bewaffnet, Athletik, Kriegskunst, Götter und Kulte.
 
-**Krieger in Simple DSA:** Krieger sind gewöhnliche Helden. Sie können alle Talente lernen, aber keine Zauber oder Liturgien. Typisch sind **Bewaffnet**, **Kriegskunst**, **Reiten** und **Etikette**, dazu oft **Akrobatik** zum Ausweichen, **Schusswaffen** und **Götter und Kulte**. Eine hohe **Lebensenergie** und ein paar **Heldenpunkte** für den entscheidenden Hieb lohnen sich. Wer Rondra nicht nur verehrt, sondern ihr dient, spielt eine **Geweihte der Rondra**; das Regelwerk zeigt mit Rondriane ein Beispiel.
+**Krieger in Simple DSA:** Krieger sind gewöhnliche Helden. Sie können alle Talente lernen, aber keine Zauber oder Liturgien. Typisch sind **Bewaffnet**, **Athletik** zum Ausweichen, **Kriegskunst** und **Götter und Kulte**, dazu oft **Schusswaffen**, **Tierführung** und, für Krieger bei Hofe, **Etikette**. Eine hohe **Lebensenergie** und ein paar **Heldenpunkte** für den entscheidenden Hieb lohnen sich. Wer Rondra nicht nur verehrt, sondern ihr dient, spielt eine **Geweihte der Rondra**; das Regelwerk zeigt mit Rondriane ein Beispiel.
 
 **Einen Krieger spielen:** Du hast einen Kodex, und die Welt hält sich nicht daran. Das ist der Kern jedes Kriegerhelden. Wie weit gehst du, um deine Ehre zu wahren? Was tust du, wenn Ehre und Gerechtigkeit nicht dasselbe wollen? Fragen, die helfen:
 
-- An welcher Akademie oder bei welchem Ritter hast du gelernt, und wer war dein strengster Lehrer?
+- An welcher Akademie oder bei welchem Lehrmeister hast du gelernt, und wer war dein strengster Lehrer?
 - Was stand bei deiner Abschlussprüfung auf dem Spiel?
 - Wem schuldest du Treue, und was müsste geschehen, damit du sie brichst?
 - Hast du schon einmal gegen deinen Kodex verstoßen? Wer weiß davon?
@@ -1949,9 +1965,9 @@ Gerbald setzte sich zu Rike ans Feuer und reichte ihr den Becher. „Du hättest
 
 #### Am Spieltisch
 
-**Typische Talente:** Bewaffnet, Schusswaffen, Gassenwissen, Schätzen.
+**Typische Talente:** Bewaffnet, Schusswaffen, Gassenwissen, Handeln.
 
-**Söldner in Simple DSA:** Söldner sind gewöhnliche Helden. Sie können alle Talente lernen, aber keine Zauber oder Liturgien. Typisch sind **Bewaffnet**, **Schusswaffen**, **Gassenwissen** und **Schätzen**, dazu **Kriegskunst** für den erfahrenen Veteranen, **Glücksspiel** fürs Lager und **Heilkunde** für die Wunden danach. Ein Söldner hat oft weniger Etikette als ein Krieger und mehr Erfahrung darin, eine schlechte Lage zu überleben.
+**Söldner in Simple DSA:** Söldner sind gewöhnliche Helden. Sie können alle Talente lernen, aber keine Zauber oder Liturgien. Typisch sind **Bewaffnet**, **Schusswaffen**, **Gassenwissen** und **Handeln**, dazu **Kriegskunst** für den erfahrenen Veteranen, **Glücksspiel** fürs Lager und **Heilkunde** für die Wunden danach. Ein Söldner hat oft weniger Etikette als ein Krieger und mehr Erfahrung darin, eine schlechte Lage zu überleben.
 
 **Einen Söldner spielen:** Du hast mehr gesehen, als du erzählst. Du bist praktisch, misstrauisch gegenüber großen Worten und loyal zu denen, die neben dir stehen. Du kämpfst für Geld, aber das heißt nicht, dass dir alles gleich ist. Fragen, die helfen:
 
@@ -2126,7 +2142,7 @@ Im Dorf stellte jemand eine Kerze in den Travia-Schrein am Brunnen. Und am näch
 
 **Gut für:** klassische Ritter- und Heldengeschichten, Intrigen am Hof, Kämpfe gegen Räuber, Orks und Untote.
 
-**Typische Helden aus dem Mittelreich:** Krieger mit Kriegerbrief, junge Ritter ohne Lehen, Söldner aus den Grenzkriegen, Geweihte aller Zwölfe, Streuner aus den Gassen Gareths, Jäger aus den Wäldern Weidens, Magier aus Punin oder Gareth. Kurz: alles. Das Mittelreich ist der natürliche Ausgangspunkt für eine Heldengruppe, weil sich hier alle Wege kreuzen.
+**Typische Helden aus dem Mittelreich:** Krieger mit Kriegerbrief, nachgeborene Adlige ohne Lehen, Söldner aus den Grenzkriegen, Geweihte aller Zwölfe, Streuner aus den Gassen Gareths, Jäger aus den Wäldern Weidens, Magier aus Punin oder Gareth. Kurz: alles. Das Mittelreich ist der natürliche Ausgangspunkt für eine Heldengruppe, weil sich hier alle Wege kreuzen.
 
 **Stimmung:** Klassische Fantasy mit Burgen, Rittern, Gasthäusern und Wäldern. Darunter liegt eine ernste Frage, die sich durch viele Mittelreich-Abenteuer zieht: Was ist Treue wert, wenn der Herr sie nicht verdient? Und was ist Ordnung wert, wenn sie ungerecht ist?
 
@@ -3460,7 +3476,7 @@ Was jeden Fremden zuerst überrascht: In Aranien führen die Frauen. Die Fürsti
 
 Die Männer haben die Rolle, die anderswo den Frauen zugedacht ist. Sie führen den Haushalt, erziehen die Kinder, pflegen ihr Äußeres und ihren Ruf, und ein Sohn aus gutem Haus lernt Musik, Dichtkunst und gutes Benehmen, damit er eine vorteilhafte Ehe schließen kann. Ein Mann, der zu laut auftritt oder sich in die Geschäfte seiner Frau einmischt, gilt als ungehobelt. Das heißt nicht, dass Männer nichts zu sagen hätten: Viele sind einflussreiche Berater, Gelehrte, Künstler oder Krieger. Aber das letzte Wort hat die Herrin des Hauses, und niemand in Aranien findet das seltsam.
 
-Für Reisende aus dem Mittelreich ist das ein ständiger Quell von Missverständnissen. Ein garethischer Ritter, der den „Herrn des Hauses“ sprechen will, wird höflich zum Gatten geführt, der ihm Tee anbietet, sich nach seiner Gesundheit erkundigt und ihm dann erklärt, dass er über Geschäftliches leider nichts wisse.
+Für Reisende aus dem Mittelreich ist das ein ständiger Quell von Missverständnissen. Ein garethischer Gesandter, der den „Herrn des Hauses“ sprechen will, wird höflich zum Gatten geführt, der ihm Tee anbietet, sich nach seiner Gesundheit erkundigt und ihm dann erklärt, dass er über Geschäftliches leider nichts wisse.
 
 ##### Tulamidisches Erbe, zwölfgöttlicher Glaube
 
@@ -3506,13 +3522,13 @@ Wie Tulamiden denken und was sie von anderen halten, steht im Porträt [Herkunft
 
 ##### Der Herr des Hauses
 
-Ritter Gerbald von Hirschfurten hatte drei Wochen gebraucht, um von Perricum nach Zorgan zu reiten, und er hatte nicht vor, auch nur einen Tag länger als nötig zu bleiben. Sein Auftrag war einfach: Der Graf wollte zwanzig aranische Stuten für sein Gestüt, und Gerbald sollte sie kaufen.
+Gerbald, Gestütsmeister des Grafen von Perricum, hatte drei Wochen gebraucht, um nach Zorgan zu reiten, und er hatte nicht vor, auch nur einen Tag länger als nötig zu bleiben. Sein Auftrag war einfach: Der Graf wollte zwanzig aranische Stuten für sein Gestüt, und Gerbald sollte sie kaufen.
 
 Das Haus Sahila lag am Rand der Stadt, ein weitläufiger Palast mit blauen Kacheln und einem Garten, aus dem es nach Orangen roch. Ein Diener führte Gerbald in einen Innenhof mit einem Springbrunnen, wo ein Mann in seidenem Gewand auf einem Diwan saß und Laute spielte. Er war vielleicht vierzig, trug einen sorgfältig gestutzten Bart und Ringe an jedem Finger.
 
 „Ich möchte den Herrn des Hauses sprechen“, sagte Gerbald.
 
-Der Mann legte die Laute beiseite und lächelte. „Das bin ich, edler Herr. Kemal, Gatte der Sahila. Setzt Euch doch. Ihr müsst müde sein. Tee?“
+Der Mann legte die Laute beiseite und lächelte. „Das bin ich, werter Herr. Kemal, Gatte der Sahila. Setzt Euch doch. Ihr müsst müde sein. Tee?“
 
 Gerbald setzte sich, weil es unhöflich gewesen wäre, es nicht zu tun. Der Tee war süß und stark, das Gebäck mit Honig und Pistazien. Kemal fragte nach der Reise, nach dem Wetter in Darpatien, nach dem Befinden des Grafen und, mit echtem Interesse, nach Gerbalds Kindern. Als Gerbald nach einer halben Stunde endlich auf die Pferde zu sprechen kam, hob Kemal bedauernd die Hände.
 
@@ -4221,11 +4237,11 @@ Alle Bilder stammen von Wikimedia Commons und sind gemeinfrei (Public Domain) od
 | `bornland-winter.jpg` | *Winter* | Iwan Schischkin, 1890 | gemeinfrei | [Commons](https://commons.wikimedia.org/wiki/File:Ivan_Shishkin_-_Winter.JPG) |
 | `dieb-streuner-falschspieler.jpg` | *The Cardsharps* | Caravaggio, um 1595 | gemeinfrei | [Commons](https://commons.wikimedia.org/wiki/File:Caravaggio_(Michelangelo_Merisi)_-_The_Cardsharps_-_Google_Art_Project.jpg) |
 | `dieb-streuner-gaukler.jpg` | *The Conjurer* | Hieronymus Bosch und Werkstatt, um 1502 | gemeinfrei | [Commons](https://commons.wikimedia.org/wiki/File:The_Conjurer,_ca._1502.jpg) |
-| `elfen-tanz.jpg` | *Ängsälvor* (Wiesenelfen) | Nils Blommér, 1850 | gemeinfrei | [Commons](https://commons.wikimedia.org/wiki/File:%C3%84ngs%C3%A4lvor_-_Nils_Blomm%C3%A9r_1850.jpg) |
-| `elfen-wald.jpg` | *Morning in a Pine Forest* | Iwan Schischkin und Konstantin Sawizki, 1889 | gemeinfrei | [Commons](https://commons.wikimedia.org/wiki/File:Shishkin,_Ivan_-_Morning_in_a_Pine_Forest.jpg) |
+| `elfen-ruinen.jpg` | *The Course of Empire: Desolation* | Thomas Cole, 1836 | gemeinfrei | [Commons](https://commons.wikimedia.org/wiki/File:Cole_Thomas_The_Course_of_Empire_Desolation_1836.jpg) |
+| `elfen-wald.jpg` | *In the Woods* | Asher Brown Durand, 1855 | gemeinfrei (CC0, Metropolitan Museum of Art) | [Commons](https://commons.wikimedia.org/wiki/File:In_the_Woods_MET_co.ap.95.13.1_1.jpg) |
 | `geweihter-orakel.jpg` | *Consulting the Oracle* | John William Waterhouse, 1884 | gemeinfrei | [Commons](https://commons.wikimedia.org/wiki/File:John_William_Waterhouse_-_Consulting_the_Oracle_-_Tate_Britain.jpg) |
 | `geweihter-prozession.jpg` | *A Dedication to Bacchus* | Lawrence Alma-Tadema, 1889 | gemeinfrei | [Commons](https://commons.wikimedia.org/wiki/File:A_Dedication_to_Bacchus.jpg) |
-| `halbelfen-wanderer.jpg` | *Der Wanderer über dem Nebelmeer* | Caspar David Friedrich, um 1817 | gemeinfrei | [Commons](https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg) |
+| `halbelfen-nebel.jpg` | *Morgennebel im Gebirge* | Caspar David Friedrich, 1808 | gemeinfrei | [Commons](https://commons.wikimedia.org/wiki/File:Friedrich,_Caspar_David_%E2%80%93_Morgennebel_im_Gebirge.jpg) |
 | `halbelfen-weiher.jpg` | *Princess Tuvstarr gazing down into the dark waters of the forest tarn* | John Bauer, 1913 | gemeinfrei | [Commons](https://commons.wikimedia.org/wiki/File:John_Bauer_-_Princess_Tuvstarr_gazing_down_into_the_dark_waters_of_the_forest_tarn._-_Google_Art_Project.jpg) |
 | `hoher-norden-herde.jpg` | *En rensdyrhjord drives til malkepladsen* | Carl Bøgh, 1875 | gemeinfrei | [Commons](https://commons.wikimedia.org/wiki/File:Carl_B%C3%B8gh_-_En_rensdyrhjord_drives_til_malkepladsen._Motivet_fra_h%C3%B8jfjeldene_nord_for_R%C3%B8ros_-_KMS1079_-_Statens_Museum_for_Kunst.jpg) |
 | `hoher-norden-kiefer.jpg` | *На севере диком…* (Im wilden Norden) | Iwan Schischkin, 1891 | gemeinfrei | [Commons](https://commons.wikimedia.org/wiki/File:%D0%A8%D0%B8%D1%88%D0%BA%D0%B8%D0%BD_%D0%98._%D0%98._(1891)_%D0%9D%D0%B0_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B5_%D0%B4%D0%B8%D0%BA%D0%BE%D0%BC.jpg) |
@@ -4235,8 +4251,8 @@ Alle Bilder stammen von Wikimedia Commons und sind gemeinfrei (Public Domain) od
 | `khom-gebet.jpg` | *Prayer in the Desert* | Jean-Léon Gérôme, 1864 | gemeinfrei | [Commons](https://commons.wikimedia.org/wiki/File:Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_Prayer_in_the_Desert_(1864).jpg) |
 | `khom-rast.jpg` | *Before the Race: Fantasia or The Halt in the Desert* | Eugène Fromentin, 1867 | gemeinfrei | [Commons](https://commons.wikimedia.org/wiki/File:Before_the_Race-Fantasia_or_The_Halt_in_the_Desert_by_Eugene_Fromentin.jpg) |
 | `khom-reiter.jpg` | *Riders Crossing the Desert* | Jean-Léon Gérôme, 1870 | gemeinfrei | [Commons](https://commons.wikimedia.org/wiki/File:Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_Riders_Crossing_The_Desert_(1870)_HQ.jpg) |
-| `krieger-nachtwache.jpg` | *The Vigil* | John Pettie, 1884 | gemeinfrei | [Commons](https://commons.wikimedia.org/wiki/File:John_Pettie_(1839-1893)_-_The_Vigil_-_N01582_-_National_Gallery.jpg) |
-| `krieger-ritterschlag.jpg` | *The Accolade* | Edmund Blair Leighton, 1901 | gemeinfrei | [Commons](https://commons.wikimedia.org/wiki/File:Accolade_by_Edmund_Blair_Leighton_-_complete.jpg) |
+| `krieger-fechtbuch.jpg` | Fechtbuch, Langschwert-Lehrstück | Hans Talhoffer, 15. Jahrhundert | gemeinfrei | [Commons](https://commons.wikimedia.org/wiki/File:De_Fechtbuch_Talhoffer_023.jpg) |
+| `krieger-fechtschule.jpg` | *Delineatio ludi publici gladiatorii* (Fechtschule der Universität Leiden) | Willem Swanenburgh nach Johannes Woudanus, 1610 | gemeinfrei | [Commons](https://commons.wikimedia.org/wiki/File:FencingSchoolLeiden1610.jpg) |
 | `liebliches-feld-kanal.jpg` | *Entrance to the Grand Canal, Venice* | Canaletto, um 1730 | gemeinfrei | [Commons](https://commons.wikimedia.org/wiki/File:Canaletto_Entrance_to_the_Grand_Canal_Venice.jpg) |
 | `liebliches-feld-landschaft.jpg` | *Landscape with Dancing Figures (The Mill)* | Claude Lorrain, 1648 | gemeinfrei | [Commons](https://commons.wikimedia.org/wiki/File:Claude_Lorrain_-_Landscape_with_Dancing_Figures_(The_Mill)_-_WGA04999.jpg) |
 | `liebliches-feld-salon.jpg` | *Il ridotto* | Nachfolger von Pietro Longhi, 18. Jh. | gemeinfrei | [Commons](https://commons.wikimedia.org/wiki/File:Pietro_Longhi_-_De_speelbank_(Il_ridotto).jpg) |

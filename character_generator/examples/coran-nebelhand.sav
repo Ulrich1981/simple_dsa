@@ -36,9 +36,8 @@ sections:
           - { id: schusswaffen, value: 6 }
       - id: koerper
         items:
-          - { id: akrobatik, value: 15 }
+          - { id: akrobatik, value: 16 }
           - { id: reiten, value: 4 }
-          - { id: schwimmen, value: 8 }
       - id: gesellschaft
         items:
           - { id: etikette, value: 8 }
@@ -46,7 +45,7 @@ sections:
           - { id: menschenkenntnis, value: 13 }
           - { id: schaetzen, value: 13 }
           - { id: ueberzeugen, value: 12 }
-          - { id: vortrag, value: 5 }
+          - { id: vortrag, value: 11 }
       - id: wissen
         items:
           - { id: alchemie, value: 4 }
@@ -54,13 +53,11 @@ sections:
           - { id: heilkunde, value: 5 }
       - id: natur
         items:
-          - { id: fesseln, value: 8 }
           - { id: sinnesschaerfe, value: 17 }
-          - { id: wildnisleben, value: 5 }
+          - { id: wildnisleben, value: 8 }
       - id: gauner
         items:
           - { id: heimlichkeit, value: 18 }
-          - { id: imitieren, value: 10 }
           - { id: gluecksspiel, value: 11 }
           - { id: diebstahl, value: 18 }
           - { id: schloesser_knacken, value: 17 }

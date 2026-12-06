@@ -18,6 +18,7 @@ const els = {
   apTotalBox: document.getElementById('apTotal'),
   apSpent: document.getElementById('apSpent'),
   apRemaining: document.getElementById('apRemaining'),
+  apLabels: document.querySelectorAll?.('[data-ap-label]') || [],
   printBtn: document.getElementById('printBtn'),
   saveBtn: document.getElementById('saveBtn'),
   loadBtn: document.getElementById('loadBtn'),
@@ -715,11 +716,20 @@ function burdenFromLoad(load){
   return Math.floor(Math.sqrt(2 * n + 0.25) - 0.5);
 }
 
+// Optional rounding of formula results and single terms: round: "ceil" | "floor" | "round".
+function applyRounding(value, mode){
+  const n = parseNum(value);
+  if (mode === 'ceil') return Math.ceil(n);
+  if (mode === 'floor') return Math.floor(n);
+  if (mode === 'round') return Math.round(n);
+  return n;
+}
+
 function sumFormulaTerms(terms, sec, it, valueKeyPrefix = null){
   return (Array.isArray(terms) ? terms : []).reduce((sum, term) => {
     const coeff = parseNum(term?.coeff ?? 1);
     const termValue = resolveFormulaTermValue(term, sec, it, valueKeyPrefix);
-    return sum + coeff * parseNum(termValue);
+    return sum + applyRounding(coeff * parseNum(termValue), term?.round);
   }, 0);
 }
 
@@ -800,7 +810,7 @@ function computeCellValue(sec, it, col, valueKeyPrefix = null){
     const terms = sumFormulaTerms(p.terms || [], sec, it, valueKeyPrefix);
     const scale = parseNum(p.scale ?? 1);
     const offset = parseNum(p.offset ?? 0);
-    return String(parseNum((selectedValue + terms) * scale + offset));
+    return String(applyRounding((selectedValue + terms) * scale + offset, p.round));
   }
 
   if (formula.type === 'sum_terms' || formula.type === 'scaled_sum_terms') {
@@ -809,7 +819,7 @@ function computeCellValue(sec, it, col, valueKeyPrefix = null){
 
     const scale = formula.type === 'scaled_sum_terms' ? parseNum(p.scale ?? 1) : 1;
     const offset = parseNum(p.offset ?? 0);
-    return String(parseNum(base * scale + offset));
+    return String(applyRounding(base * scale + offset, p.round));
   }
 
   if (formula.type === 'selected_group_total_plus_field_minus_section_field') {
@@ -993,6 +1003,9 @@ function init(defText, layoutText){
   applyTheme(get(ui, 'Einstellungen.theme', {}));
 
   state.ap_total = parseNum(get(defs,'globals.ap_total',0));
+  // Name der Punktewährung in der Kopfleiste (z. B. "AP", "Karma"); data-ap-label enthält den Rest der Beschriftung.
+  const apLabel = String(get(defs, 'globals.ap_label', 'AP'));
+  Array.from(els.apLabels).forEach(el => { el.textContent = `${apLabel} ${el.dataset.apLabel}:`; });
 
 normalize(defs);
 
@@ -1711,7 +1724,9 @@ function buildTable(items, sec, ref, opts = {}){
           const key = generateKey(sec, it, k, valueKeyPrefix);
           const inp = document.createElement('input');
           inp.type = 'text';
-          inp.value = state.values[key] ?? it[k] ?? it.value ?? '';
+          // Ein definiertes Feld fällt auf seinen Standardwert zurück, nie auf den Zahlenwert der Zeile.
+          const fld = Array.isArray(it.fields) ? it.fields.find(f => f.id === k) : null;
+          inp.value = state.values[key] ?? (fld ? (fld.value ?? '') : (it[k] ?? it.value ?? ''));
           inp.id = generateDisplayId('row-input', sec, it, k, valueKeyPrefix);
           if (col.input_width) {
             inp.style.width = col.input_width;

@@ -28,9 +28,9 @@
       <span id="saveStatus" class="save-status" aria-live="polite"></span>
     </div>
     <div class="stats">
-      <div class="stat"><div>AP gesamt:</div><div id="apTotal"></div></div>
-      <div class="stat"><div>AP ausgegeben:</div><div><span id="apSpent">0</span></div></div>
-      <div class="stat"><div>AP verbleibend:</div><div><span id="apRemaining">0</span></div></div>
+      <div class="stat"><div data-ap-label="gesamt">AP gesamt:</div><div id="apTotal"></div></div>
+      <div class="stat"><div data-ap-label="ausgegeben">AP ausgegeben:</div><div><span id="apSpent">0</span></div></div>
+      <div class="stat"><div data-ap-label="verbleibend">AP verbleibend:</div><div><span id="apRemaining">0</span></div></div>
     </div>
   </header>
 
@@ -73,6 +73,14 @@
         label: 'Ars Magica',
         defs: 'ars_magica_definitions.js',
         layout: 'ars_magica_layout.js'
+      },
+      sr: {
+        label: 'Shadowrun',
+        defs: 'shadowrun_definitions.js',
+        layout: 'shadowrun_layout.js',
+        examples: [
+          { label: 'Jonas „Rauch“ Weber (Zauberer)', url: 'examples/sr-jonas-rauch-weber.sav' }
+        ]
       }
     };
 

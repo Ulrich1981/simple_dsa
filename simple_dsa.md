@@ -174,13 +174,73 @@ Talente sind in sechs Gruppen geordnet. Alle Talente einer Gruppe teilen sich di
 | Gruppe | Basis aus | Talente |
 | --- | --- | --- |
 | Kampftalente | MU, GE, KK | Waffenlos, Bewaffnet, Wurfwaffen, Schusswaffen |
-| Körperliche Talente | GE, KK, KO | Akrobatik, Reiten, Schwimmen |
-| Gesellschaftliche Talente | IN, CH, CH | Etikette, Gassenwissen, Lehren, Menschenkenntnis, Schätzen, Überzeugen, Vortrag |
-| Wissenstalente | KL, KL, IN | Alchemie, Götter und Kulte, Kriegskunst, Magiekunde, Gelehrsamkeit, Prophezeien, Heilkunde |
-| Naturtalente | IN, GE, KO | Jagen, Fesseln, Sinnesschärfe, Wildnisleben |
-| Gaunertalente | MU, IN, GE | Heimlichkeit, Imitieren, Glücksspiel, Diebstahl, Schlösser knacken |
+| Körperliche Talente | GE, KK, KO | Athletik, Handwerk, Tierführung |
+| Gesellschaftliche Talente | IN, CH, CH | Etikette, Gassenwissen, Handeln, Lehren, Menschenkenntnis, Überzeugen, Vortrag |
+| Wissenstalente | KL, KL, IN | Alchemie, Götter und Kulte, Kriegskunst, Magiekunde, Gelehrsamkeit, Heilkunde |
+| Naturtalente | IN, GE, KO | Jagen, Sinnesschärfe, Wildnisleben |
+| Gaunertalente | MU, IN, GE | Heimlichkeit, Glücksspiel, Fingerfertigkeit, Schlösser knacken |
 
-Waffenlos und Bewaffnet sind Nahkampftalente, Wurfwaffen und Schusswaffen Fernkampftalente. Akrobatik umfasst Klettern, Springen, Ausweichen und Körperbeherrschung; Heimlichkeit umfasst Schleichen und Verstecken. Spuren werden mit Sinnesschärfe gesucht, Spuren von Wild auch mit Jagen. Liturgiekenntnis wird wie ein Talent gesteigert, hat aber eine von der Gottheit abhängige Basis (siehe Geweihte und Liturgien).
+Liturgiekenntnis wird wie ein Talent gesteigert, hat aber eine von der Gottheit abhängige Basis (siehe Geweihte und Liturgien).
+
+### Was die Talente umfassen
+
+Jedes Talent deckt ein weites Feld ab. Die folgende Liste sagt, was dazugehört; in Klammern stehen die Talente des klassischen DSA, die darin aufgehen. So lässt sich jede Probe aus einem DSA-Abenteuer einem Talent zuordnen.
+
+**Kampftalente**
+
+- **Waffenlos:** Faustkampf, Ringen, Griffe und Würfe (Raufen, Ringen).
+- **Bewaffnet:** jeder Nahkampf mit Waffe oder Schild (Dolche, Fechtwaffen, Hiebwaffen, Kettenwaffen, Lanzen, Peitschen, Schilde, Schwerter, Stangenwaffen, Zweihandhiebwaffen, Zweihandschwerter).
+- **Wurfwaffen:** Messer, Beile, Speere und Steine werfen, auch mit der Schleuder (Wurfwaffen, Diskusse, Schleudern).
+- **Schusswaffen:** Bögen, Armbrüste und Blasrohre (Bögen, Armbrüste, Blasrohre).
+
+**Körperliche Talente**
+
+- **Athletik:** Klettern, Springen, Laufen, Schwimmen, Tauchen, Ausweichen und die **Beherrschung des eigenen Körpers**: das Gleichgewicht halten, Stürze abfangen, sich aus Fesseln oder einem Griff winden, Kunststücke vorführen, auch einen Hexenbesen oder fliegenden Teppich lenken (Athletik, Klettern, Körperbeherrschung, Schwimmen, Gaukeleien, Fliegen).
+- **Handwerk:** Herstellen, Bearbeiten und Instandsetzen; dazu Ackerbau. Das Fach wird beim Talent notiert, etwa *Handwerk (Schmied)*. Wer außerhalb seines Fachs arbeitet, erhält eine Erschwernis von 2 bis 5, je nachdem, wie fern die Arbeit liegt (Holz-, Metall-, Stein-, Leder-, Stoff- und Lebensmittelbearbeitung, Malen und Zeichnen, Mechanik, Ackerbau).
+- **Tierführung:** Reit-, Zug-, Last- und Haustiere lenken, versorgen, abrichten und beruhigen; reiten, auch auf Flugtieren; Wagen und Kutschen fahren; Vieh hüten und züchten. Was ein wildes Tier ist und wie es sich verhält, weiß man durch Wildnisleben; mit dem Tier umgehen ist Tierführung (Reiten, Fahrzeuge, Abrichten, Viehzucht).
+
+**Gesellschaftliche Talente**
+
+- **Etikette:** sich in höheren Kreisen richtig benehmen, Titel, Rang und Sitten kennen (Etikette).
+- **Gassenwissen:** sich in Städten und unter zwielichtigen Leuten zurechtfinden, Kontakte und Gerüchte (Gassenwissen).
+- **Handeln:** den Wert von Waren einschätzen und um den Preis feilschen (Handel, Schätzen).
+- **Lehren:** Wissen und Fertigkeiten weitergeben (Lehren).
+- **Menschenkenntnis:** Absichten, Gefühle und Lügen erkennen; auch dem Überreden und Betören widerstehen (Menschenkenntnis).
+- **Überzeugen:** überreden, verführen, einschüchtern, bekehren und glaubhaft lügen (Bekehren und Überzeugen, Überreden, Betören, Einschüchtern).
+- **Vortrag:** Singen, Musizieren, Tanzen, Erzählen, Reden halten und Schauspielern; dazu sich verkleiden und eine fremde Rolle glaubhaft spielen (Singen, Musizieren, Tanzen, Verkleiden).
+
+**Wissenstalente**
+
+- **Alchemie:** Tränke, Elixiere und Gifte herstellen und erkennen (Alchimie).
+- **Götter und Kulte:** Kirchen, Riten und Gebote der Götter, dazu das Deuten von Zeichen und Omen (Götter und Kulte).
+- **Kriegskunst:** Taktik, Truppenführung, Befestigungen; Belagerungswaffen bauen, bedienen und richten (Kriegskunst, Belagerungswaffen).
+- **Magiekunde:** Magie, Zauberwesen, Artefakte und die Sphären (Magiekunde, Sphärenkunde).
+- **Gelehrsamkeit:** Bücherwissen aller Art: Geschichte, Länder, Recht, Rechnen, Sternkunde, Sagen und Legenden, Lesen und Schreiben (Geographie, Geschichtswissen, Rechnen, Rechtskunde, Sagen und Legenden, Sternkunde).
+- **Heilkunde:** Wunden, Krankheiten, Vergiftungen und seelische Leiden behandeln (Heilkunde Wunden, Krankheiten, Gift und Seele).
+
+**Naturtalente**
+
+- **Jagen:** Wild aufspüren, mit nachgeahmten Tierlauten anlocken und erlegen, Fallen stellen, Fischen (Fischen und Angeln, Fährtensuchen nach Wild, Stimmen imitieren).
+- **Sinnesschärfe:** etwas bemerken, suchen und Spuren aller Art finden (Sinnesschärfe, Fährtensuchen).
+- **Wildnisleben:** draußen überleben: Lager, Feuer, Wasser, Nahrung, Wetter, Orientierung, Pflanzen und Tiere kennen, Knoten und Fesseln. Dazu gehört die Seefahrt: Boote und Schiffe führen, auf See navigieren (Wildnisleben, Orientierung, Pflanzenkunde, Tierkunde, Fesseln, Boote und Schiffe).
+
+**Gaunertalente**
+
+- **Heimlichkeit:** Schleichen, sich und Dinge verstecken (Verbergen).
+- **Glücksspiel:** Würfel, Karten und Brettspiele, auch falschspielen (Brett- und Glücksspiel).
+- **Fingerfertigkeit:** Taschendiebstahl, Taschenspielertricks und jeder unbemerkte Handgriff: etwas einstecken, vertauschen, zustecken oder verschwinden lassen; dazu Handschriften und Siegel fälschen (Taschendiebstahl, Gaukeleien als Taschenspielerei).
+- **Schlösser knacken:** Schlösser öffnen, Fallen und mechanische Sicherungen entschärfen (Schlösserknacken).
+
+### Proben ohne eigenes Talent
+
+Einige klassische Talente sind in Simple DSA keine Talente, weil sie fast nur von den Eigenschaften abhängen. Sie werden als Eigenschaftsprobe gewürfelt:
+
+| Klassisches Talent | Simple DSA |
+| --- | --- |
+| Kraftakt | Probe auf KK (Schwelle 3 × KK) |
+| Selbstbeherrschung | Probe auf MU + KO + KO, etwa gegen Schmerz, Erschöpfung oder Folter |
+| Zechen | Probe auf KO (Schwelle 3 × KO) |
+| Willenskraft | gegen Zauber die MR; gegen Einschüchtern eine Probe auf MU (Schwelle 3 × MU); gegen Überreden und Betören eine vergleichende Probe mit Menschenkenntnis |
 
 ## Sprachen
 
@@ -278,7 +338,7 @@ Talente (680 AP):
 
 • Waffenlos 6 (105 AP)
 
-• Akrobatik 6 (105 AP)
+• Athletik 6 (105 AP)
 
 • Überzeugen 5 (75 AP)
 
@@ -288,7 +348,7 @@ Talente (680 AP):
 
 • Sinnesschärfe 3 (30 AP)
 
-• Reiten 2 (15 AP)
+• Tierführung 2 (15 AP)
 
 • Kriegskunst 2 (15 AP)
 
@@ -340,7 +400,7 @@ Basiswert = (Eigenschaft 1 + Eigenschaft 2 + Eigenschaft 3) ÷ 2 (aufgerundet)
 
 Beispiele:
 
-• Akrobatik: (GE + KK + KO) ÷ 2
+• Athletik: (GE + KK + KO) ÷ 2
 
 • Überzeugen: (IN + CH + CH) ÷ 2
 
@@ -739,7 +799,7 @@ Rüstungen reduzieren eingehenden Schaden um ihren Rüstungsschutz-Wert.
 
 Rüstungen geben einen Malus auf körperliche Proben in Höhe ihres Rüstungsschutzes.
 
-Betroffen sind: Akrobatik, Schwimmen und Heimlichkeit
+Betroffen sind: Athletik und Heimlichkeit
 
 Für Kampfproben gilt stattdessen der gesonderte Malus aus der Spalte „Kampf“ der Rüstungstabelle. Er wird auf die Schwelle angewendet; der körperliche Rüstungsmalus wird dabei nicht zusätzlich abgezogen.
 
@@ -1623,7 +1683,7 @@ Die Einschränkung ist eine tatsächliche körperliche Funktionsstörung, keine 
 
 **Wirkung:** Ermöglicht dem Ziel die Fortbewegung durch ein gewähltes Medium (Luft, Wasser, Eis, Humus, Feuer oder Erz), etwa Flug, Schwimmen, Gleiten auf einer Oberfläche oder Durchdringen fester Materie. Dazu gehören die für den Aufenthalt im gewählten Medium nötigen Begleiteffekte: Das Ziel kann dort atmen und erhält gegen dessen unmittelbare Belastungen einen Bonus von QP auf Widerstandsproben sowie QP Schutzpunkte gegen Schaden. So ermöglicht dieselbe Grundwirkung Bewegung im Wasser samt Wasseratmung oder das Durchqueren von Glut samt Hitzeschutz. Diese Begleiteffekte benötigen keinen zusätzlichen Zauber und keine körperliche Verwandlung. Sie gelten nur für das gewählte Medium und schützen nicht vor unabhängigen Angriffen oder anderen Gefahren.
 
-Das Ziel bewegt sich mit höchstens QP Metern pro Kampfrunde und kann anhalten und die Richtung wechseln. Sein eigenes Gewicht sowie getragene Ausrüstung bis QP × 10 kg werden mitbewegt. Schwierige Manöver wie Kunstflug erfordern eine passende Akrobatikprobe mit einem Bonus von QP; gewöhnliche Lenkung benötigt keinen Modifikator. Weitere Medien benötigen Mehrfachausprägung; Elementwahl-Aufschläge gelten weiterhin. Der Zauber ersetzt weder Nahrung noch Wasser. Allgemeiner Schutz ohne Fortbewegung gehört zu Widerstand; tatsächliche Tiermerkmale wie Kiemen gehören zu Gestaltwandel.
+Das Ziel bewegt sich mit höchstens QP Metern pro Kampfrunde und kann anhalten und die Richtung wechseln. Sein eigenes Gewicht sowie getragene Ausrüstung bis QP × 10 kg werden mitbewegt. Schwierige Manöver wie Kunstflug erfordern eine passende Athletikprobe mit einem Bonus von QP; gewöhnliche Lenkung benötigt keinen Modifikator. Weitere Medien benötigen Mehrfachausprägung; Elementwahl-Aufschläge gelten weiterhin. Der Zauber ersetzt weder Nahrung noch Wasser. Allgemeiner Schutz ohne Fortbewegung gehört zu Widerstand; tatsächliche Tiermerkmale wie Kiemen gehören zu Gestaltwandel.
 
 #### Beispiele
 
@@ -2040,7 +2100,7 @@ Alle zwölf Formen sind jedem Geweihten des Zwölferkreises automatisch bekannt.
 - **Blendstrahl** — **Gottheit:** Praios. Trifft ein einzelnes Ziel mit einem kurzen Lichtblitz und erschwert vorübergehend dessen Sehen. Er erhellt keinen größeren Bereich.
 - **Innere Ruhe** — **Gottheit:** Praios. Mildert akute Unruhe und erleichtert, sich auf eine Handlung zu konzentrieren. Verändert weder Gefühle dauerhaft noch Willen oder Überzeugungen.
 - **Gesegneter Schlaf** — **Gottheiten:** Boron, Rahja. Verleiht einem Schlafenden besonders erholsame Träume und zusätzliche natürliche Erholung. Die Liturgie versetzt niemanden in Schlaf und hebt weder Krankheit noch Gift auf.
-- **Ruf zur Ruhe** — **Gottheit:** Boron. Nimmt einem Ziel vorübergehend das Bedürfnis zu sprechen. Es kann den Bann mit Willenskraft brechen; der Geweihte muss während der Wirkung ebenfalls schweigen.
+- **Ruf zur Ruhe** — **Gottheit:** Boron. Nimmt einem Ziel vorübergehend das Bedürfnis zu sprechen. Es kann den Bann mit einer Probe auf MU (Schwelle 3 × MU) brechen; der Geweihte muss während der Wirkung ebenfalls schweigen.
 - **Objektsegen** — **Gottheiten:** alle Zwölfgötter. Segnet einen Gegenstand und schützt ihn für kurze Zeit vor gewöhnlichem Verderb oder Entweihung. Er macht das Objekt weder unzerstörbar noch dauerhaft magisch.
 - **Mahlzeit segnen** — **Gottheiten:** Travia, Peraine. Segnet eine bereitgestellte Mahlzeit, sodass sie besonders sättigt und die Essenden für kurze Zeit stärkt. Es erschafft keine Nahrung.
 - **Rausch lösen** — **Gottheit:** Rahja. Beendet einen Rausch, der durch Alkohol, Drogen oder einen magischen Einfluss ausgelöst wurde. Giftwirkungen werden nicht automatisch aufgehoben.
@@ -2214,7 +2274,7 @@ Praios ist der Herr der Sonne und des Lichts, Hüter von Gesetz und Ordnung und 
 - Menschenkenntnis (Erkennen von Lügen und Betrug)
 - Etikette (höfische Gerechtigkeit)
 - Bewaffnet (im Kampf gegen das Böse)
-- Reiten (als Vertreter göttlicher Autorität)
+- Tierführung (als Vertreter göttlicher Autorität)
 - Gelehrsamkeit (Kenntnis von Gesetz und Ordnung)
 
 ### Liturgien für Praios Geweihte
@@ -2244,7 +2304,7 @@ Rondra steht für Mut, Ehre und den offenen Kampf. Ihre Geweihten stellen sich G
 - Götter und Kulte (Wissen über Rondras Gebote und Rituale)
 - Kriegskunst (Planung und Führung eines gerechten Kampfes)
 - Bewaffnet (im offenen Zweikampf)
-- Reiten (auf Reisen und im Kampf)
+- Tierführung (auf Reisen und im Kampf)
 - Überzeugen (um andere für Mut und Ehre zu gewinnen)
 - Etikette (bei Duellen und formellen Herausforderungen)
 - Sinnesschärfe (um Gefahren rechtzeitig zu erkennen)
@@ -2273,13 +2333,13 @@ Efferd herrscht über Meer, Wind und wechselhaftes Wetter. Seine Geweihten begle
 - Charisma (um Mannschaften zu beruhigen und anzuleiten)
 
 **Talente:**
-- Schwimmen (im und auf dem Wasser)
+- Athletik (beim Schwimmen und Tauchen)
 - Wildnisleben (auf See und an der Küste)
 - Sinnesschärfe (um Wetter und Gefahren früh zu bemerken)
 - Jagen (beim Fischfang und bei der Nahrungssuche)
 - Götter und Kulte (Kenntnis von Efferds Geboten und Riten)
 - Überzeugen (um eine Mannschaft zu sammeln und zu führen)
-- Reiten (für Reisen entlang der Küste)
+- Tierführung (für Reisen entlang der Küste)
 
 ### Liturgien für Efferd Geweihte
 
@@ -2310,7 +2370,7 @@ Travia schützt Herd, Familie, Ehe und Gastfreundschaft. Ihre Geweihten nehmen R
 - Lehren (bei der Weitergabe von Traditionen)
 - Heilkunde (bei der Versorgung von Gästen und Angehörigen)
 - Götter und Kulte (Wissen über Travias Gebote und Riten)
-- Schätzen (beim gerechten Teilen und Verwalten von Vorräten)
+- Handwerk (bei Küche, Herd und Hauswirtschaft)
 
 ### Liturgien für Travia Geweihte
 
@@ -2370,10 +2430,10 @@ Hesinde steht für Wissen, Weisheit, Magie und die Kunst des Denkens. Ihre Gewei
 - Gelehrsamkeit (bei Forschung und der Einordnung von Wissen)
 - Magiekunde (beim Verständnis magischer Phänomene)
 - Alchemie (bei der Untersuchung und Herstellung von Substanzen)
-- Prophezeien (bei der Deutung von Zeichen und möglichen Entwicklungen)
-- Götter und Kulte (Kenntnis Hesindes und religiöser Überlieferungen)
+- Götter und Kulte (Kenntnis Hesindes, religiöser Überlieferungen und der Deutung von Zeichen)
 - Lehren (bei Unterricht und Wissensvermittlung)
-- Schätzen (bei der Prüfung von Büchern, Artefakten und Sammlungen)
+- Handeln (bei der Bewertung von Büchern, Artefakten und Sammlungen)
+- Handwerk (bei Schrift, Buchkunst und Malerei)
 
 ### Liturgien für Hesinde Geweihte
 
@@ -2402,7 +2462,7 @@ Firun verkörpert die unerbittliche Natur, die Jagd und die Kälte des Winters. 
 - Wildnisleben (beim Überleben in rauer Umgebung)
 - Sinnesschärfe (beim Aufspüren von Beute und Gefahren)
 - Heimlichkeit (bei der lautlosen Pirsch)
-- Schwimmen (beim Durchqueren kalter Gewässer)
+- Athletik (beim Durchschwimmen kalter Gewässer)
 - Götter und Kulte (Kenntnis von Firuns Geboten und Riten)
 - Kriegskunst (bei der Planung einer gefährlichen Jagd oder Expedition)
 
@@ -2462,9 +2522,9 @@ Phex steht für Glück, Handel, List und alles, was im Verborgenen geschieht. Se
 
 **Talente:**
 - Gassenwissen (um sich in Städten und zwielichtigen Kreisen zurechtzufinden)
-- Schätzen (bei Handel und der Prüfung von Wertgegenständen)
+- Handeln (bei Geschäften und der Prüfung von Wertgegenständen)
 - Glücksspiel (bei Spielen um Glück und Geschick)
-- Diebstahl (bei heimlichem Zugriff auf eine Gelegenheit)
+- Fingerfertigkeit (bei heimlichem Zugriff auf eine Gelegenheit)
 - Schlösser knacken (beim Öffnen mechanischer Sicherungen)
 - Heimlichkeit (um unbemerkt zu bleiben)
 - Menschenkenntnis (um Absichten und Verhandlungsspielräume zu erkennen)
@@ -2499,7 +2559,7 @@ Peraine wacht über Ackerbau, Heilkunst und das Gedeihen allen Lebens. Ihre Gewe
 - Gelehrsamkeit (bei Pflanzenkunde und überliefertem Heilwissen)
 - Götter und Kulte (Kenntnis von Peraine und ihren Riten)
 - Lehren (bei der Weitergabe von Heil- und Anbauwissen)
-- Schätzen (bei der Einschätzung von Vorräten und Ernten)
+- Handwerk (bei Ackerbau, Viehzucht und Vorratshaltung)
 
 ### Liturgien für Peraine Geweihte
 
@@ -2524,7 +2584,7 @@ Ingerimm steht für Feuer, Erz, Handwerk und das Schaffen mit den eigenen Hände
 - Charisma (um eine Werkstatt oder Baugemeinschaft anzuleiten)
 
 **Talente:**
-- Schätzen (bei der Prüfung von Material und Werkstücken)
+- Handwerk (beim Schmieden, Bauen und Prüfen von Werkstücken)
 - Alchemie (bei der Arbeit mit Metallen und besonderen Stoffen)
 - Gelehrsamkeit (bei Baukunst und überliefertem Handwerkswissen)
 - Götter und Kulte (Kenntnis von Ingerimms Geboten und Riten)
@@ -2555,12 +2615,12 @@ Rahja steht für Liebe, Schönheit, Sinnlichkeit, Kunst und Lebensfreude. Ihre G
 - Charisma (bei Auftritten, Begegnungen und Vermittlung)
 
 **Talente:**
-- Vortrag (bei Gesang, Dichtung und künstlerischer Darbietung)
+- Vortrag (bei Gesang, Tanz, Dichtung und künstlerischer Darbietung)
 - Überzeugen (um Menschen zusammenzubringen und Streit zu schlichten)
 - Menschenkenntnis (um Gefühle und Grenzen zu respektieren)
 - Etikette (bei Festen, Begegnungen und höfischem Umgang)
-- Akrobatik (bei Tanz und körperlicher Darbietung)
-- Reiten (bei Reisen und festlichen Auftritten)
+- Athletik (bei anmutiger Bewegung und körperlicher Darbietung)
+- Tierführung (bei Reisen und festlichen Auftritten)
 - Götter und Kulte (Kenntnis von Rahjas Geboten und Festen)
 
 ### Liturgien für Rahja Geweihte

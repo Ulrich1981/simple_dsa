@@ -2,14 +2,14 @@
 
 Simple DSA ist eine vereinfachte Variante von *Das Schwarze Auge* mit einer einzigen Währung: Abenteuerpunkte (AP). Dieses Repo enthält das Regelwerk und einen konfigurationsgetriebenen, systemunabhängigen Charaktergenerator.
 
-Ars Magica dient als Machbarkeitsnachweis: Es zeigt, dass ein neues Rollenspielsystem nur durch Konfiguration hinzukommt, ohne den Generator-Code zu ändern. Jede Generator-Änderung muss diese Eigenschaft erhalten.
+Ars Magica und Shadowrun dienen als Machbarkeitsnachweis: Sie zeigen, dass ein neues Rollenspielsystem nur durch Konfiguration hinzukommt, ohne den Generator-Code zu ändern. Jede Generator-Änderung muss diese Eigenschaft erhalten.
 
 ## Repo-Aufbau
 
 - `simple_dsa.md`: das komplette deutsche Regelwerk (Quelle der Wahrheit für die Regeln).
 - `ars_magica.md`: das komplette Ars-Magica-Regelwerk unter CC-BY-SA 4.0 (Lizenzhinweis steht in der Datei; er muss erhalten bleiben).
-- `index.html`: Startseite mit Systemauswahl (`dsa`/`ars`) und drei Modi:
-  - Regelwerk: lädt `<system>.md` und rendert es mit `marked`.
+- `index.html`: Startseite mit Systemauswahl (`dsa`/`ars`/`sr`) und drei Modi:
+  - Regelwerk: lädt `<system>.md` und rendert es mit `marked`. Für Shadowrun gibt es kein Regelwerk (urheberrechtlich geschützt), nur einen Hinweis.
   - Charaktergenerator: lädt `character_generator/index.html?system=<system>` in einem iframe.
   - Cheatsheet und Welt (`aventurien.md`): nur für DSA.
   - Auf GitHub Pages (`*.github.io`) rendert Pages die `.md` selbst zu `.html`; deshalb lädt `index.html` dort `<system>.html`. Diese HTML-Dateien liegen nicht im Repo, und das ist so gewollt.
@@ -25,10 +25,10 @@ Ars Magica dient als Machbarkeitsnachweis: Es zeigt, dass ein neues Rollenspiels
 - `simple_dsa_cheatsheet.html`: Kurzreferenz für den Spieltisch, eigenständiges HTML.
 - `dsa_simulator.py`: einmaliger Test der Kampfregeln (pandas). Wird nicht gepflegt; nur ändern, wenn das ausdrücklich verlangt wird.
 - `character_generator/`
-  - `index.html`: Shell. `SYSTEM_CONFIG` ordnet `?system=dsa|ars` den Definitions-/Layout-Dateien und Beispielcharakteren zu; dann werden defs → layout → `app.js` geladen.
+  - `index.html`: Shell. `SYSTEM_CONFIG` ordnet `?system=dsa|ars|sr` den Definitions-/Layout-Dateien und Beispielcharakteren zu; dann werden defs → layout → `app.js` geladen.
   - `app.js`: generische Laufzeit (State, YAML-Parsing, Normalisierung, Rendering, Neuberechnung, Sichtbarkeit, Speichern/Laden).
-  - `simple_dsa_definitions.js` / `ars_magica_definitions.js`: `defText`, YAML als JS-String (Sektionen, Gruppen, Items, Formeln, Globals).
-  - `simple_dsa_layout.js` / `ars_magica_layout.js`: `layText`, YAML als JS-String (Seiten, Raster, Spalten, Sichtbarkeit, Druck).
+  - `simple_dsa_definitions.js` / `ars_magica_definitions.js` / `shadowrun_definitions.js`: `defText`, YAML als JS-String (Sektionen, Gruppen, Items, Formeln, Globals).
+  - `simple_dsa_layout.js` / `ars_magica_layout.js` / `shadowrun_layout.js`: `layText`, YAML als JS-String (Seiten, Raster, Spalten, Sichtbarkeit, Druck).
   - `style.css`: Bildschirm- und Druck-Styles (Druck nur im Block `@media print`).
   - `examples/*.sav`: Beispielcharaktere (YAML, `save_format: character_state_v2`).
   - `app.test.cjs`: Tests mit `node:test`; lädt `app.js` in einer `vm`-Sandbox.
@@ -65,6 +65,8 @@ Kein Build-Schritt, keine Abhängigkeiten außer js-yaml (CDN) im Generator und 
   - Sektionsformeln laufen über `calc_id` in `total()` (`value_only`, `level_cost`, `base_plus_value`, `base_plus_value_minus_10`, `weighted_base_value`, …).
   - Globale Formeln stehen unter `globals.formulas` und werden über `GLOBAL_FORMULA_HANDLERS` nach `type` aufgelöst.
   - Neue Formeln mit sicherem Fallback und abwärtskompatibel hinzufügen.
+  - `sum_terms`, `scaled_sum_terms` und `selected_section_item_value_plus_terms` runden mit `round: ceil|floor|round` das Ergebnis; derselbe Schlüssel an einem einzelnen Term rundet nur diesen.
+  - `globals.ap_label` benennt die Punktewährung in der Kopfleiste (Standard `AP`, Shadowrun `Karma`).
   - `tri(n)` ist die Dreieckszahl n(n+1)/2 (Steigerungskosten), *kein* Mittelwert.
 - Darstellung: Der Bogen ist ein helles A4-Blatt, am Bildschirm wie im Druck (`Einstellungen.print.content_width: 194mm`). Unter 700 px wird er einspaltig. Layout-Optionen:
   - pro System `Einstellungen.theme` (Farben, Schriften);

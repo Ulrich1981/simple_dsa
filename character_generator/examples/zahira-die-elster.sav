@@ -35,9 +35,9 @@ sections:
       - id: koerper
         items:
           - { id: akrobatik, value: 10 }
-          - { id: schwimmen, value: 5 }
       - id: gesellschaft
         items:
+          - { id: vortrag, value: 6 }
           - { id: etikette, value: 3 }
           - { id: gassenwissen, value: 11 }
           - { id: menschenkenntnis, value: 8 }
@@ -49,7 +49,6 @@ sections:
       - id: gauner
         items:
           - { id: heimlichkeit, value: 12 }
-          - { id: imitieren, value: 6 }
           - { id: diebstahl, value: 13 }
           - { id: schloesser_knacken, value: 12 }
   - id: Sprachen

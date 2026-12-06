@@ -43,7 +43,6 @@ sections:
           - { id: goetter_und_kulte, value: 12 }
           - { id: magiekunde, value: 5 }
           - { id: gelehrsamkeit, value: 8 }
-          - { id: prophezeihen, value: 7 }
           - { id: heilkunde, value: 9 }
       - id: natur
         items:

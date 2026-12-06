@@ -35,8 +35,7 @@ sections:
           - { id: schusswaffen, value: 18 }
       - id: koerper
         items:
-          - { id: akrobatik, value: 11 }
-          - { id: schwimmen, value: 6 }
+          - { id: akrobatik, value: 12 }
       - id: gesellschaft
         items:
           - { id: menschenkenntnis, value: 5 }
@@ -48,7 +47,6 @@ sections:
       - id: natur
         items:
           - { id: jagen, value: 17 }
-          - { id: fesseln, value: 3 }
           - { id: sinnesschaerfe, value: 16 }
           - { id: wildnisleben, value: 16 }
       - id: gauner

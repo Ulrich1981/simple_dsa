@@ -38,7 +38,7 @@ globals:
       params:
         terms:
           - { source: "section_item_field", section_id: "Rüstung", item_id: "armor_1", field_id: "armor" }
-    # Rüstungsmali werden negativ angezeigt: Körper gilt für Akrobatik, Schwimmen, Heimlichkeit; Kampf für Kampfproben
+    # Rüstungsmali werden negativ angezeigt: Körper gilt für Athletik und Heimlichkeit; Kampf für Kampfproben
     armor_body_penalty:
       type: "scaled_sum_terms"
       params:
@@ -165,18 +165,21 @@ sections:
         label: "Körperliche Talente"
         basis: [GE, KK, KO]
         items:
-          - { id: akrobatik, label: "Akrobatik", value: 0 }
-          - { id: reiten, label: "Reiten", value: 0 }
-          - { id: schwimmen, label: "Schwimmen", value: 0 }
+          # IDs "akrobatik", "reiten" bleiben, damit bestehende Spielstände gültig bleiben
+          - { id: akrobatik, label: "Athletik", value: 0 }
+          # Das Fach (z. B. Schmied) wird in der Spalte "Fach" notiert
+          - { id: handwerk, label: "Handwerk", value: 0, fields: [{ id: fach, type: "text", value: "" }] }
+          - { id: reiten, label: "Tierführung", value: 0 }
       - id: gesellschaft
         label: "Gesellschaftliche Talente"
         basis: [IN, CH, CH]
         items:
           - { id: etikette, label: "Etikette", value: 0 }
           - { id: gassenwissen, label: "Gassenwissen", value: 0 }
+          # ID bleibt "schaetzen", damit bestehende Spielstände gültig bleiben
+          - { id: schaetzen, label: "Handeln", value: 0 }
           - { id: lehren, label: "Lehren", value: 0 }
           - { id: menschenkenntnis, label: "Menschenkenntnis", value: 0 }
-          - { id: schaetzen, label: "Schätzen", value: 0 }
           - { id: ueberzeugen, label: "Überzeugen", value: 0 }
           - { id: vortrag, label: "Vortrag", value: 0 }
       - id: wissen
@@ -188,14 +191,12 @@ sections:
           - { id: kriegskunst, label: "Kriegskunst", value: 0 }
           - { id: magiekunde, label: "Magiekunde", value: 0 }
           - { id: gelehrsamkeit, label: "Gelehrsamkeit", value: 0 }
-          - { id: prophezeihen, label: "Prophezeien", value: 0 }
           - { id: heilkunde, label: "Heilkunde", value: 0 }
       - id: natur
         label: "Naturtalente"
         basis: [IN, GE, KO]
         items:
           - { id: jagen, label: "Jagen", value: 0 }
-          - { id: fesseln, label: "Fesseln", value: 0 }
           - { id: sinnesschaerfe, label: "Sinnesschärfe", value: 0 }
           - { id: wildnisleben, label: "Wildnisleben", value: 0 }
       - id: gauner
@@ -203,9 +204,9 @@ sections:
         basis: [MU, IN, GE]
         items:
           - { id: heimlichkeit, label: "Heimlichkeit", value: 0 }
-          - { id: imitieren, label: "Imitieren", value: 0 }
           - { id: gluecksspiel, label: "Glücksspiel", value: 0 }
-          - { id: diebstahl, label: "Diebstahl", value: 0 }
+          # ID bleibt "diebstahl", damit bestehende Spielstände gültig bleiben
+          - { id: diebstahl, label: "Fingerfertigkeit", value: 0 }
           - { id: schloesser_knacken, label: "Schlösser knacken", value: 0 }
 
   - id: SprachenKatalog
@@ -606,7 +607,7 @@ sections:
     "zauberdauer": "1 KR",
     "reichweite": "Selbst",
     "wirkungsdauer": "5 Min",
-    "wirkung": "Ermöglicht dem Ziel die Fortbewegung durch ein gewähltes Medium (Luft, Wasser, Eis, Humus, Feuer oder Erz), etwa Flug, Schwimmen, Gleiten auf einer Oberfläche oder Durchdringen fester Materie. Dazu gehören die für den Aufenthalt im gewählten Medium nötigen Begleiteffekte: Das Ziel kann dort atmen und erhält gegen dessen unmittelbare Belastungen einen Bonus von QP auf Widerstandsproben sowie QP Schutzpunkte gegen Schaden. So ermöglicht dieselbe Grundwirkung Bewegung im Wasser samt Wasseratmung oder das Durchqueren von Glut samt Hitzeschutz. Diese Begleiteffekte benötigen keinen zusätzlichen Zauber und keine körperliche Verwandlung. Sie gelten nur für das gewählte Medium und schützen nicht vor unabhängigen Angriffen oder anderen Gefahren. Das Ziel bewegt sich mit höchstens QP Metern pro Kampfrunde und kann anhalten und die Richtung wechseln. Sein eigenes Gewicht sowie getragene Ausrüstung bis QP × 10 kg werden mitbewegt. Schwierige Manöver wie Kunstflug erfordern eine passende Akrobatikprobe mit einem Bonus von QP; gewöhnliche Lenkung benötigt keinen Modifikator. Weitere Medien benötigen Mehrfachausprägung; Elementwahl-Aufschläge gelten weiterhin. Der Zauber ersetzt weder Nahrung noch Wasser. Allgemeiner Schutz ohne Fortbewegung gehört zu Widerstand; tatsächliche Tiermerkmale wie Kiemen gehören zu Gestaltwandel."
+    "wirkung": "Ermöglicht dem Ziel die Fortbewegung durch ein gewähltes Medium (Luft, Wasser, Eis, Humus, Feuer oder Erz), etwa Flug, Schwimmen, Gleiten auf einer Oberfläche oder Durchdringen fester Materie. Dazu gehören die für den Aufenthalt im gewählten Medium nötigen Begleiteffekte: Das Ziel kann dort atmen und erhält gegen dessen unmittelbare Belastungen einen Bonus von QP auf Widerstandsproben sowie QP Schutzpunkte gegen Schaden. So ermöglicht dieselbe Grundwirkung Bewegung im Wasser samt Wasseratmung oder das Durchqueren von Glut samt Hitzeschutz. Diese Begleiteffekte benötigen keinen zusätzlichen Zauber und keine körperliche Verwandlung. Sie gelten nur für das gewählte Medium und schützen nicht vor unabhängigen Angriffen oder anderen Gefahren. Das Ziel bewegt sich mit höchstens QP Metern pro Kampfrunde und kann anhalten und die Richtung wechseln. Sein eigenes Gewicht sowie getragene Ausrüstung bis QP × 10 kg werden mitbewegt. Schwierige Manöver wie Kunstflug erfordern eine passende Athletikprobe mit einem Bonus von QP; gewöhnliche Lenkung benötigt keinen Modifikator. Weitere Medien benötigen Mehrfachausprägung; Elementwahl-Aufschläge gelten weiterhin. Der Zauber ersetzt weder Nahrung noch Wasser. Allgemeiner Schutz ohne Fortbewegung gehört zu Widerstand; tatsächliche Tiermerkmale wie Kiemen gehören zu Gestaltwandel."
   },
   "telekinese": {
     "basis": "IN, GE, GE",

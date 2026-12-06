@@ -39,13 +39,11 @@ sections:
       - id: wissen
         items:
           - { id: alchemie, value: 14 }
-          - { id: goetter_und_kulte, value: 6 }
-          - { id: prophezeihen, value: 11 }
+          - { id: goetter_und_kulte, value: 11 }
           - { id: heilkunde, value: 15 }
       - id: natur
         items:
           - { id: jagen, value: 6 }
-          - { id: fesseln, value: 4 }
           - { id: sinnesschaerfe, value: 9 }
           - { id: wildnisleben, value: 11 }
       - id: gauner

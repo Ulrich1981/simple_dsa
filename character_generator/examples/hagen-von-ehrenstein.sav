@@ -35,9 +35,8 @@ sections:
           - { id: schusswaffen, value: 12 }
       - id: koerper
         items:
-          - { id: akrobatik, value: 8 }
+          - { id: akrobatik, value: 10 }
           - { id: reiten, value: 16 }
-          - { id: schwimmen, value: 6 }
       - id: gesellschaft
         items:
           - { id: etikette, value: 7 }

@@ -1,0 +1,141 @@
+save_format: character_state_v2
+ap_total: 800
+sections:
+  - id: SrKopf
+    items:
+      - id: character
+        label: Rauch
+        fields:
+          - { id: echter_name, type: text, value: Jonas Weber }
+          - { id: metatyp, type: select, value: Mensch }
+          - { id: typ, type: select, value: Zauberer }
+          - { id: konzept, type: text, value: Straßenmagier aus dem Hafenviertel }
+          - { id: alter, type: text, value: "27" }
+  - id: SrAttribute
+    items:
+      - { id: KON, value: 3 }
+      - { id: GES, value: 3 }
+      - { id: REA, value: 3 }
+      - { id: STR, value: 2 }
+      - { id: WIL, value: 5 }
+      - { id: LOG, value: 4 }
+      - { id: INT, value: 4 }
+      - { id: CHA, value: 3 }
+      - { id: EDG, value: 2 }
+      - { id: MAG, value: 6 }
+  - id: SrZustand
+    items:
+      - id: state
+        fields:
+          - { id: essenz, type: number, value: 6 }
+          - { id: edge_aktuell, type: number, value: 2 }
+  - id: SrFertigkeiten
+    items:
+      - { id: astral, value: 3 }
+      - { id: beschwoeren, value: 3 }
+      - id: einfluss
+        value: 2
+      - { id: feuerwaffen, value: 2 }
+      - { id: heimlichkeit, value: 2 }
+      - id: hexerei
+        value: 5
+        fields:
+          - { id: spez, type: text, value: Kampfzauber }
+      - { id: wahrnehmung, value: 3 }
+  - id: SrWissen
+    items:
+      - id: wissen_01
+        label: Deutsch
+        fields:
+          - { id: art, type: select, value: Sprache }
+          - { id: stufe, type: text, value: M }
+      - id: wissen_02
+        label: Englisch
+        fields:
+          - { id: art, type: select, value: Sprache }
+          - { id: stufe, type: text, value: "3" }
+      - id: wissen_03
+        label: Magietheorie
+        fields:
+          - { id: art, type: select, value: Wissen }
+          - { id: stufe, type: text, value: "3" }
+      - id: wissen_04
+        label: Schmugglerrouten im Hafen
+        fields:
+          - { id: art, type: select, value: Wissen }
+          - { id: stufe, type: text, value: "2" }
+  - id: SrVorteile
+    items:
+      - id: vorteil_01
+        label: Gutes Gedächtnis
+        value: 5
+  - id: SrNachteile
+    items:
+      - id: nachteil_01
+        label: Schulden bei einem Kredithai
+        value: 10
+  - id: SrWaffen
+    items:
+      - id: waffe_01
+        label: Schwere Pistole
+        fields:
+          - { id: fertigkeit, type: select, value: feuerwaffen }
+          - { id: schaden, type: text, value: 3K }
+          - { id: modi, type: text, value: HM }
+          - { id: munition, type: text, value: 12 (s) }
+  - id: SrPanzerung
+    items:
+      - id: panzerung
+        fields:
+          - { id: name, type: text, value: Gefütterter Mantel }
+          - { id: wert, type: number, value: 2 }
+  - id: SrZauber
+    items:
+      - id: zauber_01
+        label: Manablitz
+        value: 5
+        fields:
+          - { id: kategorie, type: select, value: Kampf }
+          - { id: art, type: select, value: Mana }
+          - { id: reichweite, type: text, value: Sicht }
+          - { id: dauer, type: text, value: sofort }
+      - id: zauber_02
+        label: Heilen
+        value: 5
+        fields:
+          - { id: kategorie, type: select, value: Heilung }
+          - { id: art, type: select, value: Mana }
+          - { id: reichweite, type: text, value: Berührung }
+          - { id: dauer, type: text, value: dauerhaft }
+      - id: zauber_03
+        label: Unsichtbarkeit
+        value: 5
+        fields:
+          - { id: kategorie, type: select, value: Illusion }
+          - { id: art, type: select, value: Mana }
+          - { id: reichweite, type: text, value: Sicht }
+          - { id: dauer, type: text, value: aufrechterhalten }
+      - id: zauber_04
+        label: Levitieren
+        value: 5
+        fields:
+          - { id: kategorie, type: select, value: Manipulation }
+          - { id: art, type: select, value: Physisch }
+          - { id: reichweite, type: text, value: Sicht }
+          - { id: dauer, type: text, value: aufrechterhalten }
+      - id: zauber_05
+        label: Hellsicht
+        value: 5
+        fields:
+          - { id: kategorie, type: select, value: Wahrnehmung }
+          - { id: art, type: select, value: Mana }
+          - { id: reichweite, type: text, value: Berührung }
+          - { id: dauer, type: text, value: aufrechterhalten }
+  - id: SrKontakte
+    items:
+      - id: kontakt_01
+        label: Ma Lindqvist
+        fields:
+          - { id: rolle, type: text, value: Schieberin }
+          - { id: einfluss, type: number, value: 3 }
+          - { id: loyalitaet, type: number, value: 2 }

@@ -42,13 +42,12 @@ sections:
           - { id: gassenwissen, value: 8 }
           - { id: menschenkenntnis, value: 10 }
           - { id: ueberzeugen, value: 12 }
-          - { id: vortrag, value: 11 }
+          - { id: vortrag, value: 12 }
       - id: wissen
         items:
           - { id: gelehrsamkeit, value: 2 }
       - id: gauner
         items:
-          - { id: imitieren, value: 8 }
           - { id: gluecksspiel, value: 7 }
           - { id: diebstahl, value: 3 }
   - id: Zauber

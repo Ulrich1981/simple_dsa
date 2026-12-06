@@ -36,7 +36,7 @@ sections:
       - id: koerper
         items:
           - { id: reiten, value: 10 }
-          - { id: schwimmen, value: 2 }
+          - { id: akrobatik, value: 2 }
       - id: gesellschaft
         items:
           - { id: etikette, value: 5 }

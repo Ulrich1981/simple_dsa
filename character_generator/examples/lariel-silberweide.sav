@@ -35,12 +35,10 @@ sections:
           - { id: schusswaffen, value: 6 }
       - id: koerper
         items:
-          - { id: akrobatik, value: 4 }
-          - { id: schwimmen, value: 4 }
+          - { id: akrobatik, value: 5 }
       - id: natur
         items:
           - { id: jagen, value: 9 }
-          - { id: fesseln, value: 3 }
           - { id: sinnesschaerfe, value: 9 }
           - { id: wildnisleben, value: 9 }
       - id: gauner

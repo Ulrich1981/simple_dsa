@@ -833,3 +833,50 @@ test('values above their basis are marked when the section limits them to the ba
   assert.equal(r.run(`markBasisLimit(sections[2], 'y', 9, 6)`), false);
   assert.equal(r.run(`inputs.y === undefined || !inputs.y.classes.has('over-limit')`), true);
 });
+
+test('computed formulas round results and single terms when configured', () => {
+  const r = runtime({ globals: { formulas: {
+    monitor: { type: 'sum_terms', params: { round: 'ceil', terms: [
+      { source: 'constant', value: 8 },
+      { source: 'section_item_value', section_id: 'Attr', item_id: 'A', coeff: 0.5 }
+    ] } },
+    penalty: { type: 'sum_terms', params: { terms: [
+      { source: 'section_item_field', section_id: 'State', item_id: 's', field_id: 'x', coeff: -0.3333333333333333, round: 'ceil' },
+      { source: 'section_item_field', section_id: 'State', item_id: 's', field_id: 'y', coeff: -0.3333333333333333, round: 'ceil' }
+    ] } },
+    plain: { type: 'scaled_sum_terms', params: { scale: 0.5, terms: [{ source: 'section_item_value', section_id: 'Attr', item_id: 'A' }] } }
+  } }, sections: [
+    { id: 'Attr', provides_attributes: true, items: [{ id: 'A', value: 3 }] },
+    { id: 'State', items: [{ id: 's', fields: [{ id: 'x', type: 'number', value: 5 }, { id: 'y', type: 'number', value: 6 }] }] }
+  ] });
+  const cell = formula => r.run(`computeCellValue(sections[1], sections[1].items[0], { formula_id: '${formula}' })`);
+  assert.equal(cell('monitor'), '10'); // 8 + 1.5, aufgerundet
+  assert.equal(cell('penalty'), '-3'); // je Term: -floor(5/3) - floor(6/3)
+  assert.equal(cell('plain'), '1.5'); // ohne round bleibt der Wert ungerundet
+});
+
+test('the points currency label comes from the definitions and defaults to AP', () => {
+  const r = runtime();
+  r.run(`
+    els.apLabels = ['gesamt', 'verbleibend'].map(rest => ({ dataset: { apLabel: rest }, textContent: '' }));
+    init(JSON.stringify({ globals: { ap_label: 'Karma' }, sections: [] }), '{"Seiten":[]}');
+  `);
+  assert.deepEqual(r.json('Array.from(els.apLabels, el => el.textContent)'), ['Karma gesamt:', 'Karma verbleibend:']);
+  r.reset();
+  assert.deepEqual(r.json('Array.from(els.apLabels, el => el.textContent)'), ['AP gesamt:', 'AP verbleibend:']);
+});
+
+test('text cells fall back to their field default, not to the row value', () => {
+  const r = runtime({ sections: [{ id: 'S', repeatable_rows: { enabled: true, min_rows: 1, template_item_id: 'row_01' },
+    items: [{ id: 'row_01', value: 5, fields: [{ id: 'note', type: 'text', value: '' }] }] }] });
+  r.run(`
+    const made = [];
+    document.createElement = tag => { const el = { tag, style: { setProperty(){} }, children: [], dataset: {}, classList: { add(){} },
+      appendChild(c){ this.children.push(c); return c; }, addEventListener(){}, setAttribute(){}, get textContent(){ return ''; }, set textContent(v){} };
+      made.push(el); return el; };
+    globalThis.made = made;
+    delete state.values['S-row_01-note'];
+    buildTable(sections[0].items, sections[0], { tabelle: { columns: [{ key: 'note', type: 'input.text' }] } });
+  `);
+  assert.equal(r.run("made.find(el => el.tag === 'input').value"), '');
+});

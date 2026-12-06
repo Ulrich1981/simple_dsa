@@ -31,9 +31,8 @@ sections:
           - { id: bewaffneter_nahkampf, value: 5 }
       - id: koerper
         items:
-          - { id: akrobatik, value: 4 }
+          - { id: akrobatik, value: 5 }
           - { id: reiten, value: 4 }
-          - { id: schwimmen, value: 4 }
       - id: gesellschaft
         items:
           - { id: etikette, value: 9 }
@@ -45,11 +44,10 @@ sections:
       - id: wissen
         items:
           - { id: alchemie, value: 10 }
-          - { id: goetter_und_kulte, value: 8 }
+          - { id: goetter_und_kulte, value: 9 }
           - { id: gelehrsamkeit, value: 11 }
           - { id: heilkunde, value: 9 }
           - { id: magiekunde, value: 12 }
-          - { id: prophezeihen, value: 9 }
       - id: natur
         items:
           - { id: sinnesschaerfe, value: 10 }

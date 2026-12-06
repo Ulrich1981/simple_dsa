@@ -73,6 +73,8 @@ Seiten:
           font_size: "6pt"
           columns:
             - { key: "label", type: "label", header: "Name", col_width: "minmax(0, 1fr)" }
+            # Fach nur bei Handwerk; die Spalte erscheint nur in der Gruppe, die Handwerk enthält
+            - { key: "fach", type: "input.text", header: "Fach", col_width: "minmax(0, 1fr)", show_if: { field: label, operator: equals, value: "Handwerk" } }
             - { key: "base", type: "computed", header: "Basis", formula_id: "display_basis", col_width: "max-content" }
             - { key: "value", type: "input.number_text", header: "Wert", col_width: "max-content" }
             - { key: "total", type: "computed", header: "Gesamt", formula_id: "display_total", col_width: "max-content" }

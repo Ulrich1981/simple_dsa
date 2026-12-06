@@ -34,9 +34,8 @@ sections:
           - { id: wurfwaffen, value: 5 }
       - id: koerper
         items:
-          - { id: akrobatik, value: 6 }
+          - { id: akrobatik, value: 10 }
           - { id: reiten, value: 6 }
-          - { id: schwimmen, value: 9 }
       - id: gesellschaft
         items:
           - { id: gassenwissen, value: 6 }
@@ -47,7 +46,6 @@ sections:
       - id: natur
         items:
           - { id: jagen, value: 9 }
-          - { id: fesseln, value: 6 }
           - { id: sinnesschaerfe, value: 10 }
           - { id: wildnisleben, value: 10 }
       - id: gauner

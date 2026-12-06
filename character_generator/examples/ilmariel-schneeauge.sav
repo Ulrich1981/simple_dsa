@@ -42,7 +42,6 @@ sections:
       - id: natur
         items:
           - { id: jagen, value: 12 }
-          - { id: fesseln, value: 6 }
           - { id: sinnesschaerfe, value: 12 }
           - { id: wildnisleben, value: 14 }
       - id: gauner

@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Simple DSA / Ars Magica</title>
+    <title>Simple DSA / Ars Magica / Shadowrun</title>
     <script defer src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
     <style>
         :root {
@@ -95,13 +95,14 @@
 </head>
 <body>
     <div class="header">
-        <h1>Simple DSA / Ars Magica</h1>
+        <h1>Simple DSA / Ars Magica / Shadowrun</h1>
         <div class="nav-controls">
             <button class="nav-btn" onclick="showHome()">Home</button>
             <label for="systemSelect">System:</label>
             <select id="systemSelect" class="system-select">
                 <option value="dsa">Simple DSA</option>
                 <option value="ars">Ars Magica</option>
+                <option value="sr">Shadowrun</option>
             </select>
             <div class="nav-buttons">
                 <button class="nav-btn" onclick="loadMode('rulebook')">Regelwerk</button>
@@ -146,6 +147,8 @@
         // Load rulebook
         function loadRulebook(system) {
             if (system === 'ars') loadMarkdownPage('ars_magica', 'Ars Magica-Regelwerk');
+            else if (system === 'sr') document.getElementById('contentArea').innerHTML =
+                '<div class="welcome"><h2>Kein Regelwerk</h2><p>Für Shadowrun gibt es hier nur den Charakterbogen; das Regelwerk ist urheberrechtlich geschützt.</p></div>';
             else loadMarkdownPage('simple_dsa', 'Simple-DSA-Regelwerk');
         }
 
