@@ -21,7 +21,12 @@ Ars Magica und Shadowrun dienen als Machbarkeitsnachweis: Sie zeigen, dass ein n
   - Neue Unterkapitel: Anker, Navigationszeile und Eintrag im Inhaltsverzeichnis ergänzen und die Navigationszeile des vorigen Unterkapitels anpassen.
 - `welt/`: Medien zu `aventurien.md`.
   - `welt/bilder/` enthält nur gemeinfreie oder CC0-Werke, keine DSA-Illustrationen. Die Nachweise stehen in `aventurien.md` unter `#bildquellen`.
-  - `welt/karte/` enthält eigene schematische SVG-Karten. Sie werden mit `python3 welt/karte/karten.py` erzeugt; für eine neue Region einen Eintrag in `REGION_PAGES` ergänzen.
+  - `welt/karte/` enthält vereinfachte SVG-Karten nach den Geodaten von avesmaps.de (Grundlage: offizielle Aventurienkarte, Lizenz des Ulisses-Kartenpakets: nur nicht-kommerziell, als Fanprojekt gekennzeichnet; der Lizenzhinweis auf der Übersichtskarte und in `aventurien.md` muss erhalten bleiben).
+    - `avesmaps_import.py` holt Küste, Inseln, Regionen, Städte, Flüsse und Gebirge von avesmaps.de und schreibt `kartendaten.py`. Diese Datei wird erzeugt und nicht von Hand bearbeitet. Optional nimmt das Skript ein Cache-Verzeichnis als Argument.
+    - `karten.py` zeichnet daraus die Übersichtskarte und die Regionsausschnitte.
+    - Ablauf: `python3 welt/karte/avesmaps_import.py`, dann `python3 welt/karte/karten.py`.
+    - Neue Region: die avesmaps-Gebiete in `REGIONEN` (Importskript) und den Ausschnitt in `REGION_PAGES` (`karten.py`) ergänzen. Orte, Flüsse, Gebirge und Markierungspunkte stehen in `ORTE`, `FLUESSE`, `GEBIRGE` und `PUNKTE` im Importskript.
+    - Die Provinzen des Mittelreichs um 1000 BF stehen in `PROVINZEN`. avesmaps zeigt die politische Lage von 1049 BF; die Provinzen von 1000 BF werden daraus aus späteren Gebieten und Baronien zusammengesetzt (Begründung im Kommentar dort). Ihre Fläche bildet die Region Mittelreich.
 - `simple_dsa_cheatsheet.html`: Kurzreferenz für den Spieltisch, eigenständiges HTML.
 - `dsa_simulator.py`: einmaliger Test der Kampfregeln (pandas). Wird nicht gepflegt; nur ändern, wenn das ausdrücklich verlangt wird.
 - `character_generator/`

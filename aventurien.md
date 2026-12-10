@@ -17,8 +17,17 @@ Dieser Text ist eine Einführung in **Aventurien**, die Spielwelt von *Das Schwa
 4. [Die Völker](#voelker)
     - [Menschen](#volk-menschen)
     - [Elfen](#volk-elfen)
+        - [Auelfen](#elfen-auelfen)
+        - [Waldelfen](#elfen-waldelfen)
+        - [Firnelfen](#elfen-firnelfen)
+        - [Steppenelfen](#elfen-steppenelfen)
     - [Halbelfen](#volk-halbelfen)
     - [Zwerge](#volk-zwerge)
+        - [Ambosszwerge](#zwerge-ambosszwerge)
+        - [Erzzwerge](#zwerge-erzzwerge)
+        - [Hügelzwerge](#zwerge-huegelzwerge)
+        - [Brillantzwerge](#zwerge-brillantzwerge)
+        - [Wilde Zwerge](#zwerge-wilde-zwerge)
 5. [Die Professionen](#professionen)
     - [Abenteurer](#profession-abenteurer)
     - [Barde](#profession-barde)
@@ -110,7 +119,9 @@ Ein Held wird lebendig, wenn er eine Heimat hat, die er vermisst, und Gewohnheit
 
 | Kultur | Porträt |
 |---|---|
-| Elfen, Halbelfen, Zwerge | [Elfen](#herkunft-elfen) · [Halbelfen](#herkunft-halbelfen) · [Zwerge](#herkunft-zwerge) |
+| Auelfen, Waldelfen, Firnelfen, Steppenelfen | [Auelfen](#herkunft-auelfen) · [Waldelfen](#herkunft-waldelfen) · [Firnelfen](#herkunft-firnelfen) · [Steppenelfen](#herkunft-steppenelfen) |
+| Halbelfen | [Halbelfen](#herkunft-halbelfen) |
+| Zwerge allgemein; Ambosszwerge, Erzzwerge, Hügelzwerge, Brillantzwerge, Wilde Zwerge | [Zwerge](#herkunft-zwerge) · [Ambosszwerge](#herkunft-ambosszwerge) · [Erzzwerge](#herkunft-erzzwerge) · [Hügelzwerge](#herkunft-huegelzwerge) · [Brillantzwerge](#herkunft-brillantzwerge) · [Wilde Zwerge](#herkunft-wilde-zwerge) |
 | Mittelländer, Liebfelder, Thorwaler | [Mittelländer](#herkunft-mittellaender) · [Liebfelder](#herkunft-liebfelder) · [Thorwaler](#herkunft-thorwaler) |
 | Tulamiden, Novadis | [Tulamiden](#herkunft-tulamiden) · [Novadis](#herkunft-novadis) |
 | Bornländer, Norbarden, Nivesen | [Bornländer und Norbarden](#herkunft-bornlaender) · [Nivesen](#herkunft-nivesen) |
@@ -285,7 +296,7 @@ Später, als alle schliefen, wischte Ilmgard die Tische ab und dachte, dass es i
 
 ### Elfen – das Volk des Liedes
 
-<small class="kapitelnav">[↑ Inhalt](#inhalt) · [↑ Die Völker](#voelker) · [→ Halbelfen](#volk-halbelfen)</small>
+<small class="kapitelnav">[↑ Inhalt](#inhalt) · [↑ Die Völker](#voelker) · [→ Auelfen](#elfen-auelfen)</small>
 
 > *„Ihr Menschen fragt, wie alt wir werden. Wir fragen, wie lange ein Lied dauert. Es dauert, solange jemand singt.“*
 > — Lariel Silberweide, Waldelfe aus den Salamandersteinen
@@ -303,7 +314,7 @@ Später, als alle schliefen, wischte Ilmgard die Tische ab und dachte, dass es i
 | **Glaube** | keine Götter; die Prinzipien *nurdra* und *zerza* |
 | **Zauberkraft** | angeboren: Jeder Elf trägt *mandra* in sich |
 | **Heimat** | Wälder, Flussauen, Steppen und das Eis des Nordens |
-| **Völker** | Auelfen, Waldelfen, Firnelfen, Steppenelfen |
+| **Völker** | [Auelfen](#elfen-auelfen), [Waldelfen](#elfen-waldelfen), [Firnelfen](#elfen-firnelfen), [Steppenelfen](#elfen-steppenelfen) |
 
 #### Wesen und Erscheinung
 
@@ -335,15 +346,27 @@ Jeder Elf sucht im Lauf seines Lebens nach seinem **Lebenszweck**: einer Aufgabe
 
 #### Die Elfenvölker
 
-**Auelfen** leben in den Flussauen, oft nahe an menschlichen Dörfern. Sie sind die Elfen, die Menschen am häufigsten treffen: neugierig, gesellig, mit einem Sinn für Handel und Tausch. Sie kennen Geld, halten es aber für eine Sitte der Menschen, die man mitmacht, ohne sie ernst zu nehmen. Ein Auelf auf dem Jahrmarkt ist kein seltener Anblick, und viele Halbelfen haben einen auelfischen Elternteil.
+„Elf“ sagt fast so wenig wie „Mensch“. Alle Elfen tragen mandra in sich, alle kennen das Salasandra und fürchten, badoc zu werden, und alle sprechen Isdira, jedes Volk in seinem eigenen Dialekt. Aber eine Auelfe, die im Pfahldorf am Fluss Bausch webt, und ein Firnelf, der auf einem Eissegler einem Mammut nachjagt, verstehen einander kaum besser als ein Händler aus Gareth und ein Nivese. Was einen elfischen Helden ausmacht, ist auch sein **Volk**: wo seine Sippe lebt, woher sie stammt und wie nah sie den Menschen kommt.
 
-**Waldelfen** leben tief in den alten Wäldern, vor allem in den **Salamandersteinen**. Sie sind zurückgezogen, traditionsbewusst und misstrauisch gegenüber allem, was nach Rauch und Eisen riecht. Wer ungebeten in ihr Gebiet eindringt, merkt es meist erst, wenn ein Pfeil vor seinen Füßen im Boden steckt, als freundliche erste Warnung. → [Herkunft: Elfen](#herkunft-elfen)
+**Auelfen** leben in kleinen Pfahlbaudörfern an den Flüssen, von Weiden und Garetien bis ins Yaquirtal und in den Norden. Sie sind mit Abstand die meisten Elfen und den Menschen gegenüber die aufgeschlossensten: Sie treiben ein wenig Handel, lieben Musik, Kunst und Dichtung und sind berühmt für ihren Bausch, einen Stoff, der gut gegen Kälte und Nässe schützt. Viele Halbelfen haben einen auelfischen Elternteil. → [Auelfen](#elfen-auelfen) · [Herkunft: Auelfen](#herkunft-auelfen)
 
-**Firnelfen** leben im Eis und in der Tundra des **Hohen Nordens**. Sie sind wortkarg, zäh und von einer Härte, die selbst Thorwaler beeindruckt. Für sie ist zerza ein ständiger Begleiter, und Wärme ist etwas, das man teilt, nicht besitzt. → [Der Hohe Norden](#region-hoher-norden)
+**Waldelfen** leben tief in den alten Wäldern, vor allem in den **Salamandersteinen**. Sie sind zurückgezogen, traditionsbewusst und misstrauisch gegenüber allem, was nach Rauch und Eisen riecht. Wer ungebeten in ihr Gebiet eindringt, merkt es meist erst, wenn ein Pfeil vor seinen Füßen im Boden steckt, als freundliche erste Warnung. → [Waldelfen](#elfen-waldelfen) · [Herkunft: Waldelfen](#herkunft-waldelfen)
 
-**Steppenelfen** ziehen als Reiter über die weiten Ebenen im Osten. Sie sind selten anzutreffen, frei wie der Wind und, wie Nivesen erzählen, schneller als jedes Pferd, das kein Elf reitet.
+**Firnelfen** leben in kleinen, verstreuten Sippen im ewigen Eis des Hohen Nordens. Sie sind die Nachfahren von Hochelfen, die vor fast fünftausend Jahren aus dem Himmelsturm flohen, als die abtrünnige Hochelfe Pardona ihn an sich riss, und sie führen seitdem einen ewigen Krieg gegen ihr Wirken. Fremden begegnen sie vorsichtig bis ablehnend. → [Firnelfen](#elfen-firnelfen) · [Herkunft: Firnelfen](#herkunft-firnelfen) · [Der Hohe Norden](#region-hoher-norden)
 
-Von den **Hochelfen**, die vor langer Zeit Städte aus Licht und Stein bauten, sind nur Ruinen, Lieder und Rätsel geblieben. Wer in einem alten Wald einen Torbogen findet, in den Zeichen eingeschnitten sind, die kein Gelehrter lesen kann, steht vielleicht vor einem ihrer Überreste. → [Zwergen- und Elfenlande](#region-zwergen-elfenlande)
+**Steppenelfen** ziehen als Reiter über die Steppen des Nordens, vor allem über die **Grüne Ebene**. Sie sind nur wenige hundert, werden oft zu den Auelfen gezählt und nennen sich selbst *Vindha'a*, „Kinder des Windes“. Ihren Stammvater sehen sie in Lariel Sturm-in-den-Zweigen, dem Reiterkönig der Hochelfen. → [Steppenelfen](#elfen-steppenelfen) · [Herkunft: Steppenelfen](#herkunft-steppenelfen)
+
+Von den **Hochelfen**, die vor langer Zeit Städte aus Licht und Stein bauten, sind nur Ruinen, Lieder und Rätsel geblieben. Auelfen, Firnelfen und Steppenelfen stammen von ihnen ab; die Waldelfen dagegen sehen sich als Nachfahren der **Lichtelfen**, der ursprünglichsten aller Elfen, die den Schritt aus der Lichtwelt nach Dere nie ganz vollzogen haben. Wer in einem alten Wald einen Torbogen findet, in den Zeichen eingeschnitten sind, die kein Gelehrter lesen kann, steht vielleicht vor einem Überrest der Hochelfen. → [Zwergen- und Elfenlande](#region-zwergen-elfenlande)
+
+In den Liedern der Firnelfen ist außerdem von **Nachtalben** die Rede, finsteren Elfen, die Pardona sich geschaffen haben soll. Als Helden kommen weder Hochelfen noch Nachtalben in Frage; sie gehören in die Lieder und in die Abenteuer der Spielleitung.
+
+| | Auelfen | Waldelfen | Firnelfen | Steppenelfen |
+|---|---|---|---|---|
+| **Heimat** | Flüsse und Auen, von Almada bis in die Nivesenlande | Salamandersteine, Ufer von Oblomon und Kvill, Lemontal | ewiges Eis des Hohen Nordens | Grüne Ebene, Einhorngras, Frisund-Steppe |
+| **Abstammung** | Hochelfen | Lichtelfen | Hochelfen aus dem Himmelsturm | hochelfische Flüchtlinge |
+| **Lebensweise** | Jagd, Fischfang, Obst- und Gemüseanbau | Jäger und Sammler | Jäger und Kürschner | nomadische Reiter |
+| **Behausungen** | Pfahlbauten | lebendiges Holz | mit Magie errichtete Eisbauten | ziehen umher |
+| **Zu Menschen** | aufgeschlossen | meiden den Kontakt | vorsichtig bis ablehnend | hart gegen Eindringlinge |
 
 <figure class="karte">
 <img src="welt/bilder/elfen-ruinen.jpg" alt="Im Mondlicht ragt eine einzelne, von Ranken umwachsene Säule aus den Ruinen einer Stadt am Ufer eines stillen Sees.">
@@ -394,9 +417,222 @@ Dann war der Waldrand leer.
 
 </div>
 
-<a id="herkunft-elfen"></a>
+#### Am Spieltisch
 
-#### Herkunft: Elfen (am Beispiel der Waldelfen)
+**Elfen in Simple DSA:** Elfen verfügen über **Astralenergie** und können Zauber erlernen, ohne Magier zu sein. Wie sie zaubern, ob singend oder summend, ist Beschreibung und ändert die Regeln nicht. Ein Elf, der die Weihe empfängt, verzichtet auf seine Zauberkraft; da Elfen keine Götter verehren, ist das eine sehr ungewöhnliche Wahl, die eine gute Geschichte braucht. Gut passen Jäger und Waldläufer, Barden, Abenteurer und Krieger mit dem Bogen.
+
+**Einen Elfen spielen:** Wähle zuerst dein Elfenvolk und lies sein Herkunft-Porträt; die Links stehen oben unter „Die Elfenvölker“. Lass dir dann Zeit, wo die anderen hetzen. Sprich von Dingen, die für die Menschen längst Geschichte sind, als wären sie gestern gewesen, und trauere ein wenig um das, was dein Volk verloren hat. Staune über Dinge, die Menschen selbstverständlich finden: Geld, Türschlösser, Uhren, Schuldscheine. Halte Abstand zu allem, was nach Besitz riecht, und frag dich jeden Abend leise, ob du heute ein wenig badoc geworden bist. Fragen, die helfen:
+
+- Was suchst du in der Welt der Menschen, und weiß deine Sippe davon?
+- Welches Lied hast du zuletzt im Salasandra geteilt?
+- Wann hast du zum ersten Mal etwas besessen, und wie hat es sich angefühlt?
+
+**Gerüchte und Aufhänger** (W6):
+
+1. Holzfäller dringen in einen Wald vor, den die Waldelfen für sich beanspruchen. Bisher haben die Elfen nur gewarnt. Die Warnungen werden deutlicher.
+2. Ein Auelf ist in einer Stadt zum Hehler geworden und hat Gefallen am Reichtum gefunden. Seine Sippe bittet einen elfischen Helden, ihn zurückzuholen, bevor er badoc wird.
+3. In einem alten Wald singt nachts jemand ein Lied, das keine lebende Sippe kennt. Es kommt aus einer Ruine.
+4. Ein Fürst möchte einen Elfen als Hofbarden gewinnen und hat dafür einen Preis ausgesetzt. Er versteht nicht, warum keiner kommen will.
+5. Ein menschliches Kind ist im Wald verschwunden und nach drei Tagen zurückgekehrt. Es singt seitdem Lieder in einer Sprache, die es nie gelernt hat.
+6. Firnelfen kommen aus dem Norden nach Süden, so weit wie seit Menschengedenken nicht. Sie sagen nicht, wovor sie fliehen.
+
+**Namen:** Elfen tragen einen Namen in Isdira und dazu oft einen zweiten, den Menschen übersetzen oder selbst vergeben: *Lariel Silberweide*, *Faenwen Sternensang*, *Niamra Farnwispern*, *Ielenya Morgentau*, *Thalion Schattenlauf*. Sippen heißen nach Bildern aus der Natur.
+
+---
+
+<a id="elfen-auelfen"></a>
+
+### Auelfen – Das Volk an den Flüssen
+
+<small class="kapitelnav">[↑ Inhalt](#inhalt) · [↑ Die Völker](#voelker) · [→ Waldelfen](#elfen-waldelfen)</small>
+
+> *„Ihr fragt, was der Mantel kostet. Fragt lieber, wer ihn gewebt hat und welches Lied sie dabei sang.“*
+> — Ilmarel Weidensang, Auelf, auf dem Markt von Kvirasim
+
+| | |
+|---|---|
+| **Verbreitung** | an Flüssen und in Auen: in Weiden und Garetien, in Almada (vor allem im Yaquirtal), im Gashoker Forst, in der Menzheimer Au, nördlich der Salamandersteine bis zum Alavi-See und in den Nivesenlanden |
+| **Städte** | Donnerbach, Kvirasim, Oblarasim, Madasee |
+| **Anzahl** | etwa zwölf- bis dreizehntausend, rund zwei Drittel aller Elfen Aventuriens |
+| **Abstammung** | Hochelfen |
+| **Lebensweise** | Jagd, Fischfang, Obst- und Gemüseanbau, etwas Handel mit Menschen |
+| **Behausungen** | kleine Pfahlbaudörfer an den Flussufern |
+| **Sprache** | Isdira im auelfischen Dialekt |
+| **Bekannt für** | Bausch und Bauschmäntel; Musik, Kunst und Dichtung |
+
+#### Wo sie leben
+
+Die Auelfen sind das Volk der Flüsse. Ihre Sippen leben in kleinen Dörfern auf Pfählen, die am Ufer stehen oder ins Schilf hinausgebaut sind, und sie sind über halb Aventurien verstreut: im Herzen des Kontinents in Weiden und Garetien, im Süden im almadanischen Yaquirtal, im Norden vom Gashoker Forst und der Menzheimer Au bis hinauf zum Alavi-See in den Nivesenlanden. Früher lebten Auelfen auch in Albernia und im Bornland. Dort sind sie vor den Menschen zurückgewichen, als deren Dörfer und Felder immer näher an die Ufer rückten.
+
+Einige Auelfen leben in Städten, die sie mit Waldelfen, Halbelfen und Menschen teilen. **Donnerbach** liegt südlich der Salamandersteine am Neunaugensee, wo der gleichnamige Fluss mündet; die Stadt wurde 343 BF gegründet und ist die Hauptstadt des Dominiums Donnerbach, das von Geweihten der Rondra regiert wird. Rondrianer und Elfen leben dort friedlich miteinander. In **Kvirasim** am Kvill stehen die Pfahlhäuser der Auelfen im Uferschilf, gleich neben den Baumhäusern der Waldelfen. → [Zwergen- und Elfenlande](#region-zwergen-elfenlande)
+
+#### Leben und Sitten
+
+##### Am Fluss
+
+Auelfen leben von dem, was Fluss und Ufer hergeben: Sie fischen, jagen und ziehen Obst und Gemüse. Ihre Boote heißen *Awasela*. Die Sippe ist der Mittelpunkt ihres Lebens, wie bei allen Elfen, und wie alle Elfen sehen sie die Welt bewegt von nurdra und zerza.
+
+##### Bausch
+
+Berühmt sind die Auelfen für ihren **Bausch**, den Menschen auch Elfenbausch oder Elfenhaar nennen. Er wird aus den Bällchen der Bauschbinse gewonnen, die rot, blau oder weiß blüht, und ergibt einen weichen Stoff, ähnlich Baumwolle, der gut gegen Kälte und Nässe schützt. Ein Bauschmantel ist bei Elfen ein alltägliches Kleidungsstück und bei Menschen ein begehrtes Gut. In Kvirasim, dem wichtigsten Umschlagplatz des elfischen Tauschhandels, wechseln Bausch, Schnitzereien, elfische Waffen und Heilkräuter den Besitzer.
+
+##### Musik, Kunst und Dichtung
+
+Kein Elfenvolk liebt die Künste so offen wie die Auelfen. Sie musizieren, schnitzen, dichten und singen, und sie tun es auch dort, wo Menschen zuhören. Aus dieser Offenheit wächst ihr Ruf als die zugänglichsten aller Elfen: Wer einem Elfen begegnen will, ohne erst einen Pfeil vor die Füße zu bekommen, versucht es am besten bei ihnen.
+
+##### Die Nähe zu den Menschen
+
+Auelfen sind den Menschen gegenüber aufgeschlossener als jedes andere Elfenvolk, und sie treiben ein wenig Handel mit ihnen. Diese Nähe hat einen Preis, den alle Elfen kennen: Wer zu lange unter Menschen lebt, läuft Gefahr, badoc zu werden. Und sie hat schon einmal Land gekostet, in Albernia und im Bornland, wo die Auelfen den Menschen gewichen sind.
+
+<div class="geschichte" markdown="1">
+
+##### Der Mantel
+
+Der Tuchhändler aus Gareth war mit drei Wagen nach Kvirasim gekommen und hatte vor, mit dreißig Bauschmänteln zurückzufahren.
+
+Am Ufer des Kvill, wo das Schilf am höchsten stand, ragten die Pfahlhäuser der Auelfen aus dem Wasser, und davor auf einem Steg saß eine Elfe und webte. Der Stoff auf ihrem Rahmen war blau wie der Himmel über dem Fluss, und er war so dicht, dass der Händler, als er ihn anfasste, die Wärme seiner eigenen Hand darin spürte.
+
+„Dreißig“, sagte er. „Ich zahle in Silber, was du verlangst.“
+
+Die Elfe sah nicht auf. Sie webte weiter und summte dabei ein Lied, das an- und abschwoll wie das Wasser unter dem Steg.
+
+„Vierzig Taler“, sagte der Händler. „Für alle zusammen. Das ist mehr, als ein Weber in Gareth im Jahr verdient.“
+
+Jetzt sah sie auf. „Ich webe einen“, sagte sie. „Im Herbst ist er fertig. Dann bekommt ihn meine Schwester, weil ihrer zerrissen ist.“
+
+Der Händler lachte, bis er merkte, dass sie es ernst meinte. Er ging den Steg entlang zu den anderen Häusern, und überall war es dasselbe: Man bot ihm Fisch an, Äpfel, ein Lied, einen Platz zum Sitzen. Mäntel nicht.
+
+Am Abend saß er am Ufer und rechnete aus, was ihn die Reise gekostet hatte. Die Elfe vom Steg setzte sich neben ihn, mit einer Flöte in der Hand.
+
+„Du bist traurig“, sagte sie.
+
+„Ich bin ruiniert“, sagte er.
+
+Sie überlegte. Dann spielte sie, eine Weile, und er hörte zu, weil es nichts anderes zu tun gab. Als sie fertig war, stand sie auf.
+
+„Komm in zehn Jahren wieder“, sagte sie. „Dann hast du einen Mantel. Vielleicht.“
+
+Er kam nach zehn Jahren wieder, nur aus Neugier. Der Mantel lag für ihn bereit, blau wie der Himmel über dem Fluss. Sie wollte kein Silber dafür. Sie wollte, dass er ihr erzählte, was in Gareth gesungen wurde.
+
+</div>
+
+<a id="herkunft-auelfen"></a>
+
+#### Herkunft: Auelfen
+
+**Schlüsselbegriffe:** *der Fluss*, *Bausch*, *das offene Lied*. Die Sippe lebt am Fluss und von ihm, in Pfahlhäusern, mit Booten, mit Fisch, Obst und Gemüse. Bausch ist das Werk, auf das Auelfen stolz sind und für das Menschen sie kennen. Das offene Lied steht für ihre Art, Musik, Kunst und Dichtung zu leben: ohne sich vor den Menschen zu verstecken. Die Begriffe, die alle Elfen teilen, stehen bei den [Elfen](#volk-elfen).
+
+**Alltag:** Fischen, Jagen, Gärten pflegen, Bausch weben, Boote ausbessern, singen, schnitzen, dichten. Gelegentlich Tausch mit den Menschen der Gegend oder auf dem Markt einer Elfenstadt wie Kvirasim.
+
+**Warum ziehst du fort?** (W6)
+
+1. Du willst die Lieder der Menschen kennenlernen, von denen dir Händler erzählt haben.
+2. Deine Sippe ist vor den Feldern der Menschen zurückgewichen, und du willst wissen, ob es irgendwo noch Platz für euch gibt.
+3. Ein Bauschmantel deiner Sippe ist gestohlen und verkauft worden. Du folgst ihm.
+4. Ein Mensch, mit dem du lange getauscht hast, ist nicht mehr gekommen. Du willst wissen, warum.
+5. Ein Mitglied deiner Sippe lebt seit Jahren unter Menschen. Du sollst nachsehen, ob es badoc geworden ist.
+6. Du suchst deinen Lebenszweck und spürst, dass er nicht am heimischen Ufer liegt.
+
+**Blick auf die anderen:**
+
+- *Menschen:* „Man kann mit ihnen tauschen, singen, sogar lachen. Nur muss man aufpassen, dass sie einem nicht das Ufer wegnehmen.“
+- *Waldelfen:* „Unsere Nachbarn in Kvirasim. Sie würden lieber ohne uns wohnen, glaube ich.“
+- *Firnelfen und Steppenelfen:* „Verwandte, die man selten sieht und noch seltener versteht.“
+- *Halbelfen:* „Kinder zweier Welten. Viele von ihnen haben jemanden aus einer Auelfensippe als Mutter oder Vater.“
+
+**So sehen dich die anderen:** Menschen halten dich für zugänglich und kunstsinnig, andere Elfen manchmal für zu nah an den Menschen.
+
+**Fragen an deinen Helden:** Was hast du zuletzt gewebt, geschnitzt oder gedichtet, und für wen? Welchen Menschen hast du lange gekannt?
+
+#### Am Spieltisch
+
+**Typische Helden:** Barden mit Flöte und Isdira-Liedern, Jäger und Waldläufer von den Flussufern, Abenteurer, die aus Neugier mit Händlern gezogen sind, Vermittler zwischen Sippe und Menschen.
+
+**Stimmung:** Offenheit mit einem Schatten darunter. Auelfen sind der leichteste Einstieg ins Spiel mit Elfen, weil sie die Menschen kennen. Ihre Geschichten handeln von dieser Nähe und davon, was sie kostet.
+
+**Gerüchte und Aufhänger** (W6):
+
+1. In Kvirasim wird ein Bauschmantel angeboten, der angeblich aus der Zeit der Hochelfen stammt. Drei Käufer wollen ihn haben, und einer davon ist kein Mensch.
+2. Ein Edler in Weiden will das Ufer roden lassen, an dem eine Auelfensippe ihre Pfahlhäuser hat. Die Sippe bittet um einen Fürsprecher, der mit Edlen reden kann.
+3. In Donnerbach wird ein elfischer Barde vermisst, der zum Fest der Rondra-Geweihten singen sollte.
+4. Bauschbinsen werden knapp, und in einem Pfahldorf im Gashoker Forst gibt man den Menschen am Oberlauf die Schuld.
+5. Ein Händler aus dem Lieblichen Feld kauft im Yaquirtal jede auelfische Schnitzerei, die er bekommen kann. Niemand weiß, was er damit vorhat.
+6. Eine Auelfensippe am Alavi-See hat seit einem Jahr keine Nachricht mehr von ihren Verwandten weiter im Süden.
+
+**Namen:** Auelfen tragen einen Namen in Isdira und dazu oft einen Beinamen aus der Natur, etwa *Arela Weißblatt*, *Ellinar Sterntreu*, *Golodion Seemond*, *Allechandriel Quellentanz*. Sippen tragen Namen wie *Morgentauglanz*, *Nebeltänzer*, *Regenfänger* oder *Wipfelstürmer*.
+
+---
+
+<a id="elfen-waldelfen"></a>
+
+### Waldelfen – Kinder der Lichtelfen
+
+<small class="kapitelnav">[↑ Inhalt](#inhalt) · [↑ Die Völker](#voelker) · [→ Firnelfen](#elfen-firnelfen)</small>
+
+> *„Du fragst, wo unser Dorf ist. Du stehst darin, seit du über den Bach gegangen bist.“*
+> — Thalion Tannenschatten, Waldelf, zu einem Händler aus Gerasim
+
+| | |
+|---|---|
+| **Verbreitung** | vor allem die Salamandersteine; außerdem die Ufer von Oblomon und Kvill und das Lemontal |
+| **Städte** | Gerasim und Kvirasim, wo einige Sippen neben Menschen leben |
+| **Abstammung** | Lichtelfen |
+| **Lebensweise** | Jäger und Sammler in Sippengemeinschaften |
+| **Behausungen** | aus lebendigem Holz |
+| **Sprache** | Isdira im waldelfischen Dialekt; ihr Name für sich selbst ist *lairfey'e* |
+| **Verhältnis zu Menschen** | meiden fast jeden Kontakt mit der Außenwelt; Menschen halten sie für überheblich |
+
+#### Wo sie leben
+
+Die **Salamandersteine**, auf Isdira *Sala Mandra*, sind ein wildes, urwüchsiges Gebirge im Norden Aventuriens, nördlich von Weiden und nordöstlich von Lowangen; im Süden liegt der Neunaugensee, im Osten die Rote Sichel, im Nordosten die Grüne Ebene. Einige Gipfel ragen über dreitausend Schritt auf, an ihren Hängen entspringen der Kvill und der Donnerbach, und darunter liegen Täler und Wälder, die kaum ein Mensch betreten hat. Es heißt, dass sich hier Dere, die Lichtwelt und die Träume Madayas überlagern. Hier leben die meisten Waldelfen, in Sippen wie den Tannenschatten, den Krähenruf, den Ulmenzauber, den Schwarzmoos und den Drachenflüsterern.
+
+Außerhalb der Salamandersteine leben Waldelfen an den Ufern von Oblomon und Kvill und im Lemontal. Einige wenige Sippen wohnen in unmittelbarer Nachbarschaft zu Menschen: in **Gerasim**, einer kleinen Stadt am Zusammenfluss von Oblomon und Selserbach, gegründet 343 BF, in der Waldelfen und Bornländer Seite an Seite leben, und in **Kvirasim**, wo der Lorsol in den Kvill mündet, einer Elfenstadt aus Baumhäusern, die um 250 BF entstand und in der Waldelfen die Mehrheit stellen. → [Zwergen- und Elfenlande](#region-zwergen-elfenlande)
+
+#### Leben und Sitten
+
+##### Jäger und Sammler
+
+Waldelfen leben vom Wald: Sie jagen und sammeln, und sie gelten als meisterliche Jäger und Waldläufer. Ihre Behausungen sind aus lebendigem Holz, so sehr Teil des Waldes, dass ein Mensch an einem Waldelfendorf vorbeigehen kann, ohne es zu bemerken.
+
+##### Abseits der Welt
+
+Von allen Elfen meiden die Waldelfen die Außenwelt am entschiedensten. Sie bleiben in ihren Wäldern, unter sich, und Menschen, die ihnen begegnen, erleben sie oft als überheblich. Die wenigen Sippen in Gerasim und Kvirasim sind die Ausnahme, und selbst dort bleiben Elfen und Menschen eher Nachbarn als Freunde.
+
+##### Die Kinder der Lichtelfen
+
+Anders als Auelfen, Firnelfen und Steppenelfen führen sich die Waldelfen nicht auf die Hochelfen zurück, sondern auf die **Lichtelfen**: die ursprünglichsten Elfen, die aus der Lichtwelt stammen und den Schritt in die Wirklichkeit nie ganz vollzogen haben. Dass gerade in den Salamandersteinen Dere und Lichtwelt einander berühren sollen, ist für die Waldelfen kein Zufall.
+
+<div class="geschichte" markdown="1">
+
+##### Heimkehr
+
+Nach zweiundzwanzig Jahren unter Menschen kam Faenwen zurück in die Salamandersteine, und der Wald erkannte sie nicht.
+
+Sie merkte es am Bach, an dem sie als Kind gespielt hatte. Er klang anders. Nicht falsch, nur fremd, wie ein Lied, dessen Worte man vergessen hat. Sie blieb lange stehen und horchte, und als sie weiterging, hatte sie das Gefühl, dass der Bach ihr nachsah.
+
+Die Sippe empfing sie ohne Fragen. Ihre Mutter strich ihr über das Haar, als wäre sie einen Sommer fort gewesen. Die Kinder, die sie nicht kannte, starrten auf ihre Stiefel, die nach Leder und Straßenstaub rochen, und auf den Beutel an ihrem Gürtel, in dem Münzen klirrten. Faenwen nahm den Beutel ab und legte ihn unter einen Stein. Es half nicht viel.
+
+Am Abend sangen sie. Faenwen setzte sich in den Kreis, schloss die Augen und wartete darauf, dass das Salasandra sie aufnahm, so wie früher, als die Gedanken der anderen wie warmes Wasser um sie geflossen waren.
+
+Es kam nicht. Sie hörte die Stimmen, sie sah sogar die Bilder, die die anderen einander zeigten: den Hirsch am Morgen, den Sturm im letzten Winter, die neue Quelle unter dem Felsen. Aber sie sah sie wie durch eine Scheibe aus Eis. Sie sang lauter. Es wurde schlimmer.
+
+Mitten im Lied stand sie auf und ging in den Wald, bis sie die Stimmen nicht mehr hörte, und setzte sich zwischen die Wurzeln einer Eiche. Sie dachte an die Herbergen, die Märkte, die Menschen, die sie geliebt und begraben hatte. Sie dachte an den Beutel unter dem Stein. Sie dachte: Ich bin badoc geworden, und ich habe es nicht einmal gemerkt.
+
+Nach einer Weile setzte sich jemand neben sie. Es war Ithiel, die Älteste der Sippe, so alt, dass sie schon die Großmutter von Faenwens Mutter gekannt hatte. Ithiel sagte nichts. Sie summte nur, einen einzigen tiefen Ton, immer wieder, so leise, dass er fast im Rauschen der Blätter verschwand.
+
+Faenwen hörte zu. Nach einer Weile summte sie mit, ohne es zu wollen. Der Ton war so einfach, dass man ihn nicht falsch singen konnte.
+
+„Du hast zu laut gesungen“, sagte Ithiel schließlich. „Wie die Menschen. Als müsstest du dir den Platz im Lied erst erkämpfen.“ Sie stand auf und klopfte sich das Moos vom Kleid. „Morgen singst du leiser. Übermorgen noch leiser. Irgendwann hört dich der Wald wieder.“
+
+Es dauerte einen ganzen Winter. Im Frühling ging Faenwen zum Bach, und er klang wie früher.
+
+Den Beutel unter dem Stein hat sie nie wieder geholt. Er liegt wohl heute noch dort.
+
+</div>
+
+<a id="herkunft-waldelfen"></a>
+
+#### Herkunft: Waldelfen
 
 **Schlüsselbegriffe:**
 
@@ -439,24 +675,243 @@ Dazu kommt ***mandra***, die Seelenkraft, die in jedem Elfen fließt und aus der
 
 #### Am Spieltisch
 
-**Elfen in Simple DSA:** Elfen verfügen über **Astralenergie** und können Zauber erlernen, ohne Magier zu sein. Wie sie zaubern, ob singend oder summend, ist Beschreibung und ändert die Regeln nicht. Ein Elf, der die Weihe empfängt, verzichtet auf seine Zauberkraft; da Elfen keine Götter verehren, ist das eine sehr ungewöhnliche Wahl, die eine gute Geschichte braucht. Gut passen Jäger und Waldläufer, Barden, Abenteurer und Krieger mit dem Bogen.
+**Typische Helden:** Jäger und Waldläufer, Krieger mit dem Bogen, junge Elfen auf der Suche nach ihrem Lebenszweck, Kundschafter, die ihre Sippe ausgeschickt hat.
 
-**Einen Elfen spielen:** Lass dir Zeit, wo die anderen hetzen. Sprich von Dingen, die für die Menschen längst Geschichte sind, als wären sie gestern gewesen, und trauere ein wenig um das, was dein Volk verloren hat. Staune über Dinge, die Menschen selbstverständlich finden: Geld, Türschlösser, Uhren, Schuldscheine. Halte Abstand zu allem, was nach Besitz riecht, und frag dich jeden Abend leise, ob du heute ein wenig badoc geworden bist. Fragen, die helfen:
-
-- Was suchst du in der Welt der Menschen, und weiß deine Sippe davon?
-- Welches Lied hast du zuletzt im Salasandra geteilt?
-- Wann hast du zum ersten Mal etwas besessen, und wie hat es sich angefühlt?
+**Stimmung:** Fremdheit in beide Richtungen. Eine Waldelfe unter Menschen ist ein Gast, der die Regeln nicht kennt und viele davon unsinnig findet. Ihre Geschichten handeln davon, das eigene Elfische in der Fremde zu bewahren, und von der Frage, ob man es zurückgewinnen kann, wenn es verblasst ist.
 
 **Gerüchte und Aufhänger** (W6):
 
-1. Holzfäller dringen in einen Wald vor, den die Waldelfen für sich beanspruchen. Bisher haben die Elfen nur gewarnt. Die Warnungen werden deutlicher.
-2. Ein Auelf ist in einer Stadt zum Hehler geworden und hat Gefallen am Reichtum gefunden. Seine Sippe bittet einen elfischen Helden, ihn zurückzuholen, bevor er badoc wird.
-3. In einem alten Wald singt nachts jemand ein Lied, das keine lebende Sippe kennt. Es kommt aus einer Ruine.
-4. Ein Fürst möchte einen Elfen als Hofbarden gewinnen und hat dafür einen Preis ausgesetzt. Er versteht nicht, warum keiner kommen will.
-5. Ein menschliches Kind ist im Wald verschwunden und nach drei Tagen zurückgekehrt. Es singt seitdem Lieder in einer Sprache, die es nie gelernt hat.
-6. Firnelfen kommen aus dem Norden nach Süden, so weit wie seit Menschengedenken nicht. Sie sagen nicht, wovor sie fliehen.
+1. In Gerasim streiten Elfen und Bornländer um einen Hain am Selserbach. Beide Seiten suchen jemanden, der zwischen ihnen vermitteln kann und dem die andere Seite zuhört.
+2. Ein Gelehrter will in den Salamandersteinen den Ort finden, an dem Dere und die Lichtwelt einander berühren sollen. Er sucht Begleiter, die sich mit Elfen verständigen können.
+3. Eine Sippe aus den Salamandersteinen hat seit einem Jahr niemanden mehr nach Kvirasim geschickt. Ihre Verwandten machen sich Sorgen und wollen doch nicht selbst gehen.
+4. Ein Mensch aus Gerasim behauptet, in den Salamandersteinen einem Lichtelfen begegnet zu sein. Seitdem spricht er im Schlaf Isdira.
+5. Grabräuber haben eine hochelfische Ruine geöffnet. Was sie herausgeholt haben, wird in Kvirasim angeboten, und die Waldelfen wollen es zurück, alles.
+6. Ein junger Waldelf ist aus den Salamandersteinen nach Donnerbach gegangen und will dort Rondra-Geweihter werden. Seine Sippe bittet einen Elfen, mit ihm zu reden.
 
-**Namen:** Elfen tragen einen Namen in Isdira und dazu oft einen zweiten, den Menschen übersetzen oder selbst vergeben: *Lariel Silberweide*, *Faenwen Sternensang*, *Niamra Farnwispern*, *Ielenya Morgentau*, *Thalion Schattenlauf*. Sippen heißen nach Bildern aus der Natur.
+**Namen:** Waldelfen tragen einen Namen in Isdira und dazu oft einen Beinamen aus der Natur: *Lariel Silberweide*, *Faenwen Sternensang*, *Niamra Farnwispern*, *Thalion Tannenschatten*, *Ithiel Moosgrund*. Sippen heißen etwa *Tannenschatten*, *Krähenruf*, *Ahornlied*, *Ulmenzauber* oder *Drachenflüsterer*.
+
+---
+
+<a id="elfen-firnelfen"></a>
+
+### Firnelfen – Die Erben des Himmelsturms
+
+<small class="kapitelnav">[↑ Inhalt](#inhalt) · [↑ Die Völker](#voelker) · [→ Steppenelfen](#elfen-steppenelfen)</small>
+
+> *„Ihr betet zu Göttern. Wir haben gesehen, wohin das führt.“*
+> — Ayalen Reifträumer, Firnelfe, zu einem Firun-Geweihten
+
+| | |
+|---|---|
+| **Verbreitung** | das ewige Eis des Hohen Nordens: Grimmfrostöde, Eiszinnen, Nebelzinnen, Yetiland, Bäreninseln, Bernsteinbucht, Brecheisbucht; einige auch in Olport |
+| **Abstammung** | Hochelfen, die aus dem Himmelsturm flohen |
+| **Erscheinung** | meist etwas kleiner als andere Elfen, Haut und Haar sehr hell |
+| **Lebensweise** | Jäger und Kürschner; jagen von Eisseglern aus Mammuts und andere Pelztiere |
+| **Behausungen** | aus Eis, mit Magie errichtet |
+| **Sprache** | Isdira im firnelfischen Dialekt; ihr Name für sich selbst ist *Firnya fey'e* |
+| **Andere Namen** | Schnee-, Eis-, Winter- oder Grimmelfen |
+| **Verhältnis zu Menschen** | vorsichtig bis ablehnend; gelegentlicher Tausch mit Nivesen, Norbarden und Siedlungen des Nordens |
+
+#### Wo sie leben
+
+Die Firnelfen leben in kleinen, weit verstreuten Sippen im ewigen Eis, nördlich der Gegenden, in die selbst die Nivesen mit ihren Herden ziehen: auf der Grimmfrostöde, zwischen den Eiszinnen und Nebelzinnen, im Yetiland, auf den Bäreninseln und an den Küsten der Bernstein- und der Brecheisbucht. Das Leben dort ist ein ständiger Kampf ums Überleben. → [Der Hohe Norden](#region-hoher-norden)
+
+#### Leben und Sitten
+
+##### Der Himmelsturm
+
+Vor fast fünftausend Jahren, um 4043 v. BF, bauten etwa siebenhundert Hochelfen unter den Brüdern **Ometheon** und **Emetiel** im äußersten Norden eine Stadt in eine Felsnadel: **Vayafendur**, den **Himmelsturm**. Ein knappes Jahrhundert später, 3952 v. BF, riss **Pardona** den Turm an sich, eine Hochelfe, die dem Namenlosen verfallen war und seine oberste Dienerin wurde. Nur ein kleiner Teil von Emetiels Anhängern konnte fliehen. Sie ließen sich im ewigen Eis nieder, und aus ihnen wurden die Firnelfen.
+
+Der Himmelsturm ist seitdem eine verlassene Ruine in der Klirrfrostwüste, einige hundert Meilen nördlich der Grimmfrostöde. Kein Mensch hat ihn je gesehen.
+
+##### Der ewige Krieg
+
+Die Firnelfen sehen sich bis heute im Krieg gegen Pardonas Wirken. Um 2000 v. BF errichteten sie zum Schutz vor ihr die Festung **Firnya Kharjanda Sala**, die um 1900 v. BF dennoch von Pardonas Truppen erobert wurde. Göttern und ihrer Verehrung begegnen die Firnelfen misstrauisch bis feindselig, denn ihr Volk wäre daran beinahe zugrunde gegangen.
+
+##### Eissegler und Eispaläste
+
+Firnelfen bewegen sich meist auf **Eisseglern**, Booten auf Kufen, die etwa so groß sind wie ein kleines Fischerboot und bis zu sechs Personen tragen. Bei gutem Wind gleiten sie auf gerader Strecke schneller über das Eis als jedes Pferd. Von ihnen aus jagen die Firnelfen Mammuts und andere Pelztiere, und sie sind Meister der Pelzverarbeitung. Ihre Behausungen errichten sie mit Magie aus Eis. Noch 955 BF zerstörte ein Gletscherwurm den Eispalast der Kristallglanz-Sippe am Blauen See.
+
+##### Firnelfen und Menschen
+
+Gegenüber Fremden sind Firnelfen vorsichtig, oft offen ablehnend, und innerhalb der Sippe halten sie eng zusammen. Dennoch treiben sie gelegentlich Tauschhandel mit Nivesen, Norbarden und den Siedlungen des Nordens. Ihre erste Begegnung mit Menschen aus dem Süden hatten sie erst um 109 BF, mit einer Expedition aus Gareth. Viel früher, 1256 v. BF, legte ein Firnelf den Grundstein für die Zauberschule in **Olport**, die Halle des Windes, in der bis heute gildenmagische und firnelfische Lehre vermischt werden. → [Thorwal](#region-thorwal)
+
+<div class="geschichte" markdown="1">
+
+##### Der Eissegler
+
+Der Sturm hatte Jarlak drei Tage lang vor sich hergetrieben, und am vierten Morgen legte er sich in den Schnee, um zu sterben.
+
+Er war Pelzjäger, aus einem Dorf am Rand des Bornlands, und er hatte sich für zäh gehalten. Er hatte vierzig Füchse in den Fallen gehabt und ihre Felle auf dem Schlitten. Den Schlitten hatte er am zweiten Tag zurückgelassen, die Felle am dritten. Jetzt hatte er nur noch seine Kleider und das Gefühl, dass die Kälte nicht mehr wehtat. Er wusste, was das bedeutete.
+
+Das Letzte, was er sah, war ein Segel. Es glitt über das Eis, schneller als ein Pferd, und es hatte keine Räder und kein Gespann.
+
+Als er aufwachte, lag er unter Fellen in einem Raum, dessen Wände aus Eis waren, glatt und bläulich und so dünn, dass das Tageslicht hindurchschien. Trotzdem war ihm warm. Am Eingang saßen zwei Gestalten, klein, mit Haut und Haar so hell wie der Schnee draußen. Sie sprachen leise in einer Sprache, die klang wie Wind in Eiszapfen, und keine von beiden sah ihn an.
+
+„Danke“, sagte Jarlak auf Garethi. Niemand antwortete.
+
+Drei Tage blieb er. Man gab ihm zu essen und ließ ihn schlafen, und niemand sprach mit ihm. Einmal, als er aufstand, um sich die Wand aus Eis genauer anzusehen, stellte sich einer der beiden wortlos zwischen ihn und den Ausgang, bis er sich wieder hinlegte.
+
+Am vierten Morgen brachten sie ihn auf den Eissegler und fuhren mit ihm nach Süden, einen ganzen Tag lang, so schnell, dass ihm die Tränen in den Augen gefroren. Am Abend hielten sie an einer Stelle, von der aus er den Rauch eines nivesischen Lagers sah. Die Elfe, die das Segel geführt hatte, zeigte darauf.
+
+Jarlak griff in sein Hemd und zog das Einzige hervor, was ihm geblieben war: ein Amulett mit dem Zeichen Firuns, das seine Mutter ihm gegeben hatte. Er hielt es ihr hin.
+
+Die Elfe sah das Amulett an. Etwas in ihrem Gesicht wurde hart. Sie schob seine Hand zurück, ohne das Silber zu berühren.
+
+„Behalte deinen Gott“, sagte sie, in einem Garethi, das klang, als hätte sie es lange nicht benutzt. „Und komm nicht wieder.“
+
+Dann fuhr der Eissegler nach Norden, und der Wind verwehte die Spur der Kufen, bevor Jarlak sich zum Gehen gewandt hatte.
+
+</div>
+
+<a id="herkunft-firnelfen"></a>
+
+#### Herkunft: Firnelfen
+
+**Schlüsselbegriffe:** *der Himmelsturm*, *der ewige Krieg*, *die Sippe*. Der Himmelsturm ist der Ursprung deines Volkes und seine älteste Wunde: die Stadt, aus der die Vorfahren vor Pardona flohen. Der ewige Krieg gegen Pardonas Wirken ist der Grund, warum Firnelfen Fremden misstrauen und Göttern noch mehr. Die Sippe ist im Eis alles: Wer allein ist, überlebt nicht lange. Die Begriffe, die alle Elfen teilen, stehen bei den [Elfen](#volk-elfen).
+
+**Alltag:** Jagen auf dem Eissegler, Pelze verarbeiten, Behausungen aus Eis errichten, Wache halten. Ab und zu Tausch mit Nivesen oder Norbarden, sonst kaum Kontakt nach außen.
+
+**Warum ziehst du fort?** (W6)
+
+1. Deine Sippe hat dich ausgeschickt, um im Süden nach Spuren von Pardonas Wirken zu suchen.
+2. Ein Gletscherwurm oder ein anderes Unglück hat deine Sippe zerstreut, und du suchst die Überlebenden.
+3. Du willst wissen, ob die Menschen im Süden ebenso gefährlich sind, wie die Alten sagen.
+4. Du hast bei einem Tausch einen Gegenstand aus der Zeit der Hochelfen in den Händen von Menschen gesehen und willst ihn zurückholen.
+5. Du suchst deinen Lebenszweck, und er liegt nicht im Eis.
+6. Du hast gehört, dass in Olport noch gelehrt wird, was einst ein Firnelf den Menschen gezeigt hat, und willst es mit eigenen Augen sehen.
+
+**Blick auf die anderen:**
+
+- *Menschen:* „Sie beten zu Göttern und wissen nicht, wohin das führen kann.“
+- *Nivesen:* „Mit ihnen kann man tauschen. Mehr nicht.“
+- *Auelfen und Waldelfen:* „Sie leben im Warmen und haben vergessen, dass der Krieg nie aufgehört hat.“
+- *Geweihte:* „Diener von Mächten, denen man nicht trauen darf.“
+
+**So sehen dich die anderen:** kalt, abweisend, fremd. Wer mit dir reist, merkt schnell, dass du Tempeln aus dem Weg gehst und Alkohol nicht verträgst.
+
+**Fragen an deinen Helden:** Was weißt du über den Himmelsturm, und was davon ist Lied, was Erinnerung? Wem in deiner Gruppe traust du, und warum gerade ihm?
+
+#### Am Spieltisch
+
+**Typische Helden:** Jäger und Waldläufer, Krieger mit Bogen und Speer, Kundschafter auf der Spur von Pardonas Wirken, Elfen, die den Weg nach Olport suchen.
+
+**Stimmung:** Härte, Misstrauen und uralte Erinnerung. Eine Firnelfe in der Gruppe bringt den Hauch eines Krieges mit, der älter ist als alle Reiche der Menschen. Ihre Geschichten handeln von Vertrauen, das schwer zu gewinnen ist, und von einem Feind, den die anderen nicht einmal kennen.
+
+**Gerüchte und Aufhänger** (W6):
+
+1. Nivesen haben einen leeren Eissegler gefunden, weit im Süden, ohne Spuren ringsum. Sie wollen ihn nicht anfassen und suchen jemanden, der ihn den Firnelfen zurückbringt.
+2. In Olport ist eine Firnelfe aufgetaucht, die in der Halle des Windes nach einer Schrift sucht, die dort seit Jahrhunderten liegen soll.
+3. Ein Händler aus dem Bornland bietet Pelze an, die so fein verarbeitet sind, dass nur Firnelfen sie gemacht haben können. Er sagt, er habe sie ehrlich getauscht. Er lügt.
+4. Eine Firnelfe warnt in einem Handelsposten am Rand des Nordens vor einer Gefahr aus dem Eis. Sie sagt nicht, welcher, und niemand glaubt ihr.
+5. Ein Gelehrter will den Himmelsturm finden, von dem er in einem alten Text gelesen hat. Die Firnelfen, die er unterwegs trifft, wollen ihn davon abbringen, mit allen Mitteln.
+6. Eine Firnelfensippe ist zum ersten Mal seit Menschengedenken bis an den Rand der Taiga gezogen. Die Nivesen wissen nicht, ob sie sich fürchten sollen.
+
+**Namen:** Firnelfen tragen Beinamen aus Eis, Schnee und Himmel, oft auch ganze Wendungen: *Elodiron Kristallglanz*, *Ayalamone Silberstreif*, *Tharshira Nordlicht-scheint*, *Nuyannon Windlacher*. Sippen heißen etwa *Eiskristall*, *Flockenläufer*, *Gletscherherz*, *Mammutfirn*, *Reifträumer* oder *Schnee-auf-den-Gipfeln*.
+
+---
+
+<a id="elfen-steppenelfen"></a>
+
+### Steppenelfen – Die Kinder des Windes
+
+<small class="kapitelnav">[↑ Inhalt](#inhalt) · [↑ Die Völker](#voelker) · [→ Halbelfen](#volk-halbelfen)</small>
+
+> *„Lariel ritt in den Untergang, und er ritt aufrecht. Wir reiten noch.“*
+> — Ranwen Silberhuf, Steppenelfe
+
+| | |
+|---|---|
+| **Verbreitung** | die Grüne Ebene, das Einhorngras, die Frisund-Steppe |
+| **Anzahl** | etwa fünfhundert; oft werden sie den Auelfen zugerechnet |
+| **Abstammung** | Flüchtlinge aus hochelfischen Siedlungen; Stammvater ist nach ihrem Glauben Lariel Sturm-in-den-Zweigen |
+| **Lebensweise** | Nomaden |
+| **Reittiere** | Firnponys, von ihnen selbst gezüchtet |
+| **Sprache** | Isdira im steppenelfischen Dialekt; ihr Name für sich selbst ist *Vindha'a*, „Kinder des Windes“ |
+| **Verhältnis zu Fremden** | Fremden und Eindringlingen gegenüber hart, bisweilen grausam |
+
+#### Wo sie leben
+
+Der größte Stamm der Steppenelfen lebt in der **Grünen Ebene**, einem Grasland mit vereinzelten Gehölzen nordöstlich der Salamandersteine und nördlich der Roten Sichel, das im Osten vom Born und den Ausläufern des Bornwalds begrenzt wird und im Westen von den Wäldern am Kvill. Die Elfen nennen sie *Goblinwiese*, die Nivesen *Karengras*, und beide Namen sagen etwas über ihre Bewohner: Vor allem Goblins leben hier, dazu einige Nivesen, Räuberbanden und die Sippen der Steppenelfen, etwa die Silberhuf und die Weidensänger. Im hohen Gras lauert das Jagdgras, eine Pflanze, vor der sich Reisende fürchten.
+
+Weitere Steppenelfen ziehen über das **Einhorngras** östlich der Brinasker Marschen, ein fruchtbares Grasland mit lichten Birkenwäldern, das einst die Heimat der Einhörner gewesen sein soll und in dem die Sippe der Erdsänger lebt, und über die **Frisund-Steppe**, die baumlose Tundra der Nivesenlande, deren Boden fast das ganze Jahr gefroren ist. → [Der Hohe Norden](#region-hoher-norden) · [Das Bornland](#region-bornland)
+
+#### Leben und Sitten
+
+##### Lariel, der Reiterkönig
+
+Die Steppenelfen sehen sich als Nachfahren von **Lariel Sturm-in-den-Zweigen**, einem Helden der Hochelfen. Er verteidigte Tie'Shianna, als die große Stadt fiel, und seine Krieger ritten auf Elfenrössern von den Inseln im Nebel, die man bis dahin in Aventurien nicht kannte; er selbst ritt einen Rappen namens Zorr. Daher sein Beiname: der Reiterkönig. Die Vorfahren der Steppenelfen waren Flüchtlinge und Vertriebene aus hochelfischen Siedlungen und Städten, die sich um 2000 v. BF in die Ebenen des Nordens zurückzogen, um ihren Feinden zu entgehen.
+
+##### Firnponys
+
+Die Pferde der Steppenelfen sind **Firnponys**. Die Elfen haben sie aus besonders treuen Paaviponys gezüchtet, den kleinsten Pferden Aventuriens, die im Norden als Haustiere gehalten werden; Firnponys sind etwas größer. Sie dienen den Steppenelfen als Reittiere, und aus ihnen wählt sich jeder Elf seinen tierischen Begleiter. Die Verbindung zwischen einem Steppenelfen und seinem Pferd gilt als mystisch, so wie seine Verbindung zu den Winden als spirituell.
+
+##### Frei und gnadenlos
+
+Steppenelfen sind freiheitsliebend, stolz bis zur Arroganz und, wo es um Fremde geht, gnadenlos. Innerhalb der Sippe und gegenüber ihren Firnponys sind sie fürsorglich und verantwortungsvoll. Eindringlinge dagegen behandeln sie bisweilen grausam, bis hin zu Verstümmelungen. Wer durch ihr Land reitet, tut gut daran, das nicht ungebeten zu tun.
+
+<div class="geschichte" markdown="1">
+
+##### Das Pony
+
+Der Bronnjar Jesko hatte das Pony an der Grenze seines Landes gesehen, und seitdem wollte er nichts anderes mehr.
+
+Es war kleiner als jedes seiner Pferde, grau, mit einer Mähne wie Rauch. Es stand am Rand der Grünen Ebene neben einer Elfe, und als die Elfe sich abwandte, folgte es ihr wie ein Hund. Jesko hatte in seinem Leben viele Pferde besessen. Keines davon war ihm je so gefolgt.
+
+Er ritt zu ihr hinüber und bot Silber. Die Elfe sah ihn an, wie man ein Tier ansieht, das sich verirrt hat, und gab keine Antwort. Er bot mehr. Sie stieg auf und ritt ins hohe Gras, und das Pony trug sie davon, bis beide im hohen Gras verschwunden waren.
+
+In derselben Nacht ritten sein Sohn Waldemar und vier Knechte hinterher, mit Seilen und Fackeln. Waldemar war vierzehn und wollte seinem Vater beweisen, dass er ein Mann war.
+
+Am dritten Morgen stand Waldemar allein am Tor des Gutshofs, zu Fuß, die Hände auf dem Rücken gebunden. Er war unverletzt. Er sprach drei Tage lang kein Wort. Als er endlich redete, erzählte er, dass die Elfen ihn hatten gehen lassen, weil er noch ein Kind sei. Was mit den Knechten geschehen war, erzählte er nie.
+
+Jesko ritt nie wieder an die Grenze seines Landes. Und Waldemar, als er Jahre später selbst Bronnjar wurde, ließ an der Nordgrenze keinen einzigen Zaun ziehen und keinen Knecht weiter reiten, als man vom Gutshof aus sehen konnte.
+
+</div>
+
+<a id="herkunft-steppenelfen"></a>
+
+#### Herkunft: Steppenelfen
+
+**Schlüsselbegriffe:** *Vindha'a*, *der Gefährte*, *Lariel*. Vindha'a, Kinder des Windes, nennt ihr euch selbst: frei, unterwegs, an keinen Ort gebunden. Der Gefährte ist dein Firnpony, das du aus der Herde gewählt hast und für das du sorgst wie für einen aus der Sippe. Lariel Sturm-in-den-Zweigen, der Reiterkönig, der Tie'Shianna verteidigte, ist euer Stammvater und euer Vorbild. Die Begriffe, die alle Elfen teilen, stehen bei den [Elfen](#volk-elfen).
+
+**Alltag:** Reiten, jagen, weiterziehen. Die Sippe ist klein, und jeder kennt jeden. Fremde, die in euer Land kommen, werden beobachtet und, wenn nötig, vertrieben.
+
+**Warum ziehst du fort?** (W6)
+
+1. Dein Firnpony ist gestorben, und du willst nicht reiten, bis du darüber hinweg bist.
+2. Ein Firnpony deiner Sippe ist gestohlen worden. Du holst es zurück, egal wie weit es gebracht wurde.
+3. Du suchst nach Spuren Lariels und seiner Elfenrösser von den Inseln im Nebel.
+4. Goblins haben dein Lager überfallen, und du bist einer der wenigen, die davongekommen sind.
+5. Deine Sippe ist dir zu klein geworden, und der Wind treibt dich weiter.
+6. Du suchst deinen Lebenszweck, und er liegt hinter dem Horizont.
+
+**Blick auf die anderen:**
+
+- *Menschen:* „Sie halten Pferde in Ställen und nennen sie ihr Eigentum.“
+- *Nivesen:* „Sie teilen die Ebene mit uns. Das genügt.“
+- *Goblins:* „Sie hausen in unserer Ebene wie Ungeziefer.“
+- *Auelfen:* „Man zählt uns zu ihnen. Wir reiten. Sie sitzen auf Pfählen.“
+
+**So sehen dich die anderen:** stolz, unnahbar, gefährlich, mit einem Band zu deinem Pony, das wie Zauberei wirkt. Wer von den Steppenelfen gehört hat, fürchtet sie.
+
+**Fragen an deinen Helden:** Wie hast du deinen Gefährten gewählt, oder er dich? Was hast du einem Eindringling angetan, und bereust du es?
+
+#### Am Spieltisch
+
+**Typische Helden:** Jäger und Waldläufer, berittene Krieger mit dem Bogen, Kundschafter, Abenteurer, die der Wind weitergetrieben hat.
+
+**Stimmung:** Freiheit und Härte. Ein Steppenelf bringt die Weite der Ebene mit in die Gruppe und eine Strenge, die andere erschreckt. Seine Geschichten handeln von Treue, zu seinem Pony und zu seiner Sippe, und von der Frage, wie viel Gnade man Fremden schuldet.
+
+**Gerüchte und Aufhänger** (W6):
+
+1. Eine Räuberbande in der Grünen Ebene hat ein Firnpony gefangen. Seitdem verschwinden ihre Wachen, eine nach der anderen.
+2. Ein Bornländer behauptet, im Einhorngras ein Einhorn gesehen zu haben, und will eine Jagd ausrichten. Die Erdsänger-Sippe wird das nicht zulassen.
+3. Nivesen suchen jemanden, der für sie mit den Steppenelfen verhandelt. Ein Streit um Weidegründe in der Frisund-Steppe droht blutig zu werden.
+4. Ein Gelehrter sucht nach Lariels Jagdhorn. Er glaubt, die Steppenelfen wüssten, wo es ist.
+5. Reisende sind in der Grünen Ebene ins Jagdgras geraten. Nur einer kam zurück, auf einem Firnpony, das ihn nicht wieder absteigen lässt.
+6. Ein Goblinstamm sammelt sich in der Grünen Ebene, so viele wie seit Jahren nicht. Die Silberhuf-Sippe will angreifen, die Weidensänger wollen weiterziehen.
+
+**Namen:** Steppenelfen tragen Beinamen aus Wind, Himmel und Ebene: *Aras Sommerwind*, *Ariana Einhorngruß*, *Ranwen Silberhuf*. Sippen heißen etwa *Silberhuf*, *Weidensänger* oder *Erdsänger*.
 
 ---
 
@@ -603,7 +1058,7 @@ Sie spielt es bis heute. Es klingt immer noch nicht wie seines. Es klingt wie ih
 
 ### Zwerge – Kinder aus Feuer und Erz
 
-<small class="kapitelnav">[↑ Inhalt](#inhalt) · [↑ Die Völker](#voelker) · [→ Die Professionen](#professionen)</small>
+<small class="kapitelnav">[↑ Inhalt](#inhalt) · [↑ Die Völker](#voelker) · [→ Ambosszwerge](#zwerge-ambosszwerge)</small>
 
 > *„Ein Mensch baut ein Haus für sich. Ein Elf baut gar nichts. Ein Zwerg baut für seine Urenkel, und er baut es so, dass sie sich nicht schämen müssen.“*
 > — Bargasch, Sohn des Dorrim, Schmied aus dem Kosch
@@ -620,8 +1075,9 @@ Sie spielt es bis heute. Es klingt immer noch nicht wie seines. Es klingt wie ih
 | **Lebenserwartung** | 300 bis 400 Jahre; erwachsen wird man erst nach Jahrzehnten, mit der Feuertaufe |
 | **Sprache und Schrift** | Rogolan; die eckige Runenschrift Angram |
 | **Glaube** | Angrosch, den die Menschen Ingerimm nennen; die Ahnen |
-| **Heimat** | Gebirge und Hügelland: Amboss, Kosch, Xorlosch und viele kleinere Bingen |
+| **Heimat** | Gebirge und Hügelland: Amboss, Ingrakuppen, Eisenwald, Kosch, Beilunker Berge und viele kleinere Bingen |
 | **Alte Feinde** | Drachen, Orks, und alle, die ein Versprechen brechen |
+| **Völker** | [Ambosszwerge](#zwerge-ambosszwerge), [Erzzwerge](#zwerge-erzzwerge), [Hügelzwerge](#zwerge-huegelzwerge), [Brillantzwerge](#zwerge-brillantzwerge), [Wilde Zwerge](#zwerge-wilde-zwerge) |
 
 #### Wesen und Erscheinung
 
@@ -666,15 +1122,27 @@ Mindestens so wichtig wie der Gott sind die **Ahnen**. Jeder Zwerg kennt seine A
 
 #### Die Zwergenvölker
 
-**Ambosszwerge** leben im Königreich **Tosch Mur** im Amboss-Gebirge. Sie sind die Krieger unter den Zwergen: Ihre Bingen sind Festungen, ihre Gesetze streng, ihre Wachen hellwach. Wer bei ihnen einen Fehler macht, hört davon noch hundert Jahre später.
+„Zwerg“ sagt fast so wenig wie „Elf“. Alle Angroschim sprechen Rogolan, schreiben in Angram-Runen, ehren ihre Ahnen und führen ihre Herkunft auf **Xorlosch** zurück, wo Angrosch die ersten Zwerge geschaffen haben soll. Aber seit Sippen von dort fortzogen, zuletzt und am bittersten am **Tag des Zorns** vor rund viertausend Jahren, als das Volk der Zwerge zerbrach, sind aus einem Volk mehrere geworden. Was einen zwergischen Helden ausmacht, ist auch sein **Volk**: in welchem Gebirge seine Sippe lebt, woran sie glaubt und wie nah sie den Menschen kommt.
 
-**Erzzwerge** hüten **Xorlosch**, die heilige Urheimat, in der Angrosch die ersten Zwerge erschaffen haben soll. Sie sind die Bewahrer der ältesten Gesetze und Lehren, misstrauisch gegenüber allem Neuen und stolz darauf.
+**Ambosszwerge** leben im Bergkönigreich **Tosch Mur** im Ambossgebirge, mit der Hauptstadt Murolosch. Sie sind eines der größten Zwergenvölker, graben Eisenerz, schmieden Waffen und haben ihre Geschichte in Kriegen gegen Orks und Drachen geschrieben. Das Bild, das Menschen von Zwergen haben, gesellig, trinkfest und rauflustig, haben vor allem sie geprägt. → [Ambosszwerge](#zwerge-ambosszwerge) · [Herkunft: Ambosszwerge](#herkunft-ambosszwerge)
 
-**Hügelzwerge** haben sich im Hügelland niedergelassen, vor allem im **Kosch**, und leben fast wie Menschen: in Häusern statt in Stollen, mit Gärten, Bierbrauereien und Pfeifentabak. Andere Zwerge belächeln sie als weich; die Hügelzwerge belächeln die anderen als verbissen. Die meisten zwergischen Abenteurer, die Menschen kennenlernen, sind Hügelzwerge.
+**Erzzwerge** hüten **Xorlosch** in den Ingrakuppen, das älteste Reich der Zwerge, und haben weitere Reiche im Eisenwald, im Phecanowald und in den Koschbergen. Sie sind still, traditionsbewusst und konservativ, Meister der Mechanik, der Bau- und der Rechenkunst. → [Erzzwerge](#zwerge-erzzwerge) · [Herkunft: Erzzwerge](#herkunft-erzzwerge)
 
-**Brillantzwerge** im Königreich **Angralosch** sind Juweliere und Künstler. Sie lieben Schönheit, Glanz und Prunk und gelten unter den anderen Zwergen als ein wenig eitel, was die Brillantzwerge als Kompliment auffassen.
+**Hügelzwerge** haben die Stollen verlassen und leben in den grünen Tälern des **Kosch**, in Garetien und Darpatien, in Hügelhäusern Tür an Tür mit Menschen. Sie sind gesellig, genussfreudig und haben das Ferdoker Bier erfunden. Kein Zwergenvolk steht den Menschen so nah. → [Hügelzwerge](#zwerge-huegelzwerge) · [Herkunft: Hügelzwerge](#herkunft-huegelzwerge)
 
-**Wilde Zwerge** leben in entlegenen Bergen, ohne große Bingen, ohne geschriebene Gesetze, fast ohne Kontakt zu ihren Verwandten. Sie sind urtümlich, wortkarg und gefährlich für jeden, der sich in ihr Revier verirrt.
+**Brillantzwerge** leben im Bergkönigreich **Lorgolosch** in den Beilunker Bergen und im Raschtulswall. Sie sind die großen Künstler, Juweliere und Händler unter den Zwergen, neugierig und abenteuerlustig, und ihre jungen Männer ziehen jahrelang durch die Fremde, bevor sie um eine Braut werben. → [Brillantzwerge](#zwerge-brillantzwerge) · [Herkunft: Brillantzwerge](#herkunft-brillantzwerge)
+
+**Wilde Zwerge**, die sich selbst **Brobim** nennen, leben in den Gebirgen des Hohen Nordens, nur etwa tausend an der Zahl. Sie hausen ausschließlich unter der Erde, bearbeiten kaum mehr als Feuerstein und verehren statt Angrosch ihre Ahnen. → [Wilde Zwerge](#zwerge-wilde-zwerge) · [Herkunft: Wilde Zwerge](#herkunft-wilde-zwerge)
+
+Daneben erzählt man von den **Tiefzwergen**, bleichen, haarlosen Wesen, die tief unter der Erde hausen, im Orkland, unter den Salamandersteinen und anderswo. Sie sollen von den Zwergen des untergegangenen Reiches Umrazim abstammen, doch die Angroschim lehnen jede Verwandtschaft mit ihnen ab, und die Tiefzwerge fürchten Angrosch. Als Helden kommen sie nicht in Frage; sie gehören in die Abenteuer der Spielleitung.
+
+| | Ambosszwerge | Erzzwerge | Hügelzwerge | Brillantzwerge | Wilde Zwerge |
+|---|---|---|---|---|---|
+| **Heimat** | Ambossgebirge (Tosch Mur), Thaschberge | Ingrakuppen (Xorlosch), Eisenwald, Phecanowald, Koschberge | Kosch, Garetien, Darpatien | Beilunker Berge (Lorgolosch), Raschtulswall | Gebirge des Hohen Nordens |
+| **Wesen** | direkt, streitlustig, stur | still, traditionsbewusst, konservativ | gesellig, lebenslustig, genussfreudig | abenteuerlustig, neugierig | urtümlich, verschlossen |
+| **Stärken** | Bergbau, Schmiedekunst, Kampf | Mechanik, Bau- und Rechenkunst | vielseitiges Handwerk, Fischerei, Brauen | Juwelierkunst, feines Handwerk, Handel | Feuerstein, Leben im Dunkeln |
+| **Glaube** | Angrosch, Rondra, Kor | Angrosch als Allmächtiger Baumeister | Angrosch, Peraine, Travia | Angrosch, sein Geselle Fekol, Simia | Ahnenkult |
+| **Zu Menschen** | reger Kontakt | zurückgezogen | gute Nachbarn | Handel und Reisen | kaum Kontakt |
 
 #### Alte Feindschaften
 
@@ -754,7 +1222,7 @@ Als Gilma am Abend ihren Namen unten an die Wand meißelte, stand ihr Vater nebe
 
 **Zwerge in Simple DSA:** Zwerge haben keine angeborene Zauberkraft wie Elfen. Ein zwergischer Held kann aber Magiedilettant sein, denn auch unter Zwergen wird hin und wieder jemand mit einem Funken Astralkraft geboren, oder als Geweihter Angrosch dienen; im Charaktergenerator wählst du dafür **Ingerimm**. Am besten passen Krieger, Söldner, Abenteurer und Handwerker mit Kampferfahrung; das Talent **Handwerk** gehört zu fast jedem Zwerg.
 
-**Einen Zwerg spielen:** Denk in Jahrzehnten, nicht in Tagen. Halte jedes Versprechen, auch die dummen. Bewerte alles, was du in die Hand nimmst, nach seiner Machart. Zeig Gefühle selten, aber dann richtig. Und vergiss nie, wer dir einen Gefallen getan hat oder eine Kränkung zugefügt.
+**Einen Zwerg spielen:** Wähle zuerst dein Zwergenvolk und lies sein Herkunft-Porträt; die Links stehen oben unter „Die Zwergenvölker“. Denk dann in Jahrzehnten, nicht in Tagen. Halte jedes Versprechen, auch die dummen. Bewerte alles, was du in die Hand nimmst, nach seiner Machart. Zeig Gefühle selten, aber dann richtig. Und vergiss nie, wer dir einen Gefallen getan hat oder eine Kränkung zugefügt.
 
 **Gerüchte und Aufhänger** (W6):
 
@@ -768,6 +1236,551 @@ Als Gilma am Abend ihren Namen unten an die Wand meißelte, stand ihr Vater nebe
 **Namen:** Zwerge nennen sich nach Vater oder Mutter: *Bargasch, Sohn des Dorrim*; *Gilma, Tochter der Ingra*; *Xorbasch, Sohn des Olgrim*; *Thorgrima, Tochter der Hilde*. Weitere Namen: *Angrax*, *Boronderosch*, *Fenja*, *Grimbart*, *Ingrasch*, *Murla*.
 
 **Sprüche:** „Bei Angroschs Bart!“ – „Das hält bis zum Ende der Welt, und einen Tag länger.“ – „Gut gemacht“ (das höchste Lob, das ein Zwerg vergibt).
+
+---
+
+<a id="zwerge-ambosszwerge"></a>
+
+### Ambosszwerge – Die Wacht im Amboss
+
+<small class="kapitelnav">[↑ Inhalt](#inhalt) · [↑ Die Völker](#voelker) · [→ Erzzwerge](#zwerge-erzzwerge)</small>
+
+> *„Eine Klinge, die du kaufst, gehört dem Schmied. Eine Klinge, die du selbst geschmiedet hast, gehört dir. Den Drachenzahn schmiedet man selbst.“*
+> — Bralgosch, Sohn des Arrim, Schmied in Murolosch
+
+| | |
+|---|---|
+| **Verbreitung** | das Bergkönigreich Tosch Mur im Ambossgebirge; außerdem die Thaschberge |
+| **Hauptstadt** | Murolosch |
+| **Anzahl** | eines der größten Zwergenvölker |
+| **Lebensweise** | Eisenerzbergbau, Schmiedekunst, Waffen und Werkzeuge |
+| **Behausungen** | Bingen und Festungen unter dem Gebirge |
+| **Glaube** | Angrosch; dazu Rondra und ihr Sohn Kor |
+| **Wesen** | direkt, streitlustig, stur |
+| **Bekannt für** | Waffen und Rüstungen aus Zwergenstahl, den Drachenzahn |
+
+#### Wo sie leben
+
+Das Ambossgebirge ist ein Wall aus Granit, dessen Gipfel bis über viertausend Schritt aufragen, und unter ihm liegt das Bergkönigreich **Tosch Mur**. Die Zwerge besiedeln diese Berge seit rund sechstausend Jahren; das Reich selbst wurde in der Zeit der Drachenkriege als Bollwerk gegründet. Tosch Mur ist ein unabhängiges Reich, ringsum vom Mittelreich umgeben, und grenzt an Almada, die Nordmarken und die Grafschaft Waldwacht, weshalb die Menschen es auch **Bergfreiheit Waldwacht** nennen oder einfach den **Hohen Amboss**.
+
+Hauptstadt ist **Murolosch**, eine Stadt fast nur aus Zwergen, mit dem Palast des Bergkönigs. Weitere Siedlungen sind Algoram mit seinem Feuertempel des Angrosch, Roterz und Lûr. Im Gebirge liegt auch **Malmarzrom**, das Heiligtum, dem das Gebirge seinen Namen verdankt: der Amboss, an dem der Überlieferung nach der Gott selbst geschmiedet hat. → [Zwergen- und Elfenlande](#region-zwergen-elfenlande)
+
+#### Leben und Sitten
+
+##### Erz und Esse
+
+Die Ambosszwerge graben in zahllosen Eisenerzminen, und was sie fördern, verarbeiten sie selbst. Waffen und Werkzeuge zu schmieden ist ihr Haupterwerb und für viele der Inhalt ihres Lebens. Zwergenstahl aus dem Amboss, ambosszwergische Waffen und Rüstungen gehen von Murolosch aus in die Städte der Menschen.
+
+##### Krieg gegen Orks und Drachen
+
+Die Geschichte der Ambosszwerge ist eine Geschichte von Schlachten gegen Orks und Drachen. Ihr Reich wurde als Festung gegründet, und es ist eine geblieben. Wer bei ihnen um Einlass bittet, wird höflich, gründlich und lange befragt. Neben Angrosch ehren viele Ambosszwerge auch **Rondra**, die Göttin des Kampfes, und ihren Sohn **Kor**.
+
+##### Der Drachenzahn
+
+Jeder Ambosszwerg fertigt seinen eigenen **Drachenzahn** an, einen breiten, kaum gekrümmten Dolch. Ursprünglich, so heißt es, wurde er aus den Zähnen erschlagener Drachen gemacht; heute ist er aus Stahl, und wie man ihn richtig schmiedet, ist ein gehütetes Wissen. Ein Ambosszwerg trägt ihn sein Leben lang.
+
+##### Das Bild vom Zwerg
+
+Wenn Menschen sich einen Zwerg vorstellen, gesellig, trinkfest, mit gutem Appetit und schnell bei einer Rauferei, dann stellen sie sich meist einen Ambosszwerg vor. Die Ambosszwerge haben regen Kontakt mit den Menschen ringsum, und aus diesen Begegnungen ist das Bild entstanden. Zu ihren Bräuchen gehört eine Paste aus Kohlenstaub und Fett, mit der sie sich einreiben. Woher der Brauch kommt, weiß niemand mehr so genau.
+
+<div class="geschichte" markdown="1">
+
+##### Der Drachenzahn
+
+Fünfmal hatte Torbosch den Stahl ins Feuer gelegt, und fünfmal hatte sein Vater die Klinge in die Hand genommen, gegen das Licht der Esse gehalten und sie in den Schrottkasten geworfen.
+
+„Zu dünn“, hatte er gesagt. „Zu weich.“ „Krumm.“ „Ein Messer für Brot.“ Und beim fünften Mal gar nichts.
+
+Torbosch war dreiundvierzig Jahre alt, und er hatte gedacht, ein Dolch sei leicht. Er hatte Nägel geschmiedet, Scharniere, Hufeisen für die Grubenponys. Ein Dolch war kleiner als ein Hufeisen.
+
+In der sechsten Nacht kam sein Vater nicht in die Werkstatt. Torbosch arbeitete allein. Er hörte den Berg, das Pochen aus den Stollen, und zum ersten Mal dachte er nicht daran, was sein Vater sagen würde. Er dachte daran, was die Klinge sein sollte: breit genug, um nicht zu brechen. Schwer genug, um durch Schuppen zu gehen. Kurz genug, um in einem engen Stollen noch zu taugen, wenn die Axt längst zu lang war.
+
+Am Morgen lag sie auf dem Amboss. Sie war nicht schön. Sie war breit, ein wenig plump, mit einer Krümmung, die man kaum sah.
+
+Sein Vater nahm sie, hielt sie gegen das Licht, wog sie in der Hand. Dann zog er seinen eigenen Drachenzahn aus dem Gürtel, den er seit zweihundert Jahren trug, und legte die beiden nebeneinander.
+
+Sie sahen sich nicht ähnlich. Seiner war schmaler, älter, mit tausend Kerben.
+
+„Gut“, sagte der Vater. „Der ist deiner.“
+
+Mehr sagte er nicht. Er musste auch nicht.
+
+</div>
+
+<a id="herkunft-ambosszwerge"></a>
+
+#### Herkunft: Ambosszwerge
+
+**Schlüsselbegriffe:** *das Bollwerk*, *Stahl*, *der Drachenzahn*. Tosch Mur ist eine Festung, und ein Ambosszwerg wächst mit dem Wissen auf, dass Orks und Drachen nie ganz verschwinden. Stahl ist, was sein Volk am besten kann. Den Drachenzahn schmiedet er selbst und trägt ihn bis ans Ende. Die Begriffe, die alle Zwerge teilen, stehen unter [Herkunft: Zwerge](#herkunft-zwerge).
+
+**Alltag:** Schicht in der Mine, Arbeit an der Esse, Wachdienst am Tor, Waffenübungen. Abends Bier, laute Geschichten und gelegentlich eine Rauferei, über die am nächsten Tag alle lachen.
+
+**Warum ziehst du fort?** (W6)
+
+1. Du hast deinen Drachenzahn geschmiedet und willst ihn nun an etwas Würdigerem erproben als an Übungspuppen.
+2. Ein Händler hat mit Waffen aus deiner Werkstatt betrogen. Du willst sie zurück, und ihn dazu.
+3. Orks haben einen Wachposten an der Grenze überfallen. Du verfolgst die Spur, weiter, als dir erlaubt ist.
+4. Deine Sippe schickt dich, um Erz, Kohle oder Kunden zu finden, die im Amboss knapp sind.
+5. Du hast in einer Rauferei den Falschen getroffen. Es ist besser, wenn du eine Weile woanders bist.
+6. Du willst wissen, ob die Lieder über die Drachen stimmen.
+
+**Blick auf die anderen:**
+
+- *Menschen:* „Man kann mit ihnen trinken. Man kann mit ihnen kämpfen. Nur schmieden können sie nicht.“
+- *Erzzwerge:* „Sie hüten die alten Gesetze. Gut, dass es jemand tut. Besser, dass es nicht wir sind.“
+- *Hügelzwerge:* „Vettern mit Gärten. Ihr Bier ist gut, das muss man ihnen lassen.“
+
+**So sehen dich die anderen:** Menschen halten dich für den Zwerg schlechthin: laut, trinkfest, streitlustig, mit einer Axt für jede Lage. Andere Zwerge halten dich für zu schnell mit der Faust.
+
+**Fragen an deinen Helden:** Wie sieht dein Drachenzahn aus, und wer hat ihn zuerst gesehen? Gegen wen hast du zum ersten Mal gekämpft?
+
+#### Am Spieltisch
+
+**Typische Helden:** Krieger und Söldner mit Axt, Hammer oder Armbrust, Grenzwachen, Waffenschmiede auf Wanderschaft, Abenteurer, die einen Kampf nicht verpassen wollen.
+
+**Stimmung:** Stahl, Feuer und Lärm. Ambosszwerge sind der einfachste Einstieg ins Spiel mit Zwergen, weil sie dem Bild entsprechen, das alle kennen. Ihre Geschichten handeln von Ehre im Kampf, alten Feinden und dem Stolz auf gute Arbeit.
+
+**Gerüchte und Aufhänger** (W6):
+
+1. In Almada tauchen Klingen mit dem Zeichen einer Werkstatt aus Murolosch auf, die nie dort geschmiedet wurden.
+2. Ein junger Ambosszwerg ist mit dem Drachenzahn seines Vaters verschwunden statt mit seinem eigenen. Die Sippe will ihn zurück, bevor es jemand erfährt.
+3. An einem Pass im Amboss wird ein Tor nicht mehr bewacht. Die Wache ist fort, ihre Armbrüste liegen noch da.
+4. Ein Wirt in den Nordmarken behauptet, sein Bier sei das einzige, das Ambosszwerge freiwillig zweimal bestellen. Eine Gruppe Ambosszwerge will das überprüfen.
+5. In einem aufgegebenen Stollen hat jemand ein Feuer entzündet, das nicht ausgeht.
+6. Ein alter Kämpe sammelt Freiwillige für einen Zug gegen eine Orkbande, die seine Sippe seit vierzig Jahren verfolgt.
+
+**Namen:** Ambosszwerge nennen sich nach dem Vater oder der Mutter: *Bralgosch, Sohn des Arrim*; *Torbosch, Sohn des Bralgosch*; *Grimma, Tochter der Gruscha*; *Hargasch, Sohn des Murbax*.
+
+---
+
+<a id="zwerge-erzzwerge"></a>
+
+### Erzzwerge – Die Hüter von Xorlosch
+
+<small class="kapitelnav">[↑ Inhalt](#inhalt) · [↑ Die Völker](#voelker) · [→ Hügelzwerge](#zwerge-huegelzwerge)</small>
+
+> *„Du fragst, warum wir es so machen. Weil es so gemacht wird, seit es Zwerge gibt. Wenn du einen besseren Grund weißt, bring ihn in tausend Jahren wieder.“*
+> — Xorgram, Sohn des Pargol, Rechenmeister in Xorlosch
+
+| | |
+|---|---|
+| **Verbreitung** | Ingrakuppen, Eisenwald, Phecanowald, Koschberge |
+| **Bergkönigreiche** | Xorlosch, Isnatosch (Bergfreiheit Eisenwald), Angoramtosch (Phecanowald), Koschim |
+| **Anzahl** | gilt als größtes Zwergenvolk |
+| **Lebensweise** | Bergbau, Mechanik, Bau- und Rechenkunst |
+| **Behausungen** | weit verzweigte Höhlenstädte tief im Gestein |
+| **Glaube** | Angrosch als Allmächtiger Baumeister der Welt; Zahlenmystik |
+| **Wesen** | still, traditionsbewusst, konservativ |
+| **Bekannt für** | das älteste Reich der Zwerge, Mechanik, das zwergische Münz- und Wägesystem |
+
+#### Wo sie leben
+
+Die Erzzwerge gelten als die älteste Kultur der Zwerge. Ihr Herz ist **Xorlosch** in den Ingrakuppen, das älteste Reich der Zwerge, gegründet vor mehr als achttausend Jahren: die Urheimat, aus der alle anderen Zwergenvölker einmal ausgezogen sind. Für Menschen ist Xorlosch eine Enklave inmitten der Nordmarken, für Zwerge der heiligste Ort der Welt.
+
+Daneben haben die Erzzwerge weitere Reiche. Das Bergkönigreich **Isnatosch**, das das Mittelreich als **Bergfreiheit Eisenwald** anerkennt, ist sehr alt; es fördert Eisen- und Kupfererz, Edelsteine und Steinsalz, und seine Hauptstadt ist Senalosch. Im **Phecanowald** haben sich Sippen 752 BF vom Eisenwald gelöst, als der Kusliker Frieden das Königreich am Yaquir unabhängig machte. Ihr Reich **Angoramtosch** ist eine junge Gründung; in der Stadt **Schradok** über den Hallen leben Zwerge und Menschen zusammen, und die Schradoker Zwerge sind für mechanische Kunstwerke und Waffen bekannt. Und seit 933 BF sitzen Erzzwerge in den alten **Hallen von Koschim** in den Koschbergen, die die Hügelzwerge einst verlassen haben. → [Hügelzwerge](#zwerge-huegelzwerge) · [Zwergen- und Elfenlande](#region-zwergen-elfenlande)
+
+#### Leben und Sitten
+
+##### Alter und Ahnen
+
+Erzzwerge leben sehr zurückgezogen in ihren Höhlenstädten. Sie haben großen Respekt vor dem Alter und vor den Ahnen, und alte Rituale ziehen sich durch ihren ganzen Alltag. Eine wichtige Rolle spielen **Bruderschaften**. Was neu ist, muss sich bei ihnen erst bewähren, und das kann Jahrhunderte dauern.
+
+##### Der Allmächtige Baumeister
+
+Erzzwerge verehren Angrosch als den **Allmächtigen Baumeister der Welt**. Zahlen gelten ihnen als Teil seines Plans, und **Zahlenmystik** steht hoch im Ansehen. Ihre Städte verstehen sie als Bastion gegen den ewigen Feind **Pyrdacor**, einen der großen Drachen. In Xorlosch lehrt man eine eigene Schule des Drachenkampfes, den **Xorlosch-Stil**; ihre Waffe ist eine lange Pike, der Drachentöter.
+
+##### Rechnen, Bauen, Mechanik
+
+Was die Erzzwerge können wie kein anderes Volk, sind Mechanik, Bau- und Rechenkunst. Auf einen Erzzwerg, Garax den Händler, soll das zwergische Münz- und Wägesystem zurückgehen. Schradok im Phecanowald liefert mechanische Apparaturen bis hin zur Addiermaschine.
+
+##### Gold
+
+Erzzwerge achten Gold wie alle Zwerge, aber sie fürchten es auch. Wer zu nah bei Gold schläft, so sagt ein alter Aberglaube, den übermannt die Gier.
+
+<div class="geschichte" markdown="1">
+
+##### Die Waage
+
+Der Händler aus Kuslik hatte zwanzig Säcke Getreide nach Schradok gebracht und erwartete, dafür in Zwergentalern bezahlt zu werden, nach dem Gewicht, das auf seinen Frachtbriefen stand.
+
+Der Erzzwerg, der ihn empfing, war alt und schweigsam. Er ließ die Säcke auf eine Waage stellen, eine nach der anderen, eine Waage aus Messing mit so vielen Rädchen und Zeigern, dass der Händler nicht wusste, wohin er sehen sollte. Bei jedem Sack schrieb der Zwerg eine Zahl in sein Buch, in eckigen Runen.
+
+Nach dem zwanzigsten Sack rechnete er. Er rechnete nicht im Kopf und nicht mit einem Abakus, sondern mit einem Kasten, an dem er Hebel umlegte und eine Kurbel drehte, bis hinten ein Streifen mit Zahlen herauskam.
+
+„Einhundertsiebenundachtzig Stein“, sagte er. „Auf Euren Briefen stehen zweihundert.“
+
+Der Händler lachte. „Eure Waage geht falsch.“
+
+Der Zwerg sah ihn an. Dann holte er aus einer Truhe ein Gewicht aus dunklem Metall, kaum größer als eine Faust, legte es auf die Waage, und alle Zeiger standen genau auf einem Stein.
+
+„Dieses Gewicht“, sagte er, „hat mein Urgroßvater gegossen. Es ist seitdem in jedem Jahr einmal geprüft worden. Es geht nicht falsch.“
+
+Der Händler hörte auf zu lachen.
+
+„Ich zahle Euch einhundertsiebenundachtzig Stein“, sagte der Zwerg. „Und ich schreibe in mein Buch, dass Ihr zwölf zu wenig gebracht habt. Das Buch hat mein Großvater begonnen. Mein Enkel wird es weiterführen. Wenn Ihr wiederkommt, schlägt er nach.“
+
+Der Händler kam wieder, drei Jahre in Folge. Jedes Mal stimmte das Gewicht auf den Briefen auf den Stein genau.
+
+</div>
+
+<a id="herkunft-erzzwerge"></a>
+
+#### Herkunft: Erzzwerge
+
+**Schlüsselbegriffe:** *Xorlosch*, *die Ordnung*, *die Zahl*. Xorlosch ist der Anfang aller Zwerge, und ein Erzzwerg trägt diese Herkunft wie eine Pflicht. Die Ordnung ist das, was die Ahnen eingerichtet haben und was man nicht leichtfertig ändert. Die Zahl ist Teil des göttlichen Plans, und wer gut rechnet, ehrt den Baumeister. Die Begriffe, die alle Zwerge teilen, stehen unter [Herkunft: Zwerge](#herkunft-zwerge).
+
+**Alltag:** Arbeit in Stollen und Werkstätten, Rituale zu festen Stunden, Dienst in der Bruderschaft, lange Abende über Plänen und Rechnungen. Fremde sieht man selten.
+
+**Warum ziehst du fort?** (W6)
+
+1. Deine Bruderschaft schickt dich mit einem Auftrag, über den du nicht sprechen darfst.
+2. Du hast eine Mechanik erdacht, die die Ältesten für überflüssig halten. Du willst beweisen, dass sie sich irren.
+3. Ein altes Buch deiner Sippe verweist auf eine Binge, die in keinem anderen Buch steht.
+4. Du sollst ein Werkstück zurückholen, das vor hundert Jahren an Menschen verkauft wurde und nie hätte verkauft werden dürfen.
+5. Du suchst Spuren des ewigen Feindes, von dem die Lehre sagt, dass er nur schläft.
+6. Du bist in Schradok aufgewachsen, zwischen Zwergen und Menschen, und Xorlosch war dir zu eng.
+
+**Blick auf die anderen:**
+
+- *Menschen:* „Sie bauen schnell und rechnen schlecht. Das erste folgt aus dem zweiten.“
+- *Hügelzwerge:* „Sie haben die Hallen von Koschim leer stehen lassen. Wir haben sie wieder bewohnt.“
+- *Ambosszwerge:* „Tapfer. Laut. Manchmal sollten sie erst rechnen und dann zuschlagen.“
+
+**So sehen dich die anderen:** still, misstrauisch gegenüber allem Neuen, stolz auf das Alter deines Volkes, unbestechlich in Maß und Zahl.
+
+**Fragen an deinen Helden:** Welcher Bruderschaft gehörst du an, und was erwartet sie von dir? Welche Regel deiner Ahnen hast du gebrochen, und hat es jemand gemerkt?
+
+#### Am Spieltisch
+
+**Typische Helden:** Abenteurer und Krieger mit Pike oder Hammer, Baumeister und Mechaniker auf Reisen, Gesandte einer Bruderschaft, seltene Geoden.
+
+**Stimmung:** Alter, Ernst und Geheimnis. Ein Erzzwerg bringt die Tiefe der Zwergengeschichte an den Spieltisch. Seine Geschichten handeln von Tradition und davon, was sie kostet, wenn die Welt sich schneller ändert als die Regeln.
+
+**Gerüchte und Aufhänger** (W6):
+
+1. Ein Rechenmeister aus Xorlosch behauptet, ein Zahlenrätsel in einer alten Wand weise auf einen Ort, an dem ein Drache schläft.
+2. In Schradok ist eine Addiermaschine gestohlen worden. Der Dieb kann sie nicht bedienen, aber er weiß, wer es kann.
+3. Ein Mensch aus den Nordmarken will unbedingt nach Xorlosch. Er behauptet, die Zwerge schuldeten ihm einen Gefallen.
+4. In der Bergfreiheit Eisenwald ist ein Salzstollen eingestürzt, und die Bruderschaft, die ihn betreut hat, schweigt.
+5. Zwei Sippen streiten über die richtige Auslegung eines Ahnengesetzes. Beide wollen einen unparteiischen Zeugen.
+6. In den Hallen von Koschim hört man nachts ein Geräusch unter dem Fels, als würde etwas atmen.
+
+**Namen:** Erzzwerge tragen alte, oft harte Namen: *Xorgram, Sohn des Pargol*; *Garosch, Sohn des Gorbax*; *Ingra, Tochter der Ilgrima*; *Tschurax, Sohn des Torgal*.
+
+---
+
+<a id="zwerge-huegelzwerge"></a>
+
+### Hügelzwerge – Das Volk in den grünen Tälern
+
+<small class="kapitelnav">[↑ Inhalt](#inhalt) · [↑ Die Völker](#voelker) · [→ Brillantzwerge](#zwerge-brillantzwerge)</small>
+
+> *„Mein Vetter aus Xorlosch fragt, wie ich unter freiem Himmel leben kann. Ich frage ihn, wie er ohne Ferdoker leben kann. Keiner von uns hat je eine Antwort bekommen.“*
+> — Ardo, Sohn des Arombrosch, Brauer aus dem Kosch
+
+| | |
+|---|---|
+| **Verbreitung** | vor allem der Kosch; außerdem Garetien und Darpatien |
+| **Ursprung** | die Hallen von Koschim in den Koschbergen |
+| **Lebensweise** | vielseitiges Handwerk, Fischerei, Bierbrauen |
+| **Behausungen** | Hügelhäuser, halb in den Hang gegraben, in Dörfern zwischen den Menschen |
+| **Glaube** | Angrosch; dazu Peraine und Travia |
+| **Wesen** | gesellig, lebenslustig, genussfreudig |
+| **Bekannt für** | das Ferdoker Bier, ihre Nähe zu den Menschen |
+
+#### Wo sie leben
+
+Die Hügelzwerge sind einst aus Xorlosch ausgezogen und haben sich zuerst in den **Hallen von Koschim** in den Koschbergen niedergelassen. Von dort zogen ihre Sippen hinunter in die grünen Täler des **Kosch**, und die alten Hallen standen lange leer, bis 933 BF Erzzwerge aus Xorlosch dort einzogen, um auf ihre Verwahrlosung hinzuweisen. Daraus ist das Bergkönigreich Koschim geworden, und die Hallen gelten bis heute als Stammsitz der Hügelzwerge. → [Erzzwerge](#zwerge-erzzwerge)
+
+Heute leben die Hügelzwerge vor allem im Kosch, einer Provinz des Mittelreichs mit dem Hauptort Angbar, in kleinen Dörfern wie **Rosenhügel** oder **Ufergrunden** und Tür an Tür mit Menschen. Kleinere Gemeinschaften gibt es in Garetien und Darpatien. → [Das Mittelreich](#region-mittelreich) · [Zwergen- und Elfenlande](#region-zwergen-elfenlande)
+
+#### Leben und Sitten
+
+##### Unter freiem Himmel
+
+Hügelzwerge leben nicht in Stollen tief im Fels, sondern in Hügelhäusern, die halb in den Hang gegraben sind, mit Gärten davor. Bergbau und Verhüttung liegen ihnen weniger als ihren Verwandten. Dafür sind sie vielseitige Handwerker und gute Fischer.
+
+##### Bier und Gesellschaft
+
+Gesellig, lebenslustig und genussfreudig sind die Hügelzwerge, und sie sind stolz darauf. Das **Ferdoker Bier**, das man im ganzen Mittelreich trinkt, haben sie erfunden. Ein Fest der Hügelzwerge dauert lange, und wer als Gast nicht mitisst, gilt als krank.
+
+##### Die Götter der Menschen
+
+Neben Angrosch ehren die Hügelzwerge auch **Peraine**, die Göttin des Ackerbaus und der Heilkunst, und **Travia**, die Göttin von Herd und Gastfreundschaft. Das hat sich aus dem Leben unter Menschen ergeben, und den Hügelzwergen erscheint es nur vernünftig: Wer Gärten hat, braucht Peraine, und wer Gäste hat, Travia.
+
+##### Nachbarn der Menschen
+
+Kein Zwergenvolk pflegt so guten Kontakt zu den Menschen. Für viele Menschen ist der Kosch der Ort, an dem sie zum ersten Mal einen Zwerg kennenlernen, und die meisten zwergischen Abenteurer, denen Menschen begegnen, sind Hügelzwerge. Andere Zwerge belächeln sie als weich; die Hügelzwerge belächeln die anderen als verbissen.
+
+<div class="geschichte" markdown="1">
+
+##### Der Besuch
+
+Als Gorim, Sohn des Garbosch, aus den Hallen von Koschim ins Tal kam, um seinen Vetter zu besuchen, blieb er am Gartentor stehen und sah sich das Haus lange an.
+
+Es war in den Hang gebaut, mit einer runden grünen Tür und Fenstern, aus denen Licht fiel. Davor wuchsen Bohnen, Kohl und eine Sorte Blumen, deren Namen Gorim nicht kannte und nicht kennen wollte. Auf der Bank neben der Tür saß ein Mensch, ein Nachbar, und rauchte Pfeife.
+
+„Du lebst in einem Garten“, sagte Gorim, als sein Vetter die Tür aufmachte.
+
+„Ich lebe in einem Haus“, sagte Ardo. „Der Garten ist davor. Komm herein, das Essen wird kalt.“
+
+Es gab Fisch aus dem Fluss, Brot, Kohl, einen Braten und Bier, und dann gab es mehr Bier. Gorim aß schweigend und sah sich um. Die Decke war niedrig, die Wände aus gutem Stein, sorgfältig gefügt. Auf einem Brett stand ein Werkzeug, das er nicht kannte.
+
+„Für Netze“, sagte Ardo. „Ich fische.“
+
+„Ein Zwerg fischt“, sagte Gorim.
+
+„Ein Zwerg fischt“, sagte Ardo, „und er fischt besser als jeder Mensch am Fluss. Frag sie.“
+
+Gorim trank. Das Bier war gut, sehr gut. Er hätte es lieber nicht zugegeben.
+
+„Unsere Ahnen“, sagte er schließlich, „haben Koschim in den Fels gehauen. Eure haben es verlassen. Wir haben es wieder bewohnt.“
+
+„Ich weiß“, sagte Ardo. „Danke dafür.“ Er schenkte nach. „Wir besuchen sie, weißt du. Die Ahnen. Jedes Jahr, oben in den Hallen. Wir bringen ihnen Bier mit.“
+
+Gorim sah ihn an.
+
+„Erzählst du ihnen dann auch, dass ihr fischt?“
+
+„Jedes Mal“, sagte Ardo. „Bisher hat sich keiner beschwert.“
+
+</div>
+
+<a id="herkunft-huegelzwerge"></a>
+
+#### Herkunft: Hügelzwerge
+
+**Schlüsselbegriffe:** *das Tal*, *der Tisch*, *die Nachbarn*. Das Tal ist die Heimat, grün und offen, mit Gärten statt Stollen. Am Tisch zeigt sich, wer man ist: großzügig, gesellig, mit gutem Bier. Die Nachbarn sind oft Menschen, und man kommt mit ihnen aus. Die Begriffe, die alle Zwerge teilen, stehen unter [Herkunft: Zwerge](#herkunft-zwerge).
+
+**Alltag:** Arbeit in der Werkstatt, am Fluss oder im Garten, Brauen, Handel auf dem Markt, Besuche bei den Nachbarn und abends eine Pfeife auf der Bank vor dem Haus.
+
+**Warum ziehst du fort?** (W6)
+
+1. Ein Mensch aus deinem Dorf ist in die Welt gezogen und nicht zurückgekehrt. Du gehst ihn suchen.
+2. Du willst wissen, wie die Zwerge in den Bergen leben, über die alle im Kosch Witze machen.
+3. Dein Bier hat auf einem Markt einen Preis gewonnen, und ein Händler will das Rezept. Du willst es ihm lieber nicht verkaufen.
+4. Deine Sippe schuldet einer Sippe in den Bergen einen alten Gefallen, und du sollst ihn begleichen.
+5. Ein Drache, eine Räuberbande oder ein Hochwasser hat deinen Hof zerstört.
+6. Du bist neugierig, und das Tal ist klein.
+
+**Blick auf die anderen:**
+
+- *Menschen:* „Gute Nachbarn, meistens. Man muss ihnen nur beibringen, wie man richtig braut.“
+- *Erzzwerge:* „Sie wohnen in unseren alten Hallen und tun so, als hätten wir sie verloren.“
+- *Ambosszwerge:* „Laut, aber herzlich. Bei einem Fest willst du sie dabeihaben, bei einem Streit lieber nicht.“
+
+**So sehen dich die anderen:** Menschen halten dich für den freundlichsten aller Zwerge. Andere Zwerge halten dich für bequem und finden, du seist den Menschen zu ähnlich geworden.
+
+**Fragen an deinen Helden:** Welchen Menschen hast du als Kind zum Freund gehabt? Was vermisst du am Kosch, wenn du in einer Binge in den Bergen übernachten musst?
+
+#### Am Spieltisch
+
+**Typische Helden:** Abenteurer aus Neugier, Händler und Handwerker auf Reisen, Fischer und Brauer, die ihr Tal verlassen mussten, Vermittler zwischen Zwergen und Menschen.
+
+**Stimmung:** Behaglichkeit, die auf Reisen geht. Hügelzwerge eignen sich für Spielende, die einen Zwerg wollen, der gern lacht und gut mit Menschen kann. Ihre Geschichten handeln vom Unterwegssein und von dem, was man zu Hause zurücklässt.
+
+**Gerüchte und Aufhänger** (W6):
+
+1. Eine Hügelzwergensippe will zum ersten Mal seit Generationen ihre Ahnen in den Hallen von Koschim besuchen. Die Erzzwerge dort verlangen, dass jemand für sie bürgt.
+2. In einem Dorf bei Angbar ist das Bier eines ganzen Sommers sauer geworden. Die Brauer schwören, dass jemand nachgeholfen hat.
+3. Ein Hügelzwerg aus Rosenhügel ist in den Hallen von Koschim zu Besuch gewesen und seitdem verschwunden.
+4. Ein Fischer hat im Fluss eine zwergische Mechanik aus dem Wasser gezogen, die noch tickt.
+5. Ein menschlicher Edler will einen Hügelzwerg als Braumeister an seinen Hof holen und zahlt dafür jeden Preis. Der Zwerg will nicht. Der Edle nimmt das nicht hin.
+6. In Darpatien sucht eine kleine Zwergengemeinde Helfer, weil ihr Hang abzurutschen droht und niemand weiß, warum.
+
+**Namen:** Hügelzwerge tragen zwergische Namen nach Vater oder Mutter, oft mit einem Beinamen, den die Menschen ihnen gegeben haben: *Ardo, Sohn des Arombrosch*; *Fenja, Tochter der Furla*; *Gerbosch „Fassdick“, Sohn des Gilim*; *Murla, Tochter der Malgra*.
+
+---
+
+<a id="zwerge-brillantzwerge"></a>
+
+### Brillantzwerge – Wanderer, Händler und Künstler
+
+<small class="kapitelnav">[↑ Inhalt](#inhalt) · [↑ Die Völker](#voelker) · [→ Wilde Zwerge](#zwerge-wilde-zwerge)</small>
+
+> *„Ein Erzzwerg wiegt einen Stein. Ein Ambosszwerg schlägt damit zu. Ein Brillantzwerg schleift ihn, bis man darin den Himmel sieht, und dann verkauft er ihn dir.“*
+> — Calbrosch, Sohn des Curgam, Juwelier aus Schatodor
+
+| | |
+|---|---|
+| **Verbreitung** | das Bergkönigreich Lorgolosch in den Beilunker Bergen; Gruppen im Raschtulswall |
+| **Hauptstadt** | Schatodor |
+| **Abstammung** | das Volk Curobans, das einst aus Xorlosch fortgehen musste |
+| **Lebensweise** | Juwelierkunst und feines Handwerk, Handel |
+| **Glaube** | Angrosch; dazu Fekol, der Geselle Angroschs, und Simia |
+| **Wesen** | abenteuerlustig, neugierig |
+| **Bekannt für** | die schönsten Schmuckstücke Aventuriens, das Beilunker Zwergenpony, weite Reisen |
+
+#### Wo sie leben
+
+Die Brillantzwerge stammen vom Volk **Curobans** ab, das vor über viertausend Jahren Xorlosch verlassen musste. Ihre Wanderung führte sie in den Mittwald, wo sie die Binge Kar Biadosch gründeten, in den Raschtulswall und in die Trollzacken, wo sie mit den Trollen eine Übereinkunft schlossen. Schließlich gründeten sie in den **Beilunker Bergen** das Bergkönigreich **Lorgolosch**. Auch im Raschtulswall leben seit damals Brillantzwerge.
+
+Um 1000 BF ist Lorgolosch ihr Reich: eine Enklave im Mittelreich, an der Grenze zur Markgrafschaft Beilunk und zum Königinnenreich Kurkum. Hauptstadt ist **Schatodor**; zum Reich gehören die Bergfreischaften Ilderasch, Kibrom und Olrong. → [Das Mittelreich](#region-mittelreich) · [Zwergen- und Elfenlande](#region-zwergen-elfenlande)
+
+#### Leben und Sitten
+
+##### Künstler und Händler
+
+Die Brillantzwerge gelten als die größten Künstler und Handwerker unter den Zwergen. Ihre Juwelen, Ringe und Geschmeide haben unter den Menschen kaum ihresgleichen. Sie treiben viel Handel, und anders als ihre Verwandten sind sie auch einer listigen Tat nicht abgeneigt, solange sie gewitzt genug ist, um **Fekol** zu gefallen. Fekol verehren sie als den **Gesellen Angroschs**, und neben beiden ehren sie **Simia**. Den **Stein der Simia** sollen sie in ihrer Frühzeit von den Elfen erhalten haben.
+
+##### Unterwegs
+
+Kein Zwergenvolk ist so neugierig und abenteuerlustig wie die Brillantzwerge. Sie haben sogar eine eigene Pferderasse, das **Beilunker Zwergenpony**, und man sieht sie häufiger auf den Straßen als andere Zwerge.
+
+##### Die Werbung
+
+Junge Brillantzwerge ziehen viele Jahre durch die Fremde, bevor sie heiraten. Sie sammeln Geschichten und Geschenke, und mit ihnen werben sie, wenn sie heimkehren, um ihre Braut. Ist ein Gatte lange fort, darf die Frau sich für die Zeit seiner Abwesenheit eine Vertretung wählen. Das erklärt, warum heimkehrende Brillantzwerge ihre Geschichten so gern ausschmücken.
+
+<div class="geschichte" markdown="1">
+
+##### Siebzehn Jahre
+
+Siebzehn Jahre war Calbrosch unterwegs gewesen, und er kam mit zwei Ponys zurück nach Schatodor, die beide schwer beladen waren.
+
+Er hatte einen Spiegel aus Al'Anfa mitgebracht, ein Tuch aus Fasar, eine Flöte, die eine Auelfe ihm geschenkt hatte, einen Zahn, der angeblich von einem Drachen stammte, und zweiundvierzig Geschichten, die er auf dem Heimweg auswendig gelernt und an den langweiligen Stellen verbessert hatte.
+
+Ingra, Tochter der Hescha, empfing ihn in der Halle ihrer Sippe. Sie sah die Ponys an, die Kisten, das Tuch, und dann ihn.
+
+„Siebzehn Jahre“, sagte sie.
+
+„Es gab viel zu sehen“, sagte Calbrosch.
+
+„Erzähl.“
+
+Er erzählte. Er erzählte von der Wüste und vom Meer, von einer Stadt, in der die Menschen auf Booten wohnten, und von einem Kampf mit einem Troll, der in Wahrheit ein Gespräch mit einem Troll gewesen war, aber ein sehr lautes. Er erzählte die ganze Nacht.
+
+Als er fertig war, stand ein Zwerg aus dem Schatten am Rand der Halle auf, nickte Ingra zu und ging.
+
+„Wer war das?“, fragte Calbrosch.
+
+„Deine Vertretung“, sagte Ingra. „Seit elf Jahren. Er erzählt auch gut.“ Sie nahm die Flöte aus der Kiste und drehte sie in den Händen. „Aber nicht so gut wie du. Und er war nie in Fasar.“
+
+Calbrosch beschloss, ihr die dreiundvierzigste Geschichte erst nach der Hochzeit zu erzählen.
+
+</div>
+
+<a id="herkunft-brillantzwerge"></a>
+
+#### Herkunft: Brillantzwerge
+
+**Schlüsselbegriffe:** *der Glanz*, *die Reise*, *die Geschichte*. Der Glanz ist das, was ein Brillantzwerg in Stein, Gold und Silber sucht und am Ende findet. Die Reise gehört zum Leben, spätestens wenn es ans Werben geht. Und die Geschichte ist das, was man mitbringt: je besser, desto besser. Die Begriffe, die alle Zwerge teilen, stehen unter [Herkunft: Zwerge](#herkunft-zwerge).
+
+**Alltag:** Arbeit in der Werkstatt an Steinen und Fassungen, Handel mit Menschen aus Beilunk und von weiter her, Feste, bei denen jeder Rückkehrer erzählen muss.
+
+**Warum ziehst du fort?** (W6)
+
+1. Es ist Zeit zu werben, und du hast noch keine einzige gute Geschichte.
+2. Du suchst einen Stein, von dem dein Großvater erzählt hat und den niemand je gefunden hat.
+3. Ein Händler hat dein Meisterstück gekauft und weiterverkauft. Du willst wissen, wo es jetzt ist.
+4. Eine List, die dir gelungen ist, war ein wenig zu gut. Ein paar Jahre Abstand schaden nicht.
+5. Du willst die Trollzacken sehen, wo deine Ahnen mit den Trollen gesprochen haben.
+6. Deine Vertretung daheim erzählt bessere Geschichten als du. Das muss sich ändern.
+
+**Blick auf die anderen:**
+
+- *Menschen:* „Gute Kunden, wunderbare Geschichten, schlechte Juweliere.“
+- *Erzzwerge:* „Sie wiegen das Gold, wir lassen es leuchten. Beides hat seinen Wert, sagen wir, wenn sie zuhören.“
+- *Elfen:* „Sie verstehen etwas von Schönheit. Das macht sie zu den einzigen, die unsere Arbeit wirklich sehen.“
+
+**So sehen dich die anderen:** Menschen halten dich für einen reichen, geschwätzigen Zwerg, der zu viel Schmuck trägt. Andere Zwerge finden dich eitel, leichtsinnig und ein wenig zu gerissen.
+
+**Fragen an deinen Helden:** Welche Geschichte erzählst du über dich, und wie viel davon ist wahr? Was ist das schönste Stück, das du je in der Hand gehalten hast?
+
+#### Am Spieltisch
+
+**Typische Helden:** Abenteurer und Händler mit Ponys und Geschichten, Juweliere auf der Suche nach seltenen Steinen, Diebe mit Stil, Barden, die erzählen statt singen.
+
+**Stimmung:** Neugier, Glanz und ein Augenzwinkern. Brillantzwerge sind der zwergische Held, der von selbst losziehen will. Ihre Geschichten handeln von Reisen, Schätzen und guten Ausreden.
+
+**Gerüchte und Aufhänger** (W6):
+
+1. In Beilunk wird ein Ring aus Schatodor gehandelt, den sein Schöpfer nie verkauft hat.
+2. Ein Brillantzwerg sucht Begleiter für eine Reise, die er seiner Braut als „gefährlich“ beschreiben kann. Gefährlich soll sie lieber nicht werden.
+3. Aus Kurkum kommt eine Gesandtschaft nach Lorgolosch, und niemand weiß, was sie will.
+4. Ein Beilunker Zwergenpony ist gestohlen worden, und mit ihm die Satteltaschen voller ungeschliffener Steine.
+5. Im Raschtulswall soll eine alte Binge der Brillantzwerge liegen, aus der Zeit der Wanderung.
+6. Zwei heimgekehrte Brillantzwerge erzählen dieselbe Geschichte, jeder als seine eigene. Einer von ihnen lügt.
+
+**Namen:** Brillantzwerge nennen sich nach dem Vater oder der Mutter: *Calbrosch, Sohn des Curgam*; *Ingra, Tochter der Hescha*; *Xergosch, Sohn des Odrax*; *Simbra, Tochter der Ferinja*.
+
+---
+
+<a id="zwerge-wilde-zwerge"></a>
+
+### Wilde Zwerge – Die Brobim im Norden
+
+<small class="kapitelnav">[↑ Inhalt](#inhalt) · [↑ Die Völker](#voelker) · [→ Die Professionen](#professionen)</small>
+
+> *„Die anderen Zwerge sagen, wir hätten alles vergessen. Wir haben nichts vergessen. Wir erinnern uns nur an andere Dinge.“*
+> — Kafra, Sohn des Murka, aus dem Ehernen Schwert
+
+| | |
+|---|---|
+| **Selbstbezeichnung** | Brobim (ein Brobo, eine Brobaxna) |
+| **Verbreitung** | die Gebirge des Nordens: Ehernes Schwert, Eiszinnen, Grimmfrostöde, Nordwalser Höhen |
+| **Anzahl** | etwa tausend |
+| **Abstammung** | der Stamm Brogars, der Xorlosch am Tag des Zorns verließ |
+| **Behausungen** | natürliche und gegrabene Hallen und Stollen, nur unter der Erde |
+| **Glaube** | Ahnenkult; die Firnelfen werden fast wie Götter verehrt |
+| **Sprache** | Rogolan und Brobimisch |
+
+#### Wo sie leben
+
+Die Brobim, wie sich die Wilden Zwerge selbst nennen, sind Nachfahren der **Brogarim**, des Stammes Brogars, der Xorlosch vor rund viertausend Jahren am **Tag des Zorns** verließ, als das Volk der Zwerge zerbrach. Nach der Überlieferung versuchten sie bald darauf, sich gewaltsam Zugang nach Tosch Mur zu verschaffen, und scheiterten. Seitdem leben sie im Norden.
+
+Heute siedeln sie in den Gebirgen des Hohen Nordens, im **Ehernen Schwert**, in den **Eiszinnen**, in der Grimmfrostöde und in den Nordwalser Höhen. Ihre bekannteste Siedlung ist **Murkhall**, wo ein König herrscht. Sie sind nur etwa tausend. → [Der Hohe Norden](#region-hoher-norden)
+
+#### Leben und Sitten
+
+##### Unter der Erde
+
+Die Brobim leben ausschließlich unter der Erde, in Hallen, Höhlen und Stollen. Sie fürchten einen mythischen **großen Drachen**, und solange er draußen sein könnte, gehen sie nicht hinaus. Ihr Handwerk hat sich zurückgebildet; sie bearbeiten fast nur noch Feuerstein.
+
+##### Ahnen und Firnelfen
+
+Angrosch, den sie Ingra nannten, verehren die Brobim nicht mehr. An seine Stelle ist ein ausgeprägter **Ahnenkult** getreten. Die **Firnelfen**, denen sie im Eis begegnen, verehren sie beinahe wie Halbgötter. Auch die Brobim haben Geoden, die ihre eigene Zauberei pflegen.
+
+##### Die Verwandten
+
+Die anderen Zwerge sehen in den Brobim Verwandte, die zurückgefallen sind. Die Brobim selbst sehen das anders. Kontakte gibt es kaum.
+
+<a id="herkunft-wilde-zwerge"></a>
+
+#### Herkunft: Wilde Zwerge
+
+**Schlüsselbegriffe:** *der große Drache*, *die Ahnen*, *das Eis*. Der große Drache ist die Furcht, die das ganze Leben unter die Erde zwingt. Die Ahnen sind das, woran man sich hält, wenn kein Gott mehr da ist. Das Eis ist die Welt draußen, in der die Firnelfen wandeln. Die Begriffe, die alle Zwerge teilen, stehen unter [Herkunft: Zwerge](#herkunft-zwerge); nicht alle gelten für die Brobim.
+
+**Alltag:** Leben in dunklen Hallen, Feuerstein bearbeiten, die Ahnen ehren.
+
+**Warum ziehst du fort?** (W6)
+
+1. Die Ahnen haben dir im Traum befohlen, an die Oberfläche zu gehen.
+2. Du hast einen Firnelfen gesehen und willst ihm folgen.
+3. Deine Sippe ist ausgelöscht, und du bist der Letzte.
+4. Du willst wissen, ob der große Drache noch lebt.
+5. Fremde Zwerge haben dir Metall gezeigt, und du willst lernen, wie man es macht.
+6. Du hast gegen ein Gebot der Ahnen verstoßen und wurdest verstoßen.
+
+**So sehen dich die anderen:** Andere Zwerge halten dich für einen zurückgebliebenen Verwandten, Menschen für ein Wesen aus Märchen. Kaum jemand hat je einen Brobo gesehen.
+
+**Fragen an deinen Helden:** Was hast du gesehen, als du zum ersten Mal den Himmel sahst? Welcher Ahne spricht zu dir?
+
+#### Am Spieltisch
+
+**Typische Helden:** Brobim als Helden sind sehr selten und eine Herausforderung: Krieger und Jäger aus den Stollen, Ausgestoßene, Suchende. Für die meisten Runden sind sie eher Begegnungen im Hohen Norden als Spielerfiguren.
+
+**Stimmung:** Fremdheit und Furcht. Ein Brobo erlebt die Welt der Menschen und der anderen Zwerge zum ersten Mal, und alles daran ist zu groß, zu hell und zu laut.
+
+**Gerüchte und Aufhänger** (W6):
+
+1. Goldsucher am Rand des Ehernen Schwerts haben einen Stollen gefunden, in dem Feuersteinklingen liegen, frisch geschlagen.
+2. Ein Brobo ist in einem Dorf der Nivesen aufgetaucht und sucht nach „den Leuchtenden“, den Firnelfen.
+3. Ein Gelehrter will die Brobim besuchen, um ihre Sprache aufzuschreiben. Niemand will ihn führen.
+4. Aus Murkhall kommt eine Botschaft an die Zwerge im Süden. Keiner weiß, wer sie überbracht hat.
+5. Ein Ambosszwerg will den Brobim zeigen, wie man schmiedet. Die Ahnen der Brobim sind dagegen.
+6. Die Brobim berichten von einem Drachen. Diesmal könnte es stimmen.
+
+**Namen:** Die Namen der Brobim sind kurz und rau: *Kafra, Sohn des Murka*; *Tafka*; *Gruma, Tochter der Rafka*; *Mukra*.
 
 ---
 
@@ -1995,7 +3008,7 @@ Gerbald setzte sich zu Rike ans Feuer und reichte ihr den Becher. „Du hättest
 
 <figure class="uebersicht">
 <img src="welt/karte/aventurien.svg" alt="Schematische Karte Aventuriens mit den Regionen, wichtigen Städten, Flüssen und Gebirgen.">
-<figcaption>Aventurien um 1000 BF, schematisch und nicht maßstabsgetreu.</figcaption>
+<figcaption>Aventurien um 1000 BF, vereinfacht nach avesmaps.de.</figcaption>
 </figure>
 
 Aventurien wird grob in **Hohen Norden, Nordaventurien, Mittelaventurien, Südaventurien** und den **Tiefen Süden** gegliedert. Die großen Mächte um 1000 BF sind das Mittelreich, das Liebliche Feld, Thorwal, das Bornland, das Kalifat der Novadis und Al'Anfa.
@@ -2028,7 +3041,7 @@ Aventurien wird grob in **Hohen Norden, Nordaventurien, Mittelaventurien, Südav
 #### Wo du bist
 
 <figure class="karte">
-<img src="welt/karte/mittelreich.svg" alt="Kartenausschnitt: Das Mittelreich nimmt die Mitte des Kontinents ein, von Havena an der Westküste bis Perricum am Golf von Perricum.">
+<img src="welt/karte/mittelreich.svg" alt="Kartenausschnitt: Das Mittelreich nimmt die Mitte des Kontinents ein, von Havena an der Westküste bis Perricum am Golf von Perricum. Gepunktete Linien trennen die Provinzen Albernia, Windhag, Nordmarken, Kosch, Almada, Greifenfurt, Weiden, Garetien, Darpatien, Tobrien, Warunk und Beilunk.">
 <figcaption>Das Mittelreich in der Mitte Aventuriens. <a href="welt/karte/aventurien.svg">Ganze Karte</a></figcaption>
 </figure>
 
@@ -2055,7 +3068,7 @@ Kaiser **Hal I.** regiert seit dem Jahr 994 BF. Er gilt als prachtliebend, kunst
 
 ##### Die Provinzen
 
-Das Reich ist in Provinzen gegliedert, und jede hat ihren eigenen Charakter. Ein paar, die man kennen sollte:
+Das Reich ist in Provinzen gegliedert, und jede hat ihren eigenen Charakter. Die Karte oben zeigt alle Provinzen; die wichtigsten:
 
 - **Garetien** ist das Kernland um die Hauptstadt: fruchtbare Felder, reiche Dörfer, viele Burgen, noch mehr Adlige. Vor den Toren Gareths liegt die **Dämonenbrache**, ein verfluchtes Ödland aus alter Zeit, in das sich niemand mit Verstand hineinwagt.
 - Der **Kosch** ist hügelig, waldig und gemütlich. Hier leben Menschen und Hügelzwerge Seite an Seite, das Bier ist berühmt, und Eile gilt als schlechte Angewohnheit von Fremden. Hauptort ist **Angbar**.
@@ -2063,7 +3076,9 @@ Das Reich ist in Provinzen gegliedert, und jede hat ihren eigenen Charakter. Ein
 - **Albernia** im Westen ist grün, regnerisch und stolz auf seine eigene Geschichte. Die Hafenstadt **Havena** am Großen Fluss ist das Tor zum Meer der Sieben Winde, und Thorwaler Händler sind hier ein vertrauter Anblick.
 - Die **Nordmarken** am Großen Fluss sind ein Land der Burgen, Bergwerke und Turniere, mit dem Hauptort **Elenvina**.
 - **Almada** im Süden ist sonnig, heiß und voller Wein. Die Almadaner sind leidenschaftliche Reiter und Fechter, und ihre Hauptstadt **Punin** beherbergt die Akademie der Hohen Magie, den Sitz der Grauen Gilde.
-- **Darpatien** und **Tobrien** im Osten sind wehrhaft und fromm. Hier, am Golf, liegt **Perricum**, die Stadt der Rondra, wo das Oberhaupt ihrer Kirche, das Schwert der Schwerter, seinen Sitz hat.
+- **Darpatien** und **Tobrien** im Osten sind wehrhaft und fromm. Am Golf, in der garetischen Edelgrafschaft Perricum, liegt die Stadt **Perricum**, die Stadt der Rondra, wo das Oberhaupt ihrer Kirche, das Schwert der Schwerter, seinen Sitz hat.
+- Die **Markgrafschaften** sind Grenzprovinzen unter einem Markgrafen: **Greifenfurt** im Norden zwischen Weiden und Nostria, **Beilunk** und **Warunk** im Osten am Rand Tobriens, und **Windhag** an der Westküste südlich von Albernia, das Kaiser Hal erst vor Kurzem aus den Nordmarken herausgelöst hat.
+- Jenseits des Meeres gehört seit 987 BF die Insel **Maraskan** als Fürstentum zum Reich (siehe [Maraskan](#region-maraskan)).
 
 ##### Glaube
 
@@ -2525,7 +3540,7 @@ Draußen, weit hinter dem Heck, stieg eine Fontäne aus dem Wasser. Hjalla hob g
 | **Glaube** | die Zwölfgötter, auf dem Land vermischt mit altem Aberglauben; Hexen und Druiden sind hier häufiger als anderswo |
 | **Klima** | feucht, kühl, neblig; lange Winter, kurze, regnerische Sommer |
 | **Handel** | Holz (Andergast), Fisch und Salz (Nostria), Pelze, Kräuter; sonst wenig |
-| **Nachbarn** | Thorwal im Norden, die Salamandersteine und das Svellttal im Nordosten, das Mittelreich im Süden |
+| **Nachbarn** | Thorwal und das Orkland im Norden, das Mittelreich im Süden |
 
 #### Wo du bist
 
@@ -2534,7 +3549,7 @@ Draußen, weit hinter dem Heck, stieg eine Fontäne aus dem Wasser. Hjalla hob g
 <figcaption>Nostria und Andergast im Nordwesten. <a href="welt/karte/aventurien.svg">Ganze Karte</a></figcaption>
 </figure>
 
-Die beiden Königreiche liegen im Nordwesten Aventuriens, eingeklemmt zwischen dem freiheitsliebenden Thorwal im Norden und dem mächtigen Mittelreich im Süden. **Nostria** besitzt die Küste: Fischerdörfer, Salzwiesen und die gleichnamige Hauptstadt am Meer der Sieben Winde. **Andergast** liegt östlich davon im Landesinneren, ein Land aus Wald, Wald und noch mehr Wald, das sich bis an die Hänge der **Salamandersteine** erstreckt.
+Die beiden Königreiche liegen im Nordwesten Aventuriens, eingeklemmt zwischen dem freiheitsliebenden Thorwal im Norden und dem mächtigen Mittelreich im Süden. **Nostria** besitzt die Küste: Fischerdörfer, Salzwiesen und die gleichnamige Hauptstadt am Meer der Sieben Winde. **Andergast** liegt östlich davon im Landesinneren, ein Land aus Wald, Wald und noch mehr Wald, das im Norden bis in den **Steineichenwald** reicht.
 
 Dazwischen verläuft eine Grenze, die auf keiner Karte gleich aussieht. Seit Jahrhunderten streiten die beiden Kronen um ein paar Dörfer, einen Fluss, einen Hügel und einen Wald, und wo genau die Grenze gerade liegt, hängt davon ab, wer im letzten Sommer gewonnen hat.
 
@@ -2578,8 +3593,8 @@ Das Leben hier ist bescheiden. Die Dörfer sind klein und weit voneinander entfe
 | **Andergast / Nostria** | der Erbfeind, jeweils der andere. Die Grenze ist in Bewegung, die Feindschaft nie |
 | **Thorwal** | gefährlicher Nachbar im Norden. Nostria handelt mit den Thorwalern und hat Angst vor ihren Booten |
 | **Mittelreich** | der große Nachbar im Süden. Beide Königreiche schielen nach Gareth, um sich Unterstützung gegen den anderen zu holen; Gareth sieht das mit Belustigung |
-| **Orks** | aus dem Osten über die Salamandersteine; für einmal sind sich Nostrier und Andergaster einig |
-| **Elfen** | leben tief in den Salamandersteinen und lassen sich kaum blicken; man erzählt Märchen über sie und hält sich fern |
+| **Orks** | kommen aus dem Orkland im Norden, und einige haben sich im Steineichenwald festgesetzt; für einmal sind sich Nostrier und Andergaster einig |
+| **Elfen** | leben fern im Osten, in den Salamandersteinen und an den Flüssen; in Nostria und Andergast kennt man sie fast nur aus Märchen |
 
 <div class="geschichte" markdown="1">
 
@@ -2629,7 +3644,7 @@ Der Krieg ging trotzdem weiter. Aber nicht mehr in Unterbirken.
 2. In einem Andergaster Wald werden Holzfäller von Bäumen erschlagen, die ohne Axt umstürzen. Die Leute sagen, ein Druide sei erzürnt.
 3. Die Hochzeit eines nostrischen Prinzen mit einer andergaster Adligen soll den Krieg beenden. Viele Leute auf beiden Seiten finden das eine schreckliche Idee.
 4. Eine Hexe bittet die Helden, ein Kind aus einem Dorf zu holen, bevor die Bauern es als Wechselbalg verbrennen. Das Kind ist tatsächlich seltsam.
-5. Aus den Salamandersteinen kommen Orkspäher. Nostria und Andergast müssten zusammenarbeiten, aber keiner will den ersten Schritt tun.
+5. Aus dem Steineichenwald kommen Orkspäher. Nostria und Andergast müssten zusammenarbeiten, aber keiner will den ersten Schritt tun.
 6. Ein Irrlicht führt jede Nacht Wanderer zu einer versunkenen Burg im Moor. Wer ihm folgt, kommt nicht zurück, außer einem, der seither reich ist.
 
 **Sprache und Namen:** Man spricht **Garethi** mit kräftigem Landakzent. Namen: *Wolfhart*, *Jost*, *Hedda*, *Brinja*, *Gisbert*, *Walburga*, *Kunrad*, *Ilsabe*.
@@ -2665,13 +3680,13 @@ Der Krieg ging trotzdem weiter. Aber nicht mehr in Unterbirken.
 #### Wo du bist
 
 <figure class="karte">
-<img src="welt/karte/svellttal-orkland.svg" alt="Kartenausschnitt: Das Orkland im Westen und das Svellttal mit Lowangen im Osten, nördlich des Mittelreichs.">
+<img src="welt/karte/svellttal-orkland.svg" alt="Kartenausschnitt: Das Orkland im Westen und das Svellttal mit Lowangen und den Salamandersteinen im Osten, nördlich des Mittelreichs.">
 <figcaption>Orkland und Svellttal im Norden. <a href="welt/karte/aventurien.svg">Ganze Karte</a></figcaption>
 </figure>
 
 Nördlich des Mittelreichs, zwischen Thorwal im Westen und dem Bornland im Osten, liegt ein weites, raues Land, in dem keine Krone das Sagen hat. Sein westlicher Teil ist das **Orkland**: Hochebenen, Geröllhänge, dunkle Wälder und karge Täler, in denen die Orkstämme ihre Lager aufschlagen. Östlich davon öffnet sich das **Svellttal**, ein langes, breites Flusstal mit gutem Boden, Weiden und Wäldern, durch das die Handelswege vom Mittelreich in den Hohen Norden und ins Bornland führen.
 
-Im Süden, an den **Salamandersteinen**, beginnen die Wälder, in denen die Waldelfen leben. Wer vom Mittelreich nach Norden reist, kommt durch Grenzland, in dem Wehrdörfer mit Palisaden, Wachtürmen und Hundezwingern stehen. Je weiter man kommt, desto weniger Dörfer gibt es, und desto höher sind ihre Palisaden.
+Nordöstlich von Lowangen erheben sich die **Salamandersteine**, ein Gebirge, in dessen Wäldern viele Waldelfen leben. Wer vom Mittelreich nach Norden reist, kommt durch Grenzland, in dem Wehrdörfer mit Palisaden, Wachtürmen und Hundezwingern stehen. Je weiter man kommt, desto weniger Dörfer gibt es, und desto höher sind ihre Palisaden.
 
 #### Land und Leute
 
@@ -2987,9 +4002,9 @@ Mit den Geistern spricht der **Schamane** des Lagers. Er deutet Träume, heilt K
 
 ##### Die Firnelfen
 
-Noch weiter im Norden, wo selbst die Nivesen nur im Sommer hinziehen, leben die **Firnelfen**. Sie sind blass, mit Haar wie Raureif, und sie wirken so still und kalt wie das Land, in dem sie leben. Ihre Sippen sind klein und weit verstreut, ihre Lieder handeln von Eis, Wind und Sternen. Für die Firnelfen ist *zerza*, das Vergehende, ein ständiger Begleiter: Der Winter tötet, und das ist nicht böse, nur wahr. Wärme besitzt man nicht, man teilt sie.
+Im ewigen Eis leben die **Firnelfen**, in kleinen, weit verstreuten Sippen auf der Grimmfrostöde, zwischen Eis- und Nebelzinnen, im Yetiland und an den Küsten der Bernstein- und der Brecheisbucht. Sie sind meist etwas kleiner als andere Elfen, mit sehr heller Haut und sehr hellem Haar. Sie jagen von Eisseglern aus, Booten auf Kufen, Mammuts und andere Pelztiere, sie sind Meister der Pelzverarbeitung, und ihre Behausungen errichten sie mit Magie aus Eis. Für die Firnelfen ist *zerza*, das Vergehende, ein ständiger Begleiter; ihr Leben ist ein dauernder Kampf ums Überleben.
 
-Firnelfen und Nivesen kennen einander seit Urzeiten und gehen sich respektvoll aus dem Weg. Dass ein Firnelf in einem nivesischen Lager auftaucht, kommt vor, ist aber ein Ereignis, über das man noch Jahre spricht. Mehr über die Elfen steht auf der Seite [Elfen](#volk-elfen).
+Fremden begegnen die Firnelfen vorsichtig bis ablehnend, und Göttern misstrauen sie. Mit Nivesen, Norbarden und den Siedlungen des Nordens treiben sie gelegentlich Tauschhandel; darüber hinaus bleiben sie unter sich. Mehr über sie steht bei den [Firnelfen](#elfen-firnelfen).
 
 ##### Fremde im Norden
 
@@ -3118,7 +4133,7 @@ Im Frühjahr hörten sie, dass er mit neuen Gefährten wieder nach Norden gezoge
 <figcaption>Die Tulamidenlande am Mhanadi, zwischen Raschtulswall und Meer. <a href="welt/karte/aventurien.svg">Ganze Karte</a></figcaption>
 </figure>
 
-Die Tulamidenlande liegen im Südosten Mittelaventuriens. Im Westen trennt der **Raschtulswall**, ein schroffes, trockenes Gebirge, sie von der Wüste Khôm; im Osten reicht das Land bis an die Küste. Mitten hindurch fließt der **Mhanadi**, der Lebensstrom der Region. Er entspringt im Raschtulswall, fließt an Fasar vorbei nach Osten und mündet bei **Khunchom** ins Meer.
+Die Tulamidenlande liegen im Südosten Mittelaventuriens. Im Westen trennt der **Raschtulswall**, ein schroffes, trockenes Gebirge, sie von der Wüste Khôm; im Osten reicht das Land bis an die Küste. Mitten hindurch fließt der **Mhanadi**, der Lebensstrom der Region. Er entspringt im Raschtulswall, fließt an Fasar vorbei nach Osten und mündet bei **Khunchom** ins Meer. Südlich von Aranien, zwischen dem Raschtulswall und dem Mhanadi, liegt die Landschaft **Gorien** mit Steppe, Grasland und Wäldern. Bis 995 BF gehörte sie zum Mittelreich; heute ist sie geteilt: Der Norden um Anchopal untersteht Aranien, der Süden als Sultanat Gorien dem [Kalifen](#region-khom). Mitten in Gorien erhebt sich der **Gor**, ein riesiger Tafelberg, auf dessen staubiger Hochebene die **Gorische Wüste** liegt, nach der Khôm die zweitgrößte Wüste Aventuriens und überaus lebensfeindlich. Man erzählt von Geistererscheinungen und von den Ruinen der **Schwarzen Feste**, in der einst Borbarad über den Gor geherrscht haben soll; 590 BF soll er hier gegen den Magierkönig Rohal gekämpft haben, und seither gelten beide als verschollen.
 
 Am Fluss ist das Land grün: Bewässerungsgräben, Dattelpalmen, Felder mit Hirse, Gerste und Baumwolle, Dörfer aus Lehmziegeln. Wenige Meilen vom Ufer entfernt beginnen Steppe, Geröll und Hügel, auf denen nur Ziegen leben. Wer die Tulamidenlande verstehen will, muss nur wissen: Wer das Wasser hat, hat alles.
 
@@ -3765,11 +4780,11 @@ Answin wusste es nicht genau. Aber er glaubte, langsam zu verstehen.
 #### Wo du bist
 
 <figure class="karte">
-<img src="welt/karte/al-anfa.svg" alt="Kartenausschnitt: der Süden Aventuriens mit Al'Anfa an der Westküste, Brabak weiter südlich und Mengbilla an der Ostküste.">
+<img src="welt/karte/al-anfa.svg" alt="Kartenausschnitt: der Süden Aventuriens mit Mengbilla an der Westküste, Al'Anfa östlich des Regengebirges und Brabak an der Südspitze.">
 <figcaption>Der Süden Aventuriens. <a href="welt/karte/aventurien.svg">Ganze Karte</a></figcaption>
 </figure>
 
-Südlich der Wüste Khôm verengt sich Aventurien zu einem langen, tropischen Land, das in den **Tiefen Süden** ausläuft. **Al'Anfa** liegt an der Westküste in einer geschützten Bucht, die die Stadt zu einem der besten Häfen des Kontinents macht. Weiter im Süden, ebenfalls an der Westküste, liegt **Brabak**. Auf der anderen Seite des Landes, an der Ostküste, handelt **Mengbilla** mit allem, was über das Meer kommt. Dazwischen erstreckt sich der **Regenwald**: Hunderte Meilen grüner Dämmerung, Flüsse wie braune Straßen, Hügel, die unter Lianen verschwinden. Hier leben die **Moha**, und hier enden die Karten der Städter.
+Südlich der Wüste Khôm verengt sich Aventurien zu einem langen, tropischen Land, das in den **Tiefen Süden** ausläuft. **Al'Anfa** liegt östlich des Regengebirges an der **Goldenen Bucht**, an der Mündung des Hanfla; sein Hafen ist der größte Aventuriens. Ganz im Süden, am Kap Brabak und am Rand des Mysob-Deltas, liegt **Brabak**. Auf der anderen Seite des Landes, an der Westküste, handelt **Mengbilla** an der Mündung des Nordask mit allem, was über das Meer kommt. Dazwischen erstreckt sich der **Regenwald**: Hunderte Meilen grüner Dämmerung, Flüsse wie braune Straßen, Hügel, die unter Lianen verschwinden. Hier leben die **Moha**, und hier enden die Karten der Städter.
 
 Vor den Küsten liegen die Inseln des Südmeers mit ihren Buchten, Riffen und Verstecken, in denen Piraten auf Beute warten.
 
@@ -3818,7 +4833,7 @@ Ihre größte Bedrohung kommt von der Küste: **Sklavenjäger**, die Dörfer üb
 
 ##### Brabak, Mengbilla und das Meer
 
-**Brabak** im Süden ist eine Hafenstadt mit eigenem Herrscher, die sich gern als Gegenstück zu Al'Anfa sieht und doch auf dieselbe Weise reich geworden ist. **Mengbilla** an der Ostküste ist ein Handelsplatz, in dem man alles kaufen kann, was es gibt, und manches, was es nicht geben sollte. Beide Städte belauern Al'Anfa und werden von ihm belauert.
+**Brabak** im Süden ist eine Hafenstadt mit eigenem Herrscher, die sich gern als Gegenstück zu Al'Anfa sieht und doch auf dieselbe Weise reich geworden ist. **Mengbilla** an der Westküste ist ein Handelsplatz, in dem man alles kaufen kann, was es gibt, und manches, was es nicht geben sollte. Beide Städte belauern Al'Anfa und werden von ihm belauert.
 
 Auf dem Meer und zwischen den Inseln des Südens fahren **Piraten**. Manche jagen Handelsschiffe, manche Sklavengaleeren, manche beides, je nachdem, was gerade vorbeikommt. Einige Kapitäne haben Kaperbriefe von einer der Städte, andere gehören niemandem. Für Helden ist das Meer im Süden ein Ort für Abenteuer, Schätze und schnelle Tode.
 
@@ -3929,8 +4944,8 @@ Die Reiche der Zwerge und Elfen liegen nicht an einem Ort. Sie sind über ganz A
 
 | | |
 |---|---|
-| **Zwergenreiche** | Tosch Mur im Amboss, das Hügelland des Kosch, Xorlosch, Angralosch, unzählige kleinere Bingen |
-| **Elfenlande** | die Salamandersteine, die Flussauen, das Eis des Hohen Nordens, die Steppen im Osten |
+| **Zwergenreiche** | Tosch Mur im Amboss, Xorlosch in den Ingrakuppen, die Bergfreiheit Eisenwald, das Hügelland des Kosch mit Koschim, Lorgolosch in den Beilunker Bergen, unzählige kleinere Bingen |
+| **Elfenlande** | die Salamandersteine, die Flussauen, das Eis des Hohen Nordens, die Grüne Ebene und andere Steppen des Nordens |
 | **Herrschaft** | bei den Zwergen Könige und Ältestenräte; bei den Elfen niemand |
 | **Glaube** | Angrosch bei den Zwergen; keine Götter bei den Elfen |
 | **Handel** | Zwergenstahl, Edelsteine, Erze; von den Elfen kaum etwas, und das Wenige ist unbezahlbar |
@@ -3939,13 +4954,13 @@ Die Reiche der Zwerge und Elfen liegen nicht an einem Ort. Sie sind über ganz A
 #### Wo du bist
 
 <figure class="karte">
-<img src="welt/karte/zwergen-elfenlande.svg" alt="Karte Aventuriens mit markierten Gebieten: Firnelfen im Hohen Norden, die Salamandersteine, der Kosch und Tosch Mur im Amboss.">
+<img src="welt/karte/zwergen-elfenlande.svg" alt="Karte Aventuriens mit markierten Gebieten: Firnelfen im Hohen Norden, Steppenelfen in der Grünen Ebene, die Salamandersteine am Svellttal, der Kosch, Tosch Mur im Amboss, Xorlosch in den Ingrakuppen und Lorgolosch in den Beilunker Bergen.">
 <figcaption>Bekannte Zwergen- und Elfengebiete. <a href="welt/karte/aventurien.svg">Ganze Karte</a></figcaption>
 </figure>
 
-Die Karte zeigt nur, was ein reisender Mensch ungefähr weiß: dass im **Amboss** das Königreich **Tosch Mur** liegt, dass im **Kosch** Hügelzwerge mitten unter Menschen leben, dass die **Salamandersteine** den Waldelfen gehören und dass irgendwo im Eis des **Hohen Nordens** die Firnelfen ziehen. Alles andere ist Gerücht.
+Die Karte zeigt nur, was ein reisender Mensch ungefähr weiß: dass im **Amboss** das Königreich **Tosch Mur** liegt, in den Ingrakuppen **Xorlosch** und in den Beilunker Bergen **Lorgolosch**, dass im **Kosch** Hügelzwerge mitten unter Menschen leben, dass die **Salamandersteine** den Waldelfen gehören, dass die Steppenelfen über die **Grüne Ebene** reiten und dass irgendwo im Eis des **Hohen Nordens** die Firnelfen leben. Alles andere ist Gerücht.
 
-Wo genau **Xorlosch** liegt, die heilige Urheimat der Zwerge, und wo **Angralosch**, das Reich der Brillantzwerge, verraten Zwerge Fremden nur ungern, und Fremde, die es trotzdem wissen, behalten es meist für sich. Die Steppenelfen im Osten ziehen umher und haben gar keinen festen Ort. Und von den alten Städten der Hochelfen weiß man nur, dass ihre Ruinen hier und da in Wäldern und Eis zu finden sind, wenn man weiß, wonach man sucht.
+Dass **Xorlosch**, die heilige Urheimat der Zwerge, in den Ingrakuppen liegt, wissen viele; wo genau seine Tore sind, verraten Zwerge Fremden nur ungern, und Fremde, die es trotzdem wissen, behalten es meist für sich. Die Steppenelfen ziehen als Nomaden über die Grüne Ebene und andere Steppen des Nordens und haben gar keinen festen Ort. Und von den alten Städten der Hochelfen weiß man nur, dass ihre Ruinen hier und da in Wäldern und Eis zu finden sind, wenn man weiß, wonach man sucht.
 
 #### Die Reiche der Zwerge
 
@@ -3957,11 +4972,11 @@ Das Amboss-Gebirge ist ein Wall aus Stein im Süden des Mittelreichs, und in ihm
 
 Der Kosch ist eine Provinz des Mittelreichs, ein grünes Hügelland mit Wäldern, Bächen und Brauereien. Hier leben die **Hügelzwerge** Tür an Tür mit Menschen, in Häusern statt in Stollen, mit Gärten, Pfeifen und gutem Bier. Für die meisten Menschen ist der Kosch der Ort, an dem sie zum ersten Mal einen Zwerg kennenlernen, und für die meisten Zwerge der Ort, an dem sie zum ersten Mal merken, dass Menschen gar nicht so übel sind. Andere Zwerge belächeln die Koscher als bequem. Die Koscher belächeln zurück.
 
-##### Xorlosch und Angralosch
+##### Xorlosch und Lorgolosch
 
 **Xorlosch** ist für Zwerge der heiligste Ort der Welt: der Platz, an dem Angrosch die ersten Zwerge aus dem Stein geschlagen haben soll. Die **Erzzwerge**, die ihn hüten, bewahren die ältesten Gesetze und Lieder. Ein Zwerg, der nach Xorlosch pilgert, tut das einmal im Leben, und er kehrt verändert zurück. Menschen kommen dort kaum hin.
 
-**Angralosch** ist das Reich der **Brillantzwerge**, der Juweliere und Künstler unter den Zwergen. Wer einen Ring aus Angralosch trägt, trägt das Vermögen eines Dorfes am Finger, und die Brillantzwerge sorgen dafür, dass jeder es sieht.
+**Lorgolosch** in den Beilunker Bergen, an der Grenze zur Markgrafschaft Beilunk, ist das Reich der **Brillantzwerge**, der Juweliere und Künstler unter den Zwergen. Wer einen Ring aus Lorgolosch trägt, trägt das Vermögen eines Dorfes am Finger, und die Brillantzwerge sorgen dafür, dass jeder es sieht.
 
 <figure class="hochformat">
 <img src="welt/bilder/zwergen-elfenlande-tor.jpg" alt="Über einem Nebelmeer erhebt sich ein schneebedeckter Berg mit Zinnen, in seiner Flanke leuchtet ein großes Tor und viele kleine Fenster.">
@@ -3980,15 +4995,15 @@ Die Bergstraßen der Zwerge sind die besten Aventuriens: gepflastert, mit Meilen
 
 ##### Die Salamandersteine
 
-Die **Salamandersteine** sind ein Bergland voller alter Wälder im Nordwesten, zwischen Andergast und dem Svellttal. Hier leben die **Waldelfen** in ihren Sippen, und hier endet für die meisten Menschen der Weg. Wer die Salamandersteine ohne Einladung betritt, merkt bald, dass er beobachtet wird: ein Vogel, der zu lange auf demselben Ast sitzt, ein Pfad, der sich im Kreis zu drehen scheint, ein Pfeil, der plötzlich im Baumstamm neben dem eigenen Kopf steckt. Elfen töten Eindringlinge selten. Sie sorgen dafür, dass sie umkehren.
+Die **Salamandersteine** sind ein wildes Gebirge voller alter Wälder im Norden Aventuriens, nördlich von Weiden und nordöstlich von Lowangen, an dessen Hängen Kvill und Donnerbach entspringen. Hier leben die **Waldelfen** in ihren Sippen, und hier endet für die meisten Menschen der Weg. Wer die Salamandersteine ohne Einladung betritt, merkt bald, dass er beobachtet wird: ein Vogel, der zu lange auf demselben Ast sitzt, ein Pfad, der sich im Kreis zu drehen scheint, ein Pfeil, der plötzlich im Baumstamm neben dem eigenen Kopf steckt. Elfen töten Eindringlinge selten. Sie sorgen dafür, dass sie umkehren. → [Waldelfen](#elfen-waldelfen)
 
 ##### Die Auen
 
-Die **Auelfen** haben kein eigenes Land, sondern leben in Flussauen überall in Mittel- und Nordaventurien, oft in Sichtweite menschlicher Dörfer. Ihre Siedlungen sind leichter zu finden als die der Waldelfen, und sie selbst sind leichter zu sprechen. Wer einen Elfen sucht, um eine Frage zu stellen, einen Rat zu holen oder einen Handel abzuschließen, versucht es am besten hier.
+Die **Auelfen** haben kein eigenes Land, sondern leben in Flussauen überall in Mittel- und Nordaventurien, oft in Sichtweite menschlicher Dörfer. Ihre Siedlungen sind leichter zu finden als die der Waldelfen, und sie selbst sind leichter zu sprechen. Wer einen Elfen sucht, um eine Frage zu stellen, einen Rat zu holen oder einen Handel abzuschließen, versucht es am besten hier. → [Auelfen](#elfen-auelfen)
 
 ##### Das Eis und die Steppe
 
-Im **Hohen Norden** ziehen die **Firnelfen** durch Tundra und Eis, wortkarg und hart wie das Land. Sie zeigen sich Fremden selten, aber Nivesen erzählen, dass Firnelfen schon mehr als einen erfrierenden Reisenden in eine Schneehöhle gebracht und gewärmt haben, um danach spurlos zu verschwinden. Die **Steppenelfen** im Osten sind noch seltener: Reiter, die auftauchen und verschwinden wie der Wind über dem Gras.
+Im **Hohen Norden** ziehen die **Firnelfen** durch Tundra und Eis, wortkarg und hart wie das Land. Sie zeigen sich Fremden selten und begegnen ihnen vorsichtig bis ablehnend; am ehesten sieht man sie, wenn sie mit Nivesen oder Norbarden tauschen. Die **Steppenelfen** in der Grünen Ebene und den anderen Steppen des Nordens sind noch seltener: nur einige hundert Reiter auf Firnponys, die Eindringlinge in ihrem Land hart bestrafen. → [Firnelfen](#elfen-firnelfen) · [Steppenelfen](#elfen-steppenelfen)
 
 ##### Die Ruinen der Hochelfen
 
@@ -4049,7 +5064,7 @@ Aber als sie am nächsten Morgen weiterzogen, trug Alrik einen schmalen Ring aus
 5. Unter einer Ruine der Hochelfen haben Bergleute einen Stollen geöffnet, den keine Zwerge gegraben haben. Wer ihn gegraben hat, weiß niemand.
 6. Ein Firnelf ist in einem Dorf am Rand des Nordens aufgetaucht, halb erfroren und ohne Erinnerung. Er spricht nur einen Satz, immer wieder, in Isdira.
 
-**Mehr über die Völker:** [Zwerge](#volk-zwerge) · [Elfen](#volk-elfen) · [Halbelfen](#volk-halbelfen)
+**Mehr über die Völker:** [Zwerge](#volk-zwerge) ([Ambosszwerge](#zwerge-ambosszwerge), [Erzzwerge](#zwerge-erzzwerge), [Hügelzwerge](#zwerge-huegelzwerge), [Brillantzwerge](#zwerge-brillantzwerge), [Wilde Zwerge](#zwerge-wilde-zwerge)) · [Elfen](#volk-elfen) ([Auelfen](#elfen-auelfen), [Waldelfen](#elfen-waldelfen), [Firnelfen](#elfen-firnelfen), [Steppenelfen](#elfen-steppenelfen)) · [Halbelfen](#volk-halbelfen)
 
 ---
 
@@ -4201,17 +5216,23 @@ Dieser Text ist ein Fan-Entwurf für die eigene Spielrunde. *Das Schwarze Auge*,
 - [Wiki Aventurica – Aventurien](https://de.wiki-aventurica.de/wiki/Aventurien)
 - [Wiki Aventurica – Zwölfgötter](https://de.wiki-aventurica.de/wiki/Zw%C3%B6lfg%C3%B6tter)
 - [Wiki Aventurica – Elfen](https://de.wiki-aventurica.de/wiki/Elfen)
-- [Wiki Aventurica – Waldelfen](https://de.wiki-aventurica.de/wiki/Waldelfen)
+- [Wiki Aventurica – Auelfen](https://de.wiki-aventurica.de/wiki/Auelfen), [Waldelfen](https://de.wiki-aventurica.de/wiki/Waldelfen), [Firnelfen](https://de.wiki-aventurica.de/wiki/Firnelfen), [Steppenelfen](https://de.wiki-aventurica.de/wiki/Steppenelfen)
+- [Wiki Aventurica – Provinzhistorie des Mittelreichs](https://de.wiki-aventurica.de/wiki/Heiliges_Neues_Kaiserreich_vom_Greifenthron_zu_Gareth/Provinzhistorie), [Gorien](https://de.wiki-aventurica.de/wiki/Gorien), [Gorische Wüste](https://de.wiki-aventurica.de/wiki/Gorische_W%C3%BCste)
+- [Wiki Aventurica – Salamandersteine](https://de.wiki-aventurica.de/wiki/Salamandersteine), [Grüne Ebene](https://de.wiki-aventurica.de/wiki/Gr%C3%BCne_Ebene), [Kvirasim](https://de.wiki-aventurica.de/wiki/Kvirasim), [Gerasim](https://de.wiki-aventurica.de/wiki/Gerasim), [Donnerbach](https://de.wiki-aventurica.de/wiki/Donnerbach_(Siedlung))
+- [Wiki Aventurica – Vayafendur (Himmelsturm)](https://de.wiki-aventurica.de/wiki/Vayafendur), [Pardona](https://de.wiki-aventurica.de/wiki/Pardona), [Lariel Sturm-in-den-Zweigen](https://de.wiki-aventurica.de/wiki/Lariel_Sturm-in-den-Zweigen), [Lichtelf](https://de.wiki-aventurica.de/wiki/Lichtelf)
+- [Wiki Aventurica – Bausch](https://de.wiki-aventurica.de/wiki/Bausch), [Eissegler](https://de.wiki-aventurica.de/wiki/Eissegler), [Paavipony](https://de.wiki-aventurica.de/wiki/Paavipony), [Runajasko](https://de.wiki-aventurica.de/wiki/Runajasko)
 - [Wiki Aventurica – Badoc](https://de.wiki-aventurica.de/wiki/Badoc), [Salasandra](https://de.wiki-aventurica.de/wiki/Salasandra), [Mandra](https://de.wiki-aventurica.de/wiki/Mandra)
 - [Wiki Aventurica – Nurti](https://de.wiki-aventurica.de/wiki/Nurti), [Zerzal](https://de.wiki-aventurica.de/wiki/Zerzal)
 - [Wiki Aventurica – Zwerge](https://de.wiki-aventurica.de/wiki/Zwerge)
+- [Wiki Aventurica – Ambosszwerge](https://de.wiki-aventurica.de/wiki/Ambosszwerge), [Erzzwerge](https://de.wiki-aventurica.de/wiki/Erzzwerge), [Hügelzwerge](https://de.wiki-aventurica.de/wiki/H%C3%BCgelzwerge), [Brillantzwerge](https://de.wiki-aventurica.de/wiki/Brillantzwerge), [Brobim](https://de.wiki-aventurica.de/wiki/Brobim), [Tiefzwerge](https://de.wiki-aventurica.de/wiki/Tiefzwerg)
+- [Wiki Aventurica – Bergkönigreich Tosch Mur](https://de.wiki-aventurica.de/wiki/Bergk%C3%B6nigreich_Tosch_Mur), [Xorlosch](https://de.wiki-aventurica.de/wiki/Bergk%C3%B6nigreich_Xorlosch), [Isnatosch](https://de.wiki-aventurica.de/wiki/Bergfreiheit_Eisenwald), [Angoramtosch](https://de.wiki-aventurica.de/wiki/Bergk%C3%B6nigreich_Phecanowald), [Koschim](https://de.wiki-aventurica.de/wiki/Bergk%C3%B6nigreich_Koschim), [Lorgolosch](https://de.wiki-aventurica.de/wiki/Bergk%C3%B6nigreich_Lorgolosch), [Drachenzahn](https://de.wiki-aventurica.de/wiki/Drachenzahn_(Waffe))
 - [Wiki Aventurica – Halbelfen](https://de.wiki-aventurica.de/wiki/Halbelfen)
 - [Wiki Aventurica – Zeitrechnung](https://de.wiki-aventurica.de/wiki/Zeitrechnung)
 - [Wiki Aventurica – Magier](https://de.wiki-aventurica.de/wiki/Magier)
 - [Aventurischer Almanach – Leseprobe Völker (Ulisses)](https://www.teilzeithelden.de/wp-content/uploads/2016/01/US25002_AventurischerAlmanach_Voelker.pdf)
 - [DSA-Schnellstartregeln (Ulisses)](https://www.ulisses-spiele.de/assets/download/DSA-Schnellstartregeln.pdf)
 
-Die Bilder auf den ausführlichen Seiten sind gemeinfreie historische Gemälde und Illustrationen, keine DSA-Illustrationen; Nachweise stehen unter [Bildquellen](#bildquellen). Die Karten sind eigene, schematische Zeichnungen.
+Die Bilder auf den ausführlichen Seiten sind gemeinfreie historische Gemälde und Illustrationen, keine DSA-Illustrationen; Nachweise stehen unter [Bildquellen](#bildquellen). Die Karten sind vereinfachte Zeichnungen nach [avesmaps.de](https://avesmaps.de/) und der offiziellen Aventurienkarte von Ina Kramer (Ulisses Spiele), siehe [Bildquellen](#bildquellen).
 
 <a id="bildquellen"></a>
 
@@ -4283,4 +5304,4 @@ Alle Bilder stammen von Wikimedia Commons und sind gemeinfrei (Public Domain) od
 | `zwergen-elfenlande-berg.jpg` | *Der Watzmann* | Caspar David Friedrich, 1824/25 | gemeinfrei | [Commons](https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_The_Watzmann_(1824-25).jpg) |
 | `zwergen-elfenlande-tor.jpg` | *Soria Moria* | Theodor Kittelsen, 1900 | gemeinfrei | [Commons](https://commons.wikimedia.org/wiki/File:Theodor_Kittelsen_-_Soria_Moria_Palace_-_NG.M.00551_-_National_Museum_of_Art,_Architecture_and_Design.jpg) |
 
-Die Karten unter `welt/karte/` sind eigene, schematische Zeichnungen und werden mit `python3 welt/karte/karten.py` erzeugt.
+Die Karten unter `welt/karte/` sind vereinfachte Zeichnungen nach den Geodaten von [avesmaps.de](https://avesmaps.de/), einem Fanprojekt auf Grundlage der offiziellen Aventurienkarte von Ina Kramer (Ulisses Spiele). Sie stehen unter der [Lizenz des Ulisses-Kartenpakets](https://de.wiki-aventurica.de/wiki/Kartenpaket/Lizenz): nur nicht-kommerziell und als Fanprojekt gekennzeichnet. Die Daten holt `python3 welt/karte/avesmaps_import.py`, die Karten erzeugt `python3 welt/karte/karten.py`.
