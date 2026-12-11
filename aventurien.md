@@ -66,6 +66,7 @@ Dieser Text ist eine Einführung in **Aventurien**, die Spielwelt von *Das Schwa
     - [Al'Anfa und der Süden](#region-al-anfa)
     - [Zwergen- und Elfenlande](#region-zwergen-elfenlande)
 8. [Die Zwölfgötter](#goetter)
+    - [Die Kirchen](#kirchen)
     - [Halbgötter](#halbgoetter)
     - [Andere Glaubensrichtungen](#andere-glaubensrichtungen)
 9. [Finstere Mächte](#finstere-maechte)
@@ -73,6 +74,8 @@ Dieser Text ist eine Einführung in **Aventurien**, die Spielwelt von *Das Schwa
     - [Die Niederhöllen](#die-niederhoellen)
     - [Die Magierkriege und der Dämonenmeister](#die-magierkriege-und-der-daemonenmeister)
 10. [Magie in Aventurien](#magie)
+    - [Gilden und Akademien](#magie-akademien)
+    - [Hexen, Druiden und andere Traditionen](#magie-traditionen)
 11. [Heldenideen und Abenteueraufhänger](#heldenideen)
     - [Zehn Helden in einem Satz](#zehn-helden-in-einem-satz)
     - [Abenteueraufhänger](#abenteueraufhaenger)
@@ -2326,7 +2329,7 @@ Jede Kirche hat ihren eigenen Charakter, und das prägt ihre Geweihten.
 | **Ingerimm** | Schmiede und Baumeister, Hüter des heiligen Feuers. Bei den Zwergen heißt ihr Gott Angrosch, und seine Priester gehören zu den Ältesten der Binge. |
 | **Rahja** | Diener von Liebe, Schönheit, Wein und Rausch. Sie feiern Feste, segnen Liebende und züchten Pferde, und sie erinnern alle daran, dass das Leben auch Freude sein soll. |
 
-Neben den Zwölfen werden **Halbgötter** verehrt, etwa Kor, Swafnir oder Ifirn, und viele haben eigene Geweihte. Mehr über die Götter und ihre Zuständigkeiten steht unter [Die Zwölfgötter](#goetter).
+Neben den Zwölfen werden **Halbgötter** verehrt, etwa Kor, Swafnir oder Ifirn, und viele haben eigene Geweihte. Mehr über die Götter und ihre Zuständigkeiten steht unter [Die Zwölfgötter](#goetter), über Oberhäupter, Haupttempel und Orden unter [Die Kirchen](#kirchen).
 
 #### Der Alltag im Tempel
 
@@ -2748,12 +2751,12 @@ Jede Akademie hat ihren eigenen Ruf, ihre eigenen Schwerpunkte und ihre eigenen 
 | Akademie | Ort | Ruf |
 |---|---|---|
 | **Akademie der Hohen Magie** | Punin, Almada | Sitz der Grauen Gilde, Hüterin der Tradition, der Codex wird hier beinahe auswendig gelernt |
-| **Akademie Schwert und Stab** | Gareth | Kampfmagier für Heer und Hof; streng, diszipliniert, stolz |
+| **Akademie Schwert und Stab** | Beilunk | Kampfmagier für das kaiserliche Heer; streng, diszipliniert, stolz |
 | **Halle der Metamorphosen** | Kuslik | Verwandlungsmagie und Naturforschung; eleganter Ton, liebfeldische Finesse |
-| **Akademie der Geistigen Kraft** | Fasar | Beherrschung und Hellsicht; berühmt, beneidet, gefürchtet |
+| **Akademie der Geistigen Kraft** | Fasar | Schwarze Gilde; Herrschaft und Einfluss; berühmt, beneidet, gefürchtet |
 | **Drachenei** | Khunchom | uralte tulamidische Tradition, prachtvolle Bibliothek, Magie als Lebensart |
 
-Daneben gibt es Dutzende kleinere Schulen, von angesehenen Seminaren bis zu Akademien, deren Namen man in anständiger Gesellschaft lieber nicht nennt.
+Daneben gibt es rund drei Dutzend weitere Schulen, von angesehenen Seminaren bis zu Akademien, deren Namen man in anständiger Gesellschaft lieber nicht nennt. Eine Übersicht aller Akademien steht unter [Gilden und Akademien](#magie-akademien).
 
 #### Magier in der Welt
 
@@ -6715,7 +6718,7 @@ Aber als sie am nächsten Morgen weiterzogen, trug Alrik einen schmalen Ring aus
 
 Die meisten Menschen Aventuriens verehren die **Zwölfgötter**: sechs Götter und sechs Göttinnen, die in ihrem Himmelsreich **Alveran** wohnen. Man betet nicht zu einem Gott allein, sondern ruft je nach Lage den passenden an: Rondra vor dem Kampf, Efferd vor der Seefahrt, Peraine am Krankenbett.
 
-Ein Geweihter dient genau einer dieser Gottheiten. Die Liste unten deckt sich mit der Gottheitenauswahl im Charaktergenerator. Was die Geweihten der einzelnen Götter tun, steht bei der Profession [Geweihter](#profession-geweihter).
+Ein Geweihter dient genau einer dieser Gottheiten. Die Liste unten deckt sich mit der Gottheitenauswahl im Charaktergenerator. Was die Geweihten der einzelnen Götter tun, steht bei der Profession [Geweihter](#profession-geweihter); wie die Kirchen aufgebaut sind, unter [Die Kirchen](#kirchen).
 
 | Gottheit | Zuständig für | Heiliges Tier |
 |---|---|---|
@@ -6731,6 +6734,66 @@ Ein Geweihter dient genau einer dieser Gottheiten. Die Liste unten deckt sich mi
 | **Peraine** | Ackerbau, Heilkunst, Fruchtbarkeit | Storch |
 | **Ingerimm** | Feuer, Schmiedekunst, Handwerk | *(Symbol: Hammer und Amboss)* |
 | **Rahja** | Liebe, Schönheit, Wein, Rausch | Stute |
+
+<a id="kirchen"></a>
+
+### Die Kirchen
+
+<small class="kapitelnav">[↑ Inhalt](#inhalt) · [↑ Die Zwölfgötter](#goetter) · [→ Halbgötter](#halbgoetter)</small>
+
+> *„Zwölf Götter, zwölf Kirchen, zwölf Wahrheiten. Und jede hält sich für die zweitwichtigste nach Praios, außer der Praioskirche.“*
+> — Spott eines Garether Phex-Geweihten
+
+Jeder der Zwölfgötter hat seine eigene **Kirche**, mit eigenem Oberhaupt, eigenem Haupttempel, eigener Rangordnung und eigenen Orden. Eine gemeinsame Spitze über allen zwölf gibt es nicht. Die Kirchen arbeiten zusammen, wenn es sein muss, und streiten über Vorrang, Lehre und Einfluss, wenn es sich vermeiden ließe. Wie man Geweihter wird und was Geweihte tun, steht bei der Profession [Geweihter](#profession-geweihter).
+
+#### Oberhäupter und Haupttempel
+
+| Kirche | Oberhaupt | Haupttempel | Besonderheit |
+|---|---|---|---|
+| **Praios** | der **Bote des Lichts**, seit 992 BF **Jariel Praiotin XII.** | Stadt des Lichts, Gareth | krönt den Kaiser; Inquisition und Sonnenlegion |
+| **Rondra** | das **Schwert der Schwerter**, seit 977 BF **Viburn von Hengisfort** | Löwenburg, Perricum | Der Amtsinhaber benennt seinen Nachfolger auf dem Sterbebett; tut er es nicht, entscheidet ein Turnier, in dem Rondra selbst wählt. |
+| **Efferd** | der **Hüter des Zirkels**, derzeit die Hüterin **Thalassandra Hephardros dylli Rethis** | Hephardos' Halle, Bethana | gegliedert nach Meeren, mit Sitzen von Riva bis Brabak |
+| **Travia** | das **Heilige Paar** aus Hoher Mutter und Hohem Vater; Hoher Vater ist **Herdfried von Rabenmund** | Rommilys | Oberhaupt ist ein Paar, eine Frau und ein Mann |
+| **Boron** | der **Rabe von Punin**, seit 976 BF **Bahram Nazir** | Punin | Al'Anfa hat eine eigene, abgespaltene Boronkirche |
+| **Hesinde** | der **Magister der Magister**, seit 992 BF die Magisterin **Haldana von Ilmenstein** | Hallen der Weisheit, Kuslik | offiziell „Immerwährender Hort der Hesindianischen Gaben“ |
+| **Firun** | der **Weiße Mann**, der Firuns Willen in der Wildnis sucht | Kristallpalast zu Bjaldorn | kaum organisiert, jeder Geweihte geht seinen eigenen Weg |
+| **Tsa** | keines | keiner; bedeutende Tempel in Punin, Khunchom und Dragenfeld | kaum Rangordnung, keine Heiligen |
+| **Phex** | der **Mond** | keiner; bedeutende Tempel in Gareth, Fasar, Lowangen, Zorgan und anderswo | neben den offenen Tempeln gibt es verborgene |
+| **Peraine** | der **Diener des Lebens**, seit 978 BF **Leatmon Phraisop der Ältere** | Zorgan, seit 927 BF | wichtigster Wallfahrtsort ist der Heilige Hain bei Anchopal |
+| **Ingerimm** | der **Hüter der Flamme**, seit 994 BF **Hilperton Asgareol** | Tempel der Ewigen Flamme, Angbar | Sitz seit etwa 100 BF; bei den Zwergen ein eigener Ritus |
+| **Rahja** | der **Geliebte der Göttin** | Palast Rahjas auf Deren, Belhanka | in Andergast seit 133 BF verboten |
+
+Zwei der großen Heiligtümer liegen seit 995 BF nicht mehr im Mittelreich: Peraines Haupttempel in Zorgan und ihr Heiliger Hain bei Anchopal gehören heute zum unabhängigen [Aranien](#region-aranien).
+
+#### Die Praioskirche und die Krone
+
+Keine Kirche ist mit dem Reich so eng verbunden wie die des Praios. Bei der Gründung des Neuen Reiches schworen **Raul von Gareth** und der Bote des Lichts **Yarum Praiofold I.** den **Eid auf den Zinnen Bosparans**: Der Kaiser herrscht über die Welt, die Kirche über den Glauben. Einmal, von 335 bis 465 BF, lagen beide Ämter in einer Hand, in der Zeit der **Priesterkaiser**.
+
+Heute **krönt der Bote des Lichts den Kaiser**. Er ernennt den **Großinquisitor** und den **Marschall der Sonnenlegion**, des Heeres der Kirche. Er gilt als heilig und unfehlbar, kein weltliches Gericht darf über ihn urteilen, und nur er darf einen Kaiser anklagen. Gewählt wird er nicht von Menschen: Das **Orakel von Balträa** bestimmt ihn aus den acht **Wahrern der Ordnung**, den höchsten Geweihten nach ihm. 992 BF fiel die Wahl auf **Jariel Praiotin XII.**
+
+Unter den Wahrern der Ordnung stehen in absteigender Folge der Erleuchtete, der Lichthüter, der Lichtträger, der Lichtbringer, der Lichtverehrer und der Lichtsucher. Andere Kirchen haben ähnliche Leitern mit eigenen Namen; nur Tsa und Firun kommen fast ohne aus.
+
+#### Spaltungen und Riten
+
+- **Boron:** Im 7. Jahrhundert BF wurde in Al'Anfa eine eigene Matriarchin eingesetzt, und seit 690 BF gilt der **Al'Anfaner Ritus** dem Raben von Punin als Ketzerei. Die beiden Kirchen trennt mehr als die Frage, wer gebietet: Der **Puniner Ritus** verbietet Menschenopfer und stellt Boron nicht über die anderen Götter; der Al'Anfaner Ritus verbietet Menschenopfer nicht und verehrt Boron als höchsten Gott. Siehe [Al'Anfa und der Süden](#region-al-anfa).
+- **Ingerimm:** Neben dem **Angbarer Ritus** der Menschen steht der **Xorloscher Ritus** der Zwerge, die ihren Gott Angrosch nennen.
+- **Praios:** Innerhalb der Kirche gibt es viele Strömungen, von Legalisten bis zu Mystikern. Offen gespalten ist sie im Jahr 1000 BF nicht.
+
+#### Die Orden
+
+Viele Kirchen haben **Orden**: Gemeinschaften von Geweihten und Laien mit einer besonderen Aufgabe, oft mit eigenen Burgen, Klöstern und Spitälern. Einige der bekanntesten:
+
+| Kirche | Orden |
+|---|---|
+| **Praios** | die **Heilige Inquisition**, seit 865 BF, hervorgegangen aus dem Orden der Göttlichen Kraft; der **Orden vom Bannstrahl Praios'**, die Bannstrahler, die gefährliche Zauberer verfolgen; die **Sonnenlegion**, das Heer der Kirche |
+| **Rondra** | die **Ardariten**, der Orden der Heiligen Ardare zu Arivor; der **Orden des Tempels zu Jergan**, 988 BF nach der Eroberung [Maraskans](#region-maraskan) gegründet |
+| **Boron** | die **Golgariten** und die **Noioniten** |
+| **Hesinde** | die **Draconiter**, der *Sacer Ordo Draconis* |
+| **Peraine** | die **Therbûniten**, der Orden der Gesegneten Heilerschaft |
+| **Efferd** | die **Efferdbrüder**, eine Gilde der Seeleute |
+| mehrere Kirchen | die **Hospitaliter von Joborn**, die Efferd-, Travia-, Tsa- und Peraine-Kirche gleichermaßen zu ihren Orden zählen |
+
+> **Am Spieltisch:** Ein Geweihter gehört nicht nur seiner Gottheit, sondern auch einer Kirche mit Oberhaupt, Vorgesetzten und Orden. Das gibt Rückhalt und Pflichten. Eine Rondra-Geweihte kann im Namen des Schwerts der Schwerter Hilfe verlangen und muss gehorchen, wenn Perricum ruft. Ein Boron-Geweihter aus Punin, der nach Al'Anfa reist, betritt das Land einer Kirche, die seine für ketzerisch hält, und umgekehrt. Und wer sich mit der Inquisition anlegt, legt sich mit dem Boten des Lichts an.
 
 <a id="halbgoetter"></a>
 
@@ -6800,16 +6863,200 @@ Magie ist in Aventurien real, aber selten. Nur wenige Menschen werden mit Zauber
 | Tradition | Kurz gesagt |
 |---|---|
 | **Gildenmagier** | an Akademien ausgebildet, Formeln und Rituale, an den Codex Albyricus gebunden |
-| **Elfen** | angeborene Magie, gewirkt in Liedern und Ritualen |
 | **Hexen** | naturverbundene Zauberinnen, oft gefürchtet und missverstanden |
 | **Druiden** | uralte Magie der Erde und des Willens, Einzelgänger in den Wäldern |
 | **Geoden** | die eigene magische Tradition der Zwerge |
-| **Scharlatane** | Illusionisten und Gaukler, deren Zauber oft mehr Schein als Sein ist |
-| **Schamanen** | Geisterbeschwörer der Orks, Moha und Nivesen |
+| **Schelme** | von Kobolden aufgezogen, mit Koboldmagie und Narrenkappe |
+| **Weitere** | Scharlatane (Illusionisten und Gaukler), Zaubertänzerinnen wie die Sharisad, die Kristallomanten der Achaz, die Schamanen der Stammesvölker und die Elfen mit ihren Zauberliedern |
 
 **Wie die Menschen Magie sehen:** Am Hof oder in einer Akademiestadt ist ein Magier ein angesehener Gelehrter. In einem abgelegenen Dorf ist er unheimlich, und wenn die Ernte verdirbt, gibt man ihm die Schuld. Praios-Geweihte beobachten Zauberer mit Misstrauen, Hesinde-Geweihte mit Interesse.
 
-> **In Simple DSA:** Zauber haben System: acht Lehrfächer mit eigener Basis und gemeinsamen Modifikatoren. Die Traditionen oben sind vor allem Hintergrund und Rollenspielmaterial; ob dein Held eine Hexe, ein Gildenmagier oder ein elfischer Liedsänger ist, entscheidest du bei der Beschreibung.
+> **In Simple DSA:** Zauber haben System: acht Lehrfächer mit eigener Basis und gemeinsamen Modifikatoren. Die Traditionen oben sind vor allem Hintergrund und Rollenspielmaterial; ob dein Held eine Hexe, ein Gildenmagier oder eine Sharisad ist, entscheidest du bei der Beschreibung. Mehr zu den Gildenmagiern steht unter [Gilden und Akademien](#magie-akademien), mehr zu den übrigen Traditionen unter [Hexen, Druiden und andere Traditionen](#magie-traditionen).
+
+<a id="magie-akademien"></a>
+
+### Gilden und Akademien
+
+<small class="kapitelnav">[↑ Inhalt](#inhalt) · [↑ Magie in Aventurien](#magie) · [→ Hexen, Druiden und andere Traditionen](#magie-traditionen)</small>
+
+> *„Drei Gilden, ein Codex und dreißig Akademien, von denen jede glaubt, sie allein habe ihn richtig verstanden.“*
+> — Spruch unter Puniner Studiosi
+
+Wer in Aventurien von „Magiern“ spricht, meint meist die **Gildenmagier**: Zauberer, die an einer Akademie ausgebildet wurden, einer der drei Gilden angehören und an den **Codex Albyricus** gebunden sind. Wie man Magier wird und wie die Gilden denken, steht bei der [Profession Magier](#profession-magier). Hier geht es darum, wie die Gilden aufgebaut sind und welche Akademien es um 1000 BF gibt.
+
+#### Die Gilden und ihre Führung
+
+**Der Bund des Weißen Pentagramms** ist die straffste der drei Gilden. Seine Magier nennen sich Magier der „rechten Hand“; sie sehen Magie als Gabe Hesindes und streben nach Ordnung, auf Erden wie in Alveran. Der Bund steht der Praioskirche näher als jede andere Gilde und arbeitet gelegentlich mit ihr zusammen. An seiner Spitze steht der **Convocatus Primus**, der zugleich dem Gildenrat vorsitzt und die Kampftruppe der Gilde, die **Pfeile des Lichts**, befehligt. Das Amt hat **Saldor Foslarin** inne; der Konvent von 998 BF hat ihn darin bestätigt. Zum Bund gehören elf Akademien.
+
+**Die Große Graue Gilde des Geistes** versteht sich als der gemäßigte, tolerante Weg zwischen den beiden anderen. Ihre Magier sammeln und mehren das Wissen über die Magie und glauben an ein Gleichgewicht der Kräfte im Kosmos. Sie ist die größte Gilde, mit sechzehn Akademien; ihr Sitz ist die Akademie der Hohen Magie in **Punin**. Ihre Vorsteherin oder ihren Vorsteher, die **Convocata** oder den **Convocatus Primus**, wählt der Allaventurische Konvent; auf dem Konvent von 998 BF wurde das Amt neu besetzt.
+
+**Die Bruderschaft der Wissenden** ist eher ein loser Bund als eine Gilde. Ihre Magier nennen sich Magier der „linken Hand“, ihr Leitspruch lautet *Wissen ist Macht*, und ihre Grundordnung, die **Charta von Fasar**, lässt jeder Akademie fast vollständige Freiheit. Ihr Gildenrat, das **Consilium Sinistrae**, hat kaum Befugnisse und ist wegen innerer Streitigkeiten seit Jahren nicht mehr zusammengetreten. Zur Bruderschaft gehören fünf Akademien, die meisten im Süden.
+
+#### Laufbahn und Titel
+
+Die Ausbildung beginnt meist mit neun oder zehn Jahren und folgt festen Stufen:
+
+| Stufe | Dauer | Inhalt |
+|---|---|---|
+| **Eleve** | etwa drei Jahre | Lesen, Schreiben, Rechnen, Sprachen; noch keine Zauberei. Am Ende eine Prüfung. |
+| **Novize** | etwa drei Jahre | die ersten Formeln und die Beherrschung der eigenen Kraft |
+| **Studiosus** | etwa zwei Jahre | Theorie und Vertiefung, am Ende die Abschlussprüfung |
+| **Adeptus / Adepta** | | der fertige Magier; mit dem Abschluss erhält er meist das **Gildensiegel** seiner Akademie |
+
+Darüber stehen die **Magister**, erfahrene Magier, die selbst Schüler annehmen dürfen, und die **Spektabilitäten**, die eine Akademie leiten. Jede Gilde hat ihren eigenen Convocatus Primus; gemeinsam beraten alle drei nur auf dem Konvent. Der Codex Albyricus regelt auch, was ein Magier tragen darf. Robe, Stab und Siegel verraten dem Kundigen auf einen Blick, wer vor ihm steht.
+
+#### Der Allaventurische Konvent
+
+Auf Anregung des Magierkönigs **Rohal** trafen sich 483 BF zum ersten Mal Magier aus ganz Aventurien. Seitdem kommt der **Allaventurische Konvent der Magie** alle paar Jahre zusammen, meist für rund zwei Monate und oft in Punin. Dort wählen die Gilden ihre Vorsteher, ergänzen den Codex, geben Zauberformeln frei oder verbieten sie und erkennen neue Akademien an oder lösen alte auf. Auch der **Codex Albyricus** selbst geht auf Rohal zurück: Er hat ihn 547 BF auf den Weg gebracht.
+
+Der letzte Konvent fand **998 BF** in der Halle des Quecksilbers zu **Festum** statt; eigentlich hätte er schon 996 BF in Zorgan tagen sollen. Er erkannte die junge **Schule der Beherrschung** in Neersand an, löste die **Illusions-Akademie** von Mendena auf, bestätigte Saldor Foslarin als Convocatus Primus der Weißen und wählte die Spitze der Grauen Gilde neu.
+
+#### Gildengerichte
+
+Wer gegen den Codex verstößt, kommt vor ein **Gildentribunal**. Es darf jede Strafe verhängen und zur Wahrheitsfindung selbst Magie einsetzen. Ist das Opfer kein Magier, übernimmt ein weltliches Gericht; Dämonenverehrung und Nekromantie dagegen sind Sache der Kirchen. Über Magister und Spektabilitäten urteilt nur der Gildenrat unter dem Convocatus Primus. Die Weiße Gilde muss jeden Verstoß verfolgen, den sie bemerkt; die Graue darf es.
+
+#### Die Akademien um 1000 BF
+
+Die Spalte **Stärkste Lehrfächer** nennt, worin eine Akademie in Simple DSA am stärksten ist, und in Klammern die Grundzauber, die sie besonders gründlich lehrt. Ihre Absolventen beherrschen meist einen dieser Grundzauber am besten.
+
+**Akademien des Weißen Pentagramms**
+
+| Akademie | Ort | Gegründet | Besonderheit | Stärkste Lehrfächer |
+|---|---|---|---|---|
+| **Akademie der Magischen Rüstung** | Gareth | 3 BF | dem Praios nah, bildet für den Staatsdienst aus; ein Gesandter der Praioskirche lehrt die Eleven Recht; hier wird der Codex Albyricus gedruckt | Metamagie (Magischer Schutz, Zauberbann) |
+| **Akademie Schwert und Stab** | Beilunk | 3 BF | Reichsakademie; ihre Kampfmagier dienen als Offiziere im kaiserlichen Heer | Stoffmagie (Elementare Manipulation), Metamagie (Magischer Schutz) |
+| **Akademie der Herrschaft** | Elenvina | 695 BF | siehe [Nordmarken](#provinz-nordmarken) | Geistmagie (Zwang, Einfluss) |
+| **Schule der Austreibung** | Perricum | 5 BF | | Metamagie (Wesenbann, Zauberbann) |
+| **Informations-Institut** | Rommilys | 696 BF | | Erkenntnismagie (Wahrnehmung, Analyse, Geistiger Kontakt) |
+| **Bannakademie** | Ysilia | 596 BF | Antimagie; gegründet von Herzog Yerodin dem Großen von Tobrien | Metamagie (Zauberbann, Magieresistenz) |
+| **Halle der Metamorphosen** | Kuslik | 820 v. BF | eine der ältesten Akademien; von 0 bis 481 BF geschlossen | Lebensmagie (Gestaltwandel, Lebensformung) |
+| **Akademie des Magischen Wissens** | Methumis | spätestens 803 BF | | Erkenntnismagie (Analyse), Metamagie (Artefaktbindung) |
+| **Halle des Vollendeten Kampfes** | Bethana | | | Stoffmagie (Elementare Manipulation), Lebensmagie (Potenzierung) |
+| **Halle des Lebens** | Norburg | 467 BF | die Akademie des Bornlands | Lebensmagie (Heilung, Widerstand) |
+| **Akademie von Licht und Dunkelheit** | Nostria | zur Zeit Rohals | Zauber der Umwelt und der Gegenstände, etwa Licht und das Verschließen von Türen und Truhen | Stoffmagie (Elementare Manipulation, besonders Licht, Dunkel, Nebel und Kälte), Bewegungsmagie (Fixierung, Telekinese) |
+
+**Akademien der Grauen Gilde**
+
+| Akademie | Ort | Gegründet | Besonderheit | Stärkste Lehrfächer |
+|---|---|---|---|---|
+| **Akademie der Hohen Magie** | Punin | 619 v. BF | Sitz der Gilde; Magietheorie, Sphärenkunde und Kosmologie; lädt jedes Jahr zu einem Symposion, siehe [Almada](#provinz-almada) | Metamagie (Artefaktbindung, Kraftübertragung), Erkenntnismagie (Analyse) |
+| **Akademie der Verformungen** | Lowangen | um 650 BF | | Stoffmagie (Formgebung, Transmutation) |
+| **Kampfseminar** | Andergast | um 155 v. BF | Kampfmagie, siehe [Nostria und Andergast](#region-nostria-andergast) | Stoffmagie (Elementare Manipulation), Metamagie (Magischer Schutz) |
+| **Drachenei** | Khunchom | 1757 v. BF | uralte tulamidische Akademie; verkauft Artefakte, aber teuer | Metamagie (Artefaktbindung), Beschwörung (Elementarbeschwörung) |
+| **Pentagramm-Akademie** | Rashdul | 1991 v. BF | die älteste Akademie auf dieser Liste | Beschwörung (Elementarbeschwörung, Dämonenbeschwörung), Metamagie (Wesenbann) |
+| **Schule des Seienden Scheins** | Zorgan | um 0 BF | | Illusionsmagie (Illusion, Verkleidung) |
+| **Akademie der Geistreisen** | Belhanka | 580 v. BF | | Erkenntnismagie (Geistiger Kontakt), Bewegungsmagie (Sphärenreise) |
+| **Halle der Antimagie** | Kuslik | 764 BF | Antimagie | Metamagie (Zauberbann, Magieresistenz, Wesenbann) |
+| **Anatomische Akademie** | Vinsalt | 574 BF | | Lebensmagie (Heilung, Lebensformung) |
+| **Akademie der Erscheinungen** | Grangor | 932 BF | | Illusionsmagie (Illusion, Zeichensetzung) |
+| **Konzil der Elemente** | Drakonia | | | Stoffmagie (Elementare Manipulation), Beschwörung (Elementarbeschwörung) |
+| **Halle des Quecksilbers** | Festum | um 317 BF | Gastgeberin des Konvents von 998 BF | Stoffmagie (Transmutation, Reinigung), Metamagie (Artefaktbindung) |
+| **Schule der Hellsicht** | Thorwal | 569 BF | Hellsicht | Erkenntnismagie (Wahrnehmung, Analyse) |
+| **Schule des direkten Weges** | Gerasim | 623 BF | | Bewegungsmagie (Fortbewegung, Telekinese) |
+| **Schule des Wandelbaren** | Tuzak | 302 BF | auf dem besetzten [Maraskan](#region-maraskan) | Lebensmagie (Gestaltwandel), Stoffmagie (Transmutation) |
+| **Schule der Beherrschung** | Neersand | 995 BF | die jüngste Akademie; 998 BF anerkannt | Geistmagie (Zwang, Bewusstseinstrübung) |
+
+**Akademien der Bruderschaft der Wissenden**
+
+| Akademie | Ort | Gegründet | Besonderheit | Stärkste Lehrfächer |
+|---|---|---|---|---|
+| **Akademie der Geistigen Kraft** | Fasar | um 1010 v. BF | früher *Al-Achami-Akademie* genannt; berüchtigt für Magie der Herrschaft und des Einflusses | Geistmagie (Einfluss, Zwang, Gedankenlesen) |
+| **Halle der Macht** | Lowangen | 939 BF | Lowangen beherbergt damit eine graue und eine schwarze Akademie | Geistmagie (Zwang), Beschwörung (Dämonenbeschwörung) |
+| **Schule der variablen Form** | Mirham | 763 BF | | Lebensmagie (Gestaltwandel, Lebensformung) |
+| **Dunkle Halle der Geister** | Brabak | nach 200 BF | | Beschwörung (Geisterbeschwörung, Dämonenbeschwörung) |
+| **Magische Fakultät der Universität** | Al'Anfa | 970 BF | | Beschwörung (Dämonenbeschwörung), Geistmagie (Zwang) |
+
+**Schulen ohne Gilde:** Einige Schulen gehören keiner Gilde an:
+
+| Schule | Ort | Stärkste Lehrfächer |
+|---|---|---|
+| **Bannakademie** | Fasar | Metamagie (Zauberbann, Wesenbann) |
+| **Seminar der elfischen Verständigung** | Donnerbach | Erkenntnismagie (Geistiger Kontakt), Lebensmagie (Heilung) |
+| **Kreis der Einfühlung** | Salamandersteine | Erkenntnismagie (Geistiger Kontakt, Wahrnehmung), Beschwörung (Tierherbeirufung) |
+| **Halle des Windes** | Olport im Thorwaler Land | Stoffmagie (Elementare Manipulation, besonders Luft), Bewegungsmagie (Fortbewegung) |
+
+#### Aus jüngster Zeit
+
+- **995 BF** wurde in Neersand die **Schule der Beherrschung** gegründet, 998 BF hat der Konvent sie als graue Akademie anerkannt.
+- **996 BF** brannte die Bibliothek der **Akademie der Magischen Rüstung** in Gareth. Ihr Bibliothekar Thergoff von Gratenfels ist seither spurlos verschwunden.
+- **997 BF** brannte die **Illusions-Akademie** zu Mendena in Tobrien nieder, nachdem der Magier **Xeraan** dort geraubt hatte. Sie wurde nicht wieder aufgebaut, und der Konvent hat sie 998 BF aufgelöst.
+
+> **Am Spieltisch:** Die Akademie ist die Herkunft eines Magiers. Sie bestimmt, was er gelernt hat, wen er kennt und wem er etwas schuldet. Ein Adeptus aus Beilunk war Offiziersanwärter und denkt in Befehlsketten; eine Adepta aus Punin kennt jede Fußnote des Codex; ein Absolvent aus Fasar wird überall misstrauisch beäugt. Wer aus Mendena stammt, hat keine Akademie mehr, zu der er heimkehren kann, und vielleicht eine Rechnung mit Xeraan offen.
+
+<a id="magie-traditionen"></a>
+
+### Hexen, Druiden und andere Traditionen
+
+<small class="kapitelnav">[↑ Inhalt](#inhalt) · [↑ Magie in Aventurien](#magie) · [→ Heldenideen und Abenteueraufhänger](#heldenideen)</small>
+
+> *„Der Magier fragt, wie die Kraft heißt. Die Hexe fragt, wie sie sich anfühlt.“*
+> — Sprichwort aus dem Andergaster Land
+
+Gildenmagier sind die bekanntesten Zauberer Aventuriens, aber nicht die einzigen und nicht die ältesten. Daneben gibt es Traditionen, die ohne Akademie, ohne Gilde und oft ohne ein einziges Buch auskommen. Ihr Wissen geht von Mensch zu Mensch, von der Mutter auf die Tochter, vom Meister auf den Schüler, oder, bei den Schelmen, von Kobolden auf ein geraubtes Kind. Die Gilden zählen diese Zauberer nicht zu sich, und die meisten legen darauf auch keinen Wert.
+
+#### Hexen
+
+**Hexen** nennen sich selbst **Töchter Satuarias**. Satuaria ist ihre Göttin, und der Legende nach ist sie aus einem Ei der Erdmutter **Sumu** geschlüpft; viele Hexen beten daneben auch zu **Levthan**. Fast alle Hexen sind Frauen. Ihr Verständnis von Magie ist dem der Elfen näher als dem der Magier: Sie zaubern aus dem Gefühl heraus, mit allem, was sie empfinden, und halten nichts davon, die Kraft in Formeln und Lehrfächer zu zerlegen.
+
+Eine Hexe lernt bei einer **Lehrmeisterin**, sehr oft bei der eigenen Mutter. Die Hexen einer Gegend schließen sich zu losen **Zirkeln** zusammen, die sich zweimal im Jahr zu **Hexenfesten** treffen, um voneinander zu lernen. Straff organisiert ist daran nichts. Nach den großen Hexenverfolgungen von 341 BF sammelte die Koscher Hexe **Sarasandra** um 411 BF die Überlebenden in zwölf Großzirkeln.
+
+Quer zu den Zirkeln stehen die sieben **Schwesternschaften**, Denkrichtungen des Hexentums ohne Rangordnung und ohne regelmäßige Treffen. Jede Schwesternschaft hat ihr eigenes Seelentier, und das ist zugleich das Tier, das eine Hexe als **Vertrauten** an ihrer Seite hat:
+
+| Schwesternschaft | Seelentier |
+|---|---|
+| Töchter der Erde | Kröte |
+| Schöne der Nacht | Katze |
+| Verschwiegene Schwestern | Eule |
+| Schwesternschaft des Wissens | Schlange |
+| Seherinnen von Heute und Morgen | Rabe |
+| Schwestern der fahrenden Gemeinschaft | Kleinaffe |
+| Schwarze Witwen | Spinne |
+
+Was eine Hexe ausmacht, sind ihr **Vertrautentier**, ihre **Flüche** und ihr **Flug**: Mit einer **Flugsalbe** macht sie einen hölzernen Gegenstand, etwa einen Besen oder einen Korb, flugfähig. Wie man Hexen sieht, hängt sehr von der Gegend ab. In [Aranien](#region-aranien) sind sie hoch angesehen, und manche bekleiden dort politische Ämter. In Nostria und Andergast und in Teilen der Tulamidenlande verschmilzt Satuaria im Volksglauben mit der Göttin Tsa zu **Tsatuara**. Anderswo bittet man die Kräuterfrau um Hilfe und flüstert hinter ihrem Rücken, und wenn etwas schiefgeht, wird aus dem Flüstern ein [Hexenverdacht](#profession-magiedilettant).
+
+**Stärkste Lehrfächer:** Lebensmagie (Heilung, Körperliche Einschränkung für Flüche), Geistmagie (Einfluss, Bewusstseinstrübung), Beschwörung (Tierherbeirufung für den Vertrauten) und Bewegungsmagie (Fortbewegung für den Hexenflug).
+
+#### Druiden
+
+Auch **Druiden** verehren die Erdmutter **Sumu** und stehen den Elementen nah. Die meisten leben als Einsiedler, und viele von ihnen wollen die Natur und andere Wesen beherrschen, nicht ihnen dienen. Ihre Kunst lernen sie bei einem einzelnen **Lehrmeister**. Druiden einer Gegend finden sich manchmal zu **Zirkeln** zusammen, um sich gegenseitig zu unterrichten; mächtige Zirkel gibt es in den Nordmarken, in Andergast, im Bornland und in Tobrien.
+
+Unter den Druiden gibt es verschiedene Wege:
+
+- **Haindruiden** leben als Einsiedler im Wald.
+- **Hüter der Kraft** bewachen Hügelgräber und Steinkreise.
+- **Mehrer der Macht** leben unerkannt unter gewöhnlichen Leuten und sammeln Wissen und Einfluss.
+- **Sumupriester** in den Wäldern um Andergast dienen der Erdmutter wie Geweihte, aber ohne Karmaenergie.
+- **Konzilsdruiden** leben und arbeiten mit Magiern zusammen im **Konzil der Elemente** zu Drakonia, das zugleich eine Akademie der [Grauen Gilde](#magie-akademien) ist.
+
+Druiden zaubern in **Ritualen**, vor allem mit dem Dolch, mit der Sichel und in Ritualen der Herrschaft über Geist und Wille. Von den Hexenverfolgungen früherer Zeiten waren auch sie betroffen.
+
+**Stärkste Lehrfächer:** Geistmagie (Zwang, Einfluss) für die Rituale der Herrschaft, Stoffmagie (Elementare Manipulation, vor allem Humus und Erz) und Lebensmagie (Körperliche Einschränkung).
+
+#### Geoden
+
+Die **Geoden** sind die Druiden der Zwerge, aber eine eigene Tradition (siehe [Zwerge](#volk-zwerge)). Ein Geode ist ein Zwerg, dessen Zwilling vor der Feuertaufe gestorben ist und den daraufhin ein anderer Geode als Schüler angenommen hat. Geoden sehen sich als **Geweihte der Erde**, verehren Sumu und leben als Einsiedler oder in klosterähnlichen Gemeinschaften in Wäldern, Hainen und Höhlen. Sie bilden lose Zirkel; im Mittelpunkt stehen **Steinkreise**, deren größter **Brandans Ring** ist, benannt nach **Brandan Sohn des Brodosch**, der die Tradition im Elementarkrieg begründet hat. Man unterscheidet die **Diener Sumus**, die Vertraute haben, die **Herren der Erde**, die Dolchrituale wirken, dazu Eisgeoden und Brobim-Geoden.
+
+**Stärkste Lehrfächer:** Stoffmagie (Elementare Manipulation, Formgebung, vor allem Erz und Humus), Metamagie (Magischer Schutz) und Erkenntnismagie (Wahrnehmung, etwa um Erz und Wasser im Gestein zu finden).
+
+#### Schelme
+
+**Schelme** sind Menschen, die als Kleinkinder von **Kobolden** geraubt und in deren Welt aufgezogen wurden. Wenn sie in die Pubertät kommen, sind sie zu groß für die Koboldhöhlen und zu menschlich für die Kobolde, und man schickt sie zurück zu den Menschen. Was sie mitbringen, ist Koboldmagie: **Schelmenstreiche**, eine **Narrenkappe** und verzaubertes **Spielzeug**. Ihre Zauber sind so fremdartig, dass andere Zauberkundige sie kaum erlernen können, und umgekehrt.
+
+**Stärkste Lehrfächer:** Illusionsmagie (Illusion, Verkleidung), Bewegungsmagie (Telekinese) und Geistmagie (Bewusstseinstrübung).
+
+#### Weitere Traditionen
+
+**Scharlatane** sind Illusionisten. Ihre Kunst stammt aus der Gildenmagie, aber sie nutzen sie, um ein Publikum zu unterhalten: auf Jahrmärkten, an Höfen, auf der Bühne. Sie lernen bei einem Lehrmeister oder an der **Schule des Seienden Scheins** in Zorgan. Ihr Werkzeug sind **Zauberkugel** und **Zauberstecken**. Unter ihnen findet man Seher, Quacksalber, Trickbetrüger, Theater- und Hofzauberer, und nicht immer ist leicht zu sagen, wer was ist. *Stärkste Lehrfächer:* Illusionsmagie (Illusion, Verkleidung), daneben Erkenntnismagie (Wahrnehmung) bei den Sehern.
+
+**Zaubertänzerinnen** gibt es in den [Tulamidenlanden](#region-tulamidenlande) und der [Khôm](#region-khom), wo Magie getanzt wird. Man kennt vier Formen des **Zaubertanzes**: die novadische und die tulamidische **Sharisad**, die **Hazaqi** und die **Majuna**. Jede dieser Kulturen hat ihre eigenen Zaubertänze. *Stärkste Lehrfächer:* Geistmagie (Einfluss, Bewusstseinstrübung) und Lebensmagie (Heilung, Potenzierung).
+
+**Kristallomanten** sind Zauberer der **Achaz**, eines echsenhaften Volkes mit uraltem magischem Wissen, von dem heute nur noch ein Bruchteil erhalten ist. Sie bündeln ihre Kraft in **Edelsteinen**; jeder Kristallomant trägt einen Schuppenbeutel und eine Kristallkugel und lernt bei einem einzelnen Lehrmeister. *Stärkste Lehrfächer:* Metamagie (Artefaktbindung, Kraftübertragung), Stoffmagie (Elementare Manipulation) und Erkenntnismagie (Analyse).
+
+**Schamanen** nennen die Gelehrten die Geisterkundigen aller Stammesvölker; das Wort stammt ursprünglich von den Waldmenschen des Südens. Bei den Orks heißen sie Tairach-Priester, bei den Moha und anderen Waldmenschen Medizinmann, bei den Nivesen Kaskjua, bei den Gjalskerländern Brenoch-Dûn, bei den Ferkinas Nuranshâr und bei den Trollen Ahnenrufer. Schamanen kennen keine Formeln. Sie wirken in **Ritualen** und rufen die Geister der Natur und der Ahnen um Hilfe an; viele sehen in ihnen eher Priester als Zauberer. *Stärkste Lehrfächer:* Beschwörung (Geisterbeschwörung, Tierherbeirufung), Lebensmagie (Heilung) und Erkenntnismagie (Geistiger Kontakt).
+
+**Elfen** tragen ihre Magie von Geburt an in sich und wirken sie in Liedern. Sie ist so eng mit ihrem Wesen verbunden, dass man sie nicht getrennt davon beschreiben kann; mehr dazu steht bei den [Elfen](#volk-elfen). *Stärkste Lehrfächer:* Lebensmagie (Heilung), Erkenntnismagie (Geistiger Kontakt, Wahrnehmung), Beschwörung (Tierherbeirufung) und Bewegungsmagie (Fortbewegung).
+
+> **Am Spieltisch:** Eine Hexe, ein Druide oder eine Sharisad passen in jede Heldengruppe, aber sie bringen andere Probleme mit als ein Gildenmagier. Sie haben kein Siegel, das sie schützt, und keine Akademie, die für sie spricht. Wo der Adeptus sein Gildensiegel vorzeigt, muss die Hexe hoffen, dass niemand ihren Besen bemerkt. Dafür sind sie niemandem Rechenschaft schuldig außer ihrer Lehrmeisterin, ihrem Zirkel oder den Geistern. In Simple DSA wählt man die Tradition bei der Beschreibung des Helden, und sie gibt vor, welche Zauber zu ihm passen: Eine Hexe wird Flüche und den Umgang mit Tieren beherrschen, ein Druide Rituale der Herrschaft, ein Scharlatan Illusionen.
 
 ---
 
@@ -6856,6 +7103,7 @@ Dieser Text ist ein Fan-Entwurf für die eigene Spielrunde. *Das Schwarze Auge*,
 
 - [Wiki Aventurica – Aventurien](https://de.wiki-aventurica.de/wiki/Aventurien)
 - [Wiki Aventurica – Zwölfgötter](https://de.wiki-aventurica.de/wiki/Zw%C3%B6lfg%C3%B6tter)
+- Wiki Aventurica – [Praios-Kirche](https://de.wiki-aventurica.de/wiki/Praios-Kirche), [Bote des Lichts](https://de.wiki-aventurica.de/wiki/Bote_des_Lichts/Titeltr%C3%A4ger), [Rondra-Kirche](https://de.wiki-aventurica.de/wiki/Rondra-Kirche), [Efferd-Kirche](https://de.wiki-aventurica.de/wiki/Efferd-Kirche), [Travia-Kirche](https://de.wiki-aventurica.de/wiki/Travia-Kirche), [Puniner Ritus](https://de.wiki-aventurica.de/wiki/Puniner_Ritus), [Hesinde-Kirche](https://de.wiki-aventurica.de/wiki/Hesinde-Kirche), [Firun-Kirche](https://de.wiki-aventurica.de/wiki/Firun-Kirche), [Tsa-Kirche](https://de.wiki-aventurica.de/wiki/Tsa-Kirche), [Phex-Kirche](https://de.wiki-aventurica.de/wiki/Phex-Kirche), [Peraine-Kirche](https://de.wiki-aventurica.de/wiki/Peraine-Kirche), [Ingerimm-Kirche](https://de.wiki-aventurica.de/wiki/Ingerimm-Kirche), [Rahja-Kirche](https://de.wiki-aventurica.de/wiki/Rahja-Kirche), [Schwert der Schwerter](https://de.wiki-aventurica.de/wiki/Schwert_der_Schwerter/Titeltr%C3%A4ger), [Hüter des Zirkels](https://de.wiki-aventurica.de/wiki/H%C3%BCter_des_Zirkels/Titeltr%C3%A4ger), [Bahram Nazir](https://de.wiki-aventurica.de/wiki/Bahram_Nazir), [Magister der Magister](https://de.wiki-aventurica.de/wiki/Magister_der_Magister/Titeltr%C3%A4ger), [Diener des Lebens](https://de.wiki-aventurica.de/wiki/Diener_des_Lebens/Titeltr%C3%A4ger), [Hüter der Flamme](https://de.wiki-aventurica.de/wiki/H%C3%BCter_der_Flamme/Titeltr%C3%A4ger)
 - [Wiki Aventurica – Elfen](https://de.wiki-aventurica.de/wiki/Elfen)
 - [Wiki Aventurica – Auelfen](https://de.wiki-aventurica.de/wiki/Auelfen), [Waldelfen](https://de.wiki-aventurica.de/wiki/Waldelfen), [Firnelfen](https://de.wiki-aventurica.de/wiki/Firnelfen), [Steppenelfen](https://de.wiki-aventurica.de/wiki/Steppenelfen)
 - [Wiki Aventurica – Provinzhistorie des Mittelreichs](https://de.wiki-aventurica.de/wiki/Heiliges_Neues_Kaiserreich_vom_Greifenthron_zu_Gareth/Provinzhistorie), [Gorien](https://de.wiki-aventurica.de/wiki/Gorien), [Gorische Wüste](https://de.wiki-aventurica.de/wiki/Gorische_W%C3%BCste)
@@ -6873,6 +7121,8 @@ Dieser Text ist ein Fan-Entwurf für die eigene Spielrunde. *Das Schwarze Auge*,
 - [Wiki Aventurica – Chronik 990 bis 999 BF](https://de.wiki-aventurica.de/wiki/990_bis_999_BF/Chronik), [Chronik 1000 BF](https://de.wiki-aventurica.de/wiki/1000_BF/Chronik), [Reto von Gareth](https://de.wiki-aventurica.de/wiki/Reto_von_Gareth), [Hal von Gareth](https://de.wiki-aventurica.de/wiki/Hal_von_Gareth), [Maraskanfeldzug](https://de.wiki-aventurica.de/wiki/Maraskanfeldzug), [Answin von Rabenmund](https://de.wiki-aventurica.de/wiki/Answin_Garbit_Hildebald_von_Rabenmund)
 - [Wiki Aventurica – Amene III. Firdayon](https://de.wiki-aventurica.de/wiki/Amene_III._Firdayon), [Herrscher Thorwals](https://de.wiki-aventurica.de/wiki/Thorwal_(Staat)/Herrscher), [Herrscher Nostrias](https://de.wiki-aventurica.de/wiki/K%C3%B6nigreich_Nostria/Herrscher), [Adelsmarschall](https://de.wiki-aventurica.de/wiki/Adelsmarschall/Titeltr%C3%A4ger), [Herrscher des Kalifats](https://de.wiki-aventurica.de/wiki/Kalifat/Herrscher), [Herrscher Araniens](https://de.wiki-aventurica.de/wiki/Mhaharanyat_Aranien/Herrscher), [Herrscher Brabaks](https://de.wiki-aventurica.de/wiki/K%C3%B6nigreich_Brabak/Herrscher), [Herrscher Andergasts](https://de.wiki-aventurica.de/wiki/K%C3%B6nigreich_Andergast/Herrscher), [Tar Honak](https://de.wiki-aventurica.de/wiki/Tar_Honak), [Herrscher Maraskans](https://de.wiki-aventurica.de/wiki/F%C3%BCrstentum_Maraskan/Herrscher)
 - [Wiki Aventurica – Magier](https://de.wiki-aventurica.de/wiki/Magier)
+- [Wiki Aventurica – Magierakademie](https://de.wiki-aventurica.de/wiki/Magierakademie), [Bund des Weißen Pentagramms](https://de.wiki-aventurica.de/wiki/Bund_des_Wei%C3%9Fen_Pentagramms), [Große Graue Gilde des Geistes](https://de.wiki-aventurica.de/wiki/Gro%C3%9Fe_Graue_Gilde_des_Geistes), [Bruderschaft der Wissenden](https://de.wiki-aventurica.de/wiki/Bruderschaft_der_Wissenden), [Codex Albyricus](https://de.wiki-aventurica.de/wiki/Codex_Albyricus), [Allaventurischer Konvent 998 BF](https://de.wiki-aventurica.de/wiki/Allaventurischer_Konvent_der_Magie_998_BF), [Akademie Schwert und Stab](https://de.wiki-aventurica.de/wiki/Akademie_Schwert_und_Stab), [Akademie der Magischen Rüstung](https://de.wiki-aventurica.de/wiki/Akademie_der_Magischen_R%C3%BCstung), [Illusions-Akademie](https://de.wiki-aventurica.de/wiki/Illusions-Akademie), [Bannakademie Ysilia](https://de.wiki-aventurica.de/wiki/Bannakademie_Ysilia)
+- [Wiki Aventurica – Hexe](https://de.wiki-aventurica.de/wiki/Hexe), [Schwesternschaft](https://de.wiki-aventurica.de/wiki/Schwesternschaft), [Satuaria](https://de.wiki-aventurica.de/wiki/Satuaria), [Druide](https://de.wiki-aventurica.de/wiki/Druide), [Geode](https://de.wiki-aventurica.de/wiki/Geode), [Scharlatan](https://de.wiki-aventurica.de/wiki/Scharlatan), [Schelm](https://de.wiki-aventurica.de/wiki/Schelm), [Zaubertänzer](https://de.wiki-aventurica.de/wiki/Zaubert%C3%A4nzerische_Repr%C3%A4sentation), [Kristallomant](https://de.wiki-aventurica.de/wiki/Kristallomant), [Schamane](https://de.wiki-aventurica.de/wiki/Schamane)
 - [Aventurischer Almanach – Leseprobe Völker (Ulisses)](https://www.teilzeithelden.de/wp-content/uploads/2016/01/US25002_AventurischerAlmanach_Voelker.pdf)
 - [DSA-Schnellstartregeln (Ulisses)](https://www.ulisses-spiele.de/assets/download/DSA-Schnellstartregeln.pdf)
 
