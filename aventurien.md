@@ -40,6 +40,18 @@ Dieser Text ist eine Einführung in **Aventurien**, die Spielwelt von *Das Schwa
     - [Söldner](#profession-soeldner)
 6. [Die Regionen](#regionen)
     - [Das Mittelreich](#region-mittelreich)
+        - [Garetien](#provinz-garetien)
+        - [Kosch](#provinz-kosch)
+        - [Nordmarken](#provinz-nordmarken)
+        - [Albernia](#provinz-albernia)
+        - [Windhag](#provinz-windhag)
+        - [Almada](#provinz-almada)
+        - [Weiden](#provinz-weiden)
+        - [Greifenfurt](#provinz-greifenfurt)
+        - [Darpatien](#provinz-darpatien)
+        - [Tobrien](#provinz-tobrien)
+        - [Beilunk](#provinz-beilunk)
+        - [Warunk](#provinz-warunk)
     - [Das Liebliche Feld](#region-liebliches-feld)
     - [Thorwal](#region-thorwal)
     - [Nostria und Andergast](#region-nostria-andergast)
@@ -451,7 +463,7 @@ Dann war der Waldrand leer.
 
 | | |
 |---|---|
-| **Verbreitung** | an Flüssen und in Auen: in Weiden und Garetien, in Almada (vor allem im Yaquirtal), im Gashoker Forst, in der Menzheimer Au, nördlich der Salamandersteine bis zum Alavi-See und in den Nivesenlanden |
+| **Verbreitung** | an Flüssen und in Auen, vor allem nördlich der Salamandersteine bis zum Alavi-See; außerdem in Weiden und Garetien, in Almada (vor allem im Yaquirtal), im Gashoker Forst, in der Menzheimer Au und in den Nivesenlanden |
 | **Städte** | Donnerbach, Kvirasim, Oblarasim, Madasee |
 | **Anzahl** | etwa zwölf- bis dreizehntausend, rund zwei Drittel aller Elfen Aventuriens |
 | **Abstammung** | Hochelfen |
@@ -462,7 +474,7 @@ Dann war der Waldrand leer.
 
 #### Wo sie leben
 
-Die Auelfen sind das Volk der Flüsse. Ihre Sippen leben in kleinen Dörfern auf Pfählen, die am Ufer stehen oder ins Schilf hinausgebaut sind, und sie sind über halb Aventurien verstreut: im Herzen des Kontinents in Weiden und Garetien, im Süden im almadanischen Yaquirtal, im Norden vom Gashoker Forst und der Menzheimer Au bis hinauf zum Alavi-See in den Nivesenlanden. Früher lebten Auelfen auch in Albernia und im Bornland. Dort sind sie vor den Menschen zurückgewichen, als deren Dörfer und Felder immer näher an die Ufer rückten.
+Die Auelfen sind das Volk der Flüsse. Ihre Sippen leben in kleinen Dörfern auf Pfählen, die am Ufer stehen oder ins Schilf hinausgebaut sind, und sie sind über halb Aventurien verstreut. Die meisten leben im Norden, in den Auen von Kvill und Oblomon nördlich der Salamandersteine bis hinauf zum Alavi-See in den Nivesenlanden. Weitere Sippen gibt es im Herzen des Kontinents in Weiden und Garetien, im Süden im almadanischen Yaquirtal und im Norden im Gashoker Forst und in der Menzheimer Au. Früher lebten Auelfen auch in Albernia und im Bornland. Dort sind sie vor den Menschen zurückgewichen, als deren Dörfer und Felder immer näher an die Ufer rückten.
 
 Einige Auelfen leben in Städten, die sie mit Waldelfen, Halbelfen und Menschen teilen. **Donnerbach** liegt südlich der Salamandersteine am Neunaugensee, wo der gleichnamige Fluss mündet; die Stadt wurde 343 BF gegründet und ist die Hauptstadt des Dominiums Donnerbach, das von Geweihten der Rondra regiert wird. Rondrianer und Elfen leben dort friedlich miteinander. In **Kvirasim** am Kvill stehen die Pfahlhäuser der Auelfen im Uferschilf, gleich neben den Baumhäusern der Waldelfen. → [Zwergen- und Elfenlande](#region-zwergen-elfenlande)
 
@@ -1417,7 +1429,7 @@ Der Zwerg sah ihn an. Dann holte er aus einer Truhe ein Gewicht aus dunklem Meta
 
 Der Händler hörte auf zu lachen.
 
-„Ich zahle Euch einhundertsiebenundachtzig Stein“, sagte der Zwerg. „Und ich schreibe in mein Buch, dass Ihr zwölf zu wenig gebracht habt. Das Buch hat mein Großvater begonnen. Mein Enkel wird es weiterführen. Wenn Ihr wiederkommt, schlägt er nach.“
+„Ich zahle Euch einhundertsiebenundachtzig Stein“, sagte der Zwerg. „Und ich schreibe in mein Buch, dass Ihr dreizehn zu wenig gebracht habt. Das Buch hat mein Großvater begonnen. Mein Enkel wird es weiterführen.“
 
 Der Händler kam wieder, drei Jahre in Folge. Jedes Mal stimmte das Gewicht auf den Briefen auf den Stein genau.
 
@@ -1717,7 +1729,7 @@ Calbrosch beschloss, ihr die dreiundvierzigste Geschichte erst nach der Hochzeit
 | | |
 |---|---|
 | **Selbstbezeichnung** | Brobim (ein Brobo, eine Brobaxna) |
-| **Verbreitung** | die Gebirge des Nordens: Ehernes Schwert, Eiszinnen, Grimmfrostöde, Nordwalser Höhen |
+| **Verbreitung** | die Gebirge des Nordens: Ehernes Schwert, Eiszinnen, Cor-Berge, Grimmfrostöde, Nordwalser Höhen |
 | **Anzahl** | etwa tausend |
 | **Abstammung** | der Stamm Brogars, der Xorlosch am Tag des Zorns verließ |
 | **Behausungen** | natürliche und gegrabene Hallen und Stollen, nur unter der Erde |
@@ -1728,7 +1740,7 @@ Calbrosch beschloss, ihr die dreiundvierzigste Geschichte erst nach der Hochzeit
 
 Die Brobim, wie sich die Wilden Zwerge selbst nennen, sind Nachfahren der **Brogarim**, des Stammes Brogars, der Xorlosch vor rund viertausend Jahren am **Tag des Zorns** verließ, als das Volk der Zwerge zerbrach. Nach der Überlieferung versuchten sie bald darauf, sich gewaltsam Zugang nach Tosch Mur zu verschaffen, und scheiterten. Seitdem leben sie im Norden.
 
-Heute siedeln sie in den Gebirgen des Hohen Nordens, im **Ehernen Schwert**, in den **Eiszinnen**, in der Grimmfrostöde und in den Nordwalser Höhen. Ihre bekannteste Siedlung ist **Murkhall**, wo ein König herrscht. Sie sind nur etwa tausend. → [Der Hohe Norden](#region-hoher-norden)
+Heute siedeln sie in den Gebirgen des Hohen Nordens, im **Ehernen Schwert**, in den **Eiszinnen**, in den Cor-Bergen, in der Grimmfrostöde und in den Nordwalser Höhen. Ihre bekannteste Siedlung ist **Murkhall**, eine verborgene Binge in den Eiszinnen, in der ein König herrscht. Sie sind nur etwa tausend. → [Der Hohe Norden](#region-hoher-norden)
 
 #### Leben und Sitten
 
@@ -3017,7 +3029,7 @@ Aventurien wird grob in **Hohen Norden, Nordaventurien, Mittelaventurien, Südav
 
 ### Das Mittelreich – Herz der zwölfgöttlichen Welt
 
-<small class="kapitelnav">[↑ Inhalt](#inhalt) · [↑ Die Regionen](#regionen) · [→ Das Liebliche Feld](#region-liebliches-feld)</small>
+<small class="kapitelnav">[↑ Inhalt](#inhalt) · [↑ Die Regionen](#regionen) · [→ Garetien](#provinz-garetien)</small>
 
 > *„Das Reich ist groß und der Kaiser ist fern. Aber der Ritter ist nah, der Vogt ist näher, und der Praios-Geweihte sieht alles.“*
 > — Bauernweisheit aus Garetien
@@ -3068,16 +3080,16 @@ Kaiser **Hal I.** regiert seit dem Jahr 994 BF. Er gilt als prachtliebend, kunst
 
 ##### Die Provinzen
 
-Das Reich ist in Provinzen gegliedert, und jede hat ihren eigenen Charakter. Die Karte oben zeigt alle Provinzen; die wichtigsten:
+Das Reich ist in Provinzen gegliedert, und jede hat ihren eigenen Charakter. Die Karte oben zeigt alle Provinzen; jede hat im Anschluss an dieses Kapitel einen eigenen Abschnitt:
 
-- **Garetien** ist das Kernland um die Hauptstadt: fruchtbare Felder, reiche Dörfer, viele Burgen, noch mehr Adlige. Vor den Toren Gareths liegt die **Dämonenbrache**, ein verfluchtes Ödland aus alter Zeit, in das sich niemand mit Verstand hineinwagt.
-- Der **Kosch** ist hügelig, waldig und gemütlich. Hier leben Menschen und Hügelzwerge Seite an Seite, das Bier ist berühmt, und Eile gilt als schlechte Angewohnheit von Fremden. Hauptort ist **Angbar**.
-- **Weiden** im Norden ist raues Grenzland mit dunklen Wäldern, Bären und Orks jenseits der Grenze. Die Weidener sind fromm, wortkarg und nehmen Rittertugend sehr ernst. Hauptort ist **Trallop**.
-- **Albernia** im Westen ist grün, regnerisch und stolz auf seine eigene Geschichte. Die Hafenstadt **Havena** am Großen Fluss ist das Tor zum Meer der Sieben Winde, und Thorwaler Händler sind hier ein vertrauter Anblick.
-- Die **Nordmarken** am Großen Fluss sind ein Land der Burgen, Bergwerke und Turniere, mit dem Hauptort **Elenvina**.
-- **Almada** im Süden ist sonnig, heiß und voller Wein. Die Almadaner sind leidenschaftliche Reiter und Fechter, und ihre Hauptstadt **Punin** beherbergt die Akademie der Hohen Magie, den Sitz der Grauen Gilde.
-- **Darpatien** und **Tobrien** im Osten sind wehrhaft und fromm. Am Golf, in der garetischen Edelgrafschaft Perricum, liegt die Stadt **Perricum**, die Stadt der Rondra, wo das Oberhaupt ihrer Kirche, das Schwert der Schwerter, seinen Sitz hat.
-- Die **Markgrafschaften** sind Grenzprovinzen unter einem Markgrafen: **Greifenfurt** im Norden zwischen Weiden und Nostria, **Beilunk** und **Warunk** im Osten am Rand Tobriens, und **Windhag** an der Westküste südlich von Albernia, das Kaiser Hal erst vor Kurzem aus den Nordmarken herausgelöst hat.
+- [**Garetien**](#provinz-garetien) ist das Kernland um die Hauptstadt: fruchtbare Felder, reiche Dörfer, viele Burgen, noch mehr Adlige. Vor den Toren Gareths liegt die **Dämonenbrache**, ein verfluchtes Ödland aus alter Zeit, in das sich niemand mit Verstand hineinwagt. Am Golf, in der garetischen Grafschaft Perricum, liegt die Stadt **Perricum**, die Stadt der Rondra, wo das Oberhaupt ihrer Kirche, das Schwert der Schwerter, seinen Sitz hat.
+- Der [**Kosch**](#provinz-kosch) ist hügelig, waldig und gemütlich. Hier leben Menschen und Hügelzwerge Seite an Seite, das Bier ist berühmt, und Eile gilt als schlechte Angewohnheit von Fremden. Hauptort ist **Angbar**.
+- Die [**Nordmarken**](#provinz-nordmarken) am Großen Fluss sind ein Land der Burgen, Bergwerke und Turniere, mit dem Hauptort **Elenvina**.
+- [**Albernia**](#provinz-albernia) im Westen ist grün, regnerisch und stolz auf seine eigene Geschichte. Die Hafenstadt **Havena** am Großen Fluss ist das Tor zum Meer der Sieben Winde, und Thorwaler Händler sind hier ein vertrauter Anblick.
+- [**Almada**](#provinz-almada) im Süden ist sonnig, heiß und voller Wein. Die Almadaner sind leidenschaftliche Reiter und Fechter, und ihre Hauptstadt **Punin** beherbergt die Akademie der Hohen Magie, den Sitz der Grauen Gilde.
+- [**Weiden**](#provinz-weiden) im Norden ist raues Grenzland mit dunklen Wäldern, Bären und Orks jenseits der Grenze. Die Weidener sind fromm, wortkarg und nehmen Rittertugend sehr ernst. Hauptort ist **Trallop**.
+- [**Darpatien**](#provinz-darpatien) und [**Tobrien**](#provinz-tobrien) im Osten sind wehrhaft und fromm; in Rommilys, der Hauptstadt Darpatiens, steht der Haupttempel der Travia.
+- Die **Markgrafschaften** sind Grenzprovinzen unter einem Markgrafen: [**Greifenfurt**](#provinz-greifenfurt) im Norden zwischen Weiden, dem Kosch und Andergast, [**Beilunk**](#provinz-beilunk) und [**Warunk**](#provinz-warunk) im Osten am Rand Tobriens, und [**Windhag**](#provinz-windhag) an der Westküste südlich von Albernia, das Kaiser Hal erst vor Kurzem aus den Nordmarken herausgelöst hat.
 - Jenseits des Meeres gehört seit 987 BF die Insel **Maraskan** als Fürstentum zum Reich (siehe [Maraskan](#region-maraskan)).
 
 ##### Glaube
@@ -3173,6 +3185,1571 @@ Im Dorf stellte jemand eine Kerze in den Travia-Schrein am Brunnen. Und am näch
 **Sprache und Namen:** Im Mittelreich spricht man **Garethi**, die verbreitetste Sprache Aventuriens. Namen: *Alrik*, *Gerbald*, *Wendelin*, *Rondriga*, *Ysilda*, *Answin*, *Leomar*, *Hesindiane*; Adlige nennen sich nach ihrem Lehen: *Rondrik von Hirschfurten*, *Ulinai von Weißenquell*.
 
 **Flüche und Sprüche:** „Bei Praios!“ – „Zwölfe zum Gruße.“ – „Der Kaiser ist weit“ (wenn man etwas tun will, das eigentlich verboten ist).
+
+---
+
+<a id="provinz-garetien"></a>
+
+### Garetien – Das Herz des Reiches
+
+<small class="kapitelnav">[↑ Inhalt](#inhalt) · [↑ Das Mittelreich](#region-mittelreich) · [→ Kosch](#provinz-kosch)</small>
+
+> *„In Garetien wächst das Korn für das halbe Reich, und die Adligen für die andere Hälfte.“*
+> — Spruch der Fuhrleute auf der Reichsstraße
+
+| | |
+|---|---|
+| **Hauptstadt** | Gareth, die Kaiserstadt, größte Stadt Aventuriens |
+| **Weitere Städte** | Perricum am Golf von Perricum, Eslamsgrund, Hartsteen, Wagenhalt |
+| **Herrschaft** | Königreich Garetien; die Königswürde trägt Kaiser **Hal I.** selbst. Unter ihm Grafen, darunter die Grafschaft **Perricum** unter Graf **Timshal Paligan**, einem Neffen der Kaiserin, und die **Kaisermark** um Gareth, das Hausgut der Kaiserfamilie |
+| **Bevölkerung** | Mittelländer, dicht gedrängt in Dörfern und Städten; in Perricum mit tulamidischem Erbe |
+| **Glaube** | **Praios** und **Phex** gelten als Schutzgötter des Königreichs; in Gareth sitzt das Oberhaupt der Praioskirche, in Perricum das der Rondrakirche |
+| **Landschaft** | fruchtbare Ebenen und sanftes Hügelland, der Reichsforst im Westen, die Ausläufer des Raschtulswalls im Osten |
+| **Handel** | Getreide, Pferde, Tuch und Samt, Papier, Leinöl, Zuckerwerk; Perricum handelt mit Glas und Segeltuch |
+| **Nachbarn** | der Kosch im Westen, Greifenfurt im Nordwesten, Darpatien im Norden und Osten, Almada im Südwesten; jenseits des Raschtulswalls die Tulamidenlande |
+
+#### Wo du bist
+
+<figure class="karte">
+<img src="welt/karte/garetien.svg" alt="Kartenausschnitt: Garetien hervorgehoben in der Mitte des Mittelreichs, mit Gareth, dem Darpat und Perricum am Golf von Perricum; im Westen die Koschberge, im Süden der Raschtulswall.">
+<figcaption>Garetien in der Mitte des Mittelreichs. <a href="welt/karte/mittelreich.svg">Das ganze Reich</a></figcaption>
+</figure>
+
+Garetien ist das alte Kernland, aus dem das Reich hervorgegangen ist. Wer von Westen kommt, verlässt die Hügel des Kosch und reitet in ein weites, offenes Land: Kornfelder bis zum Horizont, Dörfer im Abstand von einer Wegstunde, Burgen auf jeder Anhöhe und dazwischen die gepflasterten Reichsstraßen. Im Süden und Westen der Hauptstadt liegt die **Goldene Au**, eine Auenlandschaft mit so schwerem Boden, dass man Garetien die Kornkammer des Reiches nennt. Im Westen beginnt der **Reichsforst**, der letzte große Rest eines Urwaldes, der einst die ganze Mitte des Kontinents bedeckte.
+
+Nach Osten reicht das Königreich bis ans Meer. Dort, wo der **Darpat** in den **Golf von Perricum** mündet, liegt die Grafschaft **Perricum** mit ihrer gleichnamigen Hafenstadt. Nördlich davon steigen die Ausläufer des **Raschtulswalls** auf, und das Land wird karger, felsiger und älter. Zwischen Gareth und Perricum liegen mehrere Tagesreisen über die Reichsstraße, und man merkt unterwegs, wie die Gesichter dunkler und die Namen fremder werden.
+
+#### Land und Leute
+
+##### Das Land des Kaisers
+
+Garetien hat keinen eigenen Landesherrn. Seit alters trägt der Kaiser oder sein Thronfolger die garetische Königskrone, und so ist Hal I. zugleich Kaiser des Reiches und König von Garetien. Für die Garetier bedeutet das zweierlei. Sie fühlen sich dem Thron näher als jede andere Provinz, und manch garetischer Baron hält sich deshalb für etwas Besseres als ein Graf aus den Nordmarken. Zugleich kümmert sich der Kaiser um ein ganzes Reich, nicht um ihre Felder, und so regieren im Alltag die Grafen, die Vögte und die Hofbeamten, die in Gareth für alles zuständig sind und für nichts verantwortlich.
+
+Das Wappen des Königreichs zeigt einen roten **Fuchs** auf Gold. Das passt besser, als es den Adligen lieb ist: Wer in Garetien vorankommen will, braucht weniger ein scharfes Schwert als einen wachen Verstand, die richtigen Freunde und einen Vetter am Hof.
+
+##### Die Kaisermark
+
+Rund um Gareth liegt die **Kaisermark**, das Hausgut der Kaiserfamilie und die am dichtesten besiedelte Gegend des ganzen Reiches. Hier steht ein Dorf neben dem anderen, Mühlen klappern an jedem Bach, und auf den Feldern der Goldenen Au wird das Korn geerntet, das Gareth ernährt. Die Baronien der Kaisermark tragen oft den Namen früherer Kaiser, und ihre Vögte verwalten sie für den Thron. Wer hier Land hält, sitzt nah an der Macht und wird entsprechend beobachtet.
+
+##### Erinnerung an dunkle Zeiten
+
+Garetien hat eine lange, blutige Geschichte, und die Garetier erzählen sie gern. Gareth wurde vor fast neunzehnhundert Jahren gegründet, von Ogern beinahe ausgelöscht und wieder aufgebaut. Später herrschten die **Priesterkaiser** der Praioskirche über das Reich; im Jahr 335 BF ließen sie in Gareth beim Erntefest die Geweihten der Rondra erschlagen. Die Rondrakirche hat das nicht vergessen, und mancher Rondra-Geweihte grüßt einen Praios-Geweihten bis heute nur mit knapper Höflichkeit. Bei **Wagenhalt** soll im Jahr 466 BF **Rohal der Weise** erschienen sein, der dem Reich über hundert Jahre Frieden brachte. Nach seinem Verschwinden kamen die Magierkriege, und in Garetien misstraut man Zauberern seitdem besonders gründlich.
+
+##### Die Dämonenbrache
+
+Etwa zwanzig Meilen südwestlich von Gareth liegt die **Dämonenbrache**, ein Land aus Wald und Sumpf, in dem verdorrte und verkrüppelte Pflanzen wachsen, die es nirgends sonst gibt. Hier wurde vor langer Zeit die **Erste Dämonenschlacht** geschlagen, und Jahrhunderte später hat der Schwarzmagier **Balphemor von Punin** das Land weiter verdorben. Die Bauern sagen, die Zwölfe hätten diesen Ort verlassen, und sie meiden ihn. Wer trotzdem hineingeht, ist meist auf der Flucht vor dem Gesetz: Räuber, Gesetzlose und Hexen sollen sich dort verbergen, dazu Geister und Feenwesen. Einen Ort mit etwas Sicherheit gibt es, einen alten Schrein der **Golgari**, des Totenvogels Borons. Die Legenden erzählen vom Feldherrenhügel des **Fran-Horas**, von einem Gesplitterten Berg und von einem verborgenen Königreich aus den Dunklen Zeiten. Wer davon Genaueres weiß, schweigt.
+
+##### Perricum am Golf
+
+Die Grafschaft **Perricum** gehört zu Garetien und ist doch ein Land für sich. Die Stadt ist älter als das Reich: Lange bevor sie Perricum hieß, war sie die tulamidische Stadt **Nebachot**, und in den Gassen, Speisen und Familiennamen klingt das bis heute nach. Graf ist **Timshal Paligan** aus dem Hause **Paligan**, dem auch Kaiserin **Alara** entstammt. Er hat die Grafschaft schon als Kind geerbt und ist erst seit wenigen Jahren alt genug, selbst zu regieren. Viele am Golf sagen, die eigentliche Macht in der Stadt liege ohnehin bei der Rondrakirche: In der **Löwenburg** residiert das **Schwert der Schwerter**, das Oberhaupt der Kirche, und Rondra-Geweihte und Ordenskrieger gehören zum Stadtbild wie Fischer und Matrosen.
+
+##### Städte und Orte
+
+- **Gareth**, die Kaiserstadt, ist mit weit über hunderttausend Einwohnern die größte Stadt Aventuriens. Sie liegt am Zusammenfluss von Gardel und Wirselbach und zerfällt in Teile mit eigenem Recht und eigenem Charakter: **Alt-Gareth**, **Neu-Gareth**, **Meilersgrund**, **Rosskuppel** und das **Südquartier**. Man nennt sie die Stadt der hundert Tempel; der größte ist die **Stadt des Lichts**, der Haupttempel des Praios. Phex gilt als Schutzgott der Stadt, was viel über Gareth sagt.
+- **Perricum** an der Mündung des Darpat ist Reichsstadt, Hafen am Golf und die Stadt der Rondra. Über ihr thront die **Löwenburg**. Im Hafen liegen Kriegsschiffe des Reiches, und die Glasbläser der Stadt sind bekannt.
+- **Eslamsgrund** im Süden ist Hauptort einer Grafschaft, die einst zu Almada gehörte. In einem Talkessel nahe der Stadt liegt das **Tal der Kaiser**, die Grablege der Herrscher des Reiches, bewacht von Boron-Geweihten. Den Kindern von Eslamsgrund gilt es als Mutprobe, eine Nacht dort zu verbringen.
+- Der **Reichsforst** im Westen ist geheimnisvoll und alt. In seiner Tiefe liegen die Ruinen von **Simyala**, einer Stadt der Hochelfen, und Elfensippen leben noch heute darin.
+- **Wagenhalt** in der Kaisermark ist ein unscheinbarer Ort mit großer Geschichte: Hier soll Rohal der Weise zum ersten Mal erschienen sein.
+- Die **Dämonenbrache** südwestlich von Gareth ist der Ort, den jeder kennt und niemand besucht.
+
+##### Freunde und Feinde
+
+| Wer | Verhältnis |
+|---|---|
+| **Der Kaiserhof** | Mittelpunkt allen Strebens. Wer Gunst hat, steigt auf; wer sie verliert, sitzt bald wieder auf seiner Burg |
+| **Praioskirche** | mächtig und überall gegenwärtig; ihr Oberhaupt residiert in der Stadt des Lichts |
+| **Rondrakirche** | in Perricum zu Hause, stolz und auf alte Kränkungen durch die Praioskirche bedacht |
+| **Darpatien** | Nachbarprovinz im Norden und Osten, früher Teil Garetiens; man kennt sich, man streitet sich |
+| **Almada** | Nachbar im Südwesten; Eslamsgrund war einst almadanisch, und das weiß man auf beiden Seiten |
+| **Zauberer** | seit den Magierkriegen mit Misstrauen betrachtet, aber in Gareth zahlreich vertreten |
+
+<div class="geschichte" markdown="1">
+
+##### Der Brief an den Kaiser
+
+Drei Monde wartete Wolfhart von Wiesenbach schon in Gareth, und das Geld ging ihm aus.
+
+Er hatte die Bittschrift selbst aufgesetzt, mit Hilfe des Dorfgeweihten, auf gutem Papier und mit dem Siegel seines Vaters. Es ging um einen Bach. Der Nachbar hatte ihn umgeleitet, und seitdem standen die Mühle von Wiesenbach still und seine Bauern ohne Mehl. Der Graf hatte die Sache an den Hof verwiesen. Der Hof hatte sie an die Kanzlei verwiesen. Und die Kanzlei hatte ihm einen Termin gegeben, irgendwann.
+
+Jeden Morgen stand Wolfhart vor der Residenz in der Schlange der Bittsteller. Neben ihm standen Ritter aus Darpatien, Kaufleute aus Perricum, eine Witwe aus dem Kosch, die um die Pension ihres gefallenen Mannes kämpfte. Jeden Mittag kam ein Schreiber heraus, las zehn Namen vor und verschwand wieder. Wolfharts Name war nie dabei.
+
+Am Abend saß er in einer Schänke im Südquartier, weil sie billig war, und zählte seine Münzen. Ein Mann setzte sich zu ihm, gut gekleidet, freundlich, mit einem Ring am Finger, auf dem ein kleiner Fuchs eingraviert war.
+
+„Ihr wartet auf die Kanzlei“, sagte der Mann. Es war keine Frage.
+
+„Seit drei Monden.“
+
+„Dann wartet Ihr falsch.“ Der Mann bestellte zwei Becher Wein und bezahlte beide. „In Gareth kommt man nicht vorn hinein. Man kommt durch die Küche, durch den Stall, durch die Kammer der Zofe. Der Schreiber, der die Namen vorliest, hat einen Schwager, der Pferde braucht. Habt Ihr Pferde in Wiesenbach?“
+
+„Zwei Ackergäule.“
+
+„Dann habt Ihr etwas anderes. Jeder hat etwas.“
+
+Wolfhart dachte nach. Wiesenbach hatte Wiesen, einen Bach, der keiner mehr war, und eine alte Frau, die die besten Honigkuchen der ganzen Grafschaft buk.
+
+Zehn Tage später brachte ein Bauernkarren aus Wiesenbach drei Körbe Honigkuchen in die Stadt. Einer ging an den Schreiber, einer an die Frau des Schreibers, einer an die Köchin des Kanzleirats. Am elften Tag wurde Wolfharts Name verlesen.
+
+Der Kanzleirat hörte ihn eine Viertelstunde lang an, nickte und versprach einen Brief an den Grafen. Ob er den Kaiser je gesehen habe, fragte ihn später sein Vater.
+
+„Nein“, sagte Wolfhart. „Aber ich weiß jetzt, wie das Reich funktioniert. Und ich weiß, dass ich nächstes Jahr mehr Honigkuchen brauche.“
+
+</div>
+
+#### Am Spieltisch
+
+**Herkunft:** Helden aus Garetien nutzen das Porträt [Herkunft: Mittelländer](#herkunft-mittellaender). Sie sind Städter oder Bauern aus dem dichtesten Land des Reiches, kennen den Hof wenigstens vom Hörensagen und wissen, dass man mit Beziehungen weiter kommt als mit Recht. Helden aus Perricum sind rondrafromm, kennen das Meer und haben oft tulamidische Vorfahren.
+
+**Gut für:** Abenteuer in der Großstadt, Intrigen am Kaiserhof, Kriminalfälle in den Gassen Gareths, Expeditionen in die Dämonenbrache oder den Reichsforst, Rondra-Geschichten um Ehre und Gelübde in Perricum.
+
+**Typische Helden aus Garetien:** Streuner und Diebe aus Gareth, Krieger aus den garetischen Kriegerschulen, nachgeborene Adlige auf der Suche nach Gunst, Praios- und Phex-Geweihte, Magier, die gelernt haben, nicht aufzufallen, Rondra-Geweihte und Söldner aus Perricum, Barden, die am Hof ihr Glück suchen.
+
+**Stimmung:** Glanz und Gedränge. Garetien ist das Zentrum, in dem alles zusammenläuft: Geld, Macht, Glaube und Ehrgeiz. Hinter den prächtigen Fassaden geht es um Ämter, Schulden und Gefälligkeiten. Und vor den Toren der Hauptstadt liegt ein Stück Land, das daran erinnert, wie dünn die Ordnung ist.
+
+**Gerüchte und Aufhänger** (W6):
+
+1. Ein Schreiber der kaiserlichen Kanzlei bietet an, Bittschriften schneller vorzulegen. Wer zahlt, wird gehört. Aber einige der Bittsteller, die gezahlt haben, sind seitdem verschwunden.
+2. In der Dämonenbrache brennt seit drei Nächten ein Licht auf einem Hügel. Die Bauern am Rand der Brache wollen wissen, was es ist, aber keiner will selbst nachsehen.
+3. Ein Boron-Geweihter aus dem Tal der Kaiser sucht Begleiter: Im Gebeinhaus fehlen Knochen, und er will nicht, dass sich das herumspricht.
+4. In Perricum hat ein junger Ritter vor dem Tempel der Rondra geschworen, einen Mann zum Zweikampf zu fordern, den es nicht zu geben scheint. Er braucht Leute, die ihn finden.
+5. Im Reichsforst wurde ein Jäger mit einem Pfeil im Rücken gefunden, dessen Spitze aus Stein ist. Die Elfen des Waldes leugnen alles, und der Baron will Vergeltung.
+6. Ein Kaufmann aus dem Südquartier will eine Ladung Samt nach Perricum bringen und sucht Wachen. Er zahlt gut, sagt aber nicht, warum seine letzten zwei Wagen nie angekommen sind.
+
+**Sprache und Namen:** Garethi in seiner reinsten Form; die Garetier halten ihre Mundart für das Garethi schlechthin. Namen wie im übrigen Reich, häufig nach Kaisern: *Hal*, *Reto*, *Raul*, *Eslam*, *Alrik*, *Gerbald*; Frauen: *Alara*, *Ysilda*, *Praiodane*, *Hesindiane*. In Perricum auch tulamidisch klingende Namen: *Timshal*, *Rondrigan*, *Rahiano*.
+
+**Flüche und Sprüche:** „Bei Praios und dem Fuchs!“ – „Das liegt bei der Kanzlei“ (für etwas, das nie geschehen wird). – „Geh doch in die Brache!“ (verschwinde).
+
+---
+
+<a id="provinz-kosch"></a>
+
+### Der Kosch – Bier, Berge und Gemütlichkeit
+
+<small class="kapitelnav">[↑ Inhalt](#inhalt) · [↑ Das Mittelreich](#region-mittelreich) · [→ Nordmarken](#provinz-nordmarken)</small>
+
+> *„Was du heute nicht schaffst, das schafft morgen der Zwerg neben dir. Und übermorgen trinkt ihr zusammen darauf.“*
+> — Koscher Volksmund
+
+| | |
+|---|---|
+| **Hauptstadt** | Angbar am Angbarer See |
+| **Weitere Städte** | Ferdok am Großen Fluss, Koschtal, Nadoret, Steinbrücken, Wengenholm |
+| **Herrschaft** | Fürstentum Kosch; Fürst **Blasius vom Eberstamm**, seit 995 BF im Amt. Darunter die Grafschaften Ferdok, Wengenholm, Angbarer See und Schetzeneck |
+| **Bevölkerung** | Koscher Mittelländer und **Hügelzwerge**, die hier ihre Heimat haben; dazu Zwerge in den Bergkönigreichen **Koschim** und **Tosch Mur** |
+| **Glaube** | die Zwölfe, allen voran **Ingerimm**, der Gott des Feuers und der Schmiede; in Angbar sitzt das Oberhaupt seiner Kirche |
+| **Landschaft** | die **Koschberge**, waldiges Hügelland, Seen und Moore; der **Große Fluss** entspringt hier |
+| **Handel** | Stahl, Schmiedegut, Erz, Zinn, Bier, Zwergenwaren |
+| **Nachbarn** | die Nordmarken im Westen, Garetien im Osten, Greifenfurt im Nordosten, Almada im Süden, Andergast im Nordwesten |
+
+#### Wo du bist
+
+<figure class="karte">
+<img src="welt/karte/kosch.svg" alt="Kartenausschnitt: Der Kosch hervorgehoben in der Reichsmitte, entlang der Koschberge, wo der Große Fluss entspringt; im Osten Garetien, im Süden der Amboss.">
+<figcaption>Der Kosch in der Mitte des Mittelreichs, zwischen Garetien und den Nordmarken. <a href="welt/karte/mittelreich.svg">Das ganze Reich</a></figcaption>
+</figure>
+
+Der Kosch liegt westlich von Garetien, mitten im Reich und doch ein wenig abseits. Sein Rückgrat sind die **Koschberge**, ein altes, abgerundetes Gebirge voller Erz und Zwergenstollen. Östlich davon breitet sich ein grünes Hügelland aus, mit Laubwäldern wie dem **Dunkelwald** und dem **Borrewald**, mit kleinen Flüssen, Mühlen und Dörfern, in denen man noch weiß, wer vor fünf Generationen wen geheiratet hat. Am Fuß der Berge liegt der **Angbarer See** und an seinem Ufer die Hauptstadt **Angbar**.
+
+Im Westen fließt der **Große Fluss**, an dem **Ferdok** liegt, der Flusshafen des Kosch. Über den **Greifenpass** führt die Reichsstraße durch die Koschberge nach Gratenfels in den Nordmarken. Im Süden gibt es Moore und Sümpfe, den Krötensumpf und den Moorbrücker Sumpf, über die man im Kosch ungern spricht.
+
+#### Land und Leute
+
+##### Menschen und Zwerge
+
+Nirgends im Reich leben Menschen und Zwerge so selbstverständlich zusammen wie im Kosch. Die **Hügelzwerge** sind hier zu Hause: kleine, behäbige Leute, die lieber in Häusern als in Stollen wohnen, gut essen, gern feiern und Bier für eine der größten Errungenschaften der Welt halten. Die Koscher Menschen sind ihnen ähnlicher, als sie zugeben würden. Schon um 750 v. BF, lange vor dem Reich, haben sich Zwerge und Menschen am Angbarer See auf einen Frieden geeinigt, und in Angbar wurde später über die **Lex Zwergia** verhandelt, das Gesetz, das die Rechte der Zwerge im Reich regelt. In den Bergen liegen eigene Zwergenreiche, die **Bergkönigreiche** Koschim und Tosch Mur, in denen der Fürst nichts zu sagen hat.
+
+##### Gemütlichkeit als Tugend
+
+Der Koscher liebt das Altbewährte, gutes Essen, ein volles Fass und einen warmen Ofen. Was jenseits der Provinzgrenzen geschieht, interessiert ihn wenig, solange es nicht über den Greifenpass kommt. Eile hält man für eine Krankheit der Fremden. Das Land ist nicht reich; im ganzen Reich sagt man „arm wie ein Koschbaron“. Aber das Handwerk hat einen hervorragenden Ruf, und wer Koscher Stahl kauft, weiß, dass er ihn seinen Enkeln vererben kann.
+
+##### Das Haus Eberstamm
+
+Seit den Tagen des ersten Kaisers herrscht im Kosch das Haus **Eberstamm**, das einen schwarzen Keiler im Wappen führt. Die Koscher hängen an ihrem Fürstenhaus, und sie haben Grund dazu: Im Jahr 915 BF lud **Graf Porquid von Ferdok** die Eberstammer zu einem Fest, und beim sogenannten **Saustechen** ließ er Fürst Alphak und viele seiner Verwandten ermorden. Porquid rief sich selbst zum Fürsten aus und griff sogar nach dem Kaiserthron. Fast zwanzig Jahre dauerte es, bis ein Eberstammer zurückkehrte. Seitdem schaut man in Angbar ein wenig schief nach Ferdok, und in Ferdok hat man ohnehin nie verwunden, dass vor gut dreihundert Jahren Angbar statt Ferdok Hauptstadt wurde.
+
+Der heutige Fürst **Blasius vom Eberstamm** ist ein Mann um die dreißig und regiert seit 995 BF. Er ist kein großer Krieger und kein listiger Ränkeschmied, sondern ein gutmütiger, treuer Landesvater, der am liebsten bei einem guten Essen Geschichten hört. Wer ihm etwas Spannendes zu erzählen hat, wird gern an seine Tafel gebeten. Beim großen Kaiserturnier in Gareth 998 BF ist er selbst in die Schranken geritten.
+
+##### Ingerimms Land
+
+Der Kosch ist das Land des **Ingerimm**. Seit etwa 100 BF hat das Oberhaupt seiner Kirche, der **Hüter der Flamme**, seinen Sitz in Angbar, und die Kirche ist hier einflussreicher als irgendwo sonst im Reich. Bergleute, Schmiede, Zinngießer und Steinmetze sind hier angesehene Leute. Daneben ehrt man **Travia**, denn Gastfreundschaft und ein voller Tisch sind den Koschern heilig.
+
+##### Bier
+
+Über Bier streitet man im Kosch mit derselben Leidenschaft wie anderswo über Glaubensfragen. Das berühmteste ist das **Ferdoker**, ein sehr bitteres, untergäriges Gerstenbier, das Hügelzwerge erfunden haben und das viele für das beste Bier des Kontinents halten. In Angbar allerdings darf man es weder brauen noch ausschenken: Die Stadt schützt ihre eigenen Brauer. Ein Gast, der in einer Angbarer Schänke nach einem Ferdoker fragt, bekommt ein Bier, einen Blick und eine längere Belehrung.
+
+##### Städte und Orte
+
+- **Angbar** am Angbarer See ist eine Stadt von Menschen und Zwergen, voller Werkstätten und Zunfthäuser, mit der Residenz des Fürsten und dem großen Tempel des Ingerimm. Fast jeder dritte Einwohner ist ein Zwerg.
+- **Ferdok** am Großen Fluss ist der Hafen des Kosch und das Tor zum Westen: Hier werden Waren vom Fluss auf Wagen geladen und umgekehrt. Ferdok ist berühmt für sein Bier, seine Zinngießer und die **Ferdoker Lanzerinnen**, ein kaiserliches Reiterregiment, in dem nur Frauen dienen.
+- **Koschim** in den Bergen ist ein Zwergenkönigreich. Unter seinen Hallen soll vor Jahrtausenden der **Alagrimm** gebannt worden sein, ein Feuerwesen aus der Urzeit.
+- Der **Greifenpass** führt über die Koschberge nach Westen in die Nordmarken; über ihn kommen Händler und, wenn es schlecht steht, Heere.
+- **Wengenholm** ist Hauptort der gleichnamigen Grafschaft.
+- **Nadoret**, **Koschtal** und **Steinbrücken** sind kleine Städte mit Markt, Brücke und Brauerei, wie es sie im Kosch viele gibt.
+
+##### Freunde und Feinde
+
+| Wer | Verhältnis |
+|---|---|
+| **Zwerge** | Nachbarn, Handwerker, Zechbrüder. Im Kosch gehören sie zum Land wie die Berge |
+| **Ferdok** | die ewige Rivalin Angbars; man verträgt sich, aber man vergisst nicht |
+| **Nordmarken** | mächtiger Nachbar jenseits der Berge; vor knapp zweihundert Jahren haben Nordmärker Truppen Koscher Baronien besetzt |
+| **Garetien** | der Kaiserhof ist fern und wird mit höflichem Misstrauen behandelt |
+| **Kaiserhaus** | dem Thron ist man treu, aber man möchte vor allem in Ruhe gelassen werden |
+
+<div class="geschichte" markdown="1">
+
+##### Der Fürst hört zu
+
+Die Gruppe kam durchnässt in Angbar an, mit leeren Taschen und einer Geschichte, die keiner glauben wollte. Sie waren den Großen Fluss heraufgekommen, hatten unterwegs einen Flussräuber gestellt, ein Floß verloren und eine Nacht in einem Moor verbracht, aus dem ein Licht sie hatte locken wollen.
+
+In der Schänke am Hafen erzählte Rondrian die Geschichte zum dritten Mal, und zum dritten Mal lachten die Zecher. Ein Hügelzwerg mit grauem Bart, der am Nachbartisch saß, lachte nicht. Er hörte zu, bis zum Ende, und dann stand er auf und ging.
+
+Am nächsten Morgen klopfte ein Diener an ihre Kammer. Er trug den schwarzen Keiler auf dem Wams.
+
+„Seine Durchlaucht lädt zum Abendessen“, sagte er. „Sie möchten die Geschichte mit dem Moorlicht bitte noch einmal erzählen. Und sie möchten pünktlich sein, es gibt Schweinebraten.“
+
+Rondrian sah seine Gefährten an. Die Magierin Ilma zuckte die Achseln. Der Zwerg Borgasch, der mit ihnen gereist war, grinste breit.
+
+„Das ist der Kosch“, sagte er. „Hier wird man nicht für Heldentaten belohnt. Hier wird man für gute Geschichten eingeladen.“
+
+Der Fürst war ein freundlicher Mann mit rundem Gesicht und wachen Augen. Er aß viel, trank mäßig und unterbrach sie kein einziges Mal. Als Rondrian beim Moorlicht ankam, beugte er sich vor. Als Ilma erzählte, wie sie das Licht mit einem Zauber vertrieben hatte, nickte er langsam. Am Ende lehnte er sich zurück und sagte eine Weile nichts.
+
+„Das Moor bei Moorbrück“, sagte er schließlich. „Dort sind in diesem Jahr zwei Torfstecher verschwunden. Mein Vogt sagt, sie sind fortgelaufen. Die Leute sagen, das Moor hat sie geholt.“ Er nahm einen Schluck Bier. „Ich höre lieber auf Leute, die eine Nacht im Moor überlebt haben, als auf einen Vogt, der nie einen Fuß hineingesetzt hat.“
+
+Er schob einen kleinen Beutel über den Tisch. „Für die Reise. Und wenn ihr zurückkommt, will ich die ganze Geschichte hören. Mit allem, auch mit dem, was ihr weglassen wollt.“
+
+Draußen auf dem Hof stieß Borgasch Rondrian in die Seite. „Siehst du“, sagte er. „Im Kosch dauert alles ein bisschen länger. Aber am Ende gibt es Braten.“
+
+</div>
+
+#### Am Spieltisch
+
+**Herkunft:** Helden aus dem Kosch nutzen das Porträt [Herkunft: Mittelländer](#herkunft-mittellaender). Sie sind mit Zwergen aufgewachsen, halten Handwerk für ehrbarer als Hofkunst und haben eine feste Meinung über Bier. Hast und Hochmut der Garetier finden sie befremdlich.
+
+**Gut für:** gemütliche Abenteuer mit Gasthäusern und Dorffesten, Geschichten zwischen Menschen und Zwergen, Erkundungen in alten Stollen, Händel zwischen Angbar und Ferdok, Moorgeister und Waldgeheimnisse.
+
+**Typische Helden aus dem Kosch:** Krieger und Söldner mit Koscher Stahl, Ingerimm- und Travia-Geweihte, Jäger aus dem Dunkelwald, Händler und Flussschiffer aus Ferdok, nachgeborene Söhne und Töchter armer Koschbarone, Barden, die von Schänke zu Schänke ziehen. Zwergenhelden aus den Hügeln stammen oft von hier.
+
+**Stimmung:** Behaglich mit Schatten. Der Kosch ist das freundlichste Land des Reiches, und gerade deshalb fällt auf, wenn etwas nicht stimmt: ein verlassener Stollen, ein Licht im Moor, ein Gast, der nicht mittrinkt. Abenteuer hier beginnen oft am Wirtshaustisch und enden tief unter dem Berg.
+
+**Gerüchte und Aufhänger** (W6):
+
+1. In Angbar ist ein Fass Ferdoker beschlagnahmt worden. Der Brauer, der es geschmuggelt hat, behauptet, jemand habe es ihm untergeschoben, um ihn zu ruinieren.
+2. Bergleute in den Koschbergen sind auf einen alten Zwergenstollen gestoßen, der in keiner Karte verzeichnet ist. Die Zwerge von Koschim verlangen, dass er sofort wieder verschlossen wird.
+3. Ein Ritter aus Ferdok behauptet, ein Nachkomme Porquids zu sein, und beansprucht ein Stück Land. Die meisten lachen über ihn. Der Fürst nicht.
+4. Ein Händler sucht Begleiter über den Greifenpass. Auf dem letzten Zug sind ihm Packtiere abhandengekommen, und er schwört, er habe nachts etwas Großes zwischen den Felsen gesehen.
+5. Die Ferdoker Lanzerinnen suchen eine Rekrutin, die mit ihrem Pferd und dem Sold verschwunden ist. Sie wollen sie zurück, ohne dass es jemand erfährt.
+6. Im Ingerimm-Tempel von Angbar ist eine Flamme erloschen, die seit Menschengedenken brannte. Die Geweihten schweigen, aber sie suchen jemanden, der verschwiegen ist.
+
+**Sprache und Namen:** Garethi mit breitem, gemächlichem Klang, dazu manches Wort aus dem Rogolan der Zwerge. Namen: *Blasius*, *Berndrich*, *Holdwin*, *Geldor*, *Baduar*, *Wilbur*; Frauen: *Thalessia*, *Thalia*, *Gunelida*, *Idamil*; Zwerge: *Borgasch*, *Growin*, *Ghambir*.
+
+**Flüche und Sprüche:** „Bei Ingerimms Hammer!“ – „Arm wie ein Koschbaron.“ – „Morgen ist auch noch ein Tag“ (im Kosch eine ernstgemeinte Planung).
+
+---
+
+<a id="provinz-nordmarken"></a>
+
+### Die Nordmarken – Recht, Erz und der Große Fluss
+
+<small class="kapitelnav">[↑ Inhalt](#inhalt) · [↑ Das Mittelreich](#region-mittelreich) · [→ Albernia](#provinz-albernia)</small>
+
+> *„Der Fluss gibt, der Berg gibt, und der Herzog nimmt. So war es immer, und so ist es recht.“*
+> — Flößer in Elenvina
+
+| | |
+|---|---|
+| **Hauptstadt** | Elenvina am Großen Fluss |
+| **Weitere Städte** | Albenhus, Gratenfels, Klippag, Twergenhausen; die Zwergenstadt Xorlosch |
+| **Herrschaft** | Herzogtum Nordmarken; Herzog **Jast Gorsam vom Großen Fluss**, seit 988 BF, zugleich Reichsseneschall des Kaisers. Darunter die Grafschaften Albenhus und Isenhag, die Landgrafschaft Gratenfels und die Stadtmark Elenvina |
+| **Bevölkerung** | Nordmärker, ein konservatives, sparsames, fleißiges Volk; viele Zwerge in den Bergen und in Albenhus |
+| **Glaube** | die Zwölfe, besonders **Praios**; seine Kirche ist hier sehr einflussreich. In den Zwergenstädten **Angrosch** |
+| **Landschaft** | die fruchtbare Elenviner Ebene am Großen Fluss, im Osten die Koschberge, im Norden der **Eisenwald** und die **Ingrakuppen** |
+| **Handel** | Erz, Zwergenstahl und Zwergenkohle, Getreide, Holz, Tuch, Papier, Butzenglas, Koschbasalt, Pferde |
+| **Nachbarn** | Albernia im Nordwesten, Andergast im Nordosten, der Kosch im Osten, Almada im Süden, die neue Markgrafschaft Windhag im Westen |
+
+#### Wo du bist
+
+<figure class="karte">
+<img src="welt/karte/nordmarken.svg" alt="Kartenausschnitt: Die Nordmarken hervorgehoben im Westen des Mittelreichs, beiderseits des Großen Flusses zwischen Albernia und dem Kosch.">
+<figcaption>Die Nordmarken im Westen des Mittelreichs. <a href="welt/karte/mittelreich.svg">Das ganze Reich</a></figcaption>
+</figure>
+
+Die Nordmarken liegen westlich der Koschberge zu beiden Seiten des **Großen Flusses**. Wer aus dem Kosch über den **Greifenpass** kommt, steigt nach **Gratenfels** hinab, ins Gratenfelser Becken, wo Schwefelquellen dampfen. Der Fluss selbst zwängt sich bei **Albenhus** durch die **Zwergenpforte**, einen Durchbruch zwischen den Koschbergen und dem **Eisenwald**, und tritt dann in die weite, fruchtbare **Elenviner Ebene** hinaus. Dort, am Ufer des Flusses, liegt die Herzogsstadt **Elenvina**.
+
+Die Nordmarken sind ein reiches Land. Unten in der Ebene wächst Getreide, in den Bergen liegen Erz und Kohle, und auf dem Fluss fahren die Lastkähne hinunter nach Havena und hinauf nach Ferdok. Im Norden steigen die **Ingrakuppen** auf, in denen die älteste Stadt der Zwerge liegt. Die Nordmarken sind die älteste Provinz des Reiches, und das lassen sie jeden spüren.
+
+#### Land und Leute
+
+##### Ein altes Königreich
+
+Die Nordmarken waren ein Königreich, lange bevor es ein Mittelreich gab. Bosparanische Siedler kamen vor fast neunzehnhundert Jahren den Fluss herauf und gaben dem Land seinen Namen. Im Jahr 444 v. BF machte der Horas aus dem Königreich ein lehnspflichtiges Herzogtum, und um 316 v. BF ließ Kaiser **Jel-Horas** auf einem Feldzug gegen Aufständische die Festung **Jelenvinia** errichten, aus der Elenvina wurde. Seitdem waren die Nordmarken oft Schauplatz von Kriegen: Im **Vinsalter Krieg** 920 bis 927 BF hielten Truppen aus dem Süden Elenvina besetzt, und im **Krieg am Großen Fluss** wurde bei Albenhus gekämpft. Die Alten erzählen davon, als wäre es gestern gewesen.
+
+##### Das Haus vom Großen Fluss
+
+Die Herzöge stammen aus dem Haus **vom Großen Fluss**, das einen silbernen Barsch auf blau-grünem Grund im Wappen führt. Herzog **Jast Gorsam** hat das Herzogtum 988 BF von seinem Vater **Hartuwal Gorwin** geerbt, einem Mann, an den man sich in Elenvina mit Furcht erinnert. Jast Gorsam ist Mitte dreißig, kampfstark, aufbrausend und tief überzeugt, dass Ordnung im Sinne des Praios das höchste Gut ist. Widerspruch aus den Provinzen duldet er nicht. Seit 998 BF ist er **Reichsseneschall** und führt das Reichsrichtschwert **Guldebrandt**; damit gehört er zu den mächtigsten Männern am Hof des Kaisers und verbringt viel Zeit in Gareth. Er ist mit **Meingard von Mendena** verheiratet.
+
+##### Recht und Ordnung
+
+Der Nordmärker gilt im Reich als konservativ, misstrauisch, sparsam und fleißig. Er glaubt an Urkunden, Grenzsteine und Erbfolgen, und er glaubt an Praios, der über das Recht wacht. Die Praioskirche ist hier mächtiger als in den meisten Provinzen, und ein Streit, der anderswo mit einer Schlägerei endet, endet in den Nordmarken vor Gericht, mit Zeugen, Siegeln und einem Urteil, das man aufschreibt und aufbewahrt. Fremde finden die Nordmärker steif. Die Nordmärker finden Fremde unordentlich.
+
+##### Windhag
+
+Zum Herzogtum gehörte bis vor Kurzem auch die Grafschaft **Windhag** an der Küste im Westen, ein altes Königreich, das die Nordmarken im Jahr 307 v. BF unterworfen hatten. Kaiser Hal hat sie herausgelöst und zur eigenen **Markgrafschaft** erhoben. In Elenvina spricht man darüber nicht gern. Offiziell hat sich der Herzog dem Willen des Kaisers gefügt. Wie er wirklich darüber denkt, weiß niemand, und keiner wagt, ihn zu fragen.
+
+##### Die Zwerge
+
+In den Bergen der Nordmarken liegt das Stammland der Zwerge. **Xorlosch** in den Ingrakuppen ist ihre heilige Stadt, die älteste ununterbrochen bewohnte Siedlung Aventuriens. Sie hat als einzige Zwergenstadt die Drachenangriffe in der Schlacht des Himmelsfeuers überstanden, und nur Zwerge dürfen sie betreten. Im **Eisenwald** liegt ein weiteres Bergkönigreich. Diese Zwergenreiche unterstehen nicht dem Herzog, aber sie handeln mit den Menschen: Erz, Kohle, Stahl und Waffen kommen aus den Bergen in die Städte am Fluss.
+
+##### Städte und Orte
+
+- **Elenvina**, die Herzogsstadt, liegt am Großen Fluss und ist mit über zehntausend Einwohnern eine der großen Städte des Reiches. Über ihr erhebt sich die Herzogsburg **Eilenwïd-über-den-Wassern**. Die Stadt ist ein Umschlagplatz für Waren aus dem Süden und bekannt für ihre Pferde, das **Elenviner Vollblut**. Hier steht auch die **Akademie der Herrschaft**, eine Magierschule, die Kaiser Alrik im Jahr 695 BF gegründet hat.
+- **Albenhus** in der Zwergenpforte wird vom Fluss geteilt; eine Fähre verbindet die beiden Hälften. Im Norden wohnen vor allem Zwerge, im Süden Menschen mit Hafen und Tempeln. Bei der Stadt bricht man **Koschbasalt**, und Albenhuser Rüstungen sind gefragt.
+- **Gratenfels** am Westende des Greifenpasses ist eine Stadt der Mauern und Türme, erbaut auf den Ruinen einer Zwergenfestung. Man erzählt, tief darunter liege noch die Urschrift der **Lex Zwergia**. Der Praiostempel der Stadt ist während des Baus zweimal eingestürzt und wurde erst 981 BF vollendet. Auf dem Marktplatz steht ein schwarzer Schuldturm.
+- **Xorlosch** in den Ingrakuppen, erreichbar nur durch eine enge Klamm, ist die heilige Stadt der Zwerge. Menschen kommen bestenfalls bis vor das Tor.
+- Der **Eisenwald** im Norden ist ein dunkles Bergland mit Zwergenbinge und Erzgruben.
+- Die **Schwefelquellen** um Gratenfels dampfen und stinken; in den Magierkriegen wurde um sie gekämpft, und manche sagen, es sei noch nicht alles darunter zur Ruhe gekommen.
+
+##### Freunde und Feinde
+
+| Wer | Verhältnis |
+|---|---|
+| **Zwerge** | Handelspartner und Nachbarn; geachtet, aber in ihren Bergen unabhängig |
+| **Kaiserhaus** | der Herzog dient dem Kaiser als Reichsseneschall, doch der Verlust Windhags hat Spuren hinterlassen |
+| **Windhag** | eben noch Teil des Herzogtums, jetzt eine eigene Mark; man ist vorsichtig miteinander |
+| **Kosch** | Nachbar jenseits der Berge; in Angbar erinnert man sich, dass Nordmärker Truppen einst Koscher Baronien besetzt hatten |
+| **Almada** | der heiße Süden; die Nordmärker halten Almadaner für Hitzköpfe |
+| **Andergast** | ein rauer Nachbar im Nordosten, mit dem man wenig zu tun haben will |
+
+<div class="geschichte" markdown="1">
+
+##### Der Zoll von Gratenfels
+
+Die Wagen standen schon seit dem Morgen vor dem Tor von Gratenfels, und Kaufmann Hagen Siebeneich wurde allmählich ungeduldig.
+
+„Zwölf Heller je Rad“, sagte der Zöllner, ein dürrer Mann mit Schreibtafel. „Dazu drei Heller je Fass, einen Silbertaler Wegegeld für die Passstraße und zwei Heller Pflastergeld.“
+
+„Im letzten Sommer waren es vier Heller je Rad.“
+
+„Im letzten Sommer“, sagte der Zöllner, „war ein anderer Sommer.“
+
+Hagen rechnete. Wenn er zahlte, würde er in Elenvina mit Verlust verkaufen. Wenn er nicht zahlte, würde er hier stehen, bis das Bier in den Fässern umschlug. Hinter ihm fluchte ein Fuhrmann aus dem Kosch, und weiter hinten stand ein Zwerg mit drei Maultieren und sagte gar nichts, was beunruhigender war.
+
+„Ich will eine Quittung“, sagte Hagen. „Mit Siegel.“
+
+Der Zöllner sah ihn an, als hätte er ihn um einen Kuss gebeten. „Eine Quittung.“
+
+„Eine Quittung. Mit dem Siegel des Landgrafen. Und mit dem Betrag. Und mit dem Tag.“
+
+Es dauerte bis zum Mittag. Der Zöllner musste den Torhauptmann holen, der Torhauptmann den Schreiber aus der Stadt, und der Schreiber hatte kein Siegelwachs dabei. Aber am Ende hielt Hagen ein Stück Papier in der Hand, auf dem stand, dass er an diesem Tag im Praiosmond so und so viel an das Tor von Gratenfels gezahlt hatte, im Namen des Landgrafen.
+
+Der Zwerg mit den Maultieren hatte zugesehen. Als Hagen das Papier einsteckte, trat er neben ihn. „Wozu?“, fragte er.
+
+„In Elenvina“, sagte Hagen, „gibt es ein Gericht. Und im Gericht sitzen Praios-Geweihte. Und die mögen Papier.“ Er klopfte auf seine Brusttasche. „Ich bin nicht der Einzige, der so eine Quittung hat. Jeder Händler auf dieser Straße sammelt sie seit einem Jahr. Wenn wir genug haben, gehen wir damit zum Herzog.“
+
+Der Zwerg dachte darüber nach. Dann zog er eine Pfeife hervor und stopfte sie langsam.
+
+„Bei uns“, sagte er, „hätte man den Zöllner einfach in den Fluss geworfen.“
+
+„Bei uns auch“, sagte Hagen. „Früher. Aber das hier sind die Nordmarken. Hier wirft man niemanden in den Fluss. Hier verklagt man ihn, bis er sich wünscht, man hätte es getan.“
+
+</div>
+
+#### Am Spieltisch
+
+**Herkunft:** Helden aus den Nordmarken nutzen das Porträt [Herkunft: Mittelländer](#herkunft-mittellaender). Sie sind strenger, förmlicher und praiosfrommer als andere Mittelländer, kennen ihre Rechte und bestehen darauf. Viele haben mit Zwergen gehandelt oder neben ihnen gearbeitet.
+
+**Gut für:** Geschichten um Recht, Erbe und Lehnsstreit, Fluss-Abenteuer zwischen Elenvina und Albenhus, Händel mit Zwergen und Zöllnern, Fragen von Treue zwischen Herzog und Kaiser, Erkundungen in alten Stollen und an den Schwefelquellen.
+
+**Typische Helden aus den Nordmarken:** Krieger und Ritter aus altem Adel, Praios-Geweihte, Magier der Akademie der Herrschaft, Flussschiffer und Händler, Flussgardisten und Söldner, Zwergenhelden aus dem Eisenwald oder den Ingrakuppen.
+
+**Stimmung:** Ernst und ordentlich. Die Nordmarken sind reich, stolz und überzeugt, dass alles seinen Platz hat. Abenteuer hier drehen sich um die Risse in dieser Ordnung: einen Erbstreit, einen ungerechten Zoll, eine Urkunde, die nicht stimmt, einen Herzog, der mächtig ist und nicht vergisst.
+
+**Gerüchte und Aufhänger** (W6):
+
+1. Händler beklagen sich über die Zölle in Gratenfels. Sie sammeln Beweise gegen den Landgrafen und suchen jemanden, der die Sammlung sicher nach Elenvina bringt.
+2. In Albenhus ist ein Fährmann verschwunden, der als Einziger den Fluss bei Hochwasser überqueren konnte. Die Zwerge auf der Nordseite und die Menschen auf der Südseite beschuldigen einander.
+3. Ein Adliger aus Windhag reist inkognito durch die Nordmarken. Der Herzog möchte wissen, was er hier sucht, ohne dass er es merkt.
+4. Unter Gratenfels haben Arbeiter beim Ausbessern eines Kellers einen zugemauerten Gang gefunden, der in die alte Zwergenfestung führt. Die Praioskirche will ihn versiegeln lassen, die Zwerge wollen ihn öffnen.
+5. Eine Gruppe Zwerge sucht menschliche Begleiter für eine Gesandtschaft nach Elenvina. Sie trauen ihren eigenen Worten im Gerichtssaal nicht und wollen Zeugen von Menschenart.
+6. Ein Schüler der Akademie der Herrschaft ist geflohen und hält sich angeblich in den Wäldern am Fluss versteckt. Die Akademie zahlt gut für seine Rückkehr und will keine Fragen.
+
+**Sprache und Namen:** Garethi, deutlich und förmlich gesprochen; Titel und Anreden nimmt man ernst. Namen: *Jast*, *Hartuwal*, *Gorsam*, *Frankwart*, *Baldur*, *Wulfhas*; Frauen: *Meingard*, *Wallgunde*, *Grimmhelda*, *Ugdane*. Doppelnamen sind im Adel beliebt: *Jast Gorsam*, *Hartuwal Gorwin*.
+
+**Flüche und Sprüche:** „Bei Praios' Gesetz!“ – „Das steht so in der Urkunde.“ – „Der Fluss vergisst nichts“ (Warnung an jemanden, der glaubt, mit etwas davonzukommen).
+
+---
+
+<a id="provinz-albernia"></a>
+
+### Albernia – Nebel, Feen und das Meer
+
+<small class="kapitelnav">[↑ Inhalt](#inhalt) · [↑ Das Mittelreich](#region-mittelreich) · [→ Windhag](#provinz-windhag)</small>
+
+> *„Dem Kaiser den Eid, dem Fürsten das Herz, und dem Flussvater am fünften Efferd einen Krug vom Besten. Wer das vergisst, soll nicht klagen, wenn sein Boot leckt.“*
+> — Fährmann bei Havena
+
+| | |
+|---|---|
+| **Hauptstadt** | Havena an der Mündung des Großen Flusses |
+| **Weitere Städte** | Honingen, die Reichsstädte Abilacht und Winhall |
+| **Herrschaft** | Fürstentum Albernia; Fürst **Cuanu ui Bennain**, seit 983 BF |
+| **Bevölkerung** | Albernier, ein Mittelländerschlag mit unverkennbar thorwalschem Einschlag; wenige Elfen und Zwerge in Havena |
+| **Glaube** | die Zwölfe, an der Küste und in Havena vor allem **Efferd**; im Volk dazu ein fester Glaube an Feen und an den **Flussvater** |
+| **Landschaft** | feucht und grün: Seen, Moore und dichte Wälder zwischen dem Großen Fluss, dem Tommel und dem Meer der Sieben Winde; davor die Inseln Ila und Eiras |
+| **Handel** | Fisch, Rinder und was aus ihnen gemacht wird (Fleisch, Leder, Pergament, Kerzen, Seife), Schiffe und Boote, Weidenkörbe, Papier; dazu alles, was über den Hafen von Havena kommt |
+| **Nachbarn** | das Königreich Nostria im Norden, die Nordmarken im Osten, die junge Markgrafschaft Windhag im Süden, im Westen das Meer der Sieben Winde, über das von Norden die Thorwaler kommen |
+
+#### Wo du bist
+
+<figure class="karte">
+<img src="welt/karte/albernia.svg" alt="Kartenausschnitt: Albernia hervorgehoben an der Westküste des Mittelreichs, mit Havena an der Mündung des Großen Flusses; im Norden Nostria, im Süden Windhag.">
+<figcaption>Albernia im Westen des Mittelreichs. <a href="welt/karte/mittelreich.svg">Das ganze Reich</a></figcaption>
+</figure>
+
+Albernia ist das westlichste Land des Reiches, und das Meer ist überall zu spüren: im Wind, der vom **Meer der Sieben Winde** heranzieht, im Regen, der selten lange ausbleibt, und im Nebel, der morgens über den Wiesen liegt. Im Süden fließt der **Große Fluss** durch die letzte Strecke seines langen Weges und mündet bei **Havena** ins Meer; im Norden bildet der **Tommel** die Grenze zu Nostria. Dazwischen liegt ein nasses, fruchtbares Land aus Weiden, Seen wie dem **Schleiensee** und dem **Waller**, Mooren wie der **Muhrsape** und dichten Wäldern. Vor der Küste liegen die Inseln **Ila** und **Eiras**.
+
+Das Hinterland ist Bauern- und Viehland. Rinder grasen auf saftigen Wiesen, die Dörfer liegen weit auseinander, und wer von Havena landeinwärts reist, folgt der Straße über **Abilacht** zur **Reichsstraße**, die nach Honingen und weiter in die Nordmarken führt. Abseits davon beginnen Wälder, durch die man besser nicht ohne Not geht: allen voran der **Farindelwald** zwischen Winhall und Honingen.
+
+#### Land und Leute
+
+##### Stolz, beharrlich, gesellig
+
+Die Albernier gelten als stolz, beharrlich und gesellig, und sie lieben ihr Land mit einer Hartnäckigkeit, die Fremde manchmal für Starrsinn halten. Viele haben rotes Haar, ein Erbe der Thorwaler, die seit Jahrhunderten an dieser Küste handeln, rauben und sich niederlassen. Man trinkt gern, singt gern und streitet gern, am liebsten alles zugleich. Lieder spielen hier eine große Rolle: das **Lied vom Farindelwald** kennt jedes Kind, und Trinklieder wie **Das Feuer von Prem** singen Albernier und Thorwaler gleichermaßen, nur in verschiedenen Tonlagen.
+
+Albernia ist eine alte Provinz. Schon im Jahr 705 vor Bosparans Fall machte ein Horaskaiser im **Dekret von Abilacht** das Land um Honingen, das man gerade den Orks entrissen hatte, zu einem eigenen Fürstentum. Diese lange Geschichte vergessen die Albernier nie, und sie erinnern andere gern daran, besonders Gäste aus Gareth.
+
+##### Das Haus Bennain
+
+Seit Jahrhunderten stellt das Haus **Bennain** die Fürsten Albernias. Die Albernier tragen ihre Abstammung im Namen: *ui* heißt „Sohn des“, *ni* „Tochter des“. Fürst **Cuanu ui Bennain**, Anfang vierzig, regiert seit 983 BF von Havena aus. Er ist ein erfahrener Kämpfer und ein geschickter Diplomat, und seine Gemahlin **Idra** stammt aus dem nordmärkischen Haus **Elenvina**. Ihre älteste Tochter **Emer** wurde vor zwei Jahren beim großen Kaiserturnier in Gareth mit dem Kronprinzen **Brin** verlobt. Ganz Albernia ist darauf stolz: Eines Tages, so rechnet man in jeder Schenke vor, wird eine Bennain Kaiserin sein. In Havena hat man der Prinzessin zu Ehren eine Brücke gebaut, die **Prinzessin-Emer-Brücke**, so hoch, wie man noch keine gesehen hat.
+
+Zu den großen Namen des Landes gehört auch das Haus **Conchobair** aus Winhall. Sein berühmtester Sohn, **Raidri Conchobair**, gilt als einer der besten Schwertkämpfer Aventuriens; er hat in jungen Jahren das Kaiserturnier gewonnen und ist zurzeit mit dem Expeditionsschiff **Seeadler** weit im Osten unterwegs. Seefahrer aus dem Haus **Sanin**, dem die Inseln Ila und Eiras gehören, segeln mit ihm.
+
+##### Havena und die Flut
+
+Havena ist eine der großen Städte Aventuriens, und sie trägt eine Wunde. Im Jahr 702 BF erschütterte ein Seebeben die Küste, und eine gewaltige Flut zerstörte fast die ganze Stadt, mit ihr den alten Fürstenpalast. Was damals versank, ist bis heute die **Unterstadt**: halb im Wasser stehende Viertel aus Ruinen, Kanälen und Stegen, in denen die Ärmsten wohnen und die Schmuggler ihre Geschäfte machen. Darüber wurde eine neue, prächtigere Stadt gebaut, und der Fürst residiert in einem neuen Palast.
+
+Seit der Flut begegnen die Havener **Efferd** eher mit Demut als mit Begeisterung. Seine Kirche ist in der Stadt mächtig, und kein Kapitän läuft aus, ohne geopfert zu haben. Regiert wird Havena nicht vom Fürsten allein: Der **Rat der Kapitäne** und ein Ältestenrat haben in der Stadt viel zu sagen, und seit einigen Jahrzehnten auch ein Parlament aus Gilden und Tempeln.
+
+Und eines sollte jeder Zauberkundige wissen, bevor er das Stadttor durchschreitet: In Havena ist **Magie verboten**, und das seit rund vierhundert Jahren. Damals hatte ein Magier namens **Altumarn** die Macht in der Stadt an sich gerissen; als man ihn los war, löste man die Magierakademie auf und verbot das Zaubern. Das Verbot gilt bis heute, und die Stadtwache nimmt es ernst.
+
+##### Feen und der Flussvater
+
+Albernia ist ein Land, in dem die Grenze zur Anderswelt dünn ist. Viele Wälder, Quellen und Seen gelten als Wohnstätten von Feen oder als Tore in ihre Reiche, und die Bauern wissen genau, an welchem Hügel man nachts nicht vorbeigeht. Der **Farindelwald** soll einer Fee namens **Farindel** gehören; dort wird kein Baum gefällt, der Boden ist voller Heilkräuter, und wer den Weg verlässt, kommt manchmal nicht wieder.
+
+Am Unterlauf des Großen Flusses verehrt man den **Flussvater**, ein uraltes Wesen, das im Strom haust oder vielleicht der Strom selbst ist. Die Gelehrten streiten, ob er eine Fee, ein Elementarwesen oder ein Diener Efferds ist; die Fischer streiten darüber nicht, sie opfern ihm. Am **Tag des Flussvaters**, dem 5. Efferd, feiert man ihn in Havena und an den Ufern mit Gaben und Festen. Man erzählt, er habe Efferd die Gefolgschaft verweigert, als der Gott Havena in die Fluten riss.
+
+##### Städte und Orte
+
+- **Havena** ist Hafenstadt, Fürstensitz und Tor zum Westmeer, mit Werften, Fischmarkt, Kontoren großer Handelshäuser und einer lebhaften Unterwelt. Halb versunken liegt die **Unterstadt**, darüber die prächtige Neustadt und der **Fürstenpalast**.
+- **Honingen** ist nach Havena die größte Stadt des Landes und war früher zweimal ihre Hauptstadt. Hier gibt es einen großen Viehmarkt; berühmt sind die Honinger Würste, Kerzen und das Honinger Papier.
+- **Abilacht**, eine kleine Reichsstadt zwischen saftigen Wiesen, liegt unter einem Burgfelsen an der Kreuzung von Reichsstraße und Havena-Straße. Sie ist ein Pilgerort, denn hier wurde der Ingerimm-Heilige **Rhys der Schnitter** geboren.
+- **Winhall** am Tommel ist Reichsstadt und Grenzstadt zu Nostria und den Nordmarken, Stammsitz des Hauses Conchobair. Eine Garde wacht hier am Fluss.
+- Die Inseln **Ila** und **Eiras** vor der Küste sind seit Generationen Lehen des Seefahrergeschlechts **Sanin**; ein Teil der kaiserlichen Flotte liegt hier vor Anker.
+- Der **Farindelwald** ist der unheimlichste Wald Albernias. Im Wald liegen die Ruinen eines zerstörten Travia-Klosters.
+
+##### Freunde und Feinde
+
+| Wer | Verhältnis |
+|---|---|
+| **Thorwaler** | alte Nachbarn übers Wasser; man handelt, trinkt und singt mit ihnen und vergisst doch nie, dass ihre Vorfahren die Küste geplündert haben |
+| **Nordmarken** | mächtiger Nachbar flussaufwärts; durch die Ehe des Fürsten mit Idra aus dem Haus Elenvina eng mit Albernia verbunden |
+| **Nostria** | kleines Königreich jenseits des Tommel, mit dem man Handel treibt und an dessen Grenze Winhall Wache hält |
+| **Windhag** | die neue Markgrafschaft im Süden, dünn besiedelt, voller Schmuggler und Strandräuber |
+| **Gareth** | fern, aber bald durch eine Bennain auf dem Thron verbunden, wie die Albernier hoffen |
+| **Magier** | in Havena unerwünscht; wer zaubert, landet vor dem Richter |
+
+<div class="geschichte" markdown="1">
+
+##### Der Krug für den Flussvater
+
+Am Morgen des fünften Efferd stand Niamh ni Cathal mit ihrem Großvater am Ende des Fischersteges, und das Wasser des Großen Flusses war so grau wie der Himmel.
+
+„Den guten Krug“, sagte der Alte. „Nicht den mit dem Sprung.“
+
+Niamh holte den guten Krug. Sie war zwölf und fand das Ganze ein wenig albern. In der Neustadt, wo die Kaufleute wohnten, lachte man über die Fischer aus der Unterstadt, die einem Wesen im Fluss Bier schenkten, als wäre es ein Nachbar. Der Efferd-Geweihte am Hafen lachte nicht, aber er schaute weg, wenn er an den Stegen vorbeiging.
+
+Der Großvater nahm den Krug, hielt ihn über das Wasser und sprach leise etwas, das Niamh nicht verstand. Es war Albernaigh, die alte Sprache, die außer den Alten kaum noch jemand richtig konnte. Dann goss er das Bier langsam in den Fluss.
+
+„Warum eigentlich?“, fragte Niamh. „Efferd ist doch der Gott des Wassers. Warum nicht ihm?“
+
+Der Alte sah lange auf den Strom. Hinter ihnen ragten die Mauern der versunkenen Häuser aus dem Wasser, schwarz und mit Muscheln bewachsen, und zwischen ihnen schaukelten die Boote.
+
+„Meine Urgroßmutter hat es mir erzählt“, sagte er. „Als die Flut kam, damals, ist das ganze Meer in die Stadt gestiegen. Die Kirchen sind eingestürzt, der Palast ist verschwunden, und die Leute sind in den Gassen ertrunken wie Katzen im Sack. Efferd hat es so gewollt, sagen die Geweihten. Wir hätten ihn erzürnt.“ Er stellte den leeren Krug auf die Planken. „Aber der Fluss, Kind, der Fluss hat nicht mitgemacht. Der Flussvater hat sich geweigert. Wer an diesem Tag in einem Boot auf dem Strom war statt auf dem Meer, der hat überlebt. Unsere Familie war auf dem Strom.“
+
+Niamh sah ins Wasser. Für einen Augenblick glaubte sie, tief unten etwas Grünes schimmern zu sehen, wie Licht durch Laub.
+
+„Und Efferd?“, fragte sie leiser.
+
+„Dem opfern wir auch. Im Tempel, mit allen anderen. Man legt sich nicht mit dem Meer an, wenn man davon lebt.“ Er grinste, und seine Zahnlücken zeigten sich. „Aber das Bier, das bekommt der, der uns gerettet hat.“
+
+Als sie den Steg zurückgingen, kam ihnen ein Kaufmann aus der Neustadt entgegen, in feinem Mantel, einen Krug unter dem Arm. Er nickte dem Großvater zu, ein wenig verlegen, und ging an ihnen vorbei bis ans Ende des Steges.
+
+Niamh drehte sich nicht um. Aber sie hörte das Plätschern, als das Bier in den Fluss lief.
+
+</div>
+
+#### Am Spieltisch
+
+**Herkunft:** Helden aus Albernia nutzen das Porträt [Herkunft: Mittelländer](#herkunft-mittellaender). Sie sind heimatverbundener und abergläubischer als andere Mittelländer: Sie kennen Feenhügel, Flussgeister und Trinklieder, und sie halten das eigene Fürstenhaus für mindestens so wichtig wie den Kaiser.
+
+**Gut für:** Hafen- und Schmugglerabenteuer in Havena, Begegnungen mit Feen und Flusswesen, Seefahrt im Westmeer, Kontakte zu Thorwalern, Hofgeschichten rund um das Haus Bennain und die Verlobung der Prinzessin.
+
+**Typische Helden aus Albernia:** Krieger und Söldner aus den Fürstentruppen, Barden mit einem Kopf voller Lieder, Diebe und Streuner aus der Unterstadt von Havena, Efferd-Geweihte, Jäger und Waldläufer aus dem Seenland. Magier und Magiedilettanten aus Albernia gibt es, doch in Havena behalten sie ihre Gabe für sich.
+
+**Stimmung:** Nebel, Regen und Meer, Lieder in der Schenke und leise Furcht vor dem Wald. Albernia verbindet raue Seefahrt mit Märchenstimmung: Hinter jedem See kann ein Feentor liegen, und in jeder Hafenkneipe sitzt jemand, der mehr weiß, als er sagt.
+
+**Gerüchte und Aufhänger** (W6):
+
+1. In der Unterstadt von Havena treibt eine Leiche zwischen den Ruinen, in deren Tasche ein Zauberstab steckt. Die Stadtwache sucht nun den Magier, der gegen das Verbot verstoßen haben soll, und hält sich an den Nächstbesten.
+2. Ein Holzfäller ist aus dem Farindelwald zurückgekehrt und behauptet, nur eine Nacht fort gewesen zu sein. Sein Dorf hat ihn seit sieben Jahren vermisst.
+3. Am Tag des Flussvaters hat ein Fischer einen goldenen Becher aus dem Strom gezogen. Seitdem bleiben die Netze aller anderen leer, und das Dorf will, dass er ihn zurückgibt.
+4. Ein Thorwaler Kapitän in Havena behauptet, Fürstin Ruada ni Bennain habe seinen Vorfahren vor langer Zeit im Zweikampf besiegt und ihm dabei ein Erbstück abgenommen. Er will es zurück, und er hat Freunde mitgebracht.
+5. Für die Hochzeit der Prinzessin Emer mit dem Kronprinzen, die in einigen Jahren stattfinden soll, sucht der Hof schon jetzt nach einem Geschenk, das Gareth beeindruckt. Es soll etwas sein, das man auf den Inseln vor der Küste findet.
+6. An der Prinzessin-Emer-Brücke wurden nachts Arbeiter gesehen, wo längst keine mehr arbeiten sollten. Niemand weiß, wer sie bezahlt.
+
+**Sprache und Namen:** Man spricht **Garethi** in der albernischen Mundart, die Alten auch noch **Albernaigh**. Namen sind kurz und klangvoll: *Cuanu*, *Emer*, *Invher*, *Ruadh*, *Raidri*, *Niamad*, *Deirdre*, *Fianna*, *Connair*, *Bedwyr*. Abstammung zeigt man mit *ui* (Sohn des) und *ni* (Tochter des): *Cathal ui Bennain*, *Niamh ni Cathal*; Adlige auch nach ihrer Burg: *Raidri Conchobair*.
+
+**Flüche und Sprüche:** „Efferd nimmt, Efferd gibt.“ – „Bei den Feen!“ – „Gib dem Flussvater, was ihm gehört.“
+
+---
+
+<a id="provinz-windhag"></a>
+
+### Windhag – Kreidefelsen, Flotte und Drachenwind
+
+<small class="kapitelnav">[↑ Inhalt](#inhalt) · [↑ Das Mittelreich](#region-mittelreich) · [→ Almada](#provinz-almada)</small>
+
+> *„Neue Mark, neues Wappen, neuer Herr. Die Klippen sind dieselben, der Wind ist derselbe, und wenn ein Schiff auf die Felsen läuft, ist es auch dasselbe.“*
+> — ein Fischer aus der Gegend von Triveth
+
+| | |
+|---|---|
+| **Hauptstadt** | Harben, Festungsstadt an den Küstenklippen |
+| **Weitere Städte** | Kyndoch am Großen Fluss, der Flottenstützpunkt Triveth; sonst nur kleine Orte wie Arvun, Kellun und Schattengrund |
+| **Herrschaft** | Markgrafschaft Windhag, eben erst von Kaiser Hal gegründet; bis ein Markgraf benannt ist, verwaltet sie der kaiserliche Kronverweser **Gerfried von Vairningen** |
+| **Bevölkerung** | wenige Mittelländer in Fischerdörfern, Häfen und Tälern, vielfach albernischer Prägung; in der Wildnis Goblins, Grolme und Orks vom Stamm der Ramuchai |
+| **Glaube** | die Zwölfe, an der Küste vor allem **Efferd**; in Harben stehen Tempel von Efferd, Praios und Rondra |
+| **Landschaft** | die kahlen **Windhagberge** aus Kreide und Kalk, steile Küstenklippen, im Osten die **Flachsteine**, im Norden das Ufer des Großen Flusses |
+| **Handel** | Fisch, Kreide, am Großen Fluss Obst, Wein, Korn und Holz; dazu Schmuggel aller Art |
+| **Nachbarn** | Albernia im Norden, die Nordmarken im Osten, Almada im Südosten, das Liebliche Feld im Süden, im Westen das Meer der Sieben Winde |
+
+#### Wo du bist
+
+<figure class="karte">
+<img src="welt/karte/windhag.svg" alt="Kartenausschnitt: Windhag hervorgehoben an der Westküste südlich von Albernia und des Großen Flusses, mit den Windhagbergen; im Süden das Liebliche Feld.">
+<figcaption>Windhag an der Westküste des Mittelreichs. <a href="welt/karte/mittelreich.svg">Das ganze Reich</a></figcaption>
+</figure>
+
+Windhag ist das Bergland zwischen dem Unterlauf des **Großen Flusses** und dem **Meer der Sieben Winde**, südlich von Albernia. Den größten Teil nehmen die **Windhagberge** ein, deren helle Felsen an der Küste steil ins Meer stürzen. Im Süden bilden sie die Grenze zum Lieblichen Feld, im Osten gehen sie in die **Flachsteine** über. Die Berge sind arm: Vor Urzeiten haben Zwerge hier geschürft, doch die Sage erzählt, der Drache **Pyrdacor** habe im Krieg gegen die Zwerge alles Erz aus dem Gebirge gerissen. Seitdem bestehen die Windhagberge fast nur noch aus Kreide und Kalkstein, und die Zwerge sind fort.
+
+Wege gibt es wenige. Die **Klippenstraße** zieht sich an der Küste entlang, von Grangor im Lieblichen Feld über **Harben** nach **Triveth**; dort beginnt der **Schattengrundpass**, der durch die Berge ins Landesinnere führt. Im Norden, am Großen Fluss, ist das Land milder; hier wachsen Obst und Wein. Alles dazwischen ist Wildnis: Wald, Schluchten, Geröll und Täler, in die selten ein Steuereintreiber kommt.
+
+#### Land und Leute
+
+##### Eine Mark aus dem Nichts
+
+Jahrhundertelang war Windhag eine Grafschaft des **Herzogtums Nordmarken**, sein einziger Zugang zum Meer. Gegründet hat sie die Nordmarken nicht: Vor langer Zeit gab es hier ein eigenes Königreich **Windehag**, und die Bauern in den Tälern waren immer recht eigenständig. Die meisten Adelsfamilien wurden erst spät hier belehnt oder hierher versetzt, und das Volk hat nie vergessen, dass die Herren von auswärts kamen.
+
+Nun hat Kaiser **Hal** die Grafschaft aus den Nordmarken gelöst und zur **Markgrafschaft** erhoben, die ihm unmittelbar untersteht. Warum, darüber wird gestritten. In Elenvina hört man, der Kaiser habe die Nordmarken schwächen wollen, und Herzog **Jast Gorsam** sei darüber tief verstimmt. Andere meinen, Hal habe dem Herzog einen Gefallen getan: Der teure Flottenstützpunkt in Harben kostete die Nordmarken mehr, als er einbrachte. Einen Markgrafen hat der Kaiser noch nicht benannt. Bis dahin führt ein **Kronverweser**, **Gerfried von Vairningen**, die Geschäfte, und jeder Ritter im Land fragt sich, wem er im nächsten Jahr Treue schwören wird.
+
+Das neue Wappen zeigt auf Blau einen silbernen **Westwinddrachen** und eine silberne **Bireme**: Drache und Schiff, die beiden Dinge, die Windhag ausmachen.
+
+##### Harben und die Westflotte
+
+Als im Jahr 702 BF die Große Flut den Hafen von Havena zerstörte, brauchte das Reich einen neuen Stützpunkt am Westmeer. Es fand ihn in **Harben**. Die Stadt klebt in Terrassen an den Kreidefelsen, dort, wo die **Bleiche** durch eine enge Klamm, die **Tiefe Bresche**, ins Meer stürzt. Mauern, Türme und Hafenanlagen machen sie zu einer der stärksten Festungen der Küste. Seither liegt hier die kaiserliche **Westflotte**, und wer im Windhag herrscht, wird traditionell auch zum **Admiral** im Westmeer ernannt.
+
+Harben ist eine Stadt der Seeleute und Seesoldaten. Hunderte Matrosen und Seekrieger liegen hier, dazu Axtkämpfer, die die Mauern halten. Ein zweiter Flottenstützpunkt ist **Triveth** weiter nördlich an der Küste. Wer im Windhag Arbeit sucht, findet sie am ehesten auf einem kaiserlichen Schiff.
+
+##### Strandräuber und Schmuggler
+
+Die Küste ist lang, die Flotte ist klein, und die Dörfer sind arm. Darum ist im Windhag die **Strandpiraterie** zu Hause: Wenn ein Schiff im Sturm auf die Klippen läuft, gehört das Strandgut, so sehen es die Fischer, dem, der es zuerst holt. Auf dem Großen Fluss und über die Grenze zum Lieblichen Feld blüht der **Schmuggel**, und so mancher Ort sieht ehrbarer aus, als er ist.
+
+##### Die Wildnis
+
+Wo die Dörfer aufhören, gehört das Land Räubern und Tieren. In den Bergen hausen **Goblins** und **Grolme**, kleine, geizige Bergwesen, die mit allem handeln, was glänzt. Im Bergland streifen Orks vom Stamm der **Ramuchai** umher. Und über den Klippen kreisen **Westwinddrachen**, die schnellsten Flieger unter den Drachen: Sie sprechen nicht und zaubern nicht, aber ihr Feueratem kann ein Schiff in Brand setzen. Man erzählt, ein junger Westwinddrache lasse sich mit Magie zum Reittier abrichten. Wer das versuchen will, sollte vorher sein Testament machen.
+
+##### Städte und Orte
+
+- **Harben** ist Hauptstadt, Festung und Kriegshafen. Unterstadt, Oberstadt und Kriegshafen ziehen sich in Terrassen die Klippen hinauf; vor der Stadt ragt die Felsklippe **Schamaschtus Horn** aus dem Meer. Gehandelt wird Fisch und Kreide.
+- **Kyndoch** am Südufer des Großen Flusses ist die größte Stadt im Norden der Mark. Thorwaler haben sie vor Jahrhunderten auf den Ruinen einer bosparanischen Siedlung gegründet. Ihr Hafen lebt vom Handel mit Obst, Wein, Korn und Holz, und vom Schmuggel. Eine Fähre führt hinüber in die Nordmarken. Die Kyndocher wirken anständiger, als sie sind.
+- **Triveth** liegt am Meer, wo die Klippenstraße endet und der Schattengrundpass beginnt, und ist Stützpunkt der Westflotte.
+- Die **Klippenstraße** und der **Schattengrundpass** sind die einzigen festen Wege durch die Mark. Wer sie verlässt, ist auf Ziegenpfade und Ortskundige angewiesen.
+- Der **Windhager Wald** und die Täler der Windhagberge sind Räuberland, in dem selbst die Axtkämpfer aus Harben nur in größeren Trupps unterwegs sind.
+
+##### Freunde und Feinde
+
+| Wer | Verhältnis |
+|---|---|
+| **Nordmarken** | die alten Herren; der Herzog grollt über den Verlust, und mancher Ritter im Windhag hält ihm noch insgeheim die Treue |
+| **Albernia** | Nachbar im Norden, mit dem man die Sprache teilt und den Großen Fluss |
+| **Liebliches Feld** | Nachbar im Süden; über die Grenze geht viel Schmuggelware und manches Misstrauen |
+| **Thorwaler** | Händler und Piraten zugleich; sie haben einst Kyndoch gegründet, und ihre Schiffe sind an der Küste ein vertrauter, nicht immer willkommener Anblick |
+| **Westwinddrachen** | die Herren der Klippen; Fischer und Hirten fürchten sie mehr als jeden Steuereintreiber |
+| **Orks und Goblins** | ungebetene Mitbewohner der Berge, die sich holen, was die Dörfer nicht verteidigen |
+
+<div class="geschichte" markdown="1">
+
+##### Das Licht auf dem Kliff
+
+Der Sturm kam in der dritten Nacht nach dem neuen Mond, und mit ihm kam das Schiff.
+
+Ailsa sah es vom Kliff aus, als ein Blitz die Bucht erhellte: eine Kogge mit zerrissenem Segel, die viel zu nah an den Felsen trieb. Neben ihr stand ihr Onkel Fergus mit der Laterne, und hinter ihm die halbe Dorfgemeinschaft, die Hände in den Ärmeln, die Haken und Seile schon über der Schulter.
+
+„Nicht“, sagte Ailsa.
+
+Fergus sah sie nicht an. Er hob die Laterne. Ein Licht auf dem Kliff, dort wo kein Hafen war: Für einen Kapitän im Sturm sah das aus wie die Einfahrt nach Triveth. Er würde darauf zuhalten. Und dann würde er auf die Bänke laufen, und was am Morgen an den Strand gespült wurde, gehörte dem Dorf. So war es immer gewesen. So hatte es auch Ailsas Vater gehalten, bis zu dem Winter, in dem das Meer ihn selbst geholt hatte.
+
+„Da sind Menschen drauf“, sagte Ailsa.
+
+„Da sind immer Menschen drauf.“ Fergus' Stimme war rau. „Und hier sind auch Menschen. Hast du gezählt, was in den Vorratskammern liegt? Der Kronverweser will Abgaben, der neue Herr wird mehr wollen. Wovon sollen wir zahlen? Von Kreide?“
+
+Unten in der Bucht krachte etwas. Die Kogge hatte gedreht, sie hielt auf das Licht zu.
+
+Ailsa riss ihm die Laterne aus der Hand. Sie war schneller als er, sie war immer schneller gewesen, und sie rannte den Pfad entlang, nach Norden, das Licht hoch über dem Kopf. Hinter ihr schrien die Männer. Sie rannte, bis ihre Lungen brannten, bis zu der Stelle, wo die Klippen zurückwichen und eine kleine Kiesbucht freigaben, in der ein Schiff auflaufen konnte, ohne zu zerbrechen. Dort blieb sie stehen und schwenkte die Laterne, wieder und wieder.
+
+Die Kogge folgte ihr. Am Morgen lag sie schief im Kies, mit gebrochenem Ruder, aber ganz. Ihre Leute standen nass und zitternd am Strand.
+
+Es war ein Versorgungsschiff der Westflotte. Ein Offizier mit verbundenem Arm ließ sich die Geschichte zweimal erzählen, von Ailsa und von den Seeleuten, die das Licht gesehen hatten. Dann sah er zu den Männern des Dorfes hinüber, die oben am Kliff standen und nicht herunterkamen.
+
+„In Harben suchen sie Leute, die die Küste kennen“, sagte er zu Ailsa. „Lotsen. Es zahlt nicht viel. Aber es zahlt jeden Monat.“
+
+Ailsa sah zu ihrem Onkel hinauf. Fergus stand lange da. Dann drehte er sich um und ging ins Dorf zurück.
+
+Im nächsten Frühjahr fuhren drei junge Leute aus dem Dorf auf kaiserlichen Schiffen. Ein Licht auf dem Kliff hat seither niemand mehr gesehen. Jedenfalls sagt das jeder.
+
+</div>
+
+#### Am Spieltisch
+
+**Herkunft:** Helden aus Windhag nutzen das Porträt [Herkunft: Mittelländer](#herkunft-mittellaender). Sie sind ärmer, rauer und weniger obrigkeitsgläubig als die meisten Mittelländer; mit Schmugglern, Seeleuten und dem Meer kennen sie sich aus, mit Burgen und Hofzeremoniell kaum.
+
+**Gut für:** Küsten- und Schmugglerabenteuer, Strandraub und Schiffbruch, Dienst auf der Westflotte, Wildnisreisen durch die Berge, Begegnungen mit Drachen, Goblins und Grolmen, Intrigen um die Frage, wer der erste Markgraf wird.
+
+**Typische Helden aus Windhag:** Söldner und Krieger aus der Besatzung Harbens, Seeleute, Diebe und Streuner aus Schmugglerfamilien, Jäger und Waldläufer aus den Bergtälern, Efferd-Geweihte, Abenteurer, die es auf Drachengold abgesehen haben.
+
+**Stimmung:** Wind, Salz und Kreidestaub. Windhag ist Grenzland ohne festen Herrn: Die alte Ordnung ist fort, die neue noch nicht da, und dazwischen tun die Leute, was sie immer getan haben. Abenteuer hier sind rau, einsam und oft eine Frage des Gewissens.
+
+**Gerüchte und Aufhänger** (W6):
+
+1. Ein nordmärkischer Ritter im Windhag hat dem Kronverweser den Eid verweigert. Gerfried von Vairningen sucht Leute, die ihn zur Vernunft bringen, ohne dass Blut fließt und der Herzog in Elenvina einen Vorwand bekommt.
+2. Über dem Schattengrundpass ist ein Westwinddrache gesichtet worden, der einen Reiter trug. Niemand weiß, wer so etwas kann.
+3. In Kyndoch ist eine Kiste mit kaiserlichen Siegeln aufgetaucht, die nie in Harben angekommen ist. Der Schmuggler, der sie verkauft hat, will nicht sagen, woher sie stammt, und ist seit gestern verschwunden.
+4. Grolme aus den Bergen bieten in Triveth altes Zwergenwerkzeug zum Tausch an. Sie behaupten, es gebe in den Windhagbergen doch noch eine Mine, die Pyrdacor übersehen hat.
+5. Ein Dorf an der Küste bittet um Schutz vor Orks. Die Orks behaupten, das Dorf habe ihnen das Strandgut eines Wracks gestohlen, und eigentlich haben beide recht.
+6. In Harben werden Lotsen und Kundschafter gesucht, um die Küste neu zu vermessen. Ein Kapitän aus dem Lieblichen Feld will für dieselben Karten das Doppelte zahlen.
+
+**Sprache und Namen:** Man spricht **Garethi**, meist in der albernischen Mundart, in Harben auch mit nordmärkischem Klang. Namen sind albernisch oder mittelländisch: *Fergus*, *Ailsa*, *Radulf*, *Gerfried*, *Magnus*, *Rianod*, *Brannoc*, *Wiltrud*; Adlige nennen sich nach ihrem Lehen: *Magnus von Werenhag*.
+
+**Flüche und Sprüche:** „Bei Efferds Bart!“ – „Was der Strand bringt, gehört dem Strand.“ – „Kreide und Wind, mehr gibt's nicht im Windhag.“ – „Neuer Herr, alte Klippen.“
+
+---
+
+<a id="provinz-almada"></a>
+
+### Almada – Wein, Pferde und heißes Blut
+
+<small class="kapitelnav">[↑ Inhalt](#inhalt) · [↑ Das Mittelreich](#region-mittelreich) · [→ Weiden](#provinz-weiden)</small>
+
+> *„Ein Almadaner vergisst drei Dinge nie: seine Familia, sein Pferd und eine Beleidigung. Alles andere kann bis nach der Weinlese warten.“*
+> — Sprichwort aus dem Yaquirtal
+
+| | |
+|---|---|
+| **Hauptstadt** | Punin am Yaquir |
+| **Weitere Städte** | Ragath, die Wehrhafte, am Yaquir; Taladur, die Stadt der Türme |
+| **Herrschaft** | Königreich Almada als Provinz des Mittelreichs; König von Almada ist Kaiser **Hal** selbst, an seiner Stelle regiert ein **Kronverweser** von Punin aus |
+| **Bevölkerung** | Almadaner, ein Mischvolk aus alten Siedlern und Tulamiden; Tulamiden und Novadis in Punin, fahrende Zahori, Zwerge an den Bergrändern, Auelfen im Yaquirtal |
+| **Glaube** | die Zwölfe, mit besonderer Hingabe **Rahja**; in Punin der Haupttempel der **Boron**-Kirche; einige Novadis beten zu Rastullah |
+| **Landschaft** | das warme, fruchtbare Tal des **Yaquir**, umrahmt vom Ambossgebirge im Norden, dem Eisenwald im Nordwesten und dem **Raschtulswall** im Osten; im Süden Hügelland bis an die Wüste Khôm |
+| **Handel** | Wein, Pferde, Weizen und Obst, Bausch (Baumwolle), Tuche und Samt, Spitzen, Metallwaren, Papier, Tabak |
+| **Nachbarn** | der Kosch im Norden, Garetien im Nordosten, Aranien jenseits des Raschtulswalls im Osten, die Novadis der Khôm im Süden, das Liebliche Feld im Südwesten, Windhag im Westen, die Nordmarken im Nordwesten |
+
+#### Wo du bist
+
+<figure class="karte">
+<img src="welt/karte/almada.svg" alt="Kartenausschnitt: Almada hervorgehoben im Süden des Mittelreichs am Yaquir, mit Punin; im Osten Amboss und Raschtulswall, im Südwesten das Liebliche Feld mit Vinsalt.">
+<figcaption>Almada im Süden des Mittelreichs. <a href="welt/karte/mittelreich.svg">Das ganze Reich</a></figcaption>
+</figure>
+
+Almada ist das Land am Oberlauf des **Yaquir**, bevor der Strom ins Liebliche Feld weiterzieht. Nördlich ragt das **Ambossgebirge** auf, im Nordwesten der **Eisenwald**, und im Osten trennt der gewaltige **Raschtulswall** das Land vom Fürstentum Aranien und den Tulamidenlanden. Dazwischen liegt ein warmes, sonniges Tal, in dem Weizen, Obst und Bausch gedeihen und an jedem Südhang Reben stehen. Die Dörfer sind klein und durch Pfade und gepflasterte Wege verbunden; dazwischen liegen Weiler, Einzelhöfe und Gestüte.
+
+Nach Süden wird das Land trockener und hügeliger, bis es an die **Khôm** stößt, die Wüste der Novadis. Diese Grenze ist eine offene Wunde: Hier stehen die Burgen des **Almadaner Gürtels**, eine Kette alter Grenzfestungen, die man auch die Steinerne Wacht am Yaquir nennt. Einige von ihnen gehören schon längst nicht mehr dem Reich.
+
+#### Land und Leute
+
+##### Das Land des Mondes
+
+Der Name Almada ist tulamidisch und bedeutet „Land des Mondes“. Lange bevor Gareth groß wurde, herrschten hier tulamidische Emire, dann kamen die Horas-Kaiser aus Bosparan, und aus beiden Völkern wurden die **Almadaner**. Man sieht es ihnen an: Sie sind dunkler als andere Mittelländer, haben schwarzes oder dunkelbraunes Haar, braune Augen, schmale Nasen und scharf geschnittene Gesichter. Hin und wieder kommt ein blondes oder blauäugiges Kind zur Welt, und die Großmütter sagen dann, das sei das alte Blut.
+
+Seit den Anfängen des Mittelreichs ist Almada ein **Königreich**, und seit Kaiser **Raul** trägt der Kaiser selbst die Krone von Almada. Lange Zeit hatte das Land dennoch eigene Fürsten in Punin. Seit 983 BF aber behalten die Kaiser alle Titel für sich und schicken einen **Kronverweser**, der in ihrem Namen regiert. Nicht jedem Almadaner gefällt das, denn man war immer stolz auf ihre Eigenständigkeit, und es gab Zeiten, in denen sie Gareth offen die Stirn boten.
+
+##### Familia und Querella
+
+Almadaner gelten als leichtlebig, offenherzig und gastfreundlich, und sie feiern gern und laut. Aber in Fragen der Ehre verstehen sie keinen Spaß. Was in Almada zählt, ist die **Familia**: die Sippe, die von einem **Soberan** oder einer **Soberana** mit fast unbegrenzter Macht geführt wird. Wer einen Almadaner beleidigt, beleidigt seine ganze Familia, und aus einem Wort beim Wein kann ein Streit werden, der Generationen überdauert. Die Almadaner nennen das **Querella**, und im schlimmsten Fall endet sie in **Blutrache**.
+
+Almada ist ein Land der Reiter. Die Pferdezucht ist berühmt, und jedes Jahr werden die Herden vieler Gestüte auf die **Ebene der 1000 Pferde** im Yaquirtal getrieben, um dort einige Monde zu weiden. Die schwere Reiterei aus Ragath gehört zu den gefürchtetsten des Reiches, und in den Städten gibt es Fechtschulen, in denen junge Adlige lernen, ihre Ehre mit der Klinge zu verteidigen.
+
+##### Die Göttin der Reben
+
+Nirgends im Mittelreich hat **Rahja** so viele Anhänger wie hier. Die Göttin des Weines, der Liebe und der Pferde passt zu Almada wie der Mond zur Nacht. Ab dem 15. Travia, wenn die Lese vorbei ist, feiert jedes Dorf sein eigenes **Weinfest**, und Besucher kommen von weit her, um von Fest zu Fest zu ziehen. Die Praios-Geweihten sehen das mit Stirnrunzeln, die Almadaner mit vollem Becher.
+
+Auf den Straßen begegnet man den **Zahori**, fahrendem Volk mit Planwagen und Pferden, das noch mehr tulamidisches Blut hat als die Almadaner. Sie sind berühmt für ihre Musik, ihre Pferde und ihre Wahrsagekunst mit den Inrah-Karten, und auf Almadanisch nennt man jeden Wahrsager und jeden Zauberer einfach einen „Zahori“. Viele Bauern misstrauen ihnen, weil sie keinem Herrn gehören. Ihre Fehden tragen die Zahori ebenso unerbittlich aus wie die Familias.
+
+##### Die Grenze im Süden
+
+Almada ist ein Grenzland. Im Süden leben die **Novadis**, die Rastullah anbeten und deren Kalif die Khôm beherrscht. Vor gut siebzig Jahren, im Jahr 926 BF, besiegte **Kalif Malkillah II.** die Almadaner in der **Schlacht von Yrosien**, und die Reichsmark **Amhallas** zwischen den Amhallassih-Kuppen und dem Yaquir ging an das Kalifat verloren. Den Titel eines Grafen von Amhallas gibt es noch; das Land dazu nicht. Die Wunde schmerzt, und in jeder Familia gibt es jemanden, der davon träumt, es zurückzuholen. Bis dahin handelt man mit den Novadis, wenn es sich lohnt, und kämpft gegen sie, wenn sie über die Grenze kommen.
+
+##### Städte und Orte
+
+- **Punin** ist eine der größten Städte des Mittelreichs und eine der ältesten Aventuriens, Reichsstadt am Yaquir und Tor zum Süden. Hoch über der Stadt thront auf dem Goldacker die **Eslamidische Residenz**, der Palast der Könige von Almada mit dem **Almadinthron** und einer der größten Kuppeln des Kontinents. Über den Fluss führt die **Kaiser-Raul-Brücke**.
+- Am **Platz des Schweigens** in Punin steht das **Gebrochene Rad**, ein riesiger schwarzer Tempel, mehr als achtzehnhundert Jahre alt und Haupttempel der Boron-Kirche; ihr Oberhaupt, der **Rabe von Punin**, residiert hier. Gegenüber leuchtet der **Regenbogentempel** der Tsa.
+- Die **Akademie der Hohen Magie** in Punin, gegründet vor über sechzehnhundert Jahren von einem Horas-Prinzen, ist die angesehenste Magierakademie Aventuriens und der Sitz der Grauen Gilde. Ihre Magier forschen über die Grundlagen der Magie; sie gelten als ungeheuer belesen und ein wenig weltfremd, und ihre Bibliothek ist legendär.
+- **Ragath**, die Wehrhafte, liegt siebzig Meilen flussaufwärts von Punin. Sie ist die zweitgrößte Stadt des Landes, Garnison schwerer Reiterei und umgeben von Bauschfeldern.
+- **Taladur** im Westen ist die Stadt der Streittürme: Die herrschenden Familias wohnen in Wohntürmen und sind so heillos zerstritten, dass „Taladurer Eintracht“ im ganzen Land ein Witz ist. Hier wird Eisen, Kupfer und Silber verarbeitet, und der Ingerimm-Tempel ist der wichtigste der Stadt.
+- Die **Ebene der 1000 Pferde** im Yaquirtal ist das Herz der Pferdezucht; wenn die Herden kommen, sieht man bis zum Horizont nichts als Pferderücken.
+
+##### Freunde und Feinde
+
+| Wer | Verhältnis |
+|---|---|
+| **Gareth** | der ferne Kaiser, der zugleich König von Almada ist und doch nie hier wohnt; man ist treu, aber nicht gern bevormundet |
+| **Liebliches Feld** | Nachbarn mit gleichem Blut, gleichem Wein und alten Rechnungen; an der Grenze gibt es immer wieder Händel |
+| **Novadis** | Feinde im Süden, die Amhallas genommen haben, und zugleich Handelspartner, deren Pferde und Waren man schätzt |
+| **Zahori** | fahrende Nachbarn; geliebt für ihre Musik, gefürchtet für ihre Karten, misstraut für ihre Freiheit |
+| **Kosch und Zwerge** | ruhige Nachbarn im Norden; Zwergenwerk aus dem Amboss wird in Almada hoch geschätzt |
+| **Aranien** | jenseits des Raschtulswalls; ein reiches, seit 995 BF eigenständiges Fürstentum mit tulamidischer Kultur, mit dem man über die Pässe Handel treibt |
+
+<div class="geschichte" markdown="1">
+
+##### Der dritte Becher
+
+Auf dem Weinfest des Dorfes stand der Tisch der Familia Corvalán genau zwanzig Schritt von dem der Familia Ordaz entfernt. Das war kein Zufall. Der Dorfschulze hatte die Entfernung am Morgen mit einem Seil abgemessen.
+
+Seit dreiundvierzig Jahren sprachen die beiden Familias nicht miteinander. Niemand wusste mehr genau, warum. Die Corvaláns sagten, ein Ordaz habe damals ein Pferd gestohlen. Die Ordaz sagten, das Pferd sei ihnen geschuldet gewesen. Seither hatte es zwei Tote gegeben, ein abgebranntes Kelterhaus und eine geplatzte Verlobung, und jedes Jahr beim Weinfest den abgemessenen Abstand.
+
+Domna Rahjalina Corvalán, siebzehn Jahre alt, saß am Ende ihres Tisches und sah hinüber, zu Migel Ordaz, der am Ende des anderen Tisches saß und herübersah. Sie hatten einander im Frühjahr kennengelernt, an einem Bach zwischen den Weinbergen, wo keiner von beiden hätte sein dürfen.
+
+Ihre Großmutter, die Soberana, hob den ersten Becher auf Rahja. Alle tranken. Den zweiten auf die Familia. Alle tranken. Den dritten Becher, so war es Brauch, durfte jeder einem Menschen widmen, den er ehren wollte.
+
+Rahjalina stand auf. Am Tisch der Corvaláns verstummten die Gespräche. Am Tisch der Ordaz auch. Sie nahm ihren Becher, ging die zwanzig Schritt über den Platz, und niemand hielt sie auf, weil niemand glauben konnte, was er sah. Vor Migel blieb sie stehen und hob den Becher.
+
+„Dem Mann“, sagte sie laut, „dessen Großvater meinem Großvater unten am Bach das Leben gerettet hat. Im Jahr, bevor das Pferd verschwand.“
+
+Es war still. Dann stand am Tisch der Ordaz ein uralter Mann auf, gestützt auf einen Stock: Migels Großvater. Er sah lange zur Soberana hinüber.
+
+„Wer hat dir das erzählt, Kind?“
+
+„Eine Zahori“, sagte Rahjalina. „Sie hat es in den Karten gesehen. Und dann hat sie mir gesagt, ich solle meinen Großvater fragen, bevor er stirbt. Das habe ich getan.“
+
+Die Soberana saß sehr gerade. Dann griff sie nach ihrem eigenen Becher, stand auf, und ging, langsam und ohne Hast, die zwanzig Schritt über den Platz.
+
+Die Querella dauerte noch drei Jahre, denn so schnell vergisst man in Almada nichts. Aber im vierten Jahr gab es auf dem Weinfest nur noch einen Tisch.
+
+</div>
+
+#### Am Spieltisch
+
+**Herkunft:** Helden aus Almada nutzen das Porträt [Herkunft: Mittelländer](#herkunft-mittellaender). Sie sind lebhafter, stolzer und empfindlicher in Ehrenfragen als andere Mittelländer, und an Stelle des Lehnsherrn steht für sie die eigene Familia an erster Stelle.
+
+**Gut für:** Mantel-und-Degen-Geschichten mit südlichem Temperament, Familienfehden und Weinfeste, Grenzabenteuer gegen Novadis, Gelehrten- und Magierabenteuer in Punin, Pferdediebstahl und Zahori-Weissagungen.
+
+**Typische Helden aus Almada:** Krieger und Reiter aus Ragath, Fechter aus verarmten Familias, Magier der Akademie der Hohen Magie, Rahja- und Boron-Geweihte, Söldner von der Südgrenze, Barden und Diebe aus Punin. Zahori-Helden passen als Barden, Streuner oder Magiedilettanten.
+
+**Stimmung:** Sonne, Staub und Wein, Lauten am Abend und ein Messer im Gürtel. Almada ist ein Land der großen Gefühle: Liebe, Stolz und Rache liegen hier dicht beieinander, und der Feind von heute kann der Schwager von morgen sein.
+
+**Gerüchte und Aufhänger** (W6):
+
+1. Zwei Familias in Taladur haben eine Brücke zwischen ihren Türmen gebaut, um einander leichter angreifen zu können. Jetzt will die eine die Brücke abreißen, und die andere wirbt Söldner an, um das zu verhindern.
+2. Von der Ebene der 1000 Pferde ist ein Rappe verschwunden, für den ein Soberan ein Vermögen bezahlt hat. Die Spur führt zu einem Zahori-Lager, aber vielleicht nur, weil jemand das so wollte.
+3. Ein Novadi-Händler in Punin bietet eine Karte der alten Reichsmark Amhallas an, auf der ein vergrabener Kriegsschatz eingezeichnet ist. Drei Familias haben schon Interesse angemeldet.
+4. Ein Eleve der Akademie der Hohen Magie ist aus der Bibliothek verschwunden, mit einem Buch, das es offiziell nicht gibt. Die Akademie möchte beides zurück, und zwar diskret.
+5. Eine Grenzburg des Almadaner Gürtels hat seit einem Mond keine Nachricht mehr geschickt. Der Kronverweser sucht Freiwillige, die nachsehen.
+6. In einem Dorf am Yaquir ist der neue Wein vergoren, bevor er im Fass war. Die Rahja-Geweihte spricht von einem Zeichen der Göttin, der Winzer von Sabotage durch die Nachbarn.
+
+**Sprache und Namen:** Man spricht **Garethi** in der almadanischen Mundart, die weich und schnell klingt; viele verstehen auch **Tulamidya**. Adlige werden mit *Dom* und *Domna* angeredet. Namen: *Rahjada*, *Migel*, *Solivai*, *Lorenzino*, *Madalena*, *Ludovigo*, *Rahjalina*, *Salatori*; Familiennamen wie *Harmamund*, *da Vanya*, *von Rebenthal*, *Corvalán*.
+
+**Flüche und Sprüche:** „Bei Rahjas Reben!“ – „Die Familia vergisst nicht.“ – „Erst der Wein, dann der Streit.“ – „Das klären wir im Morgengrauen.“
+
+---
+
+<a id="provinz-weiden"></a>
+
+### Weiden – Bären, Ritter und lange Winter
+
+<small class="kapitelnav">[↑ Inhalt](#inhalt) · [↑ Das Mittelreich](#region-mittelreich) · [→ Greifenfurt](#provinz-greifenfurt)</small>
+
+> *„In Gareth redet man von Ehre. Bei uns hält man sie, auch wenn keiner zusieht. Hier sieht nämlich meistens keiner zu.“*
+> — ein alter Ritter aus Bärwalde
+
+| | |
+|---|---|
+| **Hauptstadt** | Trallop am Neunaugensee |
+| **Weitere Städte** | Baliho, Auen, Menzheim, Nordhag, Salthel |
+| **Herrschaft** | Herzogtum Weiden; Herzog **Waldemar von Löwenhaupt**, genannt **der Bär** |
+| **Bevölkerung** | Mittelländer, dünn verteilt auf Dörfer und Höfe; Auelfen in den Wäldern, ein paar Zwerge |
+| **Glaube** | die Zwölfe, allen voran **Rondra**; dazu Travia an jedem Herd und Firun bei Jägern und Holzfällern |
+| **Landschaft** | dunkle Wälder, Heiden und Weiden am Pandlaril; im Westen der Finsterkamm, im Osten die Rote und die Schwarze Sichel |
+| **Handel** | Rinder, Pferde, Holz und Holzkohle, Leinen und Wolltuch, Met, Bienenwachs, Fisch aus dem Neunaugensee |
+| **Nachbarn** | das Orkland im Nordwesten, die Elfenlande und das Nebelmoor im Norden, das Bornland im Nordosten, Tobrien im Osten, Darpatien im Süden, Greifenfurt im Südwesten |
+
+#### Wo du bist
+
+<figure class="karte">
+<img src="welt/karte/weiden.svg" alt="Kartenausschnitt: Weiden hervorgehoben im Norden des Mittelreichs, zwischen dem Finsterkamm im Westen und der Roten Sichel im Osten; im Norden die Salamandersteine.">
+<figcaption>Weiden im Norden des Mittelreichs. <a href="welt/karte/mittelreich.svg">Das ganze Reich</a></figcaption>
+</figure>
+
+Weiden ist die nördlichste Provinz des Reiches, und man merkt es. Die Winter sind lang, der Schnee liegt bis in den Tsa-Mond, und die Wälder stehen so dicht, dass man von einem Dorf zum nächsten oft einen ganzen Tag lang keinen Himmel sieht. Die Lebensader des Landes ist der **Pandlaril**. Er sammelt das Grünwasser, das Braunwasser und das Rotwasser, fließt an **Baliho** vorbei nach Norden und mündet bei **Trallop** in den **Neunaugensee**, einen See so groß, dass man an trüben Tagen das andere Ufer nicht sieht.
+
+Im Westen steigt der **Finsterkamm** auf, ein kahler, zerklüfteter Wall, hinter dem die Orks wohnen. Im Osten trennen die **Rote Sichel**, die **Schwarze Sichel** und die **Drachensteine** Weiden von Tobrien. Dazwischen liegen Heiden wie die **Hollerheide**, Wiesen voller Vieh und Wälder mit Namen wie **Bärnwald**, **Wulfenhain** und **Hexenhain**, die nicht zufällig so heißen. Nördlich des Finsterbachs beginnt das **Nebelmoor**, und dahinter fängt das Land an, das den Elfen gehört.
+
+#### Land und Leute
+
+##### Das Herzogtum Rohals
+
+Weiden ist älter als sein Name. Schon zu Zeiten der Horas-Kaiser lag in Baliho der Sitz eines eigenen Königreichs, später herrschten hier Herzöge über das Land am Pandlaril. Das Herzogtum Weiden, wie man es heute kennt, schuf im Jahr **472 BF** der Reichsbehüter **Rohal der Weise** mit dem **Weidener Erlass**: Er teilte das Land in die Grafschaften **Baliho**, **Bärwalde** und **Sichelwacht** und setzte **Selinde von Weidenau** als erste Herzogin ein. Die Weidener erzählen noch heute von ihr, als sei sie die Großmutter eines jeden Dorfes.
+
+Seit Generationen stellt das Haus **Löwenhaupt** die Herzöge. Seit 981 BF regiert **Waldemar von Löwenhaupt**, den alle nur **den Bären** nennen. Er ist ein breiter, harter Mann um die Mitte vierzig, gerecht und schwer zu erweichen, und höfisches Getue ist ihm ein Gräuel. Wo andere Fürsten mit Zierdegen gehen, trägt er einen Zweihänder, den er **Windsturm** nennt. Gleich im ersten Jahr seiner Herrschaft führte er einen Strafzug gegen Orkhorden, die den Westen des Landes heimsuchten. Seine Gemahlin ist **Yolina von Aralzin**.
+
+##### Ritter, wie sie im Buche stehen
+
+Nirgends im Reich nimmt man das Rittertum so ernst wie in Weiden. Ein Weidener Ritter hält sein Wort, schützt seine Bauern, ehrt Rondra und dient seiner Dame, und er tut das nicht, weil es in den Büchern steht, sondern weil es hier oben ohne diese Tugenden niemand lange macht. Weiden ist auch die Heimat des alten **Minnesangs**: Lieder, in denen ein Ritter einer Dame dient, die er nicht haben kann, und daran wächst statt zu verzweifeln. Wer in Gareth als Minnesänger auftritt, behauptet gern, er habe in Weiden gelernt.
+
+Der Landadel ist zahlreich, stolz und oft arm. Viele Ritter besitzen kaum mehr als ein festes Haus, ein Pferd und ein Schwert. Im Jahr 969 BF haben die verarmten Landedlen im **Landrechtsbund** durchgesetzt, dass ihre Stimme am Herzogshof gehört wird, und darauf sind sie bis heute stolz.
+
+##### Bauern, Vieh und Bären
+
+Die meisten Weidener sind Bauern und Viehzüchter. Auf den Weiden am Pandlaril grasen große Rinderherden, und die Bauern halten die **Nordmähne**, ein genügsames, kräftiges Zugpferd. Die Leute gelten als fromm, wortkarg und schwer zu beeindrucken; sie sagen lieber nichts als etwas Falsches, und wenn ein Weidener „Mag sein“ sagt, hat er schon zugestimmt.
+
+Der **Bär** ist das Wappentier des Landes: Ein silberner Bär auf Grün steht im Wappen des Herzogtums, darüber die Bärenkrone. Bären gibt es in den Wäldern reichlich, ebenso Wölfe, Luchse und Wildschweine. Die Jagd ist für viele Familien keine Liebhaberei, sondern Fleisch für den Winter.
+
+##### Die Orks hinter dem Finsterkamm
+
+Weiden ist Grenzland. Immer wieder sind Orks über den Finsterkamm gekommen, und manchmal waren es nicht nur Räuberbanden, sondern ganze Heere: Im Jahr **601 BF** stand eine Orkhorde vor Trallop und belagerte die Stadt, bis Herzogin **Odila** sie vertrieb. Seither sind an der Grenze **Wehren** entstanden, feste Höfe, Türme und Burgen, deren Leute gewohnt sind, bei jedem Hornstoß das Vieh hereinzutreiben. Im Westen Weidens gilt: Wer nicht auf seine Nachbarn zählen kann, zählt nicht lange.
+
+##### Schatten im Wald
+
+Das Verhältnis zu den Elfen ist gespannt. Vor rund dreißig Jahren, zwischen 963 und 969 BF, drangen Holzfäller und Bauern in Elfenwälder ein und erschlugen dort viele Auelfen; die Weidener reden nicht gern darüber, die Elfen vergessen es nicht. Und wo Wald und Moor so nah sind, ist auch der Aberglaube nicht weit: Im Jahr 982 BF geriet eine Hexenjagd außer Kontrolle, und am Ende brannten zwei Menschen auf dem Scheiterhaufen. Seitdem achtet man genauer darauf, wen man eine Hexe nennt, jedenfalls laut.
+
+##### Städte und Orte
+
+- **Trallop**, die Herzogstadt, liegt auf vier Inseln in der Mündung des Pandlaril am Südufer des Neunaugensees. Brücken und Kanäle verbinden die Stadtteile, die Häuser sind spitzgiebelig, und auf vielen Dächern nisten Störche. Drei Festungen bewachen die Stadt: die **Bärenburg**, Sitz des Herzogs, die **Alte Veste**, einst die Burg der Grafen, und die **Halle der Orkenwehr**, Torburg und Rondratempel zugleich. Auch der Rondra-Orden **vom Donner** unterhält hier ein Haus.
+- **Baliho** am Zusammenfluss von Pandlaril und Rotwasser ist die zweite Stadt des Landes und Sitz des Grafen. Sie zerfällt in zwei Hälften: oben die ummauerte **Grafenstadt**, unten die offene Südstadt, das **Ochsenviertel**, wo die Rinderbarone herrschen, Viehhändler um Herden feilschen und der Branntwein in Strömen fließt. In der Grafenstadt steht eine Eiche, die angeblich tausend Jahre alt ist.
+- **Auen** im Süden hat schon einmal Geschichte gesehen: In den Magierkriegen wurde hier die **Nebelschlacht von Auen** geschlagen.
+- **Menzheim** und **Nordhag** sind Landstädtchen mit Markt, Tempel und Stadtmauer, um die herum sich das Land der Umgebung sammelt.
+- **Salthel** war einst Sitz der Herzog-Wahrer, die das Land vor Rohals Zeiten regierten.
+- Das **Nebelmoor** jenseits des Finsterbachs ist weit, gefährlich und oft in Dunst gehüllt. Torfstecher wagen sich an seine Ränder, Reisende ins Svelltland nehmen den kürzeren Weg mittendurch, wenn sie sich trauen.
+
+##### Freunde und Feinde
+
+| Wer | Verhältnis |
+|---|---|
+| **Orks** | der alte Feind jenseits des Finsterkamms; jede Generation hat ihren Orkenwinter erlebt |
+| **Auelfen** | Nachbarn in den Wäldern, seit den Übergriffen vor dreißig Jahren misstrauisch; man geht sich aus dem Weg |
+| **Bornland** | Nachbar im Nordosten; Händler und Jäger kommen über die Grenze, man versteht sich auf Kälte und Wald |
+| **Tobrien** | jenseits der Sicheln, ebenso fromm und wehrhaft; man achtet sich |
+| **Garetien** | der Hof in Gareth ist für Weidener zu laut, zu bunt und zu weit weg; den Kaiser ehrt man trotzdem |
+| **Rondra-Kirche** | die wichtigste Kirche im Land; ihre Geweihten sitzen an jeder Burgtafel |
+
+<div class="geschichte" markdown="1">
+
+##### Das Lied für Frau Gerlinde
+
+Wunnemar von Hollerau war neunzehn, hatte ein geerbtes Kettenhemd, ein Pferd mit einem schiefen Huf und eine Laute, die er besser spielte, als er das Schwert führte. Und er hatte Frau Gerlinde gesehen, die Gemahlin seines Lehnsherrn, beim Erntefest auf Burg Dornfeld, wie sie einem Bettler mit eigener Hand Brot reichte.
+
+Seitdem dichtete er.
+
+Es war ein ordentliches Weidener Minnelied, sieben Strophen lang, und es kam darin weder Gerlindes Name vor noch etwas, wofür ihn ihr Gemahl hätte erschlagen müssen. Es ging um eine Dame, die wie ein Licht im Winter war, und um einen Ritter, der dieses Licht nicht berühren, aber bewachen wollte. Wunnemar fand es gut. Er feilte drei Monde daran.
+
+Am Abend, an dem er es vortragen wollte, kam ein Bote auf einem schäumenden Pferd. Orks am Rand des Wulfenhains, sechs Höfe westlich, ein Gehöft brannte schon. Ritter Hagen von Dornfeld stand von der Tafel auf, sah über die Köpfe seiner Leute und blieb bei Wunnemar hängen.
+
+„Du kennst den Weg über die Furt?“
+
+„Ja, Herr.“
+
+„Dann reitest du voraus und warnst die Höfe am Bach. Wir kommen nach.“
+
+Wunnemar ließ die Laute auf der Bank liegen.
+
+Er ritt die Nacht durch, hämmerte an sechs Türen, half einer Bäuerin, ihre Kinder auf den Heuwagen zu heben, und stand im Morgengrauen mit zwei Knechten und einer Mistgabel an der Furt, als die ersten Orks aus dem Nebel kamen. Es waren nur fünf. Es reichte trotzdem, um ihm den linken Arm aufzuschlitzen, bevor Hagens Reiter über den Hügel kamen.
+
+Drei Tage später saß er wieder in der Halle von Dornfeld, den Arm verbunden, die Laute auf den Knien. Er konnte sie nicht spielen. Er versuchte es trotzdem nicht.
+
+Frau Gerlinde kam zu ihm herüber, eine Schale Met in der Hand. „Man sagt, Ihr hättet ein Lied geschrieben.“
+
+Wunnemar wurde rot bis unter die Haare. „Es ist nicht fertig, Herrin.“
+
+„Nein?“ Sie stellte die Schale neben ihn. „Mir hat die Bäuerin vom Bachhof erzählt, wie es geht. Ein Ritter, der nachts durch den Wald reitet, damit andere ihr Licht behalten.“ Sie lächelte, nicht spöttisch. „Ich finde, es ist sehr fertig.“
+
+Ihr Gemahl, am Kopf der Tafel, hob den Becher in Wunnemars Richtung und trank. Mehr sagte er nie dazu. In Weiden war das genug.
+
+</div>
+
+#### Am Spieltisch
+
+**Herkunft:** Helden aus Weiden nutzen das Porträt [Herkunft: Mittelländer](#herkunft-mittellaender). Sie sind schweigsamer, frommer und abgehärteter als die meisten Mittelländer; Rittertugend ist für sie keine Floskel, und die Wildnis kennen sie aus eigener Anschauung.
+
+**Gut für:** Abenteuer in tiefen Wäldern, Orküberfälle und Grenzwacht, Rittergeschichten mit Minne und Ehrenhändeln, Spuk und Aberglaube in abgelegenen Dörfern, Viehtrecks und Händel unter Rinderbaronen.
+
+**Typische Helden aus Weiden:** Krieger und Ritter ohne Lehen, Jäger und Waldläufer, Rondra- und Travia-Geweihte, Söldner aus den Grenzwehren, Barden mit Minneliedern im Gepäck, Magiedilettanten aus Walddörfern, die gut daran tun, ihre Gabe zu verbergen.
+
+**Stimmung:** Rau, ehrlich und ein wenig düster. Weiden ist das Land, in dem Heldentugenden noch etwas bedeuten, weil man sie täglich braucht. Lagerfeuer, Schnee, Hörnerklang am Waldrand und eine Burgtafel, an der keiner viel redet.
+
+**Gerüchte und Aufhänger** (W6):
+
+1. Ein Bär, groß wie ein Ochse, reißt in Bärwalde Vieh und lässt sich von keinem Jäger stellen. Die Bauern halten ihn für verflucht, der Baron will sein Fell für die Halle.
+2. Im Ochsenviertel von Baliho streiten zwei Rinderbarone um eine Weide am Rotwasser. Beide werben Leute an, die mit einem Schwert umgehen können.
+3. Am Finsterkamm brennen nachts Feuer an Stellen, wo seit Jahren keine mehr brannten. Ein Grenzritter sucht Kundschafter, die hinübergehen.
+4. Ein Elf ist in einem Walddorf aufgetaucht und verlangt die Herausgabe eines Hains, den die Bauern vor dreißig Jahren gerodet haben. Er gibt ihnen bis zum nächsten Vollmond.
+5. Ein Minnesänger behauptet, ein Lied über eine Dame am Herzogshof in Trallop sei gestohlen worden, und mit ihm ein Geheimnis, das in den Strophen verborgen ist.
+6. Ein Händler hat im Nebelmoor einen Pfad gefunden, der zwei Tage Weg spart. Seine Begleiter sind nicht mit ihm zurückgekommen.
+
+**Sprache und Namen:** Man spricht **Garethi** mit breitem, gemütlichem Weidener Klang. Namen sind altmodisch und kräftig: *Waldemar*, *Wunnemar*, *Grimmwulf*, *Emmeran*, *Odila*, *Walla*, *Selinde*, *Helmgard*; Adlige nennen sich nach ihrem Hof: *Hagen von Dornfeld*, *Wunnemar von Hollerau*.
+
+**Flüche und Sprüche:** „Rondra mit dir!“ – „Mag sein“ (heißt meistens: ja). – „Im Winter zählt man die Freunde“ (wer nur im Sommer hilft, ist keiner).
+
+---
+
+<a id="provinz-greifenfurt"></a>
+
+### Greifenfurt – Die Mark unter dem Greifen
+
+<small class="kapitelnav">[↑ Inhalt](#inhalt) · [↑ Das Mittelreich](#region-mittelreich) · [→ Darpatien](#provinz-darpatien)</small>
+
+> *„Der Greif hat die Stadt gegründet, Praios hält sie, und die Markgräfin sorgt dafür, dass die Äpfel reif werden. Mehr braucht man hier nicht.“*
+> — eine Marktfrau in Greifenfurt
+
+| | |
+|---|---|
+| **Hauptstadt** | Greifenfurt an der Breite |
+| **Weitere Städte** | Eslamsroden; sonst Dörfer, Burgen und Klöster |
+| **Herrschaft** | Markgrafschaft Greifenfurt; Markgräfin **Madalieb von Wertlingen** |
+| **Bevölkerung** | Mittelländer, wenige und weit verstreut; die Mark ist eine der am dünnsten besiedelten Provinzen des Reiches |
+| **Glaube** | die Zwölfe, mit großem Abstand voran **Praios**; Geweihte der Sonne sieht man hier öfter als irgendwo sonst außerhalb Gareths |
+| **Landschaft** | Wald, Heide und Flusstäler an Breite, Ange, Auer und Dergel; im Norden der Finsterkamm |
+| **Handel** | Holz, Steine, Erz, Loden, Most und Sirup |
+| **Nachbarn** | Andergast im Nordwesten, das Orkland im Norden, Weiden im Nordosten, Darpatien im Osten, Garetien im Süden, der Kosch im Südwesten |
+
+#### Wo du bist
+
+<figure class="karte">
+<img src="welt/karte/greifenfurt.svg" alt="Kartenausschnitt: Die Mark Greifenfurt hervorgehoben im Nordwesten des Mittelreichs, zwischen Weiden, dem Kosch und Andergast; im Norden der Finsterkamm.">
+<figcaption>Greifenfurt im Norden des Mittelreichs, zwischen Garetien und dem Finsterkamm. <a href="welt/karte/mittelreich.svg">Das ganze Reich</a></figcaption>
+</figure>
+
+Die Mark Greifenfurt liegt nördlich von Garetien, eingekeilt zwischen dem Kosch im Südwesten und Weiden im Nordosten. Nach Norden hin wird das Land rauer: Die Felder werden kleiner, die Wälder dichter, und am Horizont wächst der **Finsterkamm** auf, hinter dem das Orkland liegt. Das Land wird von Flüssen gegliedert, der **Breite**, der **Ange**, der **Auer** und der **Dergel**; an der Breite liegt die Hauptstadt, und von dort an ist der Fluss mit Kähnen befahrbar. Große Teile der Mark bedeckt der **Märkische Reichsforst**, ein Wald, der schon dem Namen nach dem Reich gehört.
+
+Durch die Mark führt die Reichsstraße nach Norden, und von ihr zweigt der **Saljethweg** ab, der in den Finsterkamm hinaufsteigt. Auf diesem Weg kommen Pilger, Holzfäller und Erzsucher, und manchmal kommen auf ihm auch Orks herunter.
+
+#### Land und Leute
+
+##### Die jüngste Mark des Reiches
+
+Greifenfurt ist als Markgrafschaft kaum zwanzig Jahre alt. Früher war das Land eine **Landgrafschaft** im Königreich Garetien; dazwischen lagen verstreute Güter des Hauses **Wertlingen**, die einst ein eigenes Fürstentum bildeten. Kaiser **Reto**, Hals Vater, ordnete in seiner großen Reichsreform um 981 BF den Norden neu: Das Wertlinger Fürstentum wurde aufgelöst und unter Greifenfurt, Garetien und Weiden aufgeteilt, und aus dem Greifenfurter Land wurde eine Mark, die die Grenze zum Orkland halten soll.
+
+Die erste Markgräfin ist **Madalieb von Wertlingen**, eine Frau in den Fünfzigern, besonnen und ohne Hang zum Prunk. Man erzählt, dass sie am liebsten selbst in ihrem Garten arbeitet und dass sie Bittsteller dort empfängt, mit Erde an den Händen. Ihr Sohn **Shazar** gilt als ihr Erbe. Nicht alle im Haus Wertlingen sind mit der Reform versöhnt: Der letzte Fürst der Wertlinger Lande, **Udalbert Ludolf von Wertlingen**, steht seither ohne Land da, und man nennt ihn spöttisch den **Fürsten ohne Land**.
+
+##### Die Stadt des Greifen
+
+Wie Greifenfurt entstand, weiß in der Mark jedes Kind. In grauer Vorzeit erschien Siedlern am Fluss ein **Greif** namens **Scraan** und befahl ihnen, eine Stadt und einen Tempel zu bauen. So entstand **Saljeth**. Orks eroberten die Stadt später, und Scraan half, sie zurückzugewinnen, bis ein Hohepriester der Orks ihn erschlug. Auf den Trümmern Saljeths wurde die Stadt neu gegründet und heißt seitdem nach Greif und Furt. Dass der Greif ein heiliges Tier des Praios ist, macht die Geschichte für die Greifenfurter nur noch wahrer.
+
+##### Das Land der Sonne
+
+Kaum irgendwo ist der Praiosglaube so stark wie hier. Der größte Tempel der Hauptstadt ist **Praios und seinem getreuen Diener Scraan** geweiht, die Geweihten predigen auf den Märkten, und in den Dörfern hält man sich eng an Gesetz und Ordnung. Oben im Finsterkamm, am Saljethweg, steht das **Kloster Arras de Mott**, das älteste Kloster des Praios-Ordens vom **Heiligen Hüter**, erbaut von dem heiligen Arras de Mott auf den Ruinen einer viel älteren Anlage. Auf seinem Grund wirkt ein Bann gegen die Magie: Wer dort einen Zauber sprechen will, merkt schnell, dass die Kraft ihm nicht gehorcht.
+
+Magier sind in der Mark entsprechend unbeliebt, und Hexen erst recht. Wer mit Zauberkraft geboren ist, tut gut daran, das für sich zu behalten oder fortzugehen.
+
+##### Hinterwäldler mit Rückgrat
+
+Außerhalb der Mark gelten die Greifenfurter als Hinterwäldler: ein wenig langsam, ein wenig stur, nicht sehr gesprächig. Die Greifenfurter selbst sehen das anders. Sie leben in einem kargen Land an einer gefährlichen Grenze, und sie tun es ohne Klage. Orküberfälle, besonders am Saljethweg, harte Winter und schlechte Böden gehören zum Leben wie der Sonntag zum Gottesdienst. Ein Greifenfurter sagt nicht viel, aber was er zusagt, das tut er.
+
+##### Städte und Orte
+
+- **Greifenfurt** liegt an und auf dem **Praiosberg** über der Breite. Oben auf dem Berg stehen Tempel und Herrensitze, unten am Fluss Hafen, Schifferstadt und das Viertel der Tuchweber. Hier werden Flöße und Kähne beladen, die Holz und Stein flussab tragen.
+- **Eslamsroden** ist der zweite größere Ort der Mark, eine Landstadt, deren Leute vom Holz und vom Ackerbau leben.
+- **Kloster Arras de Mott** im Finsterkamm ist Ziel von Pilgern und letzter Außenposten des Glaubens vor dem Orkland.
+- Der **Märkische Reichsforst** ist ein weiter, dunkler Wald voller Wild und Holz. Wer darin jagt oder Bäume schlägt, sollte wissen, wessen Recht er damit berührt.
+- Der **Saljethweg** führt von der Mark hinauf ins Gebirge. Wer ihn geht, ist entweder fromm, mutig oder dumm.
+
+##### Freunde und Feinde
+
+| Wer | Verhältnis |
+|---|---|
+| **Orks** | die Gefahr hinter dem Finsterkamm; Überfälle auf Gehöfte und Pilger sind keine Seltenheit |
+| **Praios-Kirche** | die eigentliche zweite Macht im Land; kein Markgraf regiert gegen sie |
+| **Haus Wertlingen** | die Herrscherfamilie, aber nicht ohne inneren Groll seit der Auflösung ihres alten Fürstentums |
+| **Andergast** | Nachbar im Nordwesten; Holzfäller und Jäger begegnen sich an der Grenze, nicht immer freundlich |
+| **Weiden** | Nachbar und Bruder in der Grenzwacht; man hilft sich, wenn die Orks kommen |
+| **Garetien** | das reiche Kernland im Süden, von dem die Mark einmal ein Teil war und wohin ihr Holz und Stein fließen |
+
+<div class="geschichte" markdown="1">
+
+##### Am Tor des Hüters
+
+Die Pilger waren vierzehn, als sie in Greifenfurt aufbrachen, und siebzehn, als sie den Saljethweg hinaufstiegen: Unterwegs hatten sich ihnen zwei Holzfäller angeschlossen und ein junger Mann mit einem langen Stab und einem Mantel voller Sterne, der sich Bosper nannte und Magier war.
+
+Die Geweihte Praiodane, die den Zug führte, hatte ihn am ersten Abend lange angesehen. „Du weißt, wohin wir gehen?“
+
+„Zum Kloster Arras de Mott.“
+
+„Und du weißt, dass dort keine Zauberei wirkt?“
+
+Bosper hatte genickt. „Darum gehe ich ja hin. Ich will sehen, wie das ist.“
+
+Die Pilger mieden ihn trotzdem. Eine alte Bäuerin schlug jedes Mal das Sonnenzeichen, wenn er an ihr vorbeiging.
+
+Am vierten Tag, einen halben Tag unterhalb des Klosters, kamen die Orks. Es waren sechs, und sie kamen von oben, zwischen den Felsen hervor, wo der Weg schmal wurde. Die beiden Holzfäller stellten sich mit ihren Äxten vor die Pilger. Praiodane hob ihre Stimme zu einem Gebet. Und Bosper hob seinen Stab, und ein greller Blitz fuhr dem ersten Ork ins Gesicht, dass er schreiend den Hang hinunterstürzte.
+
+Es war ein kurzer, hässlicher Kampf. Am Ende lagen drei Orks am Boden, die anderen waren geflohen, ein Holzfäller hatte eine Wunde am Bein, und niemand sonst war verletzt.
+
+Die alte Bäuerin sah Bosper an. Dann sah sie zu Praiodane. „Ist das recht, Ehrwürden? Dass uns ein Zauberer gerettet hat?“
+
+Praiodane schwieg einen Augenblick. „Praios hat jedem eine Gabe gegeben. Ob sie recht ist, entscheidet, wofür man sie gebraucht.“
+
+Am nächsten Mittag standen sie vor dem Klostertor. Bosper ging als Letzter hindurch. Auf der Schwelle blieb er stehen, hob den Stab und murmelte etwas. Nichts geschah. Nicht einmal ein Funke.
+
+Er lachte leise, erstaunt wie ein Kind. „Es ist, als hätte man plötzlich keine Hände mehr.“
+
+„So fühlen sich die meisten Menschen jeden Tag“, sagte Praiodane, „wenn ein Ork vor ihnen steht.“
+
+Bosper sah sie lange an. Dann lehnte er den Stab an die Mauer und half dem verletzten Holzfäller hinein.
+
+Auf dem Rückweg ging die alte Bäuerin neben ihm. Sie sagte kein Wort, aber sie schlug auch kein Sonnenzeichen mehr.
+
+</div>
+
+#### Am Spieltisch
+
+**Herkunft:** Helden aus Greifenfurt nutzen das Porträt [Herkunft: Mittelländer](#herkunft-mittellaender). Sie sind strenger im Glauben als die meisten Mittelländer, misstrauisch gegen Magie und an Kargheit und Grenzgefahr gewöhnt.
+
+**Gut für:** Grenzabenteuer gegen Orks, Pilgerreisen ins Gebirge, Geschichten um Glaube, Gesetz und Gewissen, Wildererjagden im Reichsforst, Adelshändel im Haus Wertlingen.
+
+**Typische Helden aus Greifenfurt:** Praios-Geweihte, Krieger aus der Grenzwacht, Jäger und Waldläufer, Söldner, die gegen Orks gekämpft haben; seltener Magier, die ihre Heimat verlassen mussten, um ihre Gabe ausbilden zu lassen.
+
+**Stimmung:** Karg, ernst und fromm. Greifenfurt ist das Land, in dem die Sonne viel gilt und die Nächte lang sind. Abenteuer leben hier vom Gegensatz zwischen strenger Ordnung und wilder Grenze und von der Frage, ob Gesetz und Gerechtigkeit immer dasselbe sind.
+
+**Gerüchte und Aufhänger** (W6):
+
+1. Ein Pilgerzug zum Kloster Arras de Mott ist nicht zurückgekehrt. Das Kloster sagt, er sei nie angekommen.
+2. Ein Greif soll über dem Praiosberg gesehen worden sein. Die Geweihten streiten, ob es ein Zeichen ist, und wofür.
+3. Im Märkischen Reichsforst verschwinden Förster. Der Verdacht fällt auf Wilderer, doch die Wilderer sagen, sie fürchten sich selbst.
+4. Ein Gefolgsmann des Fürsten ohne Land sucht verschwiegene Leute, die alte Urkunden aus einem Wertlinger Archiv holen sollen.
+5. Ein Floß mit Erz ist auf der Breite gestrandet, die Flößer sind fort, und auf den Stämmen sind Zeichen eingeritzt, die niemand lesen kann.
+6. Ein junges Mädchen aus einem Dorf an der Ange hat einen Stein schweben lassen. Die Eltern wollen es verstecken, der Dorfgeweihte will es nach Greifenfurt bringen.
+
+**Sprache und Namen:** Man spricht **Garethi**. Die Namen sind schlicht und oft fromm: *Praiodane*, *Praiomon*, *Gilborn*, *Madalieb*, *Bosper*, *Answald*, *Lechmin*, *Firnhilde*; Adlige nennen sich nach ihren Gütern: *Rudger von Breitenau*, *Lechmin von Angenau*.
+
+**Flüche und Sprüche:** „Praios sieht es!“ – „Bei Scraans Federn!“ – „Erst die Sonne, dann die Ernte“ (erst beten, dann arbeiten).
+
+---
+
+<a id="provinz-darpatien"></a>
+
+### Darpatien – Travias Land am Darpat
+
+<small class="kapitelnav">[↑ Inhalt](#inhalt) · [↑ Das Mittelreich](#region-mittelreich) · [→ Tobrien](#provinz-tobrien)</small>
+
+> *„In Rommilys gibt es zwei Herren: die Rabenmunds auf der Burg und Travia im Tempel. Wer klug ist, kommt mit beiden aus.“*
+> — ein Flussschiffer am Darpat
+
+| | |
+|---|---|
+| **Hauptstadt** | Rommilys am Darpat |
+| **Weitere Städte** | die Festungsstadt Wehrheim, Gallys, die Zwergenstadt Zwerch |
+| **Herrschaft** | Fürstentum Darpatien; Fürstin **Hildelind von Rabenmund** |
+| **Bevölkerung** | Mittelländer, zahlreich und dicht gesiedelt; Zwerge in Zwerch, Trolle und das wilde Bergvolk der Trollzacker in den Trollzacken |
+| **Glaube** | die Zwölfe, allen voran **Travia**, deren Haupttempel in Rommilys steht; Rondra in den Festungen |
+| **Landschaft** | fruchtbares Hügelland am Darpat und seinen Nebenflüssen, der See Ochsenwasser, im Osten die Trollzacken, im Norden die Schwarze Sichel |
+| **Handel** | Roggen, Gerste, Obst und Obstbrand, Darpatrinder, Fisch, Wein vom unteren Darpat, Silber aus Zwerch, Waffen aus Wehrheim, Pergament und Leder aus Rommilys |
+| **Nachbarn** | Weiden im Norden, Tobrien im Nordosten, Beilunk und Warunk im Osten, Perricum am Golf im Südosten, Garetien im Südwesten, Greifenfurt im Nordwesten |
+
+#### Wo du bist
+
+<figure class="karte">
+<img src="welt/karte/darpatien.svg" alt="Kartenausschnitt: Darpatien hervorgehoben im Osten des Mittelreichs, nordöstlich von Garetien am Darpat; im Süden Perricum am Golf von Perricum.">
+<figcaption>Darpatien im Osten des Mittelreichs, zwischen Garetien und den Trollzacken. <a href="welt/karte/mittelreich.svg">Das ganze Reich</a></figcaption>
+</figure>
+
+Darpatien liegt nordöstlich des garetischen Kernlands, und für viele Reisende ist es das Land, durch das man nach Osten muss. Sein Herz ist das Tal des **Darpat**, der hier mit Natter, Dergel und Gernat zusammenfließt und ab **Rommilys** mit Kähnen befahren wird, bis er weit im Süden bei Perricum ins Meer geht. Die Böden sind gut, die Dörfer stehen dicht, und zwischen Feldern, Obstgärten und Viehweiden liegen Burgen, Klöster und Landstädtchen. Mitten im Land glänzt das **Ochsenwasser**, ein großer See, an dem Fischer leben und nach dem eine Grafschaft heißt.
+
+Im Osten erheben sich die **Trollzacken**, ein Gebirge aus hellem Kalkstein, das bis an den Golf von Perricum reicht. Sein höchster Gipfel, die **Trollfaust**, ragt über zweitausend Schritt auf, und über den **Arvepass** geht es hinüber zu den Ländern am Ostrand des Reiches. Im Norden schließt die **Schwarze Sichel** Darpatien gegen Weiden und Tobrien ab.
+
+#### Land und Leute
+
+##### Ein altes Land
+
+Darpatien ist älter als das Mittelreich. Schon in bosparanischer Zeit war es ein Herzogtum, und es blieb dem Alten Reich treu bis zuletzt: In der Zweiten Dämonenschlacht, mit der die Herrschaft Bosparans endete, stand es auf der falschen Seite. Zur Strafe wurde das Herzogtum aufgelöst, und für fast acht Jahrhunderte waren seine Grafschaften Teil des Königreichs Garetien. Erst im Jahr **794 BF** schuf Kaiser **Bodar** das **Fürstentum Darpatien** neu und gab es dem Haus **Rabenmund**. Seither sind Darpatien und die Rabenmunds kaum voneinander zu trennen.
+
+Das Fürstentum gliedert sich in die Grafschaften **Wehrheim** und **Ochsenwasser**, die Landgrafschaft **Trollzacken** und das Land um die Hauptstadt.
+
+##### Das Haus Rabenmund
+
+Die Rabenmunds gehören zum höchsten Adel des Reiches, und sie wissen es. Die Mutter der Fürstin stammt aus dem Kaiserhaus, und die Verwandtschaft der Familie reicht bis an den Hof in Gareth. Seit 983 BF regiert Fürstin **Hildelind von Rabenmund**, eine blonde Frau mit grauen Augen, jetzt knapp vierzig, die selbst den Ritterschlag empfangen hat. Ihr Großvater, Fürst **Helmbrecht**, der über fünfzig Jahre regierte, bestimmte sie zu seiner Nachfolgerin, und das überraschte damals viele: Man hatte mit ihrem Bruder **Answin** gerechnet. Hildelinds Gemahl ist **Grabunz von Dargezin**.
+
+Answin von Rabenmund machte dafür am Hof Karriere. Er war Graf von Wehrheim und **Reichserzkanzler**, einer der mächtigsten Männer im Reich. Im Jahr **998 BF** verlor er diese Ämter und sitzt seither als Baron auf der kleinen Baronie Bröckling. In Darpatien redet man darüber nur hinter vorgehaltener Hand, und jeder hat eine andere Erklärung.
+
+##### Travias Stadt
+
+Darpatien ist das Land der **Travia**. In Rommilys steht seit 636 BF der **Friedenskaiser-Yulag-Tempel**, der Haupttempel ihrer Kirche, benannt nach dem Kaiser, der die Stadt einst gegründet hat. Dort wird der **Heilige Kessel** verwahrt, und Pilger aus dem ganzen Reich kommen, um vor ihm zu beten. Travias Gebote prägen den Alltag mehr als anderswo: Gastfreundschaft ist Pflicht, Treue in der Ehe Ehrensache, und wer einen Streit beilegen will, geht nicht zum Richter, sondern zuerst zum Traviageweihten.
+
+##### Festungen im Osten
+
+Darpatien ist aber nicht nur fromm, sondern auch wehrhaft. **Wehrheim**, schon in bosparanischer Zeit als Festung gegründet, bewacht die Straßen nach Osten und ist berühmt für seine Schmieden. Die Burgen an den Ausläufern der Trollzacken halten Wacht über ein Gebirge, in dem noch **Trolle** hausen und die **Trollzacker** leben, ein wildes, kaum gezähmtes Bergvolk. Die Bauern im Tal sind zufrieden, wenn beide in ihren Bergen bleiben.
+
+##### Städte und Orte
+
+- **Rommilys**, die Fürstenstadt am Darpat, ist eine der großen Städte des Reiches: Hafen, Märkte, Handwerkerviertel, der Hof der Fürstin und vor allem der Travia-Haupttempel. Ihre Pergamentmacher und Lederer sind weithin bekannt.
+- **Wehrheim** ist eine Festungsstadt aus alter Zeit, einst als **Veratia** gegründet, mit Mauern, Garnison, Schmieden und einem Tempel der Rondra.
+- **Gallys** sitzt auf einem Felsberg an der Reichsstraße und ist ein wichtiger Handelsplatz; Met und Honig von hier sind gesucht.
+- **Zwerch** am Ochsenwasser ist eine Stadt der Handwerker, in der viele Zwerge leben. In der Nähe liegen Silberminen, und Zwercher Pauken sind im ganzen Reich bekannt.
+- Das **Ochsenwasser** ist ein großer See mitten im Land, reich an Fisch und umgeben von Dörfern und Weiden.
+- Die **Trollzacken** sind hell, schroff und dünn besiedelt. Wer über den Arvepass reist, tut das in Gesellschaft.
+
+##### Freunde und Feinde
+
+| Wer | Verhältnis |
+|---|---|
+| **Travia-Kirche** | die Seele des Landes; Rommilys ist ihre Heimat, und die Fürstin hält sie in Ehren |
+| **Garetien** | der große Nachbar, zu dem Darpatien acht Jahrhunderte lang gehörte; man ist eng verbunden und ein wenig eifersüchtig |
+| **Trolle und Trollzacker** | die Unbekannten in den Bergen; man lässt sie in Ruhe, solange sie das Tal in Ruhe lassen |
+| **Zwerge** | geachtete Mitbürger in Zwerch, Silberschürfer und Handwerker |
+| **Tobrien** | Nachbar im Nordosten, dem einst die Grafschaft Oberdarpatien abgetreten wurde; man ist befreundet, aber nicht vergesslich |
+| **Hof in Gareth** | dort sitzt die Verwandtschaft der Rabenmunds, und dort wird über ihren Aufstieg und Fall entschieden |
+
+<div class="geschichte" markdown="1">
+
+##### Am Kessel
+
+Zwei Familien aus einem Dorf am Ochsenwasser standen vor dem Tempel, und sie standen so weit voneinander entfernt, wie es der Platz erlaubte. Auf der einen Seite der Müller Ulfried mit Frau und drei Söhnen, auf der anderen die Witwe Gerhild mit ihrer Tochter Alwine und einem Neffen, der aussah, als wolle er jemanden verprügeln.
+
+Der Streit war über ein Jahr alt. Es ging um ein Wehr am Bach, um Wasser, das der Mühle fehlte und Gerhilds Wiesen überschwemmte, um ein Kalb, das ertrunken war, und am Ende um so viele Worte, dass keiner mehr wusste, wer angefangen hatte. Der Dorfgeweihte hatte es versucht. Der Vogt hatte es versucht. Schließlich hatte der Dorfgeweihte gesagt: „Dann geht nach Rommilys. Vor den Kessel.“
+
+Nun waren sie hier, nach vier Tagen auf demselben Weg, in zwei Wagen, die nie nebeneinander fuhren.
+
+Mutter Traviane, die sie empfing, war eine kleine Frau mit Mehl an der Schürze. Sie hörte sich beide Seiten an, im Vorhof, unter dem großen Vordach, eine halbe Stunde lang. Dann nickte sie. „Gut. Morgen früh kocht ihr.“
+
+„Kochen?“, fragte der Müller.
+
+„Für die Pilger. Wir haben heute zweihundert im Haus. Ihr kocht gemeinsam die Morgensuppe. Ein Kessel, ein Feuer, ein Löffel zum Abschmecken.“ Sie lächelte. „Wenn sie gut wird, reden wir weiter.“
+
+Die Suppe wurde nicht gut. Ulfried wollte mehr Salz, Gerhild weniger. Der Neffe ließ die Zwiebeln anbrennen, ein Müllerssohn schüttete zu viel Wasser nach. Als die ersten Pilger kamen, war sie dünn und ein wenig bitter, und jeder Löffel ging über die Tische an Leute, die vier Tage gelaufen waren und sie trotzdem dankbar aßen.
+
+Am Ende des Morgens standen alle neun um den leeren Kessel, verschwitzt und rußig. Alwine, die Tochter, fing an zu lachen. Dann lachte ein Müllerssohn. Dann lachte auch Gerhild, gegen ihren Willen, und Ulfried brummte etwas, das fast ein Lachen war.
+
+„Na also“, sagte Mutter Traviane, die in der Tür stand. „Jetzt habt ihr einmal etwas zusammen verdorben. Das ist der Anfang. Morgen macht ihr es besser, und dann reden wir über das Wehr.“
+
+Sie blieben eine Woche. Die Suppe wurde jeden Tag ein wenig besser. Und auf dem Heimweg fuhren die beiden Wagen nebeneinander.
+
+</div>
+
+#### Am Spieltisch
+
+**Herkunft:** Helden aus Darpatien nutzen das Porträt [Herkunft: Mittelländer](#herkunft-mittellaender). Travias Gebote sitzen bei ihnen tiefer als bei anderen Mittelländern: Gastfreundschaft, Treue und Familie sind für sie keine Floskeln. Wer aus dem Adel kommt, steht fast immer in irgendeiner Beziehung zum Haus Rabenmund.
+
+**Gut für:** Pilgerfahrten und Tempelgeschichten, Adelsintrigen um das Haus Rabenmund, Flussreisen auf dem Darpat, Abenteuer in den Trollzacken, Händel zwischen Dörfern, die ein Travia-Geweihter schlichten soll.
+
+**Typische Helden aus Darpatien:** Travia- und Rondra-Geweihte, Krieger aus Wehrheim, Söldner, die an den Ostgrenzen gedient haben, Händler und Flussschiffer aus Rommilys, nachgeborene Adlige mit Rabenmund-Verwandtschaft, Jäger aus den Vorbergen der Trollzacken.
+
+**Stimmung:** Warm, bodenständig und doch voller Spannung. Darpatien ist das Land des Herdfeuers, aber über den Herdfeuern regiert ein Haus, das hoch gestiegen ist und dem das nicht immer genügt. Abenteuer leben hier vom Gegensatz zwischen friedlichem Alltag und großem Ehrgeiz.
+
+**Gerüchte und Aufhänger** (W6):
+
+1. Aus dem Friedenskaiser-Yulag-Tempel ist ein Opferteller verschwunden. Die Geweihten wollen keinen Lärm machen und suchen diskrete Helfer.
+2. Ein alter Bediensteter des früheren Reichserzkanzlers ist in Rommilys aufgetaucht und will um jeden Preis mit der Fürstin sprechen. Jemand will das verhindern.
+3. In den Trollzacken hat ein Hirte einen Troll gesehen, der Steine aufeinanderschichtet, als baue er eine Mauer. Die Bauern fürchten, er baue sie quer über ihren Pass.
+4. Die Silberminen bei Zwerch liefern weniger als sonst. Die Zwerge sagen, der Berg sei müde; der Vogt glaubt an Diebstahl.
+5. Fischer am Ochsenwasser ziehen nachts Netze ein, in denen etwas Großes gezerrt hat. Ein Kaufmann bietet gutes Geld für den, der es fängt.
+6. Ein Waffenschmied in Wehrheim sucht Begleiter für eine Lieferung Klingen nach Osten. Die Ladung ist wertvoller, als er zugibt.
+
+**Sprache und Namen:** Man spricht **Garethi**. Namen: *Hildelind*, *Helmbrecht*, *Ulfried*, *Gerhild*, *Alwine*, *Traviane*, *Randolph*, *Irmgard*; Adlige nennen sich nach ihren Gütern: *Randolph von Darpatfeld*, *Irmgard von Ochsenhag*.
+
+**Flüche und Sprüche:** „Travia schütze dein Haus!“ – „Bei Travias Gänsen!“ – „Wer am Feuer sitzt, streitet nicht“ (gesagt, wenn ein Streit zu weit geht).
+
+---
+
+<a id="provinz-tobrien"></a>
+
+### Tobrien – Wälder, Wölfe und das Schwert des Waidmanns
+
+<small class="kapitelnav">[↑ Inhalt](#inhalt) · [↑ Das Mittelreich](#region-mittelreich) · [→ Beilunk](#provinz-beilunk)</small>
+
+> *„In Gareth zählt man Ahnen. Bei uns zählt man Winter.“*
+> — tobrischer Volksmund
+
+| | |
+|---|---|
+| **Hauptstadt** | Ysilia am Yslisee, eine kleine Stadt um den Felsen des Herzogs |
+| **Weitere Städte** | die Hafenstadt Mendena an der Tobimora-Mündung, Ilsur auf zwei Inseln vor der Dogul-Mündung, Eslamsbrück |
+| **Herrschaft** | Herzogtum Tobrien unter Herzog **Kunibald von Ehrenstein**, der seit 981 BF regiert |
+| **Bevölkerung** | Mittelländer, die sich selbst Tobrier nennen; in den Drachensteinen einige zurückgezogene Erzzwerge |
+| **Glaube** | die Zwölfe, mit großer Nähe zu **Travia**, **Peraine** und **Firun**; der Herzogsahn **Jarlak der Waidmann** wird als Heiliger Firuns verehrt |
+| **Landschaft** | Hügelland, Wälder und Flusstäler zwischen den Drachensteinen im Norden, der Schwarzen Sichel im Westen und der Küste des Perlenmeers im Osten |
+| **Handel** | Holz, Vieh, Pferde aus dem Tobimoratal, Wolle und Tuch, Pflaumen und Kirschen, Kupfer, Pottasche, Met |
+| **Nachbarn** | Weiden im Nordwesten, das Bornland und die freie Stadt Vallusa im Nordosten, Darpatien im Südwesten, die Markgrafschaften Warunk und Beilunk im Süden, im Osten das Perlenmeer |
+
+#### Wo du bist
+
+<figure class="karte">
+<img src="welt/karte/tobrien.svg" alt="Kartenausschnitt: Tobrien hervorgehoben im Nordosten des Mittelreichs, zwischen der Roten Sichel im Westen und dem Perlenmeer im Osten; im Norden das Bornland mit Festum.">
+<figcaption>Tobrien im Nordosten des Mittelreichs. <a href="welt/karte/mittelreich.svg">Das ganze Reich</a></figcaption>
+</figure>
+
+Tobrien ist die östlichste Provinz des Reiches und eine der weitesten. Im Norden ragen die **Drachensteine** auf, ein Granitgebirge von dreitausend Schritt Höhe und mehr, das die Grenze zum Bornland bildet und seinen Namen nicht umsonst trägt. Im Westen zieht sich die **Schwarze Sichel** entlang, hinter der Weiden und Darpatien liegen. Dazwischen breitet sich ein Land aus Hügeln, Mooren, Wäldern und breiten Flusstälern aus: Die **Tobimora** fließt durch ihr breites Tal nach Osten und mündet bei **Mendena** ins Perlenmeer, der **Dogul** bei **Ilsur**, die **Misa** weiter im Norden bei Vallusa. Im Herzen des Landes, in den **Yslihöhen**, liegt der **Yslisee** mit der Hauptstadt **Ysilia**.
+
+Tobrien ist dünn besiedelt. Zwischen den Dörfern liegen oft Tagesreisen voller Wald, etwa der **Forst von Mendena** an der Küste oder der **Nebelwald**, und wer dort vom Weg abkommt, trifft eher auf Wölfe, Wildschweine und Köhler als auf einen Ritter. Vor der Küste liegt die **Tobrische See** mit den Inseln **Rulat** und **Tisal**. Die Winter sind lang und schneereich, die Sommer kurz und grün.
+
+#### Land und Leute
+
+##### Ein altes Land mit vielen Herren
+
+Bevor hier Mittelländer siedelten, herrschten tulamidische Sultane und Königinnen im Land, das man damals **Alhanien** nannte; ihre Nachfahren wurden schon in bosparanischer Zeit vertrieben. Später kamen Siedler aus dem Westen und machten aus dem Gebiet das **Siedlerland Tobimorien**, regiert von Herzogs-Protektoren in Warunk. Erst unter **Jarlak dem Waidmann** wurde daraus ein Herzogtum mit eigenem Herzogshaus; 525 BF verlegte er seinen Sitz nach Ysilia, und seit 590 BF heißt das Land Tobrien. Kurz darauf fiel Ysilia an einen Schwarzmagier und musste von den Herzögen zurückerobert werden. Seither steht in der Stadt eine Akademie der Bannmagie, deren Magier gelernt haben, dunkle Zauberei zu brechen.
+
+Bis vor gut zwanzig Jahren war Tobrien noch größer: Auch die Länder am Radrom gehörten dazu, bis Kaiser Reto um 982 BF daraus die Markgrafschaften [Beilunk](#provinz-beilunk) und [Warunk](#provinz-warunk) machte. Die Tobrier haben das hingenommen, wie sie vieles hinnehmen. Vergessen haben sie es nicht.
+
+##### Das Haus Ehrenstein
+
+Seit Jarlaks Tagen stellt das **Haus Ehrenstein** die Herzöge; seine Stammburg **Ehrenstein** liegt im Westen des Landes, nahe der Schwarzen Sichel. Herzog **Kunibald von Ehrenstein** trägt das Schwert **Schalljarß**, das Firun selbst einst Jarlak geschenkt haben soll. Kunibald ist ein Mann des Hofes ebenso wie seines Landes: Lange war er Reichsseneschall in Gareth und gehört bis heute zu den Großen des Reiches. Seine Frau stammt aus dem darpatischen Haus Rabenmund, und wer am Hof von Tobrien spricht, spricht deshalb auch immer ein wenig von Darpatien.
+
+Unter dem Herzog stehen Grafen und Landgrafen, etwa in **Mendena** an der Küste, in **Misamund** im Nordosten und in den Landgrafschaften **Ysilia** und **Tobimora**. Ihr Wort gilt in ihrem Land oft mehr als das des Herzogs, denn bis Ysilia ist es weit.
+
+##### Jarlak und der Eber
+
+Kein Tobrier wächst auf, ohne die Geschichte von **Jarlak dem Waidmann** zu kennen. Er war ein Baron, der auf einer Firun geweihten Jagd eine Goblinhorde schlug und dafür vom Gott des Winters die Klinge Schalljarß erhielt. Später erlegte er den **Mendenischen Eber**, ein Untier, in dem viele einen Dämon sehen. Heute wird Jarlak als Heiliger Firuns verehrt; man erzählt, er erscheine Bedrängten als weißer Wolf, und sein Grab beim Dorf **Viereichen** ist ein stiller Wallfahrtsort.
+
+Am 1. Firun ist **Jarlakstag**, und am Tag darauf feiert man die **Tobrische Schweinehatz**: Junge Leute in Ebermasken treiben unter Lärm und Fackeln wilde Keiler zur Burg des Herrn, wo dieser dem Tier den Gnadenstoß gibt. Das Fleisch wird gebraten und unter allen verteilt. Für die Tobrier ist das mehr als ein Fest: Es ist die jährliche Austreibung eines Dämons.
+
+##### Wie die Tobrier sind
+
+Tobrier sind Bauern, Hirten, Holzfäller und Jäger, und sie sind es seit Generationen. Sie reden wenig, arbeiten viel und halten **Travia** und **Peraine** in Ehren, denn in einem Land mit langen Wintern sind ein warmes Haus und eine gute Ernte keine Selbstverständlichkeit. Am 1. Peraine wird beim **Saatfest** geweihtes Saatgut auf die Felder getragen. Ihre Burgen bauen sie gedrungen und stark, mit dem wuchtigen **tobrischen Thurm** als Kern. Wer einen Tobrier für langsam hält, hat ihn noch nicht im Wald gesehen.
+
+##### Gefahren der Wildnis
+
+Die Drachensteine heißen so, weil dort Drachen hausen, darunter der Kaiserdrache **Apep**, der über seinem Hort wacht und keine neuen Siedler duldet. Das Gebirge ist unwegsam, und Wanderer berichten von seltsamen Lichtern und Erscheinungen. In den Wäldern streifen Wölfe und Goblins, und aus dem Süden kommen immer wieder Nachrichten von Ogern, die aus dem Ogerbusch bei Beilunk heraufziehen.
+
+##### Städte und Orte
+
+- **Ysilia** ist eine kleine Hauptstadt von kaum zweitausend Einwohnern. Auf dem **Yslistein** über dem Yslisee steht das Schloss der Herzöge, darunter drängen sich Unterstadt und Märkte. Die **Bannakademie** macht Ysilia zu einem Ort, an dem Magier lernen, Dämonen und Flüche zu bannen.
+- **Mendena** an der Mündung der Tobimora ist die bedeutendste Hafenstadt des Herzogtums und sein Tor zum Meer. Ihr hochseetauglicher Hafen ist voller Schiffe, die Holz, Tuch und Vieh laden; über der Stadt wacht **Burg Talbruck**.
+- **Ilsur** liegt auf zwei Inseln in einer flachen Bucht an der Mündung des Dogul, mit Brücken zum Festland und der **Burg Klippenstein**. Die Stadt lebt von Tuch, Flachs und Vieh und hat einen Efferd-Tempel, in dem man ein altes Wunder feiert: Der Gott soll einst einen Stadtbrand gelöscht haben.
+- **Eslamsbrück** ist eine Landstadt im Inneren des Herzogtums, bekannt für ihre Klöppelarbeiten.
+- **Burg Ehrenstein**, die Stammburg des Herzogshauses, und das Grab des Heiligen Jarlak bei **Viereichen** sind Orte, die jeder Tobrier einmal sehen will.
+- Das **Tal der Tobimora** ist Bauern- und Pferdeland; von hier kommen die **Tobimora-Falben**, die Pferde, für die Tobrien bekannt ist.
+
+##### Freunde und Feinde
+
+| Wer | Verhältnis |
+|---|---|
+| **Kaiser und Hof** | fern, aber geachtet; der Herzog hat in Gareth Gewicht, und viele tobrische Nachgeborene suchen dort ihr Glück |
+| **Darpatien** | durch Heirat eng verbunden; das Haus Rabenmund ist am herzoglichen Hof gut vertreten |
+| **Beilunk und Warunk** | einst tobrisch, heute eigene Markgrafschaften; man ist sich nah und trotzdem ein wenig fremd |
+| **Vallusa** | freie Stadt an der Misamündung, die Tobrien nicht gehorcht; wichtiger Handelspartner und ständiges Ärgernis |
+| **Bornland** | Nachbar jenseits der Drachensteine; Handel über die Pässe, sonst wenig Berührung |
+| **Drachen, Goblins, Oger** | die Feinde aus der Wildnis, gegen die jedes Dorf seine Wachfeuer brennen lässt |
+
+<div class="geschichte" markdown="1">
+
+##### Die Ebermaske
+
+Wenzel war vierzehn Winter alt und zum ersten Mal dabei. Die Maske, die ihm der alte Gerbrand am Morgen aufgesetzt hatte, war aus Birkenrinde und Schweinsborsten, mit zwei geschnitzten Hauern und Löchern für die Augen, und sie roch nach Rauch und nach allen Jungen, die sie vor ihm getragen hatten.
+
+„Du bist jetzt der Dämon“, hatte Gerbrand gesagt. „Der Eber muss Angst vor dir haben, nicht umgekehrt.“
+
+Der Eber hatte keine Angst. Das wusste Wenzel, seit sie den Keiler am Rand des Moores aufgestöbert hatten: ein schwarzes, zottiges Tier, größer als jedes Schwein auf dem Hof seines Vaters, mit Hauern so lang wie eine Hand. Es hatte im Herbst zwei Hunde getötet und den Zaun des Müllers durchbrochen, und darum war es dieses Jahr das Tier der Hatz.
+
+Sie trieben es mit Kesseln, Ratschen und Fackeln durch den Schnee, zwölf Jungen und Mädchen in Masken, und hinter ihnen die Männer mit den Saufedern, die nur eingreifen durften, wenn es ernst wurde. Zweimal brach der Keiler aus. Beim zweiten Mal stand Wenzel ihm im Weg.
+
+Er sah die kleinen roten Augen, den dampfenden Atem, die gesenkten Hauer. Er hätte zur Seite springen können. Stattdessen hob er die Fackel, schlug mit dem Kesseldeckel dagegen und schrie, so laut er konnte, durch die Maske hindurch. Es klang nicht wie ein Junge. Es klang wie etwas Altes, Wütendes aus dem Wald.
+
+Der Keiler stutzte, drehte ab und rannte, genau in die Richtung, in die er sollte: den Hügel hinauf zur Burg, wo das Tor offen stand und die Ritterin wartete, im weißen Mantel, das Jagdschwert in der Hand.
+
+Später, als das Feuer im Hof brannte und das Fleisch über den Gruben briet, setzte sich Gerbrand neben ihn. Wenzel hatte die Maske abgenommen. Seine Knie zitterten noch.
+
+„Weißt du, warum wir das machen?“, fragte der Alte.
+
+„Weil Jarlak den Eber getötet hat.“
+
+„Weil der Eber jedes Jahr wiederkommt“, sagte Gerbrand. „In einem Keiler, im Hunger, im Winter, in dem, was nachts aus dem Wald kommt. Und jedes Jahr muss jemand hingehen und ihm zeigen, dass wir keine Angst haben.“ Er reichte ihm einen Becher Met. „Heute warst du das.“
+
+Wenzel trank. Draußen vor den Mauern heulte ein Wolf, lang und hell. Niemand sagte etwas. Aber die Ritterin hob am Feuer ihren Becher in die Richtung, aus der das Heulen kam, und ein paar der Alten taten es ihr nach.
+
+</div>
+
+#### Am Spieltisch
+
+**Herkunft:** Helden aus Tobrien nutzen das Porträt [Herkunft: Mittelländer](#herkunft-mittellaender). Sie sind eher ländlich als höfisch, kennen sich in Wald und Winter aus und haben großen Respekt vor Firun und seinem Heiligen Jarlak.
+
+**Gut für:** Wildnisabenteuer, Jagden, Geschichten über Dämonen in alten Legenden, Bannmagie, abgelegene Burgen und Dörfer, in denen die Welt noch sehr klein ist.
+
+**Typische Helden aus Tobrien:** Jäger und Waldläufer aus den Forsten, Krieger aus dem Dienst eines Barons, Firun-, Travia- oder Peraine-Geweihte, Magier der Bannakademie zu Ysilia, Söldner, die über Mendena in die Welt gezogen sind.
+
+**Stimmung:** Ernst, still und ein wenig unheimlich. Tobrien ist ein Land der langen Nächte, in dem Lagerfeuergeschichten von Dämonen, Drachen und weißen Wölfen erzählt werden. Hinter der ruhigen Oberfläche wartet das Gefühl, dass der Wald älter ist als jede Burg.
+
+**Gerüchte und Aufhänger** (W6):
+
+1. Ein Keiler, der für die Schweinehatz bestimmt war, ist entkommen und hat seither drei Höfe verwüstet. Die Bauern sagen, er sei zu groß für ein gewöhnliches Tier.
+2. Ein Magister der Bannakademie in Ysilia sucht Begleiter für eine Reise in die Drachensteine, wo eine alte Schrift einen Bannkreis aus der Zeit der Magierkriege verzeichnet.
+3. Hirten aus der Gegend um Viereichen haben einen weißen Wolf am Grab des Heiligen Jarlak gesehen. Der Firun-Geweihte des Dorfes will wissen, was das bedeutet.
+4. In Mendena ist ein Schiff mit einer Ladung Tobimora-Falben eingelaufen, die nie verkauft wurden. Der Händler, der sie bestellt hat, ist verschwunden.
+5. Ein Ritter aus dem Tobimoratal ruft zur Jagd auf eine Goblinbande, die Holzfäller überfallen hat, und zahlt jedem, der mitreitet, einen Dukaten am Tag.
+6. Ein Ratsherr aus Vallusa will in Ilsur Tuch kaufen, ohne den Zoll des Grafen zu zahlen. Er braucht Leute, die verschwiegen sind und notfalls schnell rudern können.
+
+**Sprache und Namen:** Man spricht **Garethi** mit tobrischem Klang, schwer und langsam. Namen: *Kunibald*, *Jarlak*, *Bernfried*, *Wenzel*, *Gerbrand*, *Odo*, *Dietrad*, *Faduhenne*, *Filiberta*, *Yerodina*; Adlige nennen sich nach Burg oder Lehen: *Odo von Ehrenstein*, *Filiberta von Viereichen*.
+
+**Flüche und Sprüche:** „Bei Firuns Bart!“ – „Jarlak steh mir bei.“ – „Der Winter fragt nicht, wer du bist“ (wenn sich jemand auf seinen Stand beruft).
+
+---
+
+<a id="provinz-beilunk"></a>
+
+### Beilunk – Hafen, Goldkuppel und schwarze Reiter
+
+<small class="kapitelnav">[↑ Inhalt](#inhalt) · [↑ Das Mittelreich](#region-mittelreich) · [→ Warunk](#provinz-warunk)</small>
+
+> *„Ein Brief aus Beilunk kommt an. Die Frage ist nur, ob du ihn lesen willst.“*
+> — Spruch unter Kaufleuten in Gareth
+
+| | |
+|---|---|
+| **Hauptstadt** | Beilunk im Mündungsdelta des Radrom am Golf von Perricum |
+| **Weitere Städte** | Shamaham, Drîleuen, Borobunth, Norbeneck, Valdahon |
+| **Herrschaft** | Markgrafschaft Beilunk unter Markgraf **Hagen dem Dunklen**, den Kaiser Reto 987 BF eingesetzt hat |
+| **Bevölkerung** | Mittelländer; Brillantzwerge im Bergkönigreich Lorgolosch, Amazonen in Kurkum, Grolme in den Bergen, Oger im Ogerbusch |
+| **Glaube** | die Zwölfe, allen voran **Praios**, dessen goldene Kuppel über der Hauptstadt leuchtet; im Hafen **Efferd** |
+| **Landschaft** | fruchtbares Flussland am Radrom, im Südosten die steilen Beilunker Berge, dazwischen Wald, Moor und Sumpf |
+| **Handel** | Beilunker Leinen, Safran aus Shamaham und den Bergen, Speckstein, Zwergengold, Seehandel über den Golf |
+| **Nachbarn** | Warunk und Tobrien im Norden, Darpatien im Westen, im Osten und Süden der Golf von Perricum und das Perlenmeer |
+
+#### Wo du bist
+
+<figure class="karte">
+<img src="welt/karte/beilunk.svg" alt="Kartenausschnitt: Die Markgrafschaft Beilunk hervorgehoben im Osten des Mittelreichs, an der Küste zwischen Perlenmeer und Golf von Perricum.">
+<figcaption>Beilunk im Osten des Mittelreichs, am Golf von Perricum. <a href="welt/karte/mittelreich.svg">Das ganze Reich</a></figcaption>
+</figure>
+
+Die Markgrafschaft Beilunk liegt am Nordufer des **Golfs von Perricum**, wo der **Radrom** sich in viele Arme teilt und ins Meer fließt. Das Flussland ist fruchtbar und dicht bestellt; hier wächst der Flachs für das berühmte Beilunker Leinen. Nach Westen hin geht es in die Grenzlande zu Darpatien über, nach Norden den Radrom hinauf nach Warunk.
+
+Im Südosten erheben sich die **Beilunker Berge**, ein bewaldetes, stellenweise versumpftes Gebirge mit Gipfeln über dreitausend Schritt, dessen höchster der **Graukopf** ist. An der Küste fallen sie in steilen Klippen ab und enden in der **Beilunker Spitze**. Nördlich davon liegt der **Ogerbusch**, ein dichter, sumpfiger Wald voller Unterholz, und westlich der Berge die **Sümpfe von Valdahon**. Durch die Berge fließt der **Vildrom**. Vor der Küste liegen die Inseln **Ilderasch**, **Kibrom** und **Olrong**.
+
+#### Land und Leute
+
+##### Das alte Bey-el-Unukh
+
+Beilunk ist viel älter als das Mittelreich. Tulamidische Siedler gründeten die Stadt vor mehr als zweieinhalbtausend Jahren unter dem Namen **Bey-el-Unukh**, und in bosparanischer Zeit wurde über ihr die große Praios-Kuppel errichtet. Lange war Beilunk eine Seegrafschaft des Herzogtums Tobrien, regiert vom Haus **Streitzig**. Erst Kaiser Reto löste das Land um 982 BF aus Tobrien heraus und machte es zur Markgrafschaft, denn sein Hafen ist für das Reich von großer Bedeutung. Erster Markgraf war **Germund von Streitzig**.
+
+##### Hagen der Dunkle
+
+Seit 987 BF herrscht ein Mann, der nach Beilunk passt wie ein Wolf in einen Tempelgarten: **Hagen der Dunkle**. Er ist Sohn eines Thorwalers und einer Nivesin, fast zwei Schritt groß, schwarzhaarig und schwarzäugig, und er hat seine Mark nicht geerbt, sondern verdient: Kaiser Reto erhob ihn für seine Taten im Feldzug gegen **Maraskan**. Hagen ist unverheiratet und hat keine Erben. Er ist zudem ein Gelehrter eigener Art und schreibt Abhandlungen über Thorwaler und Nivesen, die Völker seiner Eltern.
+
+Seit Maraskan zum Reich gehört, ist Beilunk der wichtigste Nachschubhafen für die Truppen auf der Insel. Im Hafen liegen Schiffe der kaiserlichen Perlenmeerflotte, und auf den Kais werden Waffen, Korn und Soldaten verladen.
+
+##### Die Beilunker Reiter
+
+Überall in Aventurien kennt man die **Beilunker Reiter**: schwarz gekleidete Botenreiter, die Briefe, Urkunden und Nachrichten über weite Strecken tragen, für Adlige, Handelshäuser und jeden, der sie bezahlen kann. Gegründet wurde der Kurierdienst vor fast siebenhundert Jahren von **Veronus von Drîleuen**, und sein Haupthaus steht bis heute in Beilunk. Die Reiter stehen vielerorts unter dem Schutz der Landesherren und tragen das **Beilunker Dokument**, das sie ausweist. Einmal im Jahr hält das Haupthaus eine feierliche Aufnahmeprüfung für neue Reiter ab.
+
+##### Kampfmagier und Goldkuppel
+
+In der Oberstadt, gegenüber der Praios-Sakrale, steht die Magierakademie **Schwert und Stab**. Sie gehört zu den ältesten des Reiches und bildet **Kampfmagier** aus, die als Offiziere im kaiserlichen Heer dienen. So stehen sich in Beilunk der strengste Tempel des Sonnengottes und eine Schule für Kriegszauberei Tür an Tür gegenüber, und beide haben sich daran gewöhnt.
+
+##### Enklaven und Nachbarn in den Bergen
+
+Nicht alles Land in der Mark gehört dem Markgrafen. In den Beilunker Bergen liegt das **Bergkönigreich Lorgolosch** der Brillantzwerge mit der Hauptstadt **Schatodor** (siehe [Zwergen- und Elfenlande](#region-zwergen-elfenlande)); ihre Händler bringen Edelsteine und Gold in die Hauptstadt. Im Vildromtal steht **Burg Kurkum**, der Sitz der **Amazonenkönigin**, die zugleich Hochkönigin aller Amazonen ist. Das Mittelreich hat ihr ein Gebiet von der Größe einer Baronie überlassen, und es ist die einzige Enklave der Amazonen im Reich. Wo die Berge wilder werden, leben Grolme, und im Ogerbusch hausen **Oger** in größerer Zahl, als den Dörfern am Waldrand lieb ist.
+
+##### Städte und Orte
+
+- **Beilunk**, die Hauptstadt, teilt sich in die ummauerte **Oberstadt** und das Hafenviertel davor. Die Bürgerhäuser haben weiße Fassaden, rote Ziegeldächer und bunt bemalte Türen. Über allem glänzt die **Praios-Sakrale**, ein Tempel aus weißem Marmor mit einer gewaltigen vergoldeten Kuppel, der als eines der **Zwölf Menschenwunder** gilt. Daneben gibt es Tempel für Rondra, Efferd, Hesinde, Phex und Rahja, die Beilunker Burg und das Haupthaus der Reiter.
+- **Shamaham** ist ein Marktort am Rand des Ogerbuschs, bekannt für seinen **Safran**.
+- **Drîleuen**, westlich der Hauptstadt, ist der Heimatort des Gründers der Beilunker Reiter.
+- **Borobunth** liegt landeinwärts zwischen Beilunk und Warunk und ist ein markgräflicher Besitz.
+- **Burg Kurkum** im Vildromtal, Sitz der Amazonenkönigin. Männer werden höflich empfangen und noch höflicher wieder hinausbegleitet.
+- **Schatodor**, die Zwergenstadt im Fels der Beilunker Berge, die nur wenige Menschen je betreten haben.
+
+##### Freunde und Feinde
+
+| Wer | Verhältnis |
+|---|---|
+| **Kaiser und Flotte** | Beilunk ist ein kaiserlicher Hafen; der Markgraf verdankt seine Würde dem Kaiserhaus und dient ihm treu |
+| **Tobrien** | das alte Mutterland im Norden; manche tobrische Adlige sehen die Mark noch immer als ihr verlorenes Land |
+| **Lorgolosch** | zwergische Nachbarn und Handelspartner; ihr Gold und ihre Edelsteine fließen über Beilunks Märkte |
+| **Kurkum** | die Amazonen leben nach eigenem Recht mitten in der Mark; man respektiert einander und hält Abstand |
+| **Maraskan** | jenseits des Meeres; Soldaten ziehen über Beilunk hin, Verwundete und Gerüchte kommen zurück |
+| **Oger** | die Plage aus dem Ogerbusch; in schlechten Jahren ziehen sie bis an die Felder der Flussdörfer |
+
+<div class="geschichte" markdown="1">
+
+##### Der Brief mit dem grünen Siegel
+
+Ylva war seit drei Jahren Beilunker Reiterin, und sie hatte gelernt, dass ein Brief schwerer werden kann, je länger man ihn trägt.
+
+Dieser war am Morgen im Haupthaus übergeben worden: ein schmales Schreiben mit grünem Siegel, adressiert an einen Baron im Westen der Mark, drei Tagesritte entfernt. Der Mann, der es gebracht hatte, ein Kaufmann aus der Unterstadt, hatte doppelt bezahlt. „Für Eile“, hatte er gesagt. Dann, leiser: „Und für Verschwiegenheit.“
+
+„Verschwiegenheit ist im Preis enthalten“, hatte der Kontorschreiber geantwortet, ohne aufzusehen.
+
+Am zweiten Abend, in einem Gasthof am Radrom, setzte sich ein Fremder zu ihr. Gut gekleidet, freundlich, mit einem Becher Flotter Reiter in jeder Hand. Er stellte ihr einen hin.
+
+„Ihr reitet nach Westen“, sagte er. „Ich auch. Vielleicht zum selben Herrn?“
+
+„Vielleicht“, sagte Ylva und ließ den Becher stehen.
+
+Er lächelte. Er sprach über das Wetter, über die Flotte, über die Preise für Leinen, und irgendwann legte er einen kleinen Beutel auf den Tisch. Er klirrte. „Ich will den Brief nicht“, sagte er. „Ich will nur wissen, was darin steht. Ihr könnt ihn danach weitertragen, das Siegel wieder warm machen, niemand merkt etwas.“
+
+Ylva sah den Beutel an. Es war mehr, als sie in einem halben Jahr verdiente.
+
+„Wisst Ihr, warum man uns schwarz kleidet?“, fragte sie.
+
+Der Fremde hob die Brauen.
+
+„Damit man uns von Weitem erkennt“, sagte sie. „Jeder Wegelagerer zwischen Beilunk und Gareth weiß: Wer eine Beilunker Reiterin anrührt, hat jeden Landesherrn gegen sich, durch dessen Land sie reitet. Das schützt uns. Aber es schützt uns nur, solange alle wissen, dass wir nie, niemals einen Brief öffnen.“ Sie stand auf. „Wenn ich es einmal tue, bin ich nur noch eine Frau in einem schwarzen Mantel. Und davon gibt es viele.“
+
+Sie ritt noch in der Nacht weiter. Am dritten Tag übergab sie den Brief dem Baron, unversehrt, und wartete, wie es die Regel verlangte, auf eine Antwort.
+
+Der Baron las, wurde blass, las noch einmal. Dann schrieb er drei Zeilen, siegelte sie und gab sie ihr. „Zurück nach Beilunk“, sagte er. „So schnell Ihr könnt.“
+
+Ylva nickte, steckte den Brief ein und spürte, wie er schwer wurde.
+
+</div>
+
+#### Am Spieltisch
+
+**Herkunft:** Helden aus Beilunk nutzen das Porträt [Herkunft: Mittelländer](#herkunft-mittellaender). Sie sind Städter und Hafenleute, gewohnt an Soldaten, Seeleute, Zwerge und Kampfmagier, und haben oft einen Verwandten bei den Reitern, bei der Flotte oder in Maraskan.
+
+**Gut für:** Botenritte und Verfolgungsjagden, Hafen- und Schmugglergeschichten, Soldatenschicksale rund um den Maraskanfeldzug, Expeditionen in die Beilunker Berge, Begegnungen mit Zwergen, Amazonen und Ogern.
+
+**Typische Helden aus Beilunk:** Krieger und Söldner, die auf dem Weg nach Maraskan oder zurück sind, Kampfmagier der Akademie Schwert und Stab, Praios- und Efferd-Geweihte, Abenteurer, die als Beilunker Reiter angefangen haben, Diebe und Streuner aus dem Hafenviertel, Jäger vom Rand des Ogerbuschs.
+
+**Stimmung:** Geschäftig und streng zugleich. Beilunk ist ein Ort, an dem das Reich seine Macht zeigt: Gold auf der Kuppel, Soldaten auf den Kais, Kampfmagier in der Oberstadt. Dahinter liegen Berge und Wälder, in denen die Ordnung des Kaisers ziemlich schnell aufhört.
+
+**Gerüchte und Aufhänger** (W6):
+
+1. Ein Beilunker Reiter ist mit einer versiegelten Kassette verschwunden. Das Haupthaus sucht ihn, und es sucht ihn leise.
+2. In Shamaham sind Safranfelder über Nacht abgeerntet worden. Die Bauern schwören, im Morgennebel Oger gesehen zu haben, die Blüten pflückten.
+3. Ein Schiff der Perlenmeerflotte hat einen Gefangenen aus Maraskan mitgebracht, der angeblich wichtige Nachrichten für den Kaiser hat. Jemand in der Stadt will nicht, dass er Gareth erreicht.
+4. Ein Händler aus Lorgolosch bietet einen Brillanten an, der angeblich aus dem Hort eines Drachen stammt, und sucht Begleiter, die ihn sicher nach Gareth bringen.
+5. Die Amazonen von Kurkum suchen eine Fährtenleserin, die eine Spur durch die Sümpfe von Valdahon verfolgen kann. Männer brauchen sich nicht zu melden.
+6. Ein Kampfmagier-Eleve ist aus der Akademie Schwert und Stab geflohen, mit einem Zauberbuch, das nicht ihm gehört, und einem Grund, den niemand kennt.
+
+**Sprache und Namen:** Man spricht **Garethi**, im Hafen durchsetzt mit Brocken aus aller Herren Länder. Namen: *Hagen*, *Germund*, *Ylva*, *Veronus*, *Prajan*, *Jolinde*, *Leomar*, *Rondrigan*; Adlige nennen sich nach ihrem Lehen: *Germund von Streitzig*, *Ulfried von Drîleuen*.
+
+**Flüche und Sprüche:** „Bei der Goldkuppel!“ – „Beilunker Ungemütlichkeit“ (wenn es irgendwo streng, ordentlich und freudlos zugeht). – „Das kommt an wie ein Reiterbrief“ (es kommt sicher, ob man will oder nicht).
+
+---
+
+<a id="provinz-warunk"></a>
+
+### Warunk – Käse, Kräuter und keine Soldaten
+
+<small class="kapitelnav">[↑ Inhalt](#inhalt) · [↑ Das Mittelreich](#region-mittelreich) · [→ Das Liebliche Feld](#region-liebliches-feld)</small>
+
+> *„Andere Provinzen schicken dem Kaiser Lanzen. Wir schicken ihm Gold. Das rostet nicht und muss nicht gefüttert werden.“*
+> — ein Ratsherr aus Warunk
+
+| | |
+|---|---|
+| **Hauptstadt** | Warunk am Radrom |
+| **Weitere Städte** | Krytzdorf, Praiosau, Grünau; sonst Dörfer und Höfe |
+| **Herrschaft** | Markgrafschaft Warunk unter Markgraf **Throndwig von Bregelsaum**, der seit 994 BF regiert |
+| **Bevölkerung** | Mittelländer; die Warunker gelten als fleißig, arbeitsam und friedfertig |
+| **Glaube** | die Zwölfe, besonders **Peraine**, **Praios** und **Rondra**, die in der Hauptstadt Tempel haben |
+| **Landschaft** | das Tal des Radrom und die Hochfläche der Warunker Platte, Felder, Weiden und Obstgärten, im Westen das Hügelland zu Darpatien |
+| **Handel** | der berühmte Käse **Sembelquast**, Leinöl und Leintuch, Bitterwein, Lederwaren, Rinder |
+| **Nachbarn** | Tobrien im Norden und Osten, Beilunk im Süden, Darpatien im Westen |
+
+#### Wo du bist
+
+<figure class="karte">
+<img src="welt/karte/warunk.svg" alt="Kartenausschnitt: Die kleine Markgrafschaft Warunk hervorgehoben im Osten des Mittelreichs, zwischen Tobrien im Norden, Darpatien im Westen und Beilunk im Süden.">
+<figcaption>Warunk im Osten des Mittelreichs, zwischen Tobrien und Beilunk. <a href="welt/karte/mittelreich.svg">Das ganze Reich</a></figcaption>
+</figure>
+
+Warunk ist die kleinste der östlichen Provinzen. Sie liegt am **Radrom**, der an der Hauptstadt **Warunk** vorbeifließt und weiter nach Süden durch Beilunk zum Golf von Perricum strömt. Um das Flusstal und auf der Hochfläche der **Warunker Platte** liegen Äcker, Flachsfelder, Viehweiden und Obstgärten. Im Westen steigt das Land zu den Hügeln an, hinter denen Darpatien beginnt; am **Dogul** liegt die Pfalzgrafschaft **Dogulsgau**.
+
+Warunk ist ein ordentliches Land. Die Wege sind gepflegt, die Zäune geflickt, die Felder in sauberen Streifen bestellt. Die Reichsstraße führt durch die Hauptstadt, und wer aus Tobrien oder Beilunk kommt, merkt schnell, dass hier alles ein wenig aufgeräumter ist.
+
+#### Land und Leute
+
+##### Eine alte Stadt
+
+Warunk ist älter als das Herzogtum, zu dem es lange gehörte. Die Warunker streiten gern darüber, ob ihre Stadt einst von tulamidischen Siedlern als **War-Hunk** gegründet wurde oder als darpatische Festung gegen das alte Sultanat im Osten; beide Seiten haben ihre Chroniken. Sicher ist, dass Warunk früher der Sitz der Herzogs-Protektoren war, die das Siedlerland Tobimorien regierten, bis Jarlak der Waidmann 525 BF den Herzogssitz nach Ysilia verlegte. Seitdem war Warunk eine tobrische Grafschaft, bis Kaiser Reto sie um 982 BF zur Markgrafschaft erhob.
+
+##### Das Haus Bregelsaum
+
+Seit 855 BF regiert hier das **Haus Bregelsaum**, dessen Wappen eine goldene Scheibe auf Grün zeigt. Erste Gräfin war **Oleana mit dem eisernen Stuhl**, und der erste Markgraf war **Karloff mit der silbernen Hand**, ein Mann der Schrift und der Bücher. Sein Sohn, Markgraf **Throndwig von Bregelsaum**, ist weit über die Grenzen der Mark bekannt, aber nicht als Feldherr: Er gilt als einer der bedeutendsten **Pflanzenkundigen** Aventuriens, und seine botanischen Schriften werden von Gelehrten in Gareth und anderswo gelesen. Man sieht ihn öfter in Gärten und auf Feldrainen als im Thronsaal. Die Warunker sind stolz auf ihn und ein wenig besorgt, dass er eines Tages über einem seltenen Kraut das Regieren vergisst.
+
+Im benachbarten Darpatien hat der Name Bregelsaum keinen guten Klang. Die Bregelsaums gelten seit Langem als Erbfeinde des mächtigen darpatischen Hauses **Rabenmund**, und an der Grenze erinnert man sich an alte Händel.
+
+##### Gold statt Lanzen
+
+Warunk hat als einzige Provinz des Reiches **keine stehenden Truppen**. Die Markgrafen haben sich von dieser Pflicht beim Kaiser mit einer Sonderzahlung freigekauft, und die Warunker finden das sehr vernünftig. Sie bauen lieber Flachs an, halten Kühe, pressen Öl und machen Käse, als in Kasernen zu sitzen. Stadtgarden gibt es, und kaiserliche Soldaten ziehen auf der Reichsstraße durch. Aber wer in Warunk eine Waffe trägt, wird eher gefragt, wo er hinwill, als wo er herkommt.
+
+##### Fleiß und Ordnung
+
+Die Warunker gelten im ganzen Osten als fleißig, sparsam und friedlich. In der Hauptstadt tragen die Häuser **Nummern**, damit Boten und Steuereintreiber sich nicht verlaufen, was Besucher aus anderen Provinzen für eine seltsame warunkische Pedanterie halten. In der **Käsergasse** reift der **Sembelquast**, ein harter, löchriger Käse aus Kuhmilch mit Blauschimmel, der herb riecht, nussig schmeckt und in ganz Aventurien teuer bezahlt wird. Dazu kommen Leinöl und Leintuch, Lederwaren, Rinder und der **Warunker Bitterwein**. Und das gewöhnliche Reitpferd heißt in vielen Gegenden Aventuriens schlicht „Warunker Pferd“.
+
+##### Städte und Orte
+
+- **Warunk**, die Hauptstadt am Radrom, ist sauber, ordentlich und geschäftig, mit Tempeln für Praios, Rondra und Peraine, Kontoren, Werkstätten und der Käsergasse, deren Geruch man riecht, bevor man sie sieht.
+- Der **Katarakt des Todes** ist ein Wasserfall des Radrom, dessen Name allein Flößer vorsichtig macht.
+- **Krytzdorf**, **Praiosau** und **Grünau** sind Marktorte im Umland der Hauptstadt, in denen Bauern ihr Vieh, ihren Flachs und ihren Käse verkaufen.
+- Zur Mark gehören neben der **Mark Warunk** um die Hauptstadt die **Pfalzgrafschaft Dogulsgau** am Dogul und die Baronien **Apelenfelde**, **Binsenbeck**, **Natterngras**, **Radromsbusch** und **Schlegelstein**.
+
+##### Freunde und Feinde
+
+| Wer | Verhältnis |
+|---|---|
+| **Kaiser** | man zahlt pünktlich und erwartet dafür, in Ruhe gelassen zu werden |
+| **Tobrien** | das alte Herzogtum, zu dem Warunk lange gehörte; man ist sich verbunden, aber froh, eigene Herren zu sein |
+| **Beilunk** | Nachbar flussabwärts; über den Radrom gehen Käse, Öl und Tuch zum Hafen |
+| **Darpatien** | wegen der alten Feindschaft zwischen Bregelsaum und Rabenmund ein schwieriger Nachbar |
+| **Gelehrte** | Kräuterkundige, Alchimisten und Heiler kommen aus fernen Städten, um mit dem Markgrafen zu sprechen |
+| **Räuber** | da es kaum Soldaten gibt, versuchen Banden hier ihr Glück; die Bauern wehren sich, so gut sie können |
+
+<div class="geschichte" markdown="1">
+
+##### Der Werber
+
+Der Werber kam an einem Markttag nach Krytzdorf, mit einer Trommel, einem Banner und einem Fass Bier auf dem Karren. Er stellte sich an den Brunnen, schlug die Trommel, bis alle hinsahen, und hielt eine Rede, die er schon in zwanzig Dörfern gehalten hatte: von Ruhm und Beute, von fernen Inseln, von Sold in klingender Münze und Mädchen, die einem Soldaten nachsehen.
+
+Die Krytzdorfer hörten höflich zu. Dann gingen sie zurück zu ihren Ständen.
+
+Der Werber schlug noch einmal die Trommel. Ein kleiner Junge kam und fragte, ob er sie einmal halten dürfe. Sonst niemand.
+
+Am Nachmittag setzte er sich verdrossen an den Tisch einer Käsehändlerin, einer breiten Frau namens Hesine, die ihm ungefragt ein Stück Sembelquast und einen Becher Bitterwein hinstellte.
+
+„Ich verstehe es nicht“, sagte der Werber. „In Darpatien laufen mir die Burschen nach. In Tobrien muss ich sie von der Trommel wegziehen. Und hier? Nichts.“
+
+Hesine schnitt ihm noch ein Stück ab. „Weißt du, was ein Laib Sembelquast kostet, wenn er fertig ist?“
+
+Er wusste es nicht.
+
+„Mehr als ein Monatssold. Und weißt du, wie lange er reifen muss?“ Sie zeigte auf den Keller hinter ihrem Haus. „Länger, als du in deinem Leben an einem Ort warst. Mein Großvater hat den ersten Laib in diesen Keller gelegt, mein Vater hat ihn gewendet, und ich verkaufe ihn. Mein Sohn legt gerade einen neuen hinein, den seine Tochter einmal verkauft.“ Sie zuckte die Schultern. „Wer so rechnet, der geht nicht nach Maraskan.“
+
+„Und wenn Krieg kommt?“, fragte der Werber. „Wer verteidigt euch dann? Ihr habt ja nicht einmal Soldaten.“
+
+„Wir haben den Kaiser“, sagte Hesine. „Wir bezahlen ihn dafür.“ Sie lächelte. „Pünktlich.“
+
+Der Werber aß den Käse auf. Er war gut, besser als alles, was er seit Monaten gegessen hatte. Als er am Abend weiterzog, hatte er niemanden angeworben. Aber im Karren, neben dem leeren Bierfass, lag ein Laib Sembelquast, in Leinen gewickelt, und er hatte für ihn mehr bezahlt, als er zugeben wollte.
+
+</div>
+
+#### Am Spieltisch
+
+**Herkunft:** Helden aus Warunk nutzen das Porträt [Herkunft: Mittelländer](#herkunft-mittellaender). Sie sind praktisch, sparsam und ordnungsliebend, haben selten eine Waffe in die Hand genommen, bevor sie fortzogen, und wissen viel über Pflanzen, Vieh und Handel.
+
+**Gut für:** ruhige Abenteuer in einem friedlichen Land, Kräutersuche und Gelehrtenaufträge, Händel unter Kaufleuten, Geschichten, in denen Helden ein Dorf schützen müssen, weil sonst niemand da ist.
+
+**Typische Helden aus Warunk:** Abenteurer aus Kaufmanns- und Bauernfamilien, Peraine-Geweihte, Kräuterkundige und Magiedilettanten mit Gespür für Pflanzen, Barden, die mit Käsekarren durch das Reich ziehen, Jäger aus dem Hügelland, selten Krieger, und wenn, dann solche, die außerhalb der Mark gelernt haben.
+
+**Stimmung:** Behaglich, bürgerlich, ein wenig spießig. Warunk ist ein Land, in dem man weiß, was man hat. Abenteuer entstehen hier, wenn etwas die Ordnung stört, und weil es keine Soldaten gibt, sind es oft die Helden, die sie wiederherstellen müssen.
+
+**Gerüchte und Aufhänger** (W6):
+
+1. Aus dem Garten des Markgrafen ist eine seltene Pflanze gestohlen worden, die er aus dem Süden mitgebracht hat. Er bittet diskret um Hilfe und zahlt gut.
+2. In der Käsergasse sind mehrere Laibe Sembelquast verdorben, über Nacht und ohne erkennbaren Grund. Die Käser sprechen von Neid, von Schimmelzauber oder von einem Fluch.
+3. Eine Räuberbande überfällt Käsefuhrwerke auf dem Weg nach Beilunk. Die Käser von Warunk haben Geld gesammelt, um jemanden anzuheuern, der das Problem löst.
+4. Ein Gelehrter aus Gareth will die Warunker Platte nach einer Pflanze absuchen, die nur hier wachsen soll, und braucht Begleiter, die sich mit Wildnis auskennen.
+5. Ein darpatischer Ritter erhebt Anspruch auf ein Dorf in Binsenbeck und beruft sich auf eine alte Urkunde. Die Bauern wollen ihn nicht, aber sie haben keine Lanzen, um ihn fernzuhalten.
+6. Ein Kaufmann aus Beilunk hat Warunker Käse bis nach Maraskan verschifft. Jetzt will er wissen, warum dort ein Fass mit dem Brandzeichen seines Hauses voller Waffen angekommen ist.
+
+**Sprache und Namen:** Man spricht **Garethi** mit tobrischem Klang, knapp und genau. Namen: *Throndwig*, *Karloff*, *Oleana*, *Wildgrimm*, *Hesine*, *Ludelbert*, *Perainiane*, *Algrid*; Adlige nennen sich nach ihrem Lehen: *Wildgrimm von Bregelsaum*, *Ludelbert von Schlegelstein*.
+
+**Flüche und Sprüche:** „Bei Peraines Saat!“ – „Ordnung ist das halbe Tagwerk.“ – „Das zahlt sich aus“ (Warunker Lob für fast alles).
 
 ---
 
@@ -4501,7 +6078,7 @@ Die Aranier sind tulamidischer Abstammung. Sprache, Kleidung, Küche und Baukuns
 
 Aranien lebt vom Handel und lebt gut davon. Aus den Häfen gehen **Seide**, **Rosenöl**, **Gewürze**, Teppiche und Wein in alle Welt, und aranische **Pferde**, feingliedrig, schnell und ausdauernd, sind an den Höfen des Mittelreichs ein Zeichen von Rang. Die großen Handelshäuser haben Kontore in Perricum, Khunchom und Festum, und ihre Agentinnen kennen die Preise in jedem Hafen am Perlenmeer.
 
-Dieser Reichtum hat Neider. Das Mittelreich sieht in Aranien eine Provinz, die ihm Steuern und Treue schuldet; die Aranier sehen das anders und betonen ihre eigene Fürstin, ihre eigenen Gesetze und ihre eigene Geschichte. Wie eng Aranien an den Kaiserthron in Gareth gebunden ist, darüber gehen die Meinungen in Gareth und in Zorgan weit auseinander, und beide Seiten achten darauf, dass der Streit höflich bleibt.
+Dieser Reichtum hat Neider. Lange gehörte Aranien zum Mittelreich und zahlte Tribut nach Gareth. Seit 995 BF ist es eigenständig: Zorgan hat die Tributzahlungen eingestellt, und Kaiser Hal hat das anerkannt. Die Aranier betonen seitdem umso lieber ihre eigene Fürstin, ihre eigenen Gesetze und ihre eigene Geschichte. In Gareth hat man das nicht ganz vergessen, und beide Seiten achten darauf, dass das Verhältnis höflich bleibt.
 
 <figure>
 <img src="welt/bilder/aranien-garten.jpg" alt="Persische Miniatur: Eine vornehm gekleidete Frau ruht in einem blühenden Garten an einem Bach, ein Vogel sitzt auf einem Zweig.">
@@ -4525,7 +6102,7 @@ Bildung gilt viel. Töchter aus guten Häusern lernen Rechnen, Recht, Sprachen u
 
 | Wer | Verhältnis |
 |---|---|
-| **Mittelreich** | wichtigster Handelspartner und schwierigster Nachbar; man streitet höflich über Steuern, Treue und Zuständigkeiten |
+| **Mittelreich** | wichtigster Handelspartner und schwierigster Nachbar; seit 995 BF zahlt Aranien keinen Tribut mehr, und man achtet auf beiden Seiten darauf, dass es höflich bleibt |
 | **Tulamidenlande** | Verwandte mit gleicher Sprache und gleichem Essen, aber anderen Göttern und anderer Ordnung; man handelt viel und spottet gern übereinander |
 | **Maraskan** | Nachbarinsel über dem Meer; Handel mit Früchten, Holz und Giften, Mitleid mit den Besetzten und Sorge vor den Rebellen |
 | **Novadis** | fremd und streng; ihre Gebote passen schlecht zu Frauen, die regieren |
@@ -4575,14 +6152,14 @@ Auf dem Heimweg nach Perricum, mit zwölf Stuten und einem schweigsamen Stallmei
 
 **Typische Helden aus Aranien:** Händlerinnen und Diplomatinnen (als Abenteurerin mit sozialen Talenten), Bardinnen und Barden, Rahja-Geweihte, Reiterinnen und Kriegerinnen aus den Leibwachen der großen Häuser, Magierinnen tulamidischer Schule, ein Sohn aus gutem Haus, der der arrangierten Ehe entflohen ist.
 
-**Stimmung:** Duft, Farbe und feine Worte. Aranien-Abenteuer leben vom Spiel mit Erwartungen: Wer hat hier eigentlich das Sagen? Wer meint was, wenn er höflich ist? Unter der schönen Oberfläche geht es um Erbe, Handel, Ehre und die ewige Frage, wie viel Gareth in Zorgan zu sagen hat. Kämpfe gibt es auch, aber meistens erst, nachdem die Verhandlungen gescheitert sind.
+**Stimmung:** Duft, Farbe und feine Worte. Aranien-Abenteuer leben vom Spiel mit Erwartungen: Wer hat hier eigentlich das Sagen? Wer meint was, wenn er höflich ist? Unter der schönen Oberfläche geht es um Erbe, Handel, Ehre und die Frage, wie Aranien seine junge Eigenständigkeit behauptet. Kämpfe gibt es auch, aber meistens erst, nachdem die Verhandlungen gescheitert sind.
 
 **Das Spiel mit den Rollen:** Spielt die aranische Ordnung als eigene, selbstverständliche Kultur und nicht als Witz. Aranierinnen finden es nicht bemerkenswert, dass sie regieren; sie finden es eher bemerkenswert, dass anderswo die Männer das tun. Ein aranischer Held in der Fremde erlebt umgekehrt das Gleiche wie ein Mittelländer in Zorgan: Alles ist ein bisschen falsch herum.
 
 **Gerüchte und Aufhänger** (W6):
 
 1. Die Erbin eines großen Handelshauses ist am Tag ihrer Verlobung verschwunden. Ihre Mutter glaubt an eine Entführung, ihr Verlobter an eine Flucht, und die Konkurrenz freut sich.
-2. Ein kaiserlicher Steuereintreiber ist mit einem Wagen voll Silber in den Hügeln verschollen. Gareth verlangt Aufklärung, Zorgan bietet höflich Hilfe an und unternimmt nichts.
+2. Ein kaiserlicher Gesandter ist mit einem Wagen voller Geschenke für die Fürstin in den Hügeln verschollen. Gareth verlangt Aufklärung, Zorgan bietet höflich Hilfe an und unternimmt nichts.
 3. Bei einem Pferderennen wurde die Favoritin vergiftet. Jedes der großen Häuser hatte ein Motiv, und die Herrin des Rennstalls will den Schuldigen vor dem nächsten Fest.
 4. Ein Schiff aus Maraskan bringt Flüchtlinge, Früchte und, versteckt unter den Früchten, Waffen für die Rebellen. Die Hafenmeisterin will nichts gesehen haben, ein kaiserlicher Offizier schon.
 5. In einem Rahjatempel wird ein altes Liebesgedicht gefunden, das beweisen könnte, dass eine Herrscherinnenlinie auf einem gefälschten Stammbaum beruht.
@@ -4954,11 +6531,11 @@ Die Reiche der Zwerge und Elfen liegen nicht an einem Ort. Sie sind über ganz A
 #### Wo du bist
 
 <figure class="karte">
-<img src="welt/karte/zwergen-elfenlande.svg" alt="Karte Aventuriens mit markierten Gebieten: Firnelfen im Hohen Norden, Steppenelfen in der Grünen Ebene, die Salamandersteine am Svellttal, der Kosch, Tosch Mur im Amboss, Xorlosch in den Ingrakuppen und Lorgolosch in den Beilunker Bergen.">
+<img src="welt/karte/zwergen-elfenlande.svg" alt="Karte Aventuriens mit markierten Gebieten: die Firnelfen im ganzen ewigen Eis des Nordens, die Wilden Zwerge in den Gebirgen des Nordens, die Auelfen an Kvill und Oblomon bis zum Alavi-See, Steppenelfen in der Grünen Ebene, die Salamandersteine am Svellttal, der Kosch, Tosch Mur im Amboss, Xorlosch in den Ingrakuppen und Lorgolosch in den Beilunker Bergen.">
 <figcaption>Bekannte Zwergen- und Elfengebiete. <a href="welt/karte/aventurien.svg">Ganze Karte</a></figcaption>
 </figure>
 
-Die Karte zeigt nur, was ein reisender Mensch ungefähr weiß: dass im **Amboss** das Königreich **Tosch Mur** liegt, in den Ingrakuppen **Xorlosch** und in den Beilunker Bergen **Lorgolosch**, dass im **Kosch** Hügelzwerge mitten unter Menschen leben, dass die **Salamandersteine** den Waldelfen gehören, dass die Steppenelfen über die **Grüne Ebene** reiten und dass irgendwo im Eis des **Hohen Nordens** die Firnelfen leben. Alles andere ist Gerücht.
+Die Karte zeigt nur, was ein reisender Mensch ungefähr weiß: dass im **Amboss** das Königreich **Tosch Mur** liegt, in den Ingrakuppen **Xorlosch** und in den Beilunker Bergen **Lorgolosch**, dass im **Kosch** Hügelzwerge mitten unter Menschen leben, dass die **Salamandersteine** den Waldelfen gehören, dass die meisten Auelfen an **Kvill** und **Oblomon** bis hinauf zum Alavi-See wohnen, dass die Steppenelfen über die **Grüne Ebene** reiten, dass die Firnelfen überall im **ewigen Eis** des Nordens umherziehen und dass in den Gebirgen dort die Wilden Zwerge hausen. Alles andere ist Gerücht.
 
 Dass **Xorlosch**, die heilige Urheimat der Zwerge, in den Ingrakuppen liegt, wissen viele; wo genau seine Tore sind, verraten Zwerge Fremden nur ungern, und Fremde, die es trotzdem wissen, behalten es meist für sich. Die Steppenelfen ziehen als Nomaden über die Grüne Ebene und andere Steppen des Nordens und haben gar keinen festen Ort. Und von den alten Städten der Hochelfen weiß man nur, dass ihre Ruinen hier und da in Wäldern und Eis zu finden sind, wenn man weiß, wonach man sucht.
 
@@ -5218,6 +6795,7 @@ Dieser Text ist ein Fan-Entwurf für die eigene Spielrunde. *Das Schwarze Auge*,
 - [Wiki Aventurica – Elfen](https://de.wiki-aventurica.de/wiki/Elfen)
 - [Wiki Aventurica – Auelfen](https://de.wiki-aventurica.de/wiki/Auelfen), [Waldelfen](https://de.wiki-aventurica.de/wiki/Waldelfen), [Firnelfen](https://de.wiki-aventurica.de/wiki/Firnelfen), [Steppenelfen](https://de.wiki-aventurica.de/wiki/Steppenelfen)
 - [Wiki Aventurica – Provinzhistorie des Mittelreichs](https://de.wiki-aventurica.de/wiki/Heiliges_Neues_Kaiserreich_vom_Greifenthron_zu_Gareth/Provinzhistorie), [Gorien](https://de.wiki-aventurica.de/wiki/Gorien), [Gorische Wüste](https://de.wiki-aventurica.de/wiki/Gorische_W%C3%BCste)
+- [Wiki Aventurica – Königreich Garetien](https://de.wiki-aventurica.de/wiki/K%C3%B6nigreich_Garetien), [Fürstentum Kosch](https://de.wiki-aventurica.de/wiki/F%C3%BCrstentum_Kosch), [Herzogtum Nordmarken](https://de.wiki-aventurica.de/wiki/Herzogtum_Nordmarken), [Fürstentum Albernia](https://de.wiki-aventurica.de/wiki/F%C3%BCrstentum_Albernia), [Markgrafschaft Windhag](https://de.wiki-aventurica.de/wiki/Markgrafschaft_Windhag), [Fürstentum Almada](https://de.wiki-aventurica.de/wiki/F%C3%BCrstentum_Almada), [Herzogtum Weiden](https://de.wiki-aventurica.de/wiki/Herzogtum_Weiden), [Markgrafschaft Greifenfurt](https://de.wiki-aventurica.de/wiki/Markgrafschaft_Greifenfurt), [Fürstentum Darpatien](https://de.wiki-aventurica.de/wiki/F%C3%BCrstentum_Darpatien), [Herzogtum Tobrien](https://de.wiki-aventurica.de/wiki/Herzogtum_Tobrien_(Mittelreich)), [Markgrafschaft Beilunk](https://de.wiki-aventurica.de/wiki/Markgrafschaft_Beilunk), [Markgrafschaft Warunk](https://de.wiki-aventurica.de/wiki/Markgrafschaft_Warunk)
 - [Wiki Aventurica – Salamandersteine](https://de.wiki-aventurica.de/wiki/Salamandersteine), [Grüne Ebene](https://de.wiki-aventurica.de/wiki/Gr%C3%BCne_Ebene), [Kvirasim](https://de.wiki-aventurica.de/wiki/Kvirasim), [Gerasim](https://de.wiki-aventurica.de/wiki/Gerasim), [Donnerbach](https://de.wiki-aventurica.de/wiki/Donnerbach_(Siedlung))
 - [Wiki Aventurica – Vayafendur (Himmelsturm)](https://de.wiki-aventurica.de/wiki/Vayafendur), [Pardona](https://de.wiki-aventurica.de/wiki/Pardona), [Lariel Sturm-in-den-Zweigen](https://de.wiki-aventurica.de/wiki/Lariel_Sturm-in-den-Zweigen), [Lichtelf](https://de.wiki-aventurica.de/wiki/Lichtelf)
 - [Wiki Aventurica – Bausch](https://de.wiki-aventurica.de/wiki/Bausch), [Eissegler](https://de.wiki-aventurica.de/wiki/Eissegler), [Paavipony](https://de.wiki-aventurica.de/wiki/Paavipony), [Runajasko](https://de.wiki-aventurica.de/wiki/Runajasko)

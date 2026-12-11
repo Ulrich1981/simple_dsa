@@ -14,7 +14,7 @@ REGION_PAGES (Ausschnitt, der erzeugt wird).
 import math
 import os
 
-from kartendaten import (CITIES, COAST, H, ISLANDS, LANDSCAPES, MOUNTAINS, PLATEAUS, POINTS, PROVINCE_LABELS, PROVINCE_LINES,
+from kartendaten import (AREAS, CITIES, COAST, H, ISLANDS, LANDSCAPES, MOUNTAINS, PLATEAUS, POINTS, PROVINCE_LABELS, PROVINCE_LINES,
                          REGION_LABELS, REGIONS, RIVERS, SEAS, W)
 
 OUT_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -29,11 +29,29 @@ def marker(name, radius, label=None, side="below"):
     return (x, y, radius, label or name, side)
 
 
-# Regionsseiten: Dateiname -> (hervorgehobene Regionen, Rand in Pixeln, Markierungen aus marker()).
+def flaeche(key, label, at=None, dashed=False):
+    """Flächenmarkierung aus AREAS; at = Kartenpunkt (x, y) der Beschriftung, sonst Mitte der größten Teilfläche."""
+    return ("area", AREAS[key], label, at, dashed)
+
+
+# Regionsseiten: Dateiname -> (hervorgehobene Regionen, Rand in Pixeln, Markierungen aus marker() und flaeche()).
 # Ohne Regionen zeigt der Ausschnitt den ganzen Kontinent.
 REGION_PAGES = {
     "thorwal": (["thorwal"], 60, []),
     "mittelreich": (["mittelreich"], 40, []),
+    # Provinzen des Mittelreichs (Flächen aus province_areas)
+    "garetien": (["garetien"], 60, []),
+    "kosch": (["kosch"], 80, []),
+    "nordmarken": (["nordmarken"], 70, []),
+    "albernia": (["albernia"], 70, []),
+    "windhag": (["windhag"], 80, []),
+    "almada": (["almada"], 70, []),
+    "weiden": (["weiden"], 60, []),
+    "greifenfurt": (["greifenfurt"], 70, []),
+    "darpatien": (["darpatien"], 60, []),
+    "tobrien": (["tobrien"], 60, []),
+    "beilunk": (["beilunk"], 80, []),
+    "warunk": (["warunk"], 90, []),
     "liebliches-feld": (["liebliches_feld"], 60, []),
     "nostria-andergast": (["nostria_andergast"], 70, []),
     "svellttal-orkland": (["svellttal", "orkland"], 50, []),
@@ -47,7 +65,9 @@ REGION_PAGES = {
     "zwergen-elfenlande": ([], 0, [
         marker("Amboss", 26, "Tosch Mur (Amboss)"), marker("Kosch", 24), marker("Xorlosch", 18, side="left"),
         marker("Lorgolosch", 22),
-        marker("Salamandersteine", 30), marker("Firnelfen", 50), marker("Grüne Ebene", 24, "Steppenelfen"),
+        marker("Salamandersteine", 30), marker("Grüne Ebene", 24, "Steppenelfen"),
+        flaeche("Ewiges Eis", "Firnelfen (ewiges Eis)", POINTS["Firnelfen"]), flaeche("Auelfen", "Auelfen", POINTS["Auelfen"]),
+        flaeche("Brobim", "Brobim (Wilde Zwerge)", POINTS["Brobim"], dashed=True),
     ]),
 }
 
@@ -118,9 +138,68 @@ def wobble(points, amp, seg, closed=True):
     return out
 
 
+def _ring_area(ring):
+    return sum(ring[i - 1][0] * ring[i][1] - ring[i][0] * ring[i - 1][1] for i in range(len(ring))) / 2
+
+
+def _inside(x, y, ring):
+    res = False
+    for (x1, y1), (x2, y2) in zip(ring, ring[1:] + ring[:1]):
+        if (y1 > y) != (y2 > y) and x < x1 + (y - y1) * (x2 - x1) / (y2 - y1):
+            res = not res
+    return res
+
+
+def province_areas():
+    """Flächen der Provinzen: die Felder, in die die Provinzgrenzen den Umriss des Mittelreichs teilen.
+    Umriss und Grenzen teilen sich ihre Knotenpunkte (beide stammen aus derselben Einteilung im
+    Importskript); jede Fläche gehört der Provinz, deren Beschriftungspunkt in ihr liegt."""
+    outline = REGIONS["mittelreich"][1]
+    lines = [outline + outline[:1]] + PROVINCE_LINES
+    nbrs = {}
+    for line in lines:
+        for a, b in zip(line, line[1:]):
+            if a != b:
+                nbrs.setdefault(a, set()).add(b)
+                nbrs.setdefault(b, set()).add(a)
+    # Wo eine Grenze an einem Binnengewässer unterbrochen ist, die beiden losen Enden verbinden
+    loose = [v for v, ns in nbrs.items() if len(ns) == 1]
+    while len(loose) > 1:
+        a = loose.pop()
+        b = min(loose, key=lambda v: math.dist(a, v))
+        loose.remove(b)
+        nbrs[a].add(b)
+        nbrs[b].add(a)
+    angle = lambda a, b: math.atan2(b[1] - a[1], b[0] - a[0])
+    order = {v: sorted(ns, key=lambda n, v=v: angle(v, n)) for v, ns in nbrs.items()}
+    seen, faces = set(), []
+    for u in nbrs:
+        for v in nbrs[u]:
+            if (u, v) in seen:
+                continue
+            face, a, b = [], u, v
+            while (a, b) not in seen:
+                seen.add((a, b))
+                face.append(a)
+                ns = order[b]
+                a, b = b, ns[(ns.index(a) - 1) % len(ns)]  # nächste Kante im Uhrzeigersinn
+            faces.append(face)
+    faces = [f for f in faces if _ring_area(f) > 0]
+    areas = {}
+    for key, (_, x, y) in PROVINCE_LABELS.items():
+        if key in REGIONS:  # Maraskan ist Provinz, aber eine eigene Region
+            continue
+        hits = [f for f in faces if _inside(x, y, f)]
+        if hits:
+            areas[key] = min(hits, key=_ring_area)
+    return areas
+
+
 COAST_SHAPE = COAST
 ISLAND_SHAPES = ISLANDS
 REGION_SHAPES = {rid: wobble(poly, amp=1.5, seg=13) for rid, (_, poly) in REGIONS.items()}
+PROVINCE_AREAS = province_areas()
+REGION_SHAPES.update({key: wobble(ring, amp=1.5, seg=13) for key, ring in PROVINCE_AREAS.items()})
 PROVINCE_SHAPES = [wobble(line, amp=1.5, seg=13, closed=False) for line in PROVINCE_LINES]
 
 
@@ -223,8 +302,9 @@ def map_body(highlight=(), scale=1.0, region_labels=True, detail=True):
             parts.append(f'<text x="{x}" y="{y}" {font} font-size="{10.5 * s:.1f}" font-style="italic" letter-spacing="{2 * s:.1f}" '
                          f'fill="{PALETTE["mountain"]}" text-anchor="middle">{esc(name)}</text>')
     if region_labels:
-        for name, x, y in PROVINCE_LABELS.values():
-            parts.append(f'<text x="{x}" y="{y}" {font} font-size="{9.5 * s:.1f}" font-style="italic" fill="{PALETTE["text"]}" '
+        for key, (name, x, y) in PROVINCE_LABELS.items():
+            weight = ' font-weight="bold"' if key in highlight and key not in REGIONS else ""
+            parts.append(f'<text x="{x}" y="{y}" {font} font-size="{9.5 * s:.1f}" font-style="italic"{weight} fill="{PALETTE["text"]}" '
                          f'fill-opacity="0.6" text-anchor="middle">{esc(name)}</text>')
     for x, y, name, capital, left in CITIES:
         if capital:
@@ -267,9 +347,22 @@ def overview():
     write("aventurien.svg", svg_doc((0, 0, W, H), body, W))
 
 
+def area_marker(rings, label, at, dashed, s):
+    dash = f' stroke-dasharray="{6 * s:.1f} {4 * s:.1f}"' if dashed else ""
+    d = " ".join(smooth_path(r) for r in rings)
+    if at is None:
+        big = max(rings, key=lambda r: abs(sum(r[i - 1][0] * r[i][1] - r[i][0] * r[i - 1][1] for i in range(len(r)))))
+        at = (sum(p[0] for p in big) / len(big), sum(p[1] for p in big) / len(big))
+    return (f'<path clip-path="url(#land)" d="{d}" fill="{PALETTE["hl_fill"]}" fill-opacity="0.2" fill-rule="nonzero" stroke="{PALETTE["hl_stroke"]}" '
+            f'stroke-width="{1.8 * s:.2f}" stroke-linejoin="round"{dash}/>'
+            f'\n<text x="{at[0]:.1f}" y="{at[1]:.1f}" font-family="Georgia, serif" font-size="{12 * s:.1f}" font-weight="bold" '
+            f'fill="{PALETTE["hl_stroke"]}" text-anchor="middle" paint-order="stroke" stroke="{PALETTE["land"]}" '
+            f'stroke-width="{3 * s:.1f}">{esc(label)}</text>')
+
+
 def region_map(name, rids, pad, markers):
     if rids:
-        pts = [p for rid in rids for p in REGIONS[rid][1]]
+        pts = [p for rid in rids for p in (REGIONS[rid][1] if rid in REGIONS else PROVINCE_AREAS[rid])]
         xs = [p[0] for p in pts]
         ys = [p[1] for p in pts]
         x0, y0 = max(min(xs) - pad, -40), max(min(ys) - pad, -10)
@@ -284,7 +377,11 @@ def region_map(name, rids, pad, markers):
         vw = vh * 1.1
     s = max(vw / 600, 0.45)
     body = map_body(highlight=rids, scale=s)
-    for mx, my, r, label, side in markers:
+    for m in markers:
+        if m[0] == "area":
+            body += "\n" + area_marker(*m[1:], s)
+            continue
+        mx, my, r, label, side = m
         lx, ly, anchor = {
             "below": (mx, my + r + 14 * s, "middle"),
             "above": (mx, my - r - 6 * s, "middle"),

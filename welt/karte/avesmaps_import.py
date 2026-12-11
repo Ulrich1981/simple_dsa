@@ -91,9 +91,25 @@ GEBIRGE = ["Ehernes Schwert", "Raschtulswall", "Amboss", "Koschberge", "Salamand
            "Rote Sichel", "Finsterkamm", "Windhagberge", "Regengebirge"]
 # Punkte für Markierungen und Beschriftungen (avesmaps-Koordinaten)
 PUNKTE = {
-    "Salamandersteine": (581, 722), "Grüne Ebene": (651, 752), "Firnelfen": (690, 935),
+    "Salamandersteine": (581, 722), "Grüne Ebene": (651, 752), "Firnelfen": (565, 910), "Brobim": (690, 885), "Auelfen": (619, 775),
     "Amboss": (494, 479), "Kosch": (466, 532), "Xorlosch": (423, 487), "Lorgolosch": (710, 522),
 }
+# Flächen für Markierungen (Siedlungsgebiete von Völkern): Schlüssel -> avesmaps-Landschaften (Name, Untertyp).
+# Ewiges Eis: alle Eiswüsten des Nordens (Firnelfen, Wiki Aventurica: "verstreut im ewigen Eis").
+# Auelfen: Hauptgebiet "nördlich der Salamandersteine bis zum Alavi-See" (Wiki Aventurica, Auelfen).
+# Brobim: Infobox "Verbreitung" bei Wiki Aventurica; Murkhall liegt in den Eiszinnen.
+FLAECHEN = {
+    "Ewiges Eis": [("Eiswüste von Yeti-Land", "eislandschaft"), ("Eiswüste der Nebelzinnen", "eislandschaft"),
+                   ("Eiswüste der Firnklippten", "eislandschaft"), ("Eiswüste des Firunsfingers", "eislandschaft"),
+                   ("Eiswüste der Grimmfrostöde", "eislandschaft"), ("Ewiges Eis der Eiszinnen", "eislandschaft"),
+                   ("Eiswüste des Ehernen Schwerts", "eislandschaft")],
+    "Auelfen": [("Auen des Kvill", "auenlandschaft"), ("Westliche Kvillauen", "auenlandschaft"),
+                ("Östliche Kvillauen", "auenlandschaft"), ("Auen des Oblomon", "auenlandschaft"), ("Alavi-See", "see")],
+    "Brobim": [("Eiszinnen", "gebirge"), ("Cor-Berge", "gebirge"), ("Gipfel der Nordwalser Höhen", "gebirge"),
+               ("Ehernes Schwert", "gebirge"), ("Grimmfrostöde", "region")],
+}
+# Flächen, die als konvexe Hülle ihrer Teile gezeichnet werden (Auen sind im Kartenmaßstab nur schmale Streifen)
+FLAECHEN_HUELLE = {"Auelfen"}
 # Beschriftungen, die nicht an der automatisch gefundenen Stelle stehen sollen (avesmaps-Koordinaten)
 BESCHRIFTUNG = {"liebliches_feld": (420, 340), "maraskan": (745, 400), "al_anfa": (530, 100), "bornland": (770, 740)}
 # Landschaften, die als Name auf der Karte stehen (avesmaps-Suche, Art "landschaft", Untertyp "region");
@@ -287,6 +303,21 @@ def simplify(pts, tol):
             keep[idx] = True
             stack += [(a, idx), (idx, b)]
     return [p for p, k in zip(pts, keep) if k]
+
+
+def convex_hull(pts):
+    """Konvexe Hülle (Andrew's monotone chain), gegen den Uhrzeigersinn."""
+    pts = sorted(set(map(tuple, pts)))
+
+    def half(seq):
+        out = []
+        for p in seq:
+            while len(out) >= 2 and ((out[-1][0] - out[-2][0]) * (p[1] - out[-2][1])
+                                     - (out[-1][1] - out[-2][1]) * (p[0] - out[-2][0])) <= 0:
+                out.pop()
+            out.append(p)
+        return out[:-1]
+    return half(pts) + half(pts[::-1])
 
 
 def simplify_ring(ring, tol):
@@ -629,6 +660,14 @@ def main():
         mountains.append((name, [to_map(*p) for p in line]))
 
     points = {k: to_map(*v) for k, v in PUNKTE.items()}
+    areas = {}
+    for key, parts in FLAECHEN.items():
+        ids = [search(name, kind="landschaft", subtype=sub)["region"] for name, sub in parts]
+        geo = outlines(ids)
+        rings = [simplify_ring(poly[0], 0.4) for rid in ids for poly in geo[rid]]
+        if key in FLAECHEN_HUELLE:
+            rings = [convex_hull([p for r in rings for p in r])]
+        areas[key] = [[to_map(*p) for p in r] for r in rings if len(r) >= 3 and area(r) > 1.0]
     plateaus = []
     for name, label in HOCHEBENEN:
         rid = search(name, kind="landschaft", subtype="hochebene")["region"]
@@ -659,6 +698,7 @@ def main():
         fh.write("MOUNTAINS = [\n" + "".join(f"    {m!r},\n" for m in mountains) + "]\n\n")
         fh.write(f"SEAS = {seas!r}\n\n")
         fh.write(f"POINTS = {points!r}\n\n")
+        fh.write("AREAS = {\n" + "".join(f"    {k!r}: {v!r},\n" for k, v in areas.items()) + "}\n\n")
         fh.write(f"LANDSCAPES = {landscapes!r}\n\n")
         fh.write(f"PLATEAUS = {plateaus!r}\n")
     print("geschrieben:", OUT, "| Küste", len(coast), "Punkte,", len(islands), "Inseln,",
