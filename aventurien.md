@@ -12,9 +12,10 @@ Dieser Text ist eine Einführung in **Aventurien**, die Spielwelt von *Das Schwa
 
 1. [Aventurien auf einen Blick](#ueberblick)
 2. [Zeit und Kalender](#kalender)
-3. [Herkunft zum Leben erwecken](#herkunft)
+3. [Die Lage um 1000 BF](#lage)
+4. [Herkunft zum Leben erwecken](#herkunft)
     - [So nutzt ihr die Porträts](#so-nutzt-ihr-die-portraets)
-4. [Die Völker](#voelker)
+5. [Die Völker](#voelker)
     - [Menschen](#volk-menschen)
     - [Elfen](#volk-elfen)
         - [Auelfen](#elfen-auelfen)
@@ -28,7 +29,7 @@ Dieser Text ist eine Einführung in **Aventurien**, die Spielwelt von *Das Schwa
         - [Hügelzwerge](#zwerge-huegelzwerge)
         - [Brillantzwerge](#zwerge-brillantzwerge)
         - [Wilde Zwerge](#zwerge-wilde-zwerge)
-5. [Die Professionen](#professionen)
+6. [Die Professionen](#professionen)
     - [Abenteurer](#profession-abenteurer)
     - [Barde](#profession-barde)
     - [Dieb und Streuner](#profession-dieb-streuner)
@@ -38,7 +39,7 @@ Dieser Text ist eine Einführung in **Aventurien**, die Spielwelt von *Das Schwa
     - [Magier](#profession-magier)
     - [Magiedilettanten](#profession-magiedilettant)
     - [Söldner](#profession-soeldner)
-6. [Die Regionen](#regionen)
+7. [Die Regionen](#regionen)
     - [Das Mittelreich](#region-mittelreich)
         - [Garetien](#provinz-garetien)
         - [Kosch](#provinz-kosch)
@@ -64,18 +65,18 @@ Dieser Text ist eine Einführung in **Aventurien**, die Spielwelt von *Das Schwa
     - [Maraskan](#region-maraskan)
     - [Al'Anfa und der Süden](#region-al-anfa)
     - [Zwergen- und Elfenlande](#region-zwergen-elfenlande)
-7. [Die Zwölfgötter](#goetter)
+8. [Die Zwölfgötter](#goetter)
     - [Halbgötter](#halbgoetter)
     - [Andere Glaubensrichtungen](#andere-glaubensrichtungen)
-8. [Finstere Mächte](#finstere-maechte)
+9. [Finstere Mächte](#finstere-maechte)
     - [Der Namenlose](#der-namenlose)
     - [Die Niederhöllen](#die-niederhoellen)
     - [Die Magierkriege und der Dämonenmeister](#die-magierkriege-und-der-daemonenmeister)
-9. [Magie in Aventurien](#magie)
-10. [Heldenideen und Abenteueraufhänger](#heldenideen)
+10. [Magie in Aventurien](#magie)
+11. [Heldenideen und Abenteueraufhänger](#heldenideen)
     - [Zehn Helden in einem Satz](#zehn-helden-in-einem-satz)
     - [Abenteueraufhänger](#abenteueraufhaenger)
-11. [Quellen und Weiterlesen](#quellen)
+12. [Quellen und Weiterlesen](#quellen)
     - [Bildquellen](#bildquellen)
 
 ---
@@ -120,6 +121,69 @@ Das Jahr heißt auch **Götterlauf** und hat zwölf Monate zu je 30 Tagen. Jeder
 Am Jahresende liegen die **fünf Namenlosen Tage**. Sie gehören keinem Gott, sondern dem *Namenlosen*. Wer kann, bleibt in diesen Tagen zu Hause, verriegelt die Tür und hofft, dass nichts anklopft.
 
 > **Am Spieltisch:** Ein Abenteuer, das an den Namenlosen Tagen spielt, hat sofort Atmosphäre: leere Straßen, verbarrikadierte Türen und ein Grund, warum ausgerechnet die Helden unterwegs sein müssen.
+
+---
+
+<a id="lage"></a>
+
+## Die Lage um 1000 BF
+
+> *„Tausend Jahre Neues Reich! Und wenn die nächsten tausend so ruhig werden wie die letzten zehn, sollen sie mir recht sein.“*
+> — Trinkspruch in einer Garether Schenke, Praios 1000 BF
+
+Im Praiosmond 1000 BF feiert Gareth das tausendjährige Bestehen des Neuen Reiches. Die Stimmung ist festlich, und sie hat Grund dazu: Der Thron ist ohne Streit vom Vater auf den Sohn übergegangen, und im Herzen des Reiches herrscht Frieden. Ruhig waren die letzten Jahre trotzdem nicht. Das Reich hat eine Insel erobert und eine Provinz verloren, der alte Kaiser ist gestorben, und am Hof ist einer der mächtigsten Männer tief gefallen. Dieses Kapitel fasst zusammen, was in den letzten Jahren geschehen ist und worüber man in den Schenken spricht.
+
+**Die wichtigsten Ereignisse**
+
+| Jahr | Ereignis |
+|---|---|
+| 975 BF | **Reto** wird in Gareth zum Kaiser gekrönt. |
+| 981–982 BF | Retos **Reichsreform**: Das Fürstentum Wertlingen wird aufgeteilt, Beilunk wird [Markgrafschaft](#provinz-beilunk). |
+| 987 BF | **Schlacht von Jergan**: Kaiserliche Truppen erobern [Maraskan](#region-maraskan). Der maraskanische König Frumold II. flieht nach Festum; die Insel wird Fürstentum des Reiches. |
+| 989–992 BF | Wieder Krieg zwischen [Nostria und Andergast](#region-nostria-andergast); 992 BF fällt Joborn an Nostria. |
+| 992 BF | **Jariel Praiotin XII.** wird Bote des Lichts; **Answin von Rabenmund** wird Reichserzkanzler. |
+| 993 BF | Kaiser **Reto stirbt**. In Havena bricht während des Fackelzugs zur Krönung des Nachfolgers eine Feuersbrunst aus. |
+| 993–994 BF | Die **Zorgan-Pocken** wüten in [Al'Anfa](#region-al-anfa), rund 8000 Menschen sterben. |
+| 994 BF | Retos Sohn **Hal** regiert als Kaiser; mit dem Praiosmond beginnt das Jahr 1 Hal. |
+| 995 BF | **Aranien** stellt die Tributzahlungen ein und wird [eigenständig](#region-aranien); [Gorien](#region-tulamidenlande) wird geteilt, Khunchom löst sich vom Reich. Auf Maraskan erhebt sich **Tuzak**; die Adlergarde nimmt die Stadt zurück. |
+| 996 BF | **Amene III. Firdayon** wird Königin des [Lieblichen Feldes](#region-liebliches-feld). |
+| 997 BF | Kaiser Hal wird im Mittelreich zum (niederen) **Gott erhoben**. In Khunchom ruft sich **Istav Kulibin** zum Großfürsten aus. |
+| 998 BF | Kronprinz **Brin** verlobt sich mit [Emer ni Bennain](#provinz-albernia). Answin von Rabenmund stürzt und wird Baron; **Jast Gorsam** wird Reichsseneschall. |
+| 999 BF | Die Fürsten von Nostria und Andergast machen sich zu **Königen**. |
+| 1000 BF | **Tausend Jahre Neues Reich.** **Helme Haffax** wird Reichsmarschall. Kaiser Hal löst [Windhag](#provinz-windhag) aus den Nordmarken und macht es zur Markgrafschaft. |
+
+**Wer herrscht**
+
+| Reich | Herrscher um 1000 BF |
+|---|---|
+| [Mittelreich](#region-mittelreich) | Kaiser **Hal I.**, seit 994 BF |
+| [Liebliches Feld](#region-liebliches-feld) | Königin **Amene III. Firdayon**, seit 996 BF |
+| [Thorwal](#region-thorwal) | Hetfrau der Hetleute **Garhelt Rorlifsdottir-Jandasdottir**, seit 986 BF |
+| [Nostria](#region-nostria-andergast) | König **Kasimir IV. Kasmyrin**, Fürst seit 962 BF, König seit 999 BF |
+| [Andergast](#region-nostria-andergast) | König **Wendolyn VII. Zornbold**, Fürst seit 994 BF, König seit 999 BF |
+| [Bornland](#region-bornland) | Adelsmarschall **Jucho von Dallenthin**, im Amt seit 993 BF |
+| [Kalifat](#region-khom) | Kalif **Abu Dhelrumun ibn Chamallah**, seit 981 BF |
+| [Aranien](#region-aranien) | Fürstin **Sybia al'Nabab**, seit 994 BF, unabhängig seit 995 BF |
+| Khunchom | Großfürst **Istav Kulibin**, seit 997 BF |
+| [Al'Anfa](#region-al-anfa) | Patriarch **Tar Honak**, seit 981 BF |
+| [Brabak](#region-al-anfa) | König **Mizirion III. de Sylphur**, seit 980 BF |
+| [Maraskan](#region-maraskan) | Fürst **Herdin von Tuzak** im Namen des Kaisers; die Königswürde von Maraskan trägt Hal selbst |
+
+**Das Kaiserhaus.** Kaiser **Reto** hat das Reich achtzehn Jahre lang mit fester Hand geführt. Er hat die Provinzen neu geordnet, Maraskan erobert und den Adel an die Krone gebunden. Sein Sohn **Hal** hat das Erbe ohne Aufruhr übernommen. Die erste große Entscheidung seiner Herrschaft war, Aranien ziehen zu lassen, um einen Krieg zu vermeiden. Seit 997 BF gilt Hal im Mittelreich als (niederer) Gott. Die Hoffnungen des Reiches ruhen auf dem Kronprinzen **Brin**, dessen Verlobung mit der albernischen Fürstentochter Emer ein ganzes Land jubeln ließ.
+
+**Der Sturz des Reichserzkanzlers.** **Answin von Rabenmund** war unter Reto und Hal einer der mächtigsten Männer am Hof. 998 BF verlor er seine Ämter und sitzt seither als kleiner Baron in [Darpatien](#provinz-darpatien). Am Hof heißt es, er stecke hinter einem Anschlag auf den Kronprinzen, aufgedeckt von **Dexter Nemrod**, dem Großinquisitor des Kaisers. Das Urteil fiel erstaunlich mild aus, und darüber rätselt man bis heute. An seine Stelle sind andere aufgestiegen: Herzog **Jast Gorsam** von den [Nordmarken](#provinz-nordmarken) als Reichsseneschall und **Helme Haffax** als Reichsmarschall, der oberste Feldherr des Reiches.
+
+**Der Osten bröckelt.** Der Verlust Araniens 995 BF war mehr als der Verlust einer Provinz. Im selben Jahr ging das südliche Gorien an das Kalifat, und Khunchom, die alte Gelehrtenstadt an der Mündung des Mhanadi, wurde unabhängig; seit 997 BF nennt sich ihr Herr Großfürst. Was dem Reich im Osten bleibt, endet am Golf von Perricum.
+
+**Maraskan, die Wunde im Osten.** Seit Retos Sieg bei Jergan 987 BF halten kaiserliche Truppen die Insel. In den Städten regiert Fürst **Herdin von Tuzak** als Statthalter, im Dschungel kämpfen die Rebellen. Der Aufstand in **Tuzak** 995 BF hat gezeigt, dass der Frieden nur so weit reicht wie die Spieße der Garnison. Für Soldaten aus den kühlen Provinzen ist der Dienst dort ein Albtraum aus Hitze, Krankheit und Hinterhalten.
+
+**Kleinere Kriege.** Ein großer Krieg zwischen den Reichen herrscht nicht, aber an den Rändern wird gekämpft. **Nostria und Andergast** haben 989 bis 992 BF wieder Krieg geführt, wie fast immer. Im Norden und Westen bleiben die **Orks** eine Gefahr: Herzog **Waldemar** von [Weiden](#provinz-weiden) zog 981 BF, in seinem ersten Herrscherjahr, gegen Orkhorden, und 990 BF fiel Irion von Wylgenhain im Kampf gegen Orks vor Havena. Im [Kalifat](#region-khom) sorgte 997 BF die Entführung Nedimes, der Tochter des Kalifen **Abu Dhelrumun**, durch einen Sultan für Aufruhr.
+
+**Seuchen und Unglücke.** Eine Naturkatastrophe, die den ganzen Kontinent erschüttert hätte, gab es in den letzten Jahren nicht. Die schlimmste Heimsuchung waren die **Zorgan-Pocken**, die 993 und 994 BF in Al'Anfa rund 8000 Menschen dahinrafften. Havena, das seit der Großen Flut 702 BF an Unglück gewöhnt ist, erlebte 993 BF einen Großbrand, ausgerechnet während man die Krönung des neuen Kaisers feierte.
+
+**Was in der Luft liegt.** Wer im Jahr 1000 BF durch Aventurien reist, erlebt eine Welt, die sich sicher fühlt. Die Straßen sind belebt, die Märkte voll, und an den Höfen sorgt man sich mehr um Hochzeiten und Ämter als um Schlachten. Unter der Oberfläche aber sammelt sich einiges an: ein Kaiser, dem viele nicht mehr zutrauen als Feste; ein gestürzter Kanzler, der nicht vergessen hat; ein Osten, der sich vom Reich löst; eine besetzte Insel, die nicht zur Ruhe kommt. Und in alten Gemäuern, so munkelt man, finden sich wieder Leute zusammen, die Namen aus der Zeit der [Magierkriege](#die-magierkriege-und-der-daemonenmeister) aussprechen, die besser vergessen blieben.
+
+> **Am Spieltisch:** Die Ereignisse dieses Kapitels sind gute Aufhänger für die Vorgeschichte eines Helden. Ein Söldner hat in Maraskan gedient und spricht nicht gern darüber; eine Aranierin ist stolz auf die neue Freiheit ihrer Heimat; ein junger Adliger stammt aus einer Familie, die mit Answin gestiegen und mit ihm gefallen ist; ein Händler hat bei den Pocken in Al'Anfa seine Familie verloren. Wer ein Abenteuer in diese Zeit legt, kann die Spannungen nutzen, ohne sie aufzulösen: Ob daraus große Umwälzungen werden, entscheidet eure Runde.
 
 ---
 
@@ -217,7 +281,7 @@ Die Überlieferung sagt, dass die Vorfahren der Mittelländer und Liebfelder vor
 
 **Thorwaler** fahren in Drachenbooten über das Meer, wählen ihre Anführer selbst und hassen nichts so sehr wie Ketten. → [Thorwal](#region-thorwal) · [Herkunft: Thorwaler](#herkunft-thorwaler)
 
-**Nostrier und Andergaster** leben in zwei kleinen Königreichen im Nordwesten, die einander seit Jahrhunderten bekriegen, in dichten Wäldern voller Hexen und Aberglauben. → [Nostria und Andergast](#region-nostria-andergast)
+**Nostrier und Andergaster** leben in zwei kleinen Reichen im Nordwesten, die einander seit Jahrhunderten bekriegen, in dichten Wäldern voller Hexen und Aberglauben. Ihre Fürsten nennen sich erst seit 999 BF Könige. → [Nostria und Andergast](#region-nostria-andergast)
 
 **Svellttaler** sind Grenzleute: Siedler, Händler und Flüchtlinge aller Herren Länder, die gelernt haben, mit den Orks vor der Tür zu leben. → [Svellttal und Orkland](#region-svellttal-orkland)
 
@@ -4771,7 +4835,7 @@ Der Werber aß den Käse auf. Er war gut, besser als alles, was er seit Monaten 
 |---|---|
 | **Hauptstadt** | Vinsalt am Yaquir |
 | **Weitere Städte** | Kuslik an der Mündung des Yaquir, die Kanalstadt Grangor, Methumis, dazu viele kleinere Städte mit großem Selbstbewusstsein |
-| **Herrschaft** | ein Königshaus in Vinsalt, das sich auf die alten Horas-Kaiser von Bosparan beruft; darunter ein eitler, wohlhabender Adel und mächtige Städte |
+| **Herrschaft** | ein Königshaus in Vinsalt, das sich auf die alten Horas-Kaiser von Bosparan beruft: Königin **Amene III. Firdayon**, seit 996 BF; darunter ein eitler, wohlhabender Adel und mächtige Städte |
 | **Bevölkerung** | Liebfelder; Zwerge in den Bergen, Halbelfen und Auelfen am Yaquir |
 | **Glaube** | die Zwölfgötter, besonders **Hesinde**, **Rahja** und **Phex**; die Praioskirche ist hier weniger mächtig als im Mittelreich |
 | **Klima** | mild und sonnig, heiße Sommer, kurze, regnerische Winter |
@@ -4942,7 +5006,7 @@ Er hatte es. Er gab es ihr zurück. Diesmal lächelte er nicht. Sie dafür umso 
 |---|---|
 | **Hauptstadt** | Thorwal |
 | **Weitere Orte** | Prem, Olport, viele Fischer- und Fjorddörfer |
-| **Herrschaft** | keine Krone: gewählte Hetleute, darüber der Oberste Hetmann, gewählt von der Versammlung aller Hetleute |
+| **Herrschaft** | keine Krone: gewählte Hetleute, darüber der Oberste Hetmann, gewählt von der Versammlung aller Hetleute; seit 986 BF führt **Garhelt Rorlifsdottir-Jandasdottir** als Hetfrau der Hetleute |
 | **Bevölkerung** | Thorwaler; im Norden die Gjalskerländer, im Hinterland vereinzelt Zwerge |
 | **Glaube** | vor allem **Swafnir**, der Walgott; daneben die Zwölfe, allen voran Efferd, Rondra und Travia |
 | **Klima** | rau und feucht, kurze Sommer, lange Winter voller Stürme |
@@ -5112,7 +5176,7 @@ Draußen, weit hinter dem Heck, stieg eine Fontäne aus dem Wasser. Hjalla hob g
 | | |
 |---|---|
 | **Hauptstädte** | Nostria an der Küste; Andergast im Landesinneren |
-| **Herrschaft** | zwei Königreiche, jedes mit eigenem König und eigenem, sehr kleinem Hof |
+| **Herrschaft** | zwei Königreiche, jedes mit eigenem König und eigenem, sehr kleinem Hof: in Nostria König **Kasimir IV. Kasmyrin**, in Andergast König **Wendolyn VII. Zornbold**. Bis 999 BF waren beide Fürsten; dann machten sie sich, kurz nacheinander, zu Königen |
 | **Bevölkerung** | Nostrier und Andergaster, zwei Völker, die sich gegenseitig für vollkommen verschieden halten und für Fremde kaum zu unterscheiden sind |
 | **Glaube** | die Zwölfgötter, auf dem Land vermischt mit altem Aberglauben; Hexen und Druiden sind hier häufiger als anderswo |
 | **Klima** | feucht, kühl, neblig; lange Winter, kurze, regnerische Sommer |
@@ -5183,7 +5247,7 @@ Wolfhart, Schultheiß von Unterbirken auf der nostrischen Seite, stand mit versc
 
 „Sie haben ihn heute Nacht geholt“, sagte sein Sohn Jost, der neben ihm stand und vor Wut zitterte. „Die von Oberbirken. Wir sollten …“
 
-„Wir sollten gar nichts“, sagte Wolfhart. Er hatte das schon zu oft erlebt. Erst holten die einen den Stein, dann holten ihn die anderen zurück, dann kam es zur Prügelei, dann schickten beide Könige Soldaten, und am Ende brannte eine Scheune und niemand wusste mehr, wem die Wiese gehörte.
+„Wir sollten gar nichts“, sagte Wolfhart. Er hatte das schon zu oft erlebt. Erst holten die einen den Stein, dann holten ihn die anderen zurück, dann kam es zur Prügelei, dann schickten beide Herren Soldaten, und am Ende brannte eine Scheune und niemand wusste mehr, wem die Wiese gehörte.
 
 Er ging zur Kräuterfrau.
 
@@ -5389,7 +5453,7 @@ Im nächsten Herbst nahm Merle wieder einen Sack Salz und ging an den Waldrand. 
 | | |
 |---|---|
 | **Hauptstadt** | Festum an der Mündung des Born |
-| **Herrschaft** | kein König: Der Landadel, die **Bronnjaren**, wählt aus seiner Mitte einen **Adelsmarschall**, der das Land nach außen vertritt; im eigenen Gut ist jeder Bronnjar fast unumschränkter Herr |
+| **Herrschaft** | kein König: Der Landadel, die **Bronnjaren**, wählt aus seiner Mitte alle fünf Jahre einen **Adelsmarschall**, der das Land von Festum aus nach außen vertritt, derzeit **Jucho von Dallenthin**; im eigenen Gut ist jeder Bronnjar fast unumschränkter Herr |
 | **Bevölkerung** | Bornländer, die meisten von ihnen Leibeigene; Norbarden in fahrenden Sippen; Goblins in den Wäldern |
 | **Glaube** | die Zwölfgötter, besonders Firun, Travia und Peraine; die Norbarden verehren **Mokoscha** |
 | **Klima** | kontinental: kurze, heiße Sommer voller Mücken, lange, eisige Winter, im Frühjahr und Herbst Schlamm |
@@ -5861,7 +5925,7 @@ Am Abend erzählte er die Geschichte im Teehaus, und die Zuhörer lachten über 
 |---|---|
 | **Lage** | die große Wüste im Süden Mittelaventuriens, zwischen Liebliches Feld und Raschtulswall |
 | **Hauptstadt** | Mherwed, Sitz des Kalifen |
-| **Herrschaft** | der **Kalif** als weltliches und geistliches Oberhaupt; darunter die Scheichs der Stämme und Sippen |
+| **Herrschaft** | der **Kalif** als weltliches und geistliches Oberhaupt, seit 981 BF **Abu Dhelrumun ibn Chamallah**; darunter die Scheichs der Stämme und Sippen |
 | **Bevölkerung** | Novadis; in den Städten auch Tulamiden und Händler aus anderen Ländern |
 | **Glaube** | **Rastullah**, der eine Gott; die Zwölfe gelten als Götzen |
 | **Klima** | glühende Tage, eisige Nächte, Sandstürme; Regen ist ein Ereignis |
@@ -6042,7 +6106,7 @@ In der Nacht kam Hasrabals Mutter zu ihm ans Feuer und setzte sich neben ihn. Si
 |---|---|
 | **Hauptstadt** | Zorgan |
 | **Weitere Orte** | Hafenstädte an der Küste, Gestüte und Rosengärten im Hinterland |
-| **Herrschaft** | eine Fürstin in Zorgan; Familien und Ämter liegen in den Händen der Frauen |
+| **Herrschaft** | eine Fürstin in Zorgan, seit 994 BF **Sybia al'Nabab**; Familien und Ämter liegen in den Händen der Frauen |
 | **Bevölkerung** | Aranier, tulamidischer Abstammung; dazu Händler aus aller Welt |
 | **Glaube** | die Zwölfgötter, besonders Rahja, Phex und Travia; alte tulamidische Bräuche |
 | **Klima** | warm und mild, feuchte Seeluft, fruchtbare Gärten |
@@ -6189,7 +6253,7 @@ Auf dem Heimweg nach Perricum, mit zwölf Stuten und einem schweigsamen Stallmei
 |---|---|
 | **Lage** | große Insel im Perlenmeer, östlich von Aranien |
 | **Orte** | Hafenstädte an der Küste mit kaiserlichen Garnisonen, Dörfer im Dschungel, Verstecke in den Bergen |
-| **Herrschaft** | seit einigen Jahren kaiserliche Besatzung; ein Statthalter des Mittelreichs regiert die Städte, im Dschungel herrschen die Rebellen |
+| **Herrschaft** | seit einigen Jahren kaiserliche Besatzung; König von Maraskan ist Kaiser Hal, als Statthalter regiert Fürst **Herdin von Tuzak** die Städte, im Dschungel herrschen die Rebellen |
 | **Bevölkerung** | Maraskaner; dazu kaiserliche Soldaten, Beamte, Händler und Glücksritter |
 | **Glaube** | das Zwillingspaar **Rur und Gror**; die Besatzer bringen die Zwölfgötter mit |
 | **Klima** | tropisch: heiß, feucht, heftige Regenzeiten |
@@ -6347,7 +6411,7 @@ Answin wusste es nicht genau. Aber er glaubte, langsam zu verstehen.
 |---|---|
 | **Hauptstadt** | Al'Anfa |
 | **Weitere Orte** | Brabak, Mengbilla, Handelsposten und Plantagen an den Küsten, Dörfer der Moha im Regenwald |
-| **Herrschaft** | In Al'Anfa herrschen die reichsten Grandenfamilien gemeinsam mit der Boron-Kirche; Brabak und Mengbilla haben eigene Herren |
+| **Herrschaft** | In Al'Anfa herrschen die reichsten Grandenfamilien gemeinsam mit der Boron-Kirche, an der Spitze seit 981 BF der Patriarch **Tar Honak**; Brabak hat einen eigenen König, seit 980 BF **Mizirion III. de Sylphur**; Mengbilla hat eigene Herren |
 | **Bevölkerung** | Al'Anfaner aller Stände, Sklavinnen und Sklaven aus vielen Völkern, Freigelassene, Händler, Söldner; im Inneren die Moha |
 | **Glaube** | vor allem **Boron** in der strengen al'anfanischen Form; die Zwölfgötter; bei den Moha Geister und Ahnen |
 | **Klima** | tropisch: schwül, heiß, Regenzeit und Trockenzeit |
@@ -6806,6 +6870,8 @@ Dieser Text ist ein Fan-Entwurf für die eigene Spielrunde. *Das Schwarze Auge*,
 - [Wiki Aventurica – Bergkönigreich Tosch Mur](https://de.wiki-aventurica.de/wiki/Bergk%C3%B6nigreich_Tosch_Mur), [Xorlosch](https://de.wiki-aventurica.de/wiki/Bergk%C3%B6nigreich_Xorlosch), [Isnatosch](https://de.wiki-aventurica.de/wiki/Bergfreiheit_Eisenwald), [Angoramtosch](https://de.wiki-aventurica.de/wiki/Bergk%C3%B6nigreich_Phecanowald), [Koschim](https://de.wiki-aventurica.de/wiki/Bergk%C3%B6nigreich_Koschim), [Lorgolosch](https://de.wiki-aventurica.de/wiki/Bergk%C3%B6nigreich_Lorgolosch), [Drachenzahn](https://de.wiki-aventurica.de/wiki/Drachenzahn_(Waffe))
 - [Wiki Aventurica – Halbelfen](https://de.wiki-aventurica.de/wiki/Halbelfen)
 - [Wiki Aventurica – Zeitrechnung](https://de.wiki-aventurica.de/wiki/Zeitrechnung)
+- [Wiki Aventurica – Chronik 990 bis 999 BF](https://de.wiki-aventurica.de/wiki/990_bis_999_BF/Chronik), [Chronik 1000 BF](https://de.wiki-aventurica.de/wiki/1000_BF/Chronik), [Reto von Gareth](https://de.wiki-aventurica.de/wiki/Reto_von_Gareth), [Hal von Gareth](https://de.wiki-aventurica.de/wiki/Hal_von_Gareth), [Maraskanfeldzug](https://de.wiki-aventurica.de/wiki/Maraskanfeldzug), [Answin von Rabenmund](https://de.wiki-aventurica.de/wiki/Answin_Garbit_Hildebald_von_Rabenmund)
+- [Wiki Aventurica – Amene III. Firdayon](https://de.wiki-aventurica.de/wiki/Amene_III._Firdayon), [Herrscher Thorwals](https://de.wiki-aventurica.de/wiki/Thorwal_(Staat)/Herrscher), [Herrscher Nostrias](https://de.wiki-aventurica.de/wiki/K%C3%B6nigreich_Nostria/Herrscher), [Adelsmarschall](https://de.wiki-aventurica.de/wiki/Adelsmarschall/Titeltr%C3%A4ger), [Herrscher des Kalifats](https://de.wiki-aventurica.de/wiki/Kalifat/Herrscher), [Herrscher Araniens](https://de.wiki-aventurica.de/wiki/Mhaharanyat_Aranien/Herrscher), [Herrscher Brabaks](https://de.wiki-aventurica.de/wiki/K%C3%B6nigreich_Brabak/Herrscher), [Herrscher Andergasts](https://de.wiki-aventurica.de/wiki/K%C3%B6nigreich_Andergast/Herrscher), [Tar Honak](https://de.wiki-aventurica.de/wiki/Tar_Honak), [Herrscher Maraskans](https://de.wiki-aventurica.de/wiki/F%C3%BCrstentum_Maraskan/Herrscher)
 - [Wiki Aventurica – Magier](https://de.wiki-aventurica.de/wiki/Magier)
 - [Aventurischer Almanach – Leseprobe Völker (Ulisses)](https://www.teilzeithelden.de/wp-content/uploads/2016/01/US25002_AventurischerAlmanach_Voelker.pdf)
 - [DSA-Schnellstartregeln (Ulisses)](https://www.ulisses-spiele.de/assets/download/DSA-Schnellstartregeln.pdf)
